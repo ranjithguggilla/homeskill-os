@@ -1,0 +1,35 @@
+[
+  {
+    "machine": "aarch64",
+    "mujoco": "3.17.0",
+    "torch": "2.9.1",
+    "checkpoint": "runs/ppo_cpu-s0/final",
+    "seed": 1000000,
+    "ppo_steps": 168,
+    "ppo_return": 847.82,
+    "pd_steps": 118,
+    "pd_return": 609.99
+  },
+  {
+    "machine": "x86_64",
+    "mujoco": "4.0.1",
+    "torch": "2.15.0",
+    "checkpoint": "runs/ppo_cpu-s0/final",
+    "seed": 1000000,
+    "ppo_steps": 103,
+    "ppo_return": 520.53,
+    "pd_steps": 118,
+    "pd_return": 609.99
+  },
+  {
+    "machine": "x86_64",
+    "mujoco": "3.17.0",
+    "torch": "2.15.0",
+    "checkpoint": "runs/ppo_cpu-s0/final",
+    "seed": 1000000,
+    "ppo_steps": 125,
+    "ppo_return": 649.3,
+    "pd_steps": 118,
+    "pd_return": 609.99
+  }
+]

@@ -1,0 +1,305 @@
+{
+  "seed": 0,
+  "checks": {
+    "obs_shape": true,
+    "action_shape": true,
+    "obs_dtype_float64": true,
+    "layout_sums_to_obs": true,
+    "action_bounds": true,
+    "seeded_determinism": true,
+    "finite_values": true,
+    "different_seed_differs": true,
+    "action_mapping": true,
+    "termination_on_fall": true
+  },
+  "details": {
+    "schema": {
+      "env_id": "Humanoid-v5",
+      "observation_shape": [
+        348
+      ],
+      "observation_dtype": "float64",
+      "observation_layout": [
+        {
+          "name": "qpos",
+          "size": 22,
+          "slice": [
+            0,
+            22
+          ],
+          "meaning": "torso z, torso quaternion (w,x,y,z), 17 joint angles [m, -, rad]"
+        },
+        {
+          "name": "qvel",
+          "size": 23,
+          "slice": [
+            22,
+            45
+          ],
+          "meaning": "torso linear (3) and angular (3) velocity, 17 joint velocities [m/s, rad/s]"
+        },
+        {
+          "name": "cinert",
+          "size": 130,
+          "slice": [
+            45,
+            175
+          ],
+          "meaning": "per-body inertia and mass in the centre-of-mass frame (13 bodies x 10)"
+        },
+        {
+          "name": "cvel",
+          "size": 78,
+          "slice": [
+            175,
+            253
+          ],
+          "meaning": "per-body com-based spatial velocity (13 bodies x 6)"
+        },
+        {
+          "name": "qfrc_actuator",
+          "size": 17,
+          "slice": [
+            253,
+            270
+          ],
+          "meaning": "actuator generalized forces on the 17 actuated dofs [N m]"
+        },
+        {
+          "name": "cfrc_ext",
+          "size": 78,
+          "slice": [
+            270,
+            348
+          ],
+          "meaning": "per-body external contact wrench (13 bodies x 6)"
+        }
+      ],
+      "action_shape": [
+        17
+      ],
+      "action_low": -0.4000000059604645,
+      "action_high": 0.4000000059604645,
+      "actuators": [
+        {
+          "actuator": "abdomen_y",
+          "joint": "abdomen_y",
+          "qpos_index": 8,
+          "dof_index": 7,
+          "gear": 100.0,
+          "joint_range": [
+            -1.3089969389957472,
+            0.5235987755982988
+          ]
+        },
+        {
+          "actuator": "abdomen_z",
+          "joint": "abdomen_z",
+          "qpos_index": 7,
+          "dof_index": 6,
+          "gear": 100.0,
+          "joint_range": [
+            -0.7853981633974483,
+            0.7853981633974483
+          ]
+        },
+        {
+          "actuator": "abdomen_x",
+          "joint": "abdomen_x",
+          "qpos_index": 9,
+          "dof_index": 8,
+          "gear": 100.0,
+          "joint_range": [
+            -0.6108652381980153,
+            0.6108652381980153
+          ]
+        },
+        {
+          "actuator": "right_hip_x",
+          "joint": "right_hip_x",
+          "qpos_index": 10,
+          "dof_index": 9,
+          "gear": 100.0,
+          "joint_range": [
+            -0.4363323129985824,
+            0.08726646259971647
+          ]
+        },
+        {
+          "actuator": "right_hip_z",
+          "joint": "right_hip_z",
+          "qpos_index": 11,
+          "dof_index": 10,
+          "gear": 100.0,
+          "joint_range": [
+            -1.0471975511965976,
+            0.6108652381980153
+          ]
+        },
+        {
+          "actuator": "right_hip_y",
+          "joint": "right_hip_y",
+          "qpos_index": 12,
+          "dof_index": 11,
+          "gear": 300.0,
+          "joint_range": [
+            -1.9198621771937625,
+            0.3490658503988659
+          ]
+        },
+        {
+          "actuator": "right_knee",
+          "joint": "right_knee",
+          "qpos_index": 13,
+          "dof_index": 12,
+          "gear": 200.0,
+          "joint_range": [
+            -2.792526803190927,
+            -0.03490658503988659
+          ]
+        },
+        {
+          "actuator": "left_hip_x",
+          "joint": "left_hip_x",
+          "qpos_index": 14,
+          "dof_index": 13,
+          "gear": 100.0,
+          "joint_range": [
+            -0.4363323129985824,
+            0.08726646259971647
+          ]
+        },
+        {
+          "actuator": "left_hip_z",
+          "joint": "left_hip_z",
+          "qpos_index": 15,
+          "dof_index": 14,
+          "gear": 100.0,
+          "joint_range": [
+            -1.0471975511965976,
+            0.6108652381980153
+          ]
+        },
+        {
+          "actuator": "left_hip_y",
+          "joint": "left_hip_y",
+          "qpos_index": 16,
+          "dof_index": 15,
+          "gear": 300.0,
+          "joint_range": [
+            -1.9198621771937625,
+            0.3490658503988659
+          ]
+        },
+        {
+          "actuator": "left_knee",
+          "joint": "left_knee",
+          "qpos_index": 17,
+          "dof_index": 16,
+          "gear": 200.0,
+          "joint_range": [
+            -2.792526803190927,
+            -0.03490658503988659
+          ]
+        },
+        {
+          "actuator": "right_shoulder1",
+          "joint": "right_shoulder1",
+          "qpos_index": 18,
+          "dof_index": 17,
+          "gear": 25.0,
+          "joint_range": [
+            -1.4835298641951802,
+            1.0471975511965976
+          ]
+        },
+        {
+          "actuator": "right_shoulder2",
+          "joint": "right_shoulder2",
+          "qpos_index": 19,
+          "dof_index": 18,
+          "gear": 25.0,
+          "joint_range": [
+            -1.4835298641951802,
+            1.0471975511965976
+          ]
+        },
+        {
+          "actuator": "right_elbow",
+          "joint": "right_elbow",
+          "qpos_index": 20,
+          "dof_index": 19,
+          "gear": 25.0,
+          "joint_range": [
+            -1.5707963267948966,
+            0.8726646259971648
+          ]
+        },
+        {
+          "actuator": "left_shoulder1",
+          "joint": "left_shoulder1",
+          "qpos_index": 21,
+          "dof_index": 20,
+          "gear": 25.0,
+          "joint_range": [
+            -1.0471975511965976,
+            1.4835298641951802
+          ]
+        },
+        {
+          "actuator": "left_shoulder2",
+          "joint": "left_shoulder2",
+          "qpos_index": 22,
+          "dof_index": 21,
+          "gear": 25.0,
+          "joint_range": [
+            -1.0471975511965976,
+            1.4835298641951802
+          ]
+        },
+        {
+          "actuator": "left_elbow",
+          "joint": "left_elbow",
+          "qpos_index": 23,
+          "dof_index": 22,
+          "gear": 25.0,
+          "joint_range": [
+            -1.5707963267948966,
+            0.8726646259971648
+          ]
+        }
+      ],
+      "timestep": 0.003,
+      "frame_skip": 5,
+      "control_dt": 0.015,
+      "max_episode_steps": 1000,
+      "healthy_z_range": [
+        1.0,
+        2.0
+      ],
+      "reward_terms": [
+        "reward_survive",
+        "reward_forward",
+        "reward_ctrl",
+        "reward_contact"
+      ]
+    },
+    "rollout_steps": 21,
+    "obs_abs_max": 1839.1914821738355,
+    "reward_range": [
+      0.24857469002174815,
+      5.33124261926591
+    ],
+    "action_mapping": {
+      "n_actuators": 17,
+      "mismatches": []
+    },
+    "termination": {
+      "terminated": true,
+      "step": 40,
+      "torso_z": 0.9930421512344911
+    },
+    "video_error": "FatalError: an OpenGL platform library has not been loaded into this process, this most likely means that a valid OpenGL context has not been created before mjr_makeContext was called"
+  },
+  "passed": true
+}
