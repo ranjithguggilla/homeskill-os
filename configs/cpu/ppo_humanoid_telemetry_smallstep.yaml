@@ -1,0 +1,24 @@
+# Ablation of the 102,400-step telemetry run: learning rate 1e-4 and 5 epochs per update instead
+# of 3e-4 and 10, to test whether the approx-KL and clip-fraction alerts come from oversized
+# updates. Everything else is identical.
+name: ppo_cpu_tel_small
+env_id: Humanoid-v5
+total_timesteps: 102400
+n_envs: 1
+normalize_obs: true
+normalize_reward: true
+checkpoint_every: 20480
+wall_clock_budget_s: 900
+torch_threads: 1
+eval_suite: nominal
+ppo:
+  learning_rate: 0.0001
+  n_steps: 2048
+  batch_size: 256
+  n_epochs: 5
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_range: 0.2
+  ent_coef: 0.0
+  net_arch: [256, 256]
+  log_std_init: -1.0

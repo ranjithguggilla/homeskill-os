@@ -1,0 +1,23 @@
+# Baseline PPO with the stock Humanoid-v5 reward, sized for a 4-core laptop-class CPU.
+# Budget declared up front: 1,000,000 environment steps per seed, hard stop at 90 minutes.
+name: ppo_cpu
+env_id: Humanoid-v5
+total_timesteps: 1000000
+n_envs: 1
+normalize_obs: true
+normalize_reward: true
+checkpoint_every: 100000
+wall_clock_budget_s: 5400
+torch_threads: 1
+eval_suite: nominal
+ppo:
+  learning_rate: 0.0003
+  n_steps: 2048
+  batch_size: 256
+  n_epochs: 10
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_range: 0.2
+  ent_coef: 0.0
+  net_arch: [256, 256]
+  log_std_init: -1.0

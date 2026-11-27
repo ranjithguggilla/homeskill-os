@@ -1,0 +1,13 @@
+# CI-sized run: proves the train -> checkpoint -> reload -> evaluate path, not learning.
+name: ppo_smoke
+env_id: Humanoid-v5
+total_timesteps: 4096
+n_envs: 1
+checkpoint_every: 2048
+wall_clock_budget_s: 300
+eval_suite: smoke
+ppo:
+  n_steps: 1024
+  batch_size: 256
+  n_epochs: 2
+  net_arch: [64, 64]

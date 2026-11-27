@@ -1,0 +1,16 @@
+# Larger budget for a workstation. Not run in this repository's results yet; listed so the
+# command contract is the same on bigger hardware.
+name: ppo_gpu
+env_id: Humanoid-v5
+total_timesteps: 10000000
+n_envs: 16
+checkpoint_every: 500000
+wall_clock_budget_s: 28800
+torch_threads: 4
+eval_suite: nominal
+ppo:
+  n_steps: 512
+  batch_size: 2048
+  n_epochs: 10
+  net_arch: [256, 256]
+  log_std_init: -1.0
