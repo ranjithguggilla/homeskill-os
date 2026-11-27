@@ -1,0 +1,23 @@
+# One command-conditioned policy trained through the five-stage curriculum
+# (stand, slow walk, command changes, faster, rough ground with pushes).
+# PPO settings from hs_update_a.
+name: hs_unified
+env_id: HomeStride-v0
+total_timesteps: 921600
+n_envs: 1
+checkpoint_every: 102400
+wall_clock_budget_s: 9816
+torch_threads: 1
+eval_suite: heldout
+env_kwargs:
+  mode: unified
+ppo:
+  learning_rate: 0.0003
+  n_steps: 2048
+  batch_size: 256
+  n_epochs: 10
+  target_kl: null
+  net_arch:
+  - 256
+  - 256
+  log_std_init: -1.0

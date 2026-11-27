@@ -1,0 +1,507 @@
+{
+  "kind": "grid",
+  "seed": 0,
+  "round": 0,
+  "done": true,
+  "candidates": {
+    "full": {
+      "run": "grid-full",
+      "weights": {},
+      "alive": false,
+      "timesteps": 61440,
+      "evals": {
+        "0": {
+          "run_id": "grid-full",
+          "suite": "dev",
+          "timesteps": 61440,
+          "dev_score": 0.00800836078497384,
+          "dev_score_se": 0.004471588402093374,
+          "scenarios": {
+            "stand": {
+              "episodes": 10,
+              "successes": 0,
+              "mean_seconds": 1.539,
+              "rms_speed_err": 0.8540100678471667
+            },
+            "walk_0.5": {
+              "episodes": 10,
+              "successes": 0,
+              "mean_seconds": 1.5014999999999998,
+              "rms_speed_err": 1.3295252320389213
+            }
+          },
+          "hacking_flags": [],
+          "term_shares": {
+            "alive": 0.34136726746364465,
+            "lin_track": 0.1975983904919373,
+            "yaw_track": 0.039755823013350226,
+            "upright": 0.3295114617831241,
+            "smooth": 0.0001836819420551162,
+            "effort": 0.0037899569344897154,
+            "slip": 0.0007967566890148698,
+            "collision": 0.0,
+            "limits": 0.08518767372927721,
+            "air_time": 0.0018089879531067612
+          }
+        }
+      },
+      "inspect": {},
+      "rejected": null
+    },
+    "no_upright": {
+      "run": "grid-no_upright",
+      "weights": {
+        "upright": 0.0
+      },
+      "alive": false,
+      "timesteps": 61440,
+      "evals": {
+        "0": {
+          "run_id": "grid-no_upright",
+          "suite": "dev",
+          "timesteps": 61440,
+          "dev_score": 0.012677868027636924,
+          "dev_score_se": 0.005119308333558982,
+          "scenarios": {
+            "stand": {
+              "episodes": 10,
+              "successes": 0,
+              "mean_seconds": 1.6004999999999998,
+              "rms_speed_err": 0.6622174570482352
+            },
+            "walk_0.5": {
+              "episodes": 10,
+              "successes": 0,
+              "mean_seconds": 1.3784999999999998,
+              "rms_speed_err": 0.6850854547941514
+            }
+          },
+          "hacking_flags": [],
+          "term_shares": {
+            "alive": 0.36103779313408374,
+            "lin_track": 0.2765357106605813,
+            "yaw_track": 0.08501952517942363,
+            "upright": 0.19217471288367455,
+            "smooth": 0.00027041584228008073,
+            "effort": 0.00404475910231229,
+            "slip": 0.0005336323533142837,
+            "collision": 0.0,
+            "limits": 0.07852198252951738,
+            "air_time": 0.001861468314812717
+          }
+        }
+      },
+      "inspect": {},
+      "rejected": null
+    },
+    "no_smooth": {
+      "run": "grid-no_smooth",
+      "weights": {
+        "smooth": 0.0
+      },
+      "alive": false,
+      "timesteps": 61440,
+      "evals": {
+        "0": {
+          "run_id": "grid-no_smooth",
+          "suite": "dev",
+          "timesteps": 61440,
+          "dev_score": 0.023817489089173683,
+          "dev_score_se": 0.009499755980173157,
+          "scenarios": {
+            "stand": {
+              "episodes": 10,
+              "successes": 0,
+              "mean_seconds": 1.6544999999999999,
+              "rms_speed_err": 0.4412979075659392
+            },
+            "walk_0.5": {
+              "episodes": 10,
+              "successes": 0,
+              "mean_seconds": 1.8029999999999997,
+              "rms_speed_err": 0.7942643753664519
+            }
+          },
+          "hacking_flags": [],
+          "term_shares": {
+            "alive": 0.3235043111314485,
+            "lin_track": 0.21217835714986327,
+            "yaw_track": 0.06905163406529034,
+            "upright": 0.28960874072753096,
+            "smooth": 0.0002804682321933453,
+            "effort": 0.0038985010281713424,
+            "slip": 0.0007829710991781428,
+            "collision": 0.0,
+            "limits": 0.09805567917548696,
+            "air_time": 0.0026393373908371173
+          }
+        }
+      },
+      "inspect": {},
+      "rejected": null
+    },
+    "no_effort": {
+      "run": "grid-no_effort",
+      "weights": {
+        "effort": 0.0
+      },
+      "alive": false,
+      "timesteps": 61440,
+      "evals": {
+        "0": {
+          "run_id": "grid-no_effort",
+          "suite": "dev",
+          "timesteps": 61440,
+          "dev_score": 0.009094289094795937,
+          "dev_score_se": 0.005848290563297052,
+          "scenarios": {
+            "stand": {
+              "episodes": 10,
+              "successes": 0,
+              "mean_seconds": 1.3184999999999998,
+              "rms_speed_err": 1.266429681073548
+            },
+            "walk_0.5": {
+              "episodes": 10,
+              "successes": 0,
+              "mean_seconds": 1.59,
+              "rms_speed_err": 0.8063369706739622
+            }
+          },
+          "hacking_flags": [],
+          "term_shares": {
+            "alive": 0.33839977526423937,
+            "lin_track": 0.21954984683539897,
+            "yaw_track": 0.04533344534477885,
+            "upright": 0.32763197748596434,
+            "smooth": 0.00021963407108228596,
+            "effort": 0.004397416053523117,
+            "slip": 0.0006851902965852975,
+            "collision": 0.0,
+            "limits": 0.06283050422011387,
+            "air_time": 0.0009522104283139524
+          }
+        }
+      },
+      "inspect": {},
+      "rejected": null
+    },
+    "no_slip": {
+      "run": "grid-no_slip",
+      "weights": {
+        "slip": 0.0
+      },
+      "alive": true,
+      "timesteps": 61440,
+      "evals": {
+        "0": {
+          "run_id": "grid-no_slip",
+          "suite": "dev",
+          "timesteps": 61440,
+          "dev_score": 0.09377247198472478,
+          "dev_score_se": 0.011883758421911424,
+          "scenarios": {
+            "stand": {
+              "episodes": 10,
+              "successes": 0,
+              "mean_seconds": 1.7355,
+              "rms_speed_err": 0.16384073219763007
+            },
+            "walk_0.5": {
+              "episodes": 10,
+              "successes": 0,
+              "mean_seconds": 1.6244999999999998,
+              "rms_speed_err": 0.30286444280783886
+            }
+          },
+          "hacking_flags": [],
+          "term_shares": {
+            "alive": 0.314881152401213,
+            "lin_track": 0.2622778241177247,
+            "yaw_track": 0.0414574698297502,
+            "upright": 0.2949235130880515,
+            "smooth": 0.0002548875690269303,
+            "effort": 0.0026512337379834337,
+            "slip": 0.0011072424436375243,
+            "collision": 0.0,
+            "limits": 0.07905467389950678,
+            "air_time": 0.003392002913105848
+          }
+        }
+      },
+      "inspect": {},
+      "rejected": null
+    },
+    "no_collision": {
+      "run": "grid-no_collision",
+      "weights": {
+        "collision": 0.0
+      },
+      "alive": false,
+      "timesteps": 61440,
+      "evals": {
+        "0": {
+          "run_id": "grid-no_collision",
+          "suite": "dev",
+          "timesteps": 61440,
+          "dev_score": 0.00800836078497384,
+          "dev_score_se": 0.004471588402093374,
+          "scenarios": {
+            "stand": {
+              "episodes": 10,
+              "successes": 0,
+              "mean_seconds": 1.539,
+              "rms_speed_err": 0.8540100678471667
+            },
+            "walk_0.5": {
+              "episodes": 10,
+              "successes": 0,
+              "mean_seconds": 1.5014999999999998,
+              "rms_speed_err": 1.3295252320389213
+            }
+          },
+          "hacking_flags": [],
+          "term_shares": {
+            "alive": 0.34136726746364465,
+            "lin_track": 0.1975983904919373,
+            "yaw_track": 0.039755823013350226,
+            "upright": 0.3295114617831241,
+            "smooth": 0.0001836819420551162,
+            "effort": 0.0037899569344897154,
+            "slip": 0.0007967566890148698,
+            "collision": 0.0,
+            "limits": 0.08518767372927721,
+            "air_time": 0.0018089879531067612
+          }
+        }
+      },
+      "inspect": {},
+      "rejected": null
+    },
+    "no_limits": {
+      "run": "grid-no_limits",
+      "weights": {
+        "limits": 0.0
+      },
+      "alive": false,
+      "timesteps": 61440,
+      "evals": {
+        "0": {
+          "run_id": "grid-no_limits",
+          "suite": "dev",
+          "timesteps": 61440,
+          "dev_score": 0.006083498837378006,
+          "dev_score_se": 0.006083498837378007,
+          "scenarios": {
+            "stand": {
+              "episodes": 10,
+              "successes": 0,
+              "mean_seconds": 1.4579999999999997,
+              "rms_speed_err": 1.0972086146119187
+            },
+            "walk_0.5": {
+              "episodes": 10,
+              "successes": 0,
+              "mean_seconds": 1.7085000000000001,
+              "rms_speed_err": 1.106000229602397
+            }
+          },
+          "hacking_flags": [],
+          "term_shares": {
+            "alive": 0.35234185488155034,
+            "lin_track": 0.20306579282454237,
+            "yaw_track": 0.031644194738579115,
+            "upright": 0.3250063210352691,
+            "smooth": 0.00020180651493228365,
+            "effort": 0.005521373457361974,
+            "slip": 0.0006980358527006957,
+            "collision": 0.0,
+            "limits": 0.08017414812628935,
+            "air_time": 0.0013464725687747803
+          }
+        }
+      },
+      "inspect": {},
+      "rejected": null
+    },
+    "no_air_time": {
+      "run": "grid-no_air_time",
+      "weights": {
+        "air_time": 0.0
+      },
+      "alive": false,
+      "timesteps": 61440,
+      "evals": {
+        "0": {
+          "run_id": "grid-no_air_time",
+          "suite": "dev",
+          "timesteps": 61440,
+          "dev_score": 0.03827706788800581,
+          "dev_score_se": 0.010258900405091769,
+          "scenarios": {
+            "stand": {
+              "episodes": 10,
+              "successes": 0,
+              "mean_seconds": 1.716,
+              "rms_speed_err": 0.6084378546168767
+            },
+            "walk_0.5": {
+              "episodes": 10,
+              "successes": 0,
+              "mean_seconds": 1.7594999999999998,
+              "rms_speed_err": 0.3177907415023093
+            }
+          },
+          "hacking_flags": [],
+          "term_shares": {
+            "alive": 0.31758243926599355,
+            "lin_track": 0.25805678229926304,
+            "yaw_track": 0.039251880427712285,
+            "upright": 0.3068269098194187,
+            "smooth": 0.0001677975285811987,
+            "effort": 0.003992471405649916,
+            "slip": 0.0007281900094061927,
+            "collision": 0.0,
+            "limits": 0.07219478858050819,
+            "air_time": 0.0011987406634669095
+          }
+        }
+      },
+      "inspect": {},
+      "rejected": null
+    }
+  },
+  "decisions": [
+    {
+      "round": 0,
+      "target_steps": 61440,
+      "ranking": [
+        [
+          "no_slip",
+          0.0938
+        ],
+        [
+          "no_air_time",
+          0.0383
+        ],
+        [
+          "no_smooth",
+          0.0238
+        ],
+        [
+          "no_upright",
+          0.0127
+        ],
+        [
+          "no_effort",
+          0.0091
+        ],
+        [
+          "full",
+          0.008
+        ],
+        [
+          "no_collision",
+          0.008
+        ],
+        [
+          "no_limits",
+          0.0061
+        ]
+      ],
+      "kept": [
+        "no_slip"
+      ],
+      "notes": []
+    }
+  ],
+  "choice": "no_slip",
+  "confirm": {
+    "run_id": "grid-no_slip",
+    "suite": "heldout",
+    "timesteps": 61440,
+    "dev_score": 0.0779401461714372,
+    "dev_score_se": 0.006502079921479968,
+    "scenarios": {
+      "stand": {
+        "episodes": 30,
+        "successes": 0,
+        "mean_seconds": 1.6175,
+        "rms_speed_err": 0.19610742319468563
+      },
+      "walk_0.5": {
+        "episodes": 30,
+        "successes": 0,
+        "mean_seconds": 1.576,
+        "rms_speed_err": 0.34456493826953183
+      },
+      "walk_1.0": {
+        "episodes": 30,
+        "successes": 0,
+        "mean_seconds": 1.4334999999999996,
+        "rms_speed_err": 0.434701984804465
+      },
+      "run_1.5": {
+        "episodes": 30,
+        "successes": 0,
+        "mean_seconds": 1.1744999999999999,
+        "rms_speed_err": 1.2428670631041099
+      },
+      "transitions": {
+        "episodes": 30,
+        "successes": 0,
+        "mean_seconds": 1.7294999999999996,
+        "rms_speed_err": 0.20326841431823023
+      },
+      "stop": {
+        "episodes": 30,
+        "successes": 0,
+        "mean_seconds": 1.4110000000000003,
+        "rms_speed_err": 0.46022497254536543
+      },
+      "turn": {
+        "episodes": 30,
+        "successes": 0,
+        "mean_seconds": 1.2304999999999997,
+        "rms_speed_err": 0.4386332218607105
+      },
+      "push_stand": {
+        "episodes": 30,
+        "successes": 0,
+        "mean_seconds": 1.6235000000000002,
+        "rms_speed_err": 0.2088647779503479
+      },
+      "push_walk": {
+        "episodes": 30,
+        "successes": 0,
+        "mean_seconds": 1.5869999999999997,
+        "rms_speed_err": 0.32741317508953555
+      }
+    },
+    "hacking_flags": [],
+    "term_shares": {
+      "alive": 0.3498923552268111,
+      "lin_track": 0.18887998450809565,
+      "yaw_track": 0.05239412500766838,
+      "upright": 0.31976785048849915,
+      "smooth": 0.00025816083221878613,
+      "effort": 0.003421432928456772,
+      "slip": 0.001589403646444536,
+      "collision": 0.0,
+      "limits": 0.08144967210311135,
+      "air_time": 0.0023470152586943225
+    }
+  },
+  "terms": {
+    "alive": 1.0,
+    "lin_track": 1.5,
+    "yaw_track": 0.5,
+    "upright": 1.0,
+    "smooth": 0.02,
+    "effort": 0.02,
+    "slip": 0.2,
+    "collision": 0.5,
+    "limits": 1.0,
+    "air_time": 1.0
+  }
+}

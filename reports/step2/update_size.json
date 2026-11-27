@@ -1,0 +1,120 @@
+{
+  "variants": {
+    "a": {
+      "label": "lr 3e-4, 10 epochs (stock)",
+      "per_seed": {
+        "0": {
+          "dev_score": 0.01673145512075916,
+          "dev_score_se": 0.007346825789071207,
+          "approx_kl": 0.11584285646677017,
+          "clip_fraction": 0.5930050223214285,
+          "explained_variance": 0.915282438482557,
+          "ep_len_last10": 108.04,
+          "seconds_upright_dev": {
+            "stand": 1.7279999999999998,
+            "walk_0.5": 1.6214999999999997
+          },
+          "wall_time_s": 219.2567487010001
+        },
+        "1": {
+          "dev_score": 0.026461666398562945,
+          "dev_score_se": 0.010561930750706817,
+          "approx_kl": 0.11593219691089221,
+          "clip_fraction": 0.5927001953125,
+          "explained_variance": 0.9119493092809404,
+          "ep_len_last10": 107.098,
+          "seconds_upright_dev": {
+            "stand": 1.7205000000000001,
+            "walk_0.5": 1.725
+          },
+          "wall_time_s": 245.51839178399996
+        }
+      },
+      "dev_score": 0.02159656075966105,
+      "dev_score_se": 0.006432927606418558,
+      "approx_kl": 0.11588752668883119,
+      "clip_fraction": 0.5928526088169642,
+      "ep_len_last10": 107.569
+    },
+    "b": {
+      "label": "lr 1e-4, 5 epochs",
+      "per_seed": {
+        "0": {
+          "dev_score": 0.007873536072824459,
+          "dev_score_se": 0.004379113078365322,
+          "approx_kl": 0.02346117672111307,
+          "clip_fraction": 0.202802734375,
+          "explained_variance": 0.8493918776512146,
+          "ep_len_last10": 101.35499999999999,
+          "seconds_upright_dev": {
+            "stand": 1.746,
+            "walk_0.5": 1.8689999999999998
+          },
+          "wall_time_s": 203.48550424999985
+        },
+        "1": {
+          "dev_score": 0.014515460910693353,
+          "dev_score_se": 0.005311132764660999,
+          "approx_kl": 0.023666478746703693,
+          "clip_fraction": 0.20237583705357146,
+          "explained_variance": 0.8471954720360892,
+          "ep_len_last10": 101.715,
+          "seconds_upright_dev": {
+            "stand": 1.8284999999999996,
+            "walk_0.5": 1.593
+          },
+          "wall_time_s": 252.93889443700004
+        }
+      },
+      "dev_score": 0.011194498491758905,
+      "dev_score_se": 0.0034418295497077494,
+      "approx_kl": 0.02356382773390838,
+      "clip_fraction": 0.20258928571428572,
+      "ep_len_last10": 101.535
+    },
+    "c": {
+      "label": "lr 3e-4, 10 epochs, target_kl 0.02",
+      "per_seed": {
+        "0": {
+          "dev_score": 0.0,
+          "dev_score_se": 0.0,
+          "approx_kl": 0.027791586890816688,
+          "clip_fraction": 0.18849556646850174,
+          "explained_variance": 0.8270443201065063,
+          "ep_len_last10": 95.535,
+          "seconds_upright_dev": {
+            "stand": 1.4969999999999999,
+            "walk_0.5": 1.6004999999999998
+          },
+          "wall_time_s": 225.6302807999998
+        },
+        "1": {
+          "dev_score": 0.0,
+          "dev_score_se": 0.0,
+          "approx_kl": 0.02638868857175112,
+          "clip_fraction": 0.19225468566445447,
+          "explained_variance": 0.8115228593349457,
+          "ep_len_last10": 99.00500000000002,
+          "seconds_upright_dev": {
+            "stand": 1.7744999999999997,
+            "walk_0.5": 1.5659999999999998
+          },
+          "wall_time_s": 249.34636308199993
+        }
+      },
+      "dev_score": 0.0,
+      "dev_score_se": 0.0,
+      "approx_kl": 0.0270901377312839,
+      "clip_fraction": 0.1903751260664781,
+      "ep_len_last10": 97.27000000000001
+    }
+  },
+  "best_by_score": "a",
+  "choice": "a",
+  "reason": "a has the best mean development score",
+  "steps_per_seed": 143360,
+  "seeds": [
+    0,
+    1
+  ]
+}

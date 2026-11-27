@@ -1,0 +1,20 @@
+# PPO update-size study on the HomeStride sweep task (commands 0 or 0.5 m/s, full reward):
+# the stock update (lr 3e-4, 10 epochs). 143,360 steps per seed (70 updates), seeds 0 and 1, hard stop 30 minutes.
+name: hs_update_a
+env_id: HomeStride-v0
+total_timesteps: 143360
+n_envs: 1
+checkpoint_every: 40960
+wall_clock_budget_s: 1800
+torch_threads: 1
+eval_suite: dev
+env_kwargs:
+  mode: mixed_slow
+ppo:
+  learning_rate: 0.0003
+  n_steps: 2048
+  batch_size: 256
+  n_epochs: 10
+  target_kl: null
+  net_arch: [256, 256]
+  log_std_init: -1.0

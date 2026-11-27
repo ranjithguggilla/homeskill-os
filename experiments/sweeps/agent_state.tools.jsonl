@@ -1,0 +1,44 @@
+{"tool": "list_reward_terms", "args": {}, "ok": true, "latency_s": 0.047}
+{"tool": "train", "args": {"name": "agent-full", "total_timesteps": 143360, "weights": {}, "stop_at": 20480, "seed": 0, "session_budget_s": 7179.8931222950005}, "ok": true, "latency_s": 52.416}
+{"tool": "train", "args": {"name": "agent-no_upright", "total_timesteps": 143360, "weights": {"upright": 0.0}, "stop_at": 20480, "seed": 0, "session_budget_s": 7127.468135047}, "ok": true, "latency_s": 69.599}
+{"tool": "train", "args": {"name": "agent-no_smooth", "total_timesteps": 143360, "weights": {"smooth": 0.0}, "stop_at": 20480, "seed": 0, "session_budget_s": 7057.86834455}, "ok": true, "latency_s": 69.304}
+{"tool": "train", "args": {"name": "agent-no_effort", "total_timesteps": 143360, "weights": {"effort": 0.0}, "stop_at": 20480, "seed": 0, "session_budget_s": 6988.556530510001}, "ok": true, "latency_s": 64.961}
+{"tool": "train", "args": {"name": "agent-no_slip", "total_timesteps": 143360, "weights": {"slip": 0.0}, "stop_at": 20480, "seed": 0, "session_budget_s": 6923.5925115400005}, "ok": true, "latency_s": 65.701}
+{"tool": "train", "args": {"name": "agent-no_collision", "total_timesteps": 143360, "weights": {"collision": 0.0}, "stop_at": 20480, "seed": 0, "session_budget_s": 6857.888505171}, "ok": true, "latency_s": 66.37}
+{"tool": "train", "args": {"name": "agent-no_limits", "total_timesteps": 143360, "weights": {"limits": 0.0}, "stop_at": 20480, "seed": 0, "session_budget_s": 6791.51779762}, "ok": true, "latency_s": 65.027}
+{"tool": "train", "args": {"name": "agent-no_air_time", "total_timesteps": 143360, "weights": {"air_time": 0.0}, "stop_at": 20480, "seed": 0, "session_budget_s": 6726.490383831}, "ok": true, "latency_s": 66.153}
+{"tool": "evaluate", "args": {"run_id": "agent-full", "suite": "dev"}, "ok": true, "latency_s": 51.355}
+{"tool": "inspect", "args": {"run_id": "agent-full"}, "ok": true, "latency_s": 0.882}
+{"tool": "evaluate", "args": {"run_id": "agent-no_upright", "suite": "dev"}, "ok": true, "latency_s": 52.334}
+{"tool": "inspect", "args": {"run_id": "agent-no_upright"}, "ok": true, "latency_s": 0.032}
+{"tool": "evaluate", "args": {"run_id": "agent-no_effort", "suite": "dev"}, "ok": true, "latency_s": 62.326}
+{"tool": "inspect", "args": {"run_id": "agent-no_effort"}, "ok": true, "latency_s": 0.068}
+{"tool": "evaluate", "args": {"run_id": "agent-no_smooth", "suite": "dev"}, "ok": true, "latency_s": 68.232}
+{"tool": "inspect", "args": {"run_id": "agent-no_smooth"}, "ok": true, "latency_s": 0.03}
+{"tool": "evaluate", "args": {"run_id": "agent-no_collision", "suite": "dev"}, "ok": true, "latency_s": 59.958}
+{"tool": "inspect", "args": {"run_id": "agent-no_collision"}, "ok": true, "latency_s": 0.046}
+{"tool": "evaluate", "args": {"run_id": "agent-no_slip", "suite": "dev"}, "ok": true, "latency_s": 61.207}
+{"tool": "inspect", "args": {"run_id": "agent-no_slip"}, "ok": true, "latency_s": 0.037}
+{"tool": "evaluate", "args": {"run_id": "agent-no_air_time", "suite": "dev"}, "ok": true, "latency_s": 64.81}
+{"tool": "inspect", "args": {"run_id": "agent-no_air_time"}, "ok": true, "latency_s": 0.077}
+{"tool": "evaluate", "args": {"run_id": "agent-no_limits", "suite": "dev"}, "ok": true, "latency_s": 69.84}
+{"tool": "inspect", "args": {"run_id": "agent-no_limits"}, "ok": true, "latency_s": 0.06}
+{"tool": "train", "args": {"name": "agent-full", "total_timesteps": 143360, "weights": {}, "stop_at": 61440, "seed": 0, "session_budget_s": 6408.548615536}, "ok": true, "latency_s": 138.128}
+{"tool": "train", "args": {"name": "agent-no_slip", "total_timesteps": 143360, "weights": {"slip": 0.0}, "stop_at": 61440, "seed": 0, "session_budget_s": 6270.418793704001}, "ok": true, "latency_s": 136.274}
+{"tool": "train", "args": {"name": "agent-no_collision", "total_timesteps": 143360, "weights": {"collision": 0.0}, "stop_at": 61440, "seed": 0, "session_budget_s": 6134.143644329}, "ok": true, "latency_s": 136.556}
+{"tool": "train", "args": {"name": "agent-no_limits", "total_timesteps": 143360, "weights": {"limits": 0.0}, "stop_at": 61440, "seed": 0, "session_budget_s": 5997.584478056}, "ok": true, "latency_s": 137.534}
+{"tool": "evaluate", "args": {"run_id": "agent-no_slip", "suite": "dev"}, "ok": true, "latency_s": 76.109}
+{"tool": "inspect", "args": {"run_id": "agent-no_slip"}, "ok": true, "latency_s": 0.064}
+{"tool": "evaluate", "args": {"run_id": "agent-full", "suite": "dev"}, "ok": true, "latency_s": 82.602}
+{"tool": "inspect", "args": {"run_id": "agent-full"}, "ok": true, "latency_s": 0.06}
+{"tool": "evaluate", "args": {"run_id": "agent-no_collision", "suite": "dev"}, "ok": true, "latency_s": 85.168}
+{"tool": "inspect", "args": {"run_id": "agent-no_collision"}, "ok": true, "latency_s": 0.055}
+{"tool": "evaluate", "args": {"run_id": "agent-no_limits", "suite": "dev"}, "ok": true, "latency_s": 87.522}
+{"tool": "inspect", "args": {"run_id": "agent-no_limits"}, "ok": true, "latency_s": 0.035}
+{"tool": "train", "args": {"name": "agent-full", "total_timesteps": 143360, "weights": {}, "stop_at": 143360, "seed": 0, "session_budget_s": 5689.822670850001}, "ok": true, "latency_s": 269.635}
+{"tool": "train", "args": {"name": "agent-no_collision", "total_timesteps": 143360, "weights": {"collision": 0.0}, "stop_at": 143360, "seed": 0, "session_budget_s": 5420.186128384001}, "ok": true, "latency_s": 481.551}
+{"tool": "evaluate", "args": {"run_id": "agent-no_collision", "suite": "dev"}, "ok": true, "latency_s": 89.239}
+{"tool": "inspect", "args": {"run_id": "agent-no_collision"}, "ok": true, "latency_s": 0.048}
+{"tool": "evaluate", "args": {"run_id": "agent-full", "suite": "dev"}, "ok": true, "latency_s": 89.867}
+{"tool": "inspect", "args": {"run_id": "agent-full"}, "ok": true, "latency_s": 0.037}
+{"tool": "evaluate", "args": {"run_id": "agent-full", "suite": "heldout"}, "ok": true, "latency_s": 412.306}

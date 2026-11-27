@@ -1,0 +1,1307 @@
+{
+  "overall": {
+    "unified": {
+      "mean_seconds": 1.7810185185185186,
+      "per_seed": [
+        1.730888888888889,
+        1.9115,
+        1.7006666666666665
+      ],
+      "episodes": 810
+    },
+    "separate": {
+      "mean_seconds": 1.6467407407407408,
+      "per_seed": [
+        1.6994999999999998,
+        1.5967777777777779,
+        1.6439444444444444
+      ],
+      "episodes": 810
+    },
+    "diff_unified_minus_separate": 0.13427777777777772,
+    "diff_ci95": [
+      0.09922129629629618,
+      0.16919074074074064
+    ],
+    "scenarios_unified_longer": 8
+  },
+  "table": {
+    "unified": {
+      "stand": {
+        "episodes": 90,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_ci95": [
+          0.0,
+          0.0
+        ],
+        "per_seed_success": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "falls": 90,
+        "mean_seconds": 1.8299999999999998,
+        "per_seed_seconds": [
+          1.7049999999999998,
+          2.073,
+          1.712
+        ],
+        "rms_speed_err": 0.5193395757939546,
+        "rms_yaw_err": 2.0350365518906712,
+        "aerial_per_s": 3.0422353765100416,
+        "max_settle_s": 0.0,
+        "effort": 0.39446712930997213
+      },
+      "walk_0.5": {
+        "episodes": 90,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_ci95": [
+          0.0,
+          0.0
+        ],
+        "per_seed_success": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "falls": 90,
+        "mean_seconds": 1.851333333333333,
+        "per_seed_seconds": [
+          1.819,
+          1.919,
+          1.8159999999999998
+        ],
+        "rms_speed_err": 0.6226149829623159,
+        "rms_yaw_err": 1.9547499143856166,
+        "aerial_per_s": 2.8641139733402805,
+        "max_settle_s": 0.0,
+        "effort": 0.38473839859167736
+      },
+      "walk_1.0": {
+        "episodes": 90,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_ci95": [
+          0.0,
+          0.0
+        ],
+        "per_seed_success": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "falls": 90,
+        "mean_seconds": 1.7561666666666667,
+        "per_seed_seconds": [
+          1.636,
+          1.9989999999999997,
+          1.6335000000000004
+        ],
+        "rms_speed_err": 0.8116203650133416,
+        "rms_yaw_err": 1.6334627923338565,
+        "aerial_per_s": 2.568646653441339,
+        "max_settle_s": 0.0,
+        "effort": 0.38404859105745953
+      },
+      "run_1.5": {
+        "episodes": 90,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_ci95": [
+          0.0,
+          0.0
+        ],
+        "per_seed_success": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "falls": 90,
+        "mean_seconds": 1.5933333333333335,
+        "per_seed_seconds": [
+          1.5405,
+          1.6050000000000002,
+          1.6344999999999998
+        ],
+        "rms_speed_err": 1.051144649050082,
+        "rms_yaw_err": 1.4948578584004941,
+        "aerial_per_s": 2.319820320813507,
+        "max_settle_s": 0.0,
+        "effort": 0.3659702933496899
+      },
+      "transitions": {
+        "episodes": 90,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_ci95": [
+          0.0,
+          0.0
+        ],
+        "per_seed_success": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "falls": 90,
+        "mean_seconds": 1.7356666666666667,
+        "per_seed_seconds": [
+          1.7195,
+          1.7765,
+          1.7109999999999994
+        ],
+        "rms_speed_err": 0.5303968976338073,
+        "rms_yaw_err": 1.9896124079180286,
+        "aerial_per_s": 3.2067695729862,
+        "max_settle_s": null,
+        "effort": 0.393725695543819
+      },
+      "stop": {
+        "episodes": 90,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_ci95": [
+          0.0,
+          0.0
+        ],
+        "per_seed_success": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "falls": 90,
+        "mean_seconds": 1.7681666666666662,
+        "per_seed_seconds": [
+          1.7140000000000002,
+          1.9874999999999998,
+          1.603
+        ],
+        "rms_speed_err": 0.7998114021738115,
+        "rms_yaw_err": 1.6627089891011908,
+        "aerial_per_s": 2.535998104598193,
+        "max_settle_s": null,
+        "effort": 0.3846986922952864
+      },
+      "turn": {
+        "episodes": 90,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_ci95": [
+          0.0,
+          0.0
+        ],
+        "per_seed_success": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "falls": 90,
+        "mean_seconds": 1.874333333333333,
+        "per_seed_seconds": [
+          1.8764999999999998,
+          2.007,
+          1.7395
+        ],
+        "rms_speed_err": 0.6214055801699228,
+        "rms_yaw_err": 1.8962261451023734,
+        "aerial_per_s": 2.7592474039208175,
+        "max_settle_s": null,
+        "effort": 0.3827237887514962
+      },
+      "push_stand": {
+        "episodes": 90,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_ci95": [
+          0.0,
+          0.0
+        ],
+        "per_seed_success": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "falls": 90,
+        "mean_seconds": 1.7994999999999999,
+        "per_seed_seconds": [
+          1.8805,
+          1.8535,
+          1.6644999999999999
+        ],
+        "rms_speed_err": 0.47950148127649106,
+        "rms_yaw_err": 1.944162252720492,
+        "aerial_per_s": 3.283207882770298,
+        "max_settle_s": 0.0,
+        "effort": 0.39457789493931666
+      },
+      "push_walk": {
+        "episodes": 90,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_ci95": [
+          0.0,
+          0.0
+        ],
+        "per_seed_success": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "falls": 90,
+        "mean_seconds": 1.8206666666666669,
+        "per_seed_seconds": [
+          1.687,
+          1.983,
+          1.792
+        ],
+        "rms_speed_err": 0.5849570885959933,
+        "rms_yaw_err": 1.9538488727787373,
+        "aerial_per_s": 2.7224324313993824,
+        "max_settle_s": 0.0,
+        "effort": 0.3887431138091617
+      }
+    },
+    "separate": {
+      "stand": {
+        "episodes": 90,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_ci95": [
+          0.0,
+          0.0
+        ],
+        "per_seed_success": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "falls": 90,
+        "mean_seconds": 1.7943333333333333,
+        "per_seed_seconds": [
+          1.951,
+          1.68,
+          1.752
+        ],
+        "rms_speed_err": 0.6218410317558782,
+        "rms_yaw_err": 0.9523012492535871,
+        "aerial_per_s": 0.6273773327092999,
+        "max_settle_s": 0.0,
+        "effort": 0.12486260392599632
+      },
+      "walk_0.5": {
+        "episodes": 90,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_ci95": [
+          0.0,
+          0.0
+        ],
+        "per_seed_success": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "falls": 90,
+        "mean_seconds": 1.6086666666666665,
+        "per_seed_seconds": [
+          1.5985,
+          1.7254999999999996,
+          1.5019999999999998
+        ],
+        "rms_speed_err": 0.6084215396041078,
+        "rms_yaw_err": 1.1886026351297057,
+        "aerial_per_s": 0.971909056113761,
+        "max_settle_s": 0.0,
+        "effort": 0.14979369565844533
+      },
+      "walk_1.0": {
+        "episodes": 90,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_ci95": [
+          0.0,
+          0.0
+        ],
+        "per_seed_success": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "falls": 90,
+        "mean_seconds": 1.8103333333333333,
+        "per_seed_seconds": [
+          1.8539999999999999,
+          1.8615000000000002,
+          1.7154999999999998
+        ],
+        "rms_speed_err": 0.6301603941677617,
+        "rms_yaw_err": 1.1718492929576079,
+        "aerial_per_s": 0.9497433994646383,
+        "max_settle_s": 0.0,
+        "effort": 0.13151805433962077
+      },
+      "run_1.5": {
+        "episodes": 90,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_ci95": [
+          0.0,
+          0.0
+        ],
+        "per_seed_success": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "falls": 90,
+        "mean_seconds": 1.3715,
+        "per_seed_seconds": [
+          1.4705000000000001,
+          1.1480000000000001,
+          1.496
+        ],
+        "rms_speed_err": 0.9852655136105428,
+        "rms_yaw_err": 1.075131138027086,
+        "aerial_per_s": 0.8053218435225682,
+        "max_settle_s": 0.0,
+        "effort": 0.11398425309194454
+      },
+      "transitions": {
+        "episodes": 90,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_ci95": [
+          0.0,
+          0.0
+        ],
+        "per_seed_success": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "falls": 90,
+        "mean_seconds": 1.7273333333333332,
+        "per_seed_seconds": [
+          1.8170000000000002,
+          1.6284999999999998,
+          1.7364999999999997
+        ],
+        "rms_speed_err": 0.6724993711104337,
+        "rms_yaw_err": 1.0191658377943542,
+        "aerial_per_s": 0.636033110714491,
+        "max_settle_s": null,
+        "effort": 0.1242798787852128
+      },
+      "stop": {
+        "episodes": 90,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_ci95": [
+          0.0,
+          0.0
+        ],
+        "per_seed_success": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "falls": 90,
+        "mean_seconds": 1.7338333333333336,
+        "per_seed_seconds": [
+          1.805,
+          1.6245000000000003,
+          1.7719999999999998
+        ],
+        "rms_speed_err": 0.6326030049747343,
+        "rms_yaw_err": 1.247781939932812,
+        "aerial_per_s": 0.9098046702028761,
+        "max_settle_s": null,
+        "effort": 0.1325737247864405
+      },
+      "turn": {
+        "episodes": 90,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_ci95": [
+          0.0,
+          0.0
+        ],
+        "per_seed_success": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "falls": 90,
+        "mean_seconds": 1.4213333333333331,
+        "per_seed_seconds": [
+          1.331,
+          1.4520000000000002,
+          1.481
+        ],
+        "rms_speed_err": 0.794318937860793,
+        "rms_yaw_err": 0.6867735875051382,
+        "aerial_per_s": 0.7418455280378884,
+        "max_settle_s": null,
+        "effort": 0.11026011912359128
+      },
+      "push_stand": {
+        "episodes": 90,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_ci95": [
+          0.0,
+          0.0
+        ],
+        "per_seed_success": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "falls": 90,
+        "mean_seconds": 1.7256666666666665,
+        "per_seed_seconds": [
+          1.9025,
+          1.5965000000000003,
+          1.678
+        ],
+        "rms_speed_err": 0.690421712795293,
+        "rms_yaw_err": 0.9200187387887325,
+        "aerial_per_s": 0.6526574375141849,
+        "max_settle_s": 0.0,
+        "effort": 0.12590503013796273
+      },
+      "push_walk": {
+        "episodes": 90,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_ci95": [
+          0.0,
+          0.0
+        ],
+        "per_seed_success": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "falls": 90,
+        "mean_seconds": 1.6276666666666664,
+        "per_seed_seconds": [
+          1.5659999999999998,
+          1.6544999999999996,
+          1.6625000000000003
+        ],
+        "rms_speed_err": 0.670705035025012,
+        "rms_yaw_err": 1.135220085777067,
+        "aerial_per_s": 0.823794313700234,
+        "max_settle_s": 0.0,
+        "effort": 0.14939113267593915
+      }
+    },
+    "random": {
+      "stand": {
+        "episodes": 30,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_ci95": [
+          0.0,
+          0.0
+        ],
+        "per_seed_success": [
+          0.0
+        ],
+        "falls": 30,
+        "mean_seconds": 0.37750000000000006,
+        "per_seed_seconds": [
+          0.37750000000000006
+        ],
+        "rms_speed_err": null,
+        "rms_yaw_err": null,
+        "aerial_per_s": 5.851164866597874,
+        "max_settle_s": 0.0,
+        "effort": 0.3322489907344182
+      },
+      "walk_0.5": {
+        "episodes": 30,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_ci95": [
+          0.0,
+          0.0
+        ],
+        "per_seed_success": [
+          0.0
+        ],
+        "falls": 30,
+        "mean_seconds": 0.3564999999999999,
+        "per_seed_seconds": [
+          0.3564999999999999
+        ],
+        "rms_speed_err": null,
+        "rms_yaw_err": null,
+        "aerial_per_s": 5.899630551214613,
+        "max_settle_s": 0.0,
+        "effort": 0.33400662342707316
+      },
+      "walk_1.0": {
+        "episodes": 30,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_ci95": [
+          0.0,
+          0.0
+        ],
+        "per_seed_success": [
+          0.0
+        ],
+        "falls": 30,
+        "mean_seconds": 0.3565,
+        "per_seed_seconds": [
+          0.3565
+        ],
+        "rms_speed_err": null,
+        "rms_yaw_err": null,
+        "aerial_per_s": 6.006861360016041,
+        "max_settle_s": 0.0,
+        "effort": 0.33246601025263467
+      },
+      "run_1.5": {
+        "episodes": 30,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_ci95": [
+          0.0,
+          0.0
+        ],
+        "per_seed_success": [
+          0.0
+        ],
+        "falls": 30,
+        "mean_seconds": 0.3565,
+        "per_seed_seconds": [
+          0.3565
+        ],
+        "rms_speed_err": null,
+        "rms_yaw_err": null,
+        "aerial_per_s": 5.200161129296971,
+        "max_settle_s": 0.0,
+        "effort": 0.3356155514717102
+      },
+      "transitions": {
+        "episodes": 30,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_ci95": [
+          0.0,
+          0.0
+        ],
+        "per_seed_success": [
+          0.0
+        ],
+        "falls": 30,
+        "mean_seconds": 0.346,
+        "per_seed_seconds": [
+          0.346
+        ],
+        "rms_speed_err": null,
+        "rms_yaw_err": null,
+        "aerial_per_s": 5.558716018771079,
+        "max_settle_s": null,
+        "effort": 0.33584396640459696
+      },
+      "stop": {
+        "episodes": 30,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_ci95": [
+          0.0,
+          0.0
+        ],
+        "per_seed_success": [
+          0.0
+        ],
+        "falls": 30,
+        "mean_seconds": 0.35100000000000003,
+        "per_seed_seconds": [
+          0.35100000000000003
+        ],
+        "rms_speed_err": null,
+        "rms_yaw_err": null,
+        "aerial_per_s": 5.715559534886015,
+        "max_settle_s": null,
+        "effort": 0.33417577743530275
+      },
+      "turn": {
+        "episodes": 30,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_ci95": [
+          0.0,
+          0.0
+        ],
+        "per_seed_success": [
+          0.0
+        ],
+        "falls": 30,
+        "mean_seconds": 0.37299999999999994,
+        "per_seed_seconds": [
+          0.37299999999999994
+        ],
+        "rms_speed_err": null,
+        "rms_yaw_err": null,
+        "aerial_per_s": 5.598573590012066,
+        "max_settle_s": null,
+        "effort": 0.3335701803366343
+      },
+      "push_stand": {
+        "episodes": 30,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_ci95": [
+          0.0,
+          0.0
+        ],
+        "per_seed_success": [
+          0.0
+        ],
+        "falls": 30,
+        "mean_seconds": 0.38249999999999995,
+        "per_seed_seconds": [
+          0.38249999999999995
+        ],
+        "rms_speed_err": null,
+        "rms_yaw_err": null,
+        "aerial_per_s": 5.58959621014708,
+        "max_settle_s": 0.0,
+        "effort": 0.3312278817097346
+      },
+      "push_walk": {
+        "episodes": 30,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_ci95": [
+          0.0,
+          0.0
+        ],
+        "per_seed_success": [
+          0.0
+        ],
+        "falls": 30,
+        "mean_seconds": 0.3335,
+        "per_seed_seconds": [
+          0.3335
+        ],
+        "rms_speed_err": null,
+        "rms_yaw_err": null,
+        "aerial_per_s": 6.330045573751758,
+        "max_settle_s": 0.0,
+        "effort": 0.32910766700903576
+      }
+    },
+    "zero": {
+      "stand": {
+        "episodes": 30,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_ci95": [
+          0.0,
+          0.0
+        ],
+        "per_seed_success": [
+          0.0
+        ],
+        "falls": 30,
+        "mean_seconds": 0.6039999999999999,
+        "per_seed_seconds": [
+          0.6039999999999999
+        ],
+        "rms_speed_err": null,
+        "rms_yaw_err": null,
+        "aerial_per_s": 1.6558265582655822,
+        "max_settle_s": 0.0,
+        "effort": 0.0
+      },
+      "walk_0.5": {
+        "episodes": 30,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_ci95": [
+          0.0,
+          0.0
+        ],
+        "per_seed_success": [
+          0.0
+        ],
+        "falls": 30,
+        "mean_seconds": 0.6035,
+        "per_seed_seconds": [
+          0.6035
+        ],
+        "rms_speed_err": null,
+        "rms_yaw_err": null,
+        "aerial_per_s": 1.6571815718157177,
+        "max_settle_s": 0.0,
+        "effort": 0.0
+      },
+      "walk_1.0": {
+        "episodes": 30,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_ci95": [
+          0.0,
+          0.0
+        ],
+        "per_seed_success": [
+          0.0
+        ],
+        "falls": 30,
+        "mean_seconds": 0.6040000000000002,
+        "per_seed_seconds": [
+          0.6040000000000002
+        ],
+        "rms_speed_err": null,
+        "rms_yaw_err": null,
+        "aerial_per_s": 1.6558265582655822,
+        "max_settle_s": 0.0,
+        "effort": 0.0
+      },
+      "run_1.5": {
+        "episodes": 30,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_ci95": [
+          0.0,
+          0.0
+        ],
+        "per_seed_success": [
+          0.0
+        ],
+        "falls": 30,
+        "mean_seconds": 0.6045000000000001,
+        "per_seed_seconds": [
+          0.6045000000000001
+        ],
+        "rms_speed_err": null,
+        "rms_yaw_err": null,
+        "aerial_per_s": 1.6544715447154466,
+        "max_settle_s": 0.0,
+        "effort": 0.0
+      },
+      "transitions": {
+        "episodes": 30,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_ci95": [
+          0.0,
+          0.0
+        ],
+        "per_seed_success": [
+          0.0
+        ],
+        "falls": 30,
+        "mean_seconds": 0.6065,
+        "per_seed_seconds": [
+          0.6065
+        ],
+        "rms_speed_err": null,
+        "rms_yaw_err": null,
+        "aerial_per_s": 1.6490514905149045,
+        "max_settle_s": null,
+        "effort": 0.0
+      },
+      "stop": {
+        "episodes": 30,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_ci95": [
+          0.0,
+          0.0
+        ],
+        "per_seed_success": [
+          0.0
+        ],
+        "falls": 30,
+        "mean_seconds": 0.6025000000000001,
+        "per_seed_seconds": [
+          0.6025000000000001
+        ],
+        "rms_speed_err": null,
+        "rms_yaw_err": null,
+        "aerial_per_s": 1.6598915989159886,
+        "max_settle_s": null,
+        "effort": 0.0
+      },
+      "turn": {
+        "episodes": 30,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_ci95": [
+          0.0,
+          0.0
+        ],
+        "per_seed_success": [
+          0.0
+        ],
+        "falls": 30,
+        "mean_seconds": 0.6050000000000001,
+        "per_seed_seconds": [
+          0.6050000000000001
+        ],
+        "rms_speed_err": null,
+        "rms_yaw_err": null,
+        "aerial_per_s": 1.6531860190396772,
+        "max_settle_s": null,
+        "effort": 0.0
+      },
+      "push_stand": {
+        "episodes": 30,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_ci95": [
+          0.0,
+          0.0
+        ],
+        "per_seed_success": [
+          0.0
+        ],
+        "falls": 30,
+        "mean_seconds": 0.6065,
+        "per_seed_seconds": [
+          0.6065
+        ],
+        "rms_speed_err": null,
+        "rms_yaw_err": null,
+        "aerial_per_s": 1.6490514905149045,
+        "max_settle_s": 0.0,
+        "effort": 0.0
+      },
+      "push_walk": {
+        "episodes": 30,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_ci95": [
+          0.0,
+          0.0
+        ],
+        "per_seed_success": [
+          0.0
+        ],
+        "falls": 30,
+        "mean_seconds": 0.6065000000000002,
+        "per_seed_seconds": [
+          0.6065000000000002
+        ],
+        "rms_speed_err": null,
+        "rms_yaw_err": null,
+        "aerial_per_s": 1.6490514905149047,
+        "max_settle_s": 0.0,
+        "effort": 0.0
+      }
+    },
+    "pd_hold": {
+      "stand": {
+        "episodes": 30,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_ci95": [
+          0.0,
+          0.0
+        ],
+        "per_seed_success": [
+          0.0
+        ],
+        "falls": 30,
+        "mean_seconds": 1.4600000000000002,
+        "per_seed_seconds": [
+          1.4600000000000002
+        ],
+        "rms_speed_err": 1.312200277029013,
+        "rms_yaw_err": 0.4608067998468194,
+        "aerial_per_s": 0.7003608088998698,
+        "max_settle_s": 0.0,
+        "effort": 0.033382090181112246
+      },
+      "walk_0.5": {
+        "episodes": 30,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_ci95": [
+          0.0,
+          0.0
+        ],
+        "per_seed_success": [
+          0.0
+        ],
+        "falls": 30,
+        "mean_seconds": 1.3960000000000001,
+        "per_seed_seconds": [
+          1.3960000000000001
+        ],
+        "rms_speed_err": 0.9147877481171471,
+        "rms_yaw_err": 0.4482226609480619,
+        "aerial_per_s": 0.7250719981604268,
+        "max_settle_s": 0.0,
+        "effort": 0.03338106609880919
+      },
+      "walk_1.0": {
+        "episodes": 30,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_ci95": [
+          0.0,
+          0.0
+        ],
+        "per_seed_success": [
+          0.0
+        ],
+        "falls": 30,
+        "mean_seconds": 1.5395,
+        "per_seed_seconds": [
+          1.5395
+        ],
+        "rms_speed_err": 0.545162924997084,
+        "rms_yaw_err": 0.48792713100384427,
+        "aerial_per_s": 0.6688456289466658,
+        "max_settle_s": 0.0,
+        "effort": 0.033246172592043835
+      },
+      "run_1.5": {
+        "episodes": 30,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_ci95": [
+          0.0,
+          0.0
+        ],
+        "per_seed_success": [
+          0.0
+        ],
+        "falls": 30,
+        "mean_seconds": 1.4204999999999999,
+        "per_seed_seconds": [
+          1.4204999999999999
+        ],
+        "rms_speed_err": 0.47382295277874015,
+        "rms_yaw_err": 0.4944424215536713,
+        "aerial_per_s": 0.7214103030998926,
+        "max_settle_s": 0.0,
+        "effort": 0.03375871628522868
+      },
+      "transitions": {
+        "episodes": 30,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_ci95": [
+          0.0,
+          0.0
+        ],
+        "per_seed_success": [
+          0.0
+        ],
+        "falls": 30,
+        "mean_seconds": 1.5375000000000003,
+        "per_seed_seconds": [
+          1.5375000000000003
+        ],
+        "rms_speed_err": 1.181062279019792,
+        "rms_yaw_err": 0.6420012961334712,
+        "aerial_per_s": 0.6648262008151856,
+        "max_settle_s": null,
+        "effort": 0.03377937152981753
+      },
+      "stop": {
+        "episodes": 30,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_ci95": [
+          0.0,
+          0.0
+        ],
+        "per_seed_success": [
+          0.0
+        ],
+        "falls": 30,
+        "mean_seconds": 1.468,
+        "per_seed_seconds": [
+          1.468
+        ],
+        "rms_speed_err": 0.587218751932734,
+        "rms_yaw_err": 0.48131543973245866,
+        "aerial_per_s": 0.6993010333860389,
+        "max_settle_s": null,
+        "effort": 0.033448713893691646
+      },
+      "turn": {
+        "episodes": 30,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_ci95": [
+          0.0,
+          0.0
+        ],
+        "per_seed_success": [
+          0.0
+        ],
+        "falls": 30,
+        "mean_seconds": 1.4449999999999998,
+        "per_seed_seconds": [
+          1.4449999999999998
+        ],
+        "rms_speed_err": 0.8612267933850808,
+        "rms_yaw_err": 0.6892883111724876,
+        "aerial_per_s": 0.7080864504163211,
+        "max_settle_s": null,
+        "effort": 0.03384558111429208
+      },
+      "push_stand": {
+        "episodes": 30,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_ci95": [
+          0.0,
+          0.0
+        ],
+        "per_seed_success": [
+          0.0
+        ],
+        "falls": 30,
+        "mean_seconds": 1.4810000000000003,
+        "per_seed_seconds": [
+          1.4810000000000003
+        ],
+        "rms_speed_err": 1.3389008897640682,
+        "rms_yaw_err": 0.5106553329176505,
+        "aerial_per_s": 0.6996071194425243,
+        "max_settle_s": 0.0,
+        "effort": 0.033518283938368115
+      },
+      "push_walk": {
+        "episodes": 30,
+        "successes": 0,
+        "success_rate": 0.0,
+        "success_ci95": [
+          0.0,
+          0.0
+        ],
+        "per_seed_success": [
+          0.0
+        ],
+        "falls": 30,
+        "mean_seconds": 1.5360000000000005,
+        "per_seed_seconds": [
+          1.5360000000000005
+        ],
+        "rms_speed_err": 0.8076060281977493,
+        "rms_yaw_err": 0.5260246705271087,
+        "aerial_per_s": 0.671093211660637,
+        "max_settle_s": 0.0,
+        "effort": 0.033444170529643644
+      }
+    }
+  },
+  "budget": {
+    "0": {
+      "unified_steps": 921600,
+      "unified_wall_s": 2957.136918915,
+      "separate_steps": 921600,
+      "separate_wall_s": 2773.954560366
+    },
+    "1": {
+      "unified_steps": 921600,
+      "unified_wall_s": 2306.708263603,
+      "separate_steps": 921600,
+      "separate_wall_s": 2144.6537574199992
+    },
+    "2": {
+      "unified_steps": 921600,
+      "unified_wall_s": 2823.336604458,
+      "separate_steps": 921600,
+      "separate_wall_s": 2646.7694264599986
+    }
+  },
+  "curriculum": {
+    "0": [
+      {
+        "from": "stand",
+        "to": "slow_walk",
+        "at_total_steps": 184347,
+        "reason": "forced"
+      },
+      {
+        "from": "slow_walk",
+        "to": "command_changes",
+        "at_total_steps": 368761,
+        "reason": "forced"
+      },
+      {
+        "from": "command_changes",
+        "to": "faster",
+        "at_total_steps": 553134,
+        "reason": "forced"
+      },
+      {
+        "from": "faster",
+        "to": "rough_and_push",
+        "at_total_steps": 737554,
+        "reason": "forced"
+      }
+    ],
+    "1": [
+      {
+        "from": "stand",
+        "to": "slow_walk",
+        "at_total_steps": 184336,
+        "reason": "forced"
+      },
+      {
+        "from": "slow_walk",
+        "to": "command_changes",
+        "at_total_steps": 368696,
+        "reason": "forced"
+      },
+      {
+        "from": "command_changes",
+        "to": "faster",
+        "at_total_steps": 553149,
+        "reason": "forced"
+      },
+      {
+        "from": "faster",
+        "to": "rough_and_push",
+        "at_total_steps": 737622,
+        "reason": "forced"
+      }
+    ],
+    "2": [
+      {
+        "from": "stand",
+        "to": "slow_walk",
+        "at_total_steps": 184330,
+        "reason": "forced"
+      },
+      {
+        "from": "slow_walk",
+        "to": "command_changes",
+        "at_total_steps": 368744,
+        "reason": "forced"
+      },
+      {
+        "from": "command_changes",
+        "to": "faster",
+        "at_total_steps": 553117,
+        "reason": "forced"
+      },
+      {
+        "from": "faster",
+        "to": "rough_and_push",
+        "at_total_steps": 737601,
+        "reason": "forced"
+      }
+    ]
+  },
+  "hacking_flags": {
+    "unified": [],
+    "separate": [],
+    "random": [],
+    "zero": [],
+    "pd_hold": []
+  },
+  "term_shares": {
+    "unified": {
+      "alive": 0.32287336474421546,
+      "lin_track": 0.14512988370516874,
+      "yaw_track": 0.03196921175193755,
+      "upright": 0.31718746466588094,
+      "smooth": 0.06000776162804869,
+      "effort": 0.042301206580040815,
+      "slip": 0.011459427915535553,
+      "collision": 0.0,
+      "limits": 0.06063337602841075,
+      "air_time": 0.00843830298076141
+    },
+    "separate": {
+      "alive": 0.32927611126189715,
+      "lin_track": 0.20756881598319565,
+      "yaw_track": 0.046937009285207415,
+      "upright": 0.32005606394601105,
+      "smooth": 0.007770526405126038,
+      "effort": 0.014402118070018068,
+      "slip": 0.003920974311937255,
+      "collision": 0.0,
+      "limits": 0.06624376688703863,
+      "air_time": 0.0038246138495687276
+    },
+    "random": {
+      "alive": 0.3420729484766021,
+      "lin_track": 0.1484093452933971,
+      "yaw_track": 0.032779169656422705,
+      "upright": 0.33101251581782987,
+      "smooth": 0.07547461658866346,
+      "effort": 0.03874705990128959,
+      "slip": 0.008766226827556173,
+      "collision": 0.0,
+      "limits": 0.01822183198785368,
+      "air_time": 0.004516285450385293
+    },
+    "zero": {
+      "alive": 0.3296311276211648,
+      "lin_track": 0.18648277152997036,
+      "yaw_track": 0.1447865361449229,
+      "upright": 0.3210132485769333,
+      "smooth": 0.0,
+      "effort": 0.0,
+      "slip": 0.0001449896369590236,
+      "collision": 0.0,
+      "limits": 0.013077587799279271,
+      "air_time": 0.004863738690770416
+    },
+    "pd_hold": {
+      "alive": 0.33210558792881717,
+      "lin_track": 0.20698729065239463,
+      "yaw_track": 0.1229405496377509,
+      "upright": 0.2856332895014551,
+      "smooth": 0.00010300968333127735,
+      "effort": 0.003789678056293703,
+      "slip": 5.733735952487118e-05,
+      "collision": 0.0,
+      "limits": 0.04716334751035492,
+      "air_time": 0.0012199096700774197
+    }
+  },
+  "gates": {
+    "stand_10s": {
+      "target": ">= 90% of nominal episodes",
+      "unified": 0.0,
+      "separate": 0.0,
+      "episodes": 90,
+      "met": false
+    },
+    "walk_rms": {
+      "target": "RMS speed error <= 0.25 m/s in >= 80% of 10 s episodes",
+      "unified_0.5": 0.0,
+      "unified_1.0": 0.0,
+      "separate_0.5": 0.0,
+      "separate_1.0": 0.0,
+      "episodes": 180,
+      "met": false
+    },
+    "running": {
+      "target": "10 s at 1.5 m/s, RMS <= 0.3 m/s, >= 1 aerial phase per second",
+      "unified": 0.0,
+      "separate": 0.0,
+      "unified_aerial_per_s": 2.319820320813507,
+      "met": false
+    },
+    "episode_counts": {
+      "target": ">= 30 per scenario per final seed",
+      "min_per_seed": 30,
+      "met": true
+    }
+  },
+  "tier": "S1",
+  "seeds": [
+    0,
+    1,
+    2
+  ]
+}

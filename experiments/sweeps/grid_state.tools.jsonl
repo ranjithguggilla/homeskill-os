@@ -1,0 +1,18 @@
+{"tool": "list_reward_terms", "args": {}, "ok": true, "latency_s": 0.038}
+{"tool": "train", "args": {"name": "grid-full", "total_timesteps": 61440, "weights": {}, "stop_at": 61440, "seed": 0, "session_budget_s": 7179.905533587}, "ok": true, "latency_s": 176.59}
+{"tool": "train", "args": {"name": "grid-no_upright", "total_timesteps": 61440, "weights": {"upright": 0.0}, "stop_at": 61440, "seed": 0, "session_budget_s": 7003.314140242999}, "ok": true, "latency_s": 186.087}
+{"tool": "train", "args": {"name": "grid-no_smooth", "total_timesteps": 61440, "weights": {"smooth": 0.0}, "stop_at": 61440, "seed": 0, "session_budget_s": 6817.221697067}, "ok": true, "latency_s": 234.633}
+{"tool": "train", "args": {"name": "grid-no_effort", "total_timesteps": 61440, "weights": {"effort": 0.0}, "stop_at": 61440, "seed": 0, "session_budget_s": 6582.581703378999}, "ok": true, "latency_s": 295.207}
+{"tool": "train", "args": {"name": "grid-no_slip", "total_timesteps": 61440, "weights": {"slip": 0.0}, "stop_at": 61440, "seed": 0, "session_budget_s": 6287.373659089999}, "ok": true, "latency_s": 201.065}
+{"tool": "train", "args": {"name": "grid-no_collision", "total_timesteps": 61440, "weights": {"collision": 0.0}, "stop_at": 61440, "seed": 0, "session_budget_s": 6086.307554536999}, "ok": true, "latency_s": 200.877}
+{"tool": "train", "args": {"name": "grid-no_limits", "total_timesteps": 61440, "weights": {"limits": 0.0}, "stop_at": 61440, "seed": 0, "session_budget_s": 5885.425691077}, "ok": true, "latency_s": 293.101}
+{"tool": "train", "args": {"name": "grid-no_air_time", "total_timesteps": 61440, "weights": {"air_time": 0.0}, "stop_at": 61440, "seed": 0, "session_budget_s": 5592.321659533}, "ok": true, "latency_s": 203.006}
+{"tool": "evaluate", "args": {"run_id": "grid-no_upright", "suite": "dev"}, "ok": true, "latency_s": 77.898}
+{"tool": "evaluate", "args": {"run_id": "grid-full", "suite": "dev"}, "ok": true, "latency_s": 77.985}
+{"tool": "evaluate", "args": {"run_id": "grid-no_effort", "suite": "dev"}, "ok": true, "latency_s": 78.251}
+{"tool": "evaluate", "args": {"run_id": "grid-no_smooth", "suite": "dev"}, "ok": true, "latency_s": 86.276}
+{"tool": "evaluate", "args": {"run_id": "grid-no_collision", "suite": "dev"}, "ok": true, "latency_s": 72.557}
+{"tool": "evaluate", "args": {"run_id": "grid-no_slip", "suite": "dev"}, "ok": true, "latency_s": 73.217}
+{"tool": "evaluate", "args": {"run_id": "grid-no_limits", "suite": "dev"}, "ok": true, "latency_s": 86.185}
+{"tool": "evaluate", "args": {"run_id": "grid-no_air_time", "suite": "dev"}, "ok": true, "latency_s": 92.386}
+{"tool": "evaluate", "args": {"run_id": "grid-no_slip", "suite": "heldout"}, "ok": true, "latency_s": 509.733}

@@ -1,0 +1,368 @@
+{
+  "candidates": {
+    "full": {},
+    "no_upright": {
+      "upright": 0.0
+    },
+    "no_smooth": {
+      "smooth": 0.0
+    },
+    "no_effort": {
+      "effort": 0.0
+    },
+    "no_slip": {
+      "slip": 0.0
+    },
+    "no_collision": {
+      "collision": 0.0
+    },
+    "no_limits": {
+      "limits": 0.0
+    },
+    "no_air_time": {
+      "air_time": 0.0
+    }
+  },
+  "grid_policies_on_heldout": {
+    "full": {
+      "heldout_score": 0.005768395055140417,
+      "heldout_se": 0.0024402623330562092,
+      "heldout_rank": 6
+    },
+    "no_upright": {
+      "heldout_score": 0.021014396373700308,
+      "heldout_se": 0.0046464992465151235,
+      "heldout_rank": 3
+    },
+    "no_smooth": {
+      "heldout_score": 0.01796575693972271,
+      "heldout_se": 0.003340363844534992,
+      "heldout_rank": 4
+    },
+    "no_effort": {
+      "heldout_score": 0.01224072444379859,
+      "heldout_se": 0.0037049919567450317,
+      "heldout_rank": 5
+    },
+    "no_slip": {
+      "heldout_score": 0.0779401461714372,
+      "heldout_se": 0.006502079921479968,
+      "heldout_rank": 1
+    },
+    "no_collision": {
+      "heldout_score": 0.005768395055140417,
+      "heldout_se": 0.0024402623330562092,
+      "heldout_rank": 7
+    },
+    "no_limits": {
+      "heldout_score": 0.005534401689144392,
+      "heldout_se": 0.0027198283095226884,
+      "heldout_rank": 8
+    },
+    "no_air_time": {
+      "heldout_score": 0.03710183846364766,
+      "heldout_se": 0.006411445287688213,
+      "heldout_rank": 2
+    }
+  },
+  "grid": {
+    "choice": "no_slip",
+    "choice_steps": 61440,
+    "choice_heldout_score": 0.0779401461714372,
+    "choice_heldout_se": 0.006502079921479968,
+    "choice_rank_among_grid_policies": 1,
+    "steps_spent": 491520,
+    "steps_planned": 491520,
+    "train_wall_s": 1719.441344448,
+    "tool_wall_s": 2945.092,
+    "tool_calls": {
+      "calls": 18,
+      "ok": 18,
+      "success_rate": 1.0,
+      "by_tool": {
+        "evaluate": {
+          "calls": 9,
+          "ok": 9,
+          "mean_latency_s": 128.27644444444445
+        },
+        "list_reward_terms": {
+          "calls": 1,
+          "ok": 1,
+          "mean_latency_s": 0.038
+        },
+        "train": {
+          "calls": 8,
+          "ok": 8,
+          "mean_latency_s": 223.82075
+        }
+      }
+    },
+    "decisions": [
+      {
+        "round": 0,
+        "target_steps": 61440,
+        "ranking": [
+          [
+            "no_slip",
+            0.0938
+          ],
+          [
+            "no_air_time",
+            0.0383
+          ],
+          [
+            "no_smooth",
+            0.0238
+          ],
+          [
+            "no_upright",
+            0.0127
+          ],
+          [
+            "no_effort",
+            0.0091
+          ],
+          [
+            "full",
+            0.008
+          ],
+          [
+            "no_collision",
+            0.008
+          ],
+          [
+            "no_limits",
+            0.0061
+          ]
+        ],
+        "kept": [
+          "no_slip"
+        ],
+        "notes": []
+      }
+    ],
+    "rejected": {},
+    "dev_by_round": {
+      "full": {
+        "0": 0.008
+      },
+      "no_upright": {
+        "0": 0.0127
+      },
+      "no_smooth": {
+        "0": 0.0238
+      },
+      "no_effort": {
+        "0": 0.0091
+      },
+      "no_slip": {
+        "0": 0.0938
+      },
+      "no_collision": {
+        "0": 0.008
+      },
+      "no_limits": {
+        "0": 0.0061
+      },
+      "no_air_time": {
+        "0": 0.0383
+      }
+    },
+    "confirm_success": {
+      "stand": 0,
+      "walk_0.5": 0,
+      "walk_1.0": 0,
+      "run_1.5": 0,
+      "transitions": 0,
+      "stop": 0,
+      "turn": 0,
+      "push_stand": 0,
+      "push_walk": 0
+    }
+  },
+  "agent": {
+    "choice": "full",
+    "choice_steps": 143360,
+    "choice_heldout_score": 0.017754634183517085,
+    "choice_heldout_se": 0.004097359998186585,
+    "choice_rank_among_grid_policies": 6,
+    "steps_spent": 491520,
+    "steps_planned": 491520,
+    "train_wall_s": 1712.5480451080002,
+    "tool_wall_s": 3233.662,
+    "tool_calls": {
+      "calls": 44,
+      "ok": 44,
+      "success_rate": 1.0,
+      "by_tool": {
+        "evaluate": {
+          "calls": 15,
+          "ok": 15,
+          "mean_latency_s": 94.19166666666666
+        },
+        "inspect": {
+          "calls": 14,
+          "ok": 14,
+          "mean_latency_s": 0.10935714285714285
+        },
+        "list_reward_terms": {
+          "calls": 1,
+          "ok": 1,
+          "mean_latency_s": 0.047
+        },
+        "train": {
+          "calls": 14,
+          "ok": 14,
+          "mean_latency_s": 129.9435
+        }
+      }
+    },
+    "decisions": [
+      {
+        "round": 0,
+        "target_steps": 20480,
+        "ranking": [
+          [
+            "no_limits",
+            0.0457
+          ],
+          [
+            "full",
+            0.0292
+          ],
+          [
+            "no_collision",
+            0.0292
+          ],
+          [
+            "no_slip",
+            0.0268
+          ],
+          [
+            "no_air_time",
+            0.0147
+          ],
+          [
+            "no_effort",
+            0.0138
+          ],
+          [
+            "no_upright",
+            0.007
+          ],
+          [
+            "no_smooth",
+            0.0021
+          ]
+        ],
+        "kept": [
+          "no_limits",
+          "full",
+          "no_collision",
+          "no_slip"
+        ],
+        "notes": []
+      },
+      {
+        "round": 1,
+        "target_steps": 61440,
+        "ranking": [
+          [
+            "full",
+            0.073
+          ],
+          [
+            "no_collision",
+            0.073
+          ],
+          [
+            "no_limits",
+            0.0378
+          ],
+          [
+            "no_slip",
+            0.0265
+          ]
+        ],
+        "kept": [
+          "full",
+          "no_collision"
+        ],
+        "notes": []
+      },
+      {
+        "round": 2,
+        "target_steps": 143360,
+        "ranking": [
+          [
+            "full",
+            0.0294
+          ],
+          [
+            "no_collision",
+            0.0294
+          ]
+        ],
+        "kept": [
+          "full"
+        ],
+        "notes": [
+          "tie within one SE between full and no_collision; kept full, its episode length rises faster (0.97 vs 0.97)"
+        ]
+      }
+    ],
+    "rejected": {},
+    "dev_by_round": {
+      "full": {
+        "0": 0.0292,
+        "1": 0.073,
+        "2": 0.0294
+      },
+      "no_upright": {
+        "0": 0.007
+      },
+      "no_smooth": {
+        "0": 0.0021
+      },
+      "no_effort": {
+        "0": 0.0138
+      },
+      "no_slip": {
+        "0": 0.0268,
+        "1": 0.0265
+      },
+      "no_collision": {
+        "0": 0.0292,
+        "1": 0.073,
+        "2": 0.0294
+      },
+      "no_limits": {
+        "0": 0.0457,
+        "1": 0.0378
+      },
+      "no_air_time": {
+        "0": 0.0147
+      }
+    },
+    "confirm_success": {
+      "stand": 0,
+      "walk_0.5": 0,
+      "walk_1.0": 0,
+      "run_1.5": 0,
+      "transitions": 0,
+      "stop": 0,
+      "turn": 0,
+      "push_stand": 0,
+      "push_walk": 0
+    }
+  },
+  "term_effect_dev": {
+    "no_upright": 0.0047,
+    "no_smooth": 0.0158,
+    "no_effort": 0.0011,
+    "no_slip": 0.0858,
+    "no_collision": 0.0,
+    "no_limits": -0.0019,
+    "no_air_time": 0.0303
+  }
+}

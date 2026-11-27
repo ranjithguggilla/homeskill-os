@@ -1,0 +1,1091 @@
+{
+  "kind": "agent",
+  "seed": 0,
+  "round": 2,
+  "done": true,
+  "candidates": {
+    "full": {
+      "run": "agent-full",
+      "weights": {},
+      "alive": true,
+      "timesteps": 143360,
+      "evals": {
+        "0": {
+          "run_id": "agent-full",
+          "suite": "dev",
+          "timesteps": 20480,
+          "dev_score": 0.029220720332049144,
+          "dev_score_se": 0.008912565176819428,
+          "scenarios": {
+            "stand": {
+              "episodes": 10,
+              "successes": 0,
+              "mean_seconds": 1.2345,
+              "rms_speed_err": 0.28725604324757764
+            },
+            "walk_0.5": {
+              "episodes": 10,
+              "successes": 0,
+              "mean_seconds": 0.9390000000000001,
+              "rms_speed_err": 0.6321857179993643
+            }
+          },
+          "hacking_flags": [],
+          "term_shares": {
+            "alive": 0.34014374218861654,
+            "lin_track": 0.27906648466065487,
+            "yaw_track": 0.08824103983805402,
+            "upright": 0.22548341265949987,
+            "smooth": 5.300321595164252e-05,
+            "effort": 0.001468263158624072,
+            "slip": 0.0003829206661002502,
+            "collision": 0.0,
+            "limits": 0.06404293991044047,
+            "air_time": 0.0011181937020583045
+          }
+        },
+        "1": {
+          "run_id": "agent-full",
+          "suite": "dev",
+          "timesteps": 61440,
+          "dev_score": 0.07297327445968117,
+          "dev_score_se": 0.012866263904402445,
+          "scenarios": {
+            "stand": {
+              "episodes": 10,
+              "successes": 0,
+              "mean_seconds": 1.626,
+              "rms_speed_err": 0.19052718676953512
+            },
+            "walk_0.5": {
+              "episodes": 10,
+              "successes": 0,
+              "mean_seconds": 1.6245,
+              "rms_speed_err": 0.46303954812365616
+            }
+          },
+          "hacking_flags": [],
+          "term_shares": {
+            "alive": 0.3186883406999116,
+            "lin_track": 0.2500227588107124,
+            "yaw_track": 0.04497350980467989,
+            "upright": 0.29749241693141426,
+            "smooth": 0.0001814923105566659,
+            "effort": 0.0037979332178997268,
+            "slip": 0.000623690925474423,
+            "collision": 0.0,
+            "limits": 0.0829677642134897,
+            "air_time": 0.0012520930858613212
+          }
+        },
+        "2": {
+          "run_id": "agent-full",
+          "suite": "dev",
+          "timesteps": 143360,
+          "dev_score": 0.02939481354809755,
+          "dev_score_se": 0.00819609671250211,
+          "scenarios": {
+            "stand": {
+              "episodes": 10,
+              "successes": 0,
+              "mean_seconds": 1.5405,
+              "rms_speed_err": 0.5307229387691093
+            },
+            "walk_0.5": {
+              "episodes": 10,
+              "successes": 0,
+              "mean_seconds": 1.4834999999999998,
+              "rms_speed_err": 0.5304524589768453
+            }
+          },
+          "hacking_flags": [],
+          "term_shares": {
+            "alive": 0.32192498494845634,
+            "lin_track": 0.23083866991080906,
+            "yaw_track": 0.05332979217181322,
+            "upright": 0.3178230140468107,
+            "smooth": 0.0007736126788238469,
+            "effort": 0.006254431661519413,
+            "slip": 0.0004188288551392635,
+            "collision": 0.0,
+            "limits": 0.06795961385849855,
+            "air_time": 0.0006770518681297752
+          }
+        }
+      },
+      "inspect": {
+        "0": {
+          "run_id": "agent-full",
+          "iterations": 10,
+          "timesteps": 20480,
+          "ep_len_last": 51.08,
+          "ep_len_slope_per_iter": 2.9019228650137743,
+          "approx_kl": 0.08370486348867416,
+          "clip_fraction": 0.5446875,
+          "explained_variance": 0.883534562587738,
+          "terms_per_episode": {
+            "air_time": -1.0458749999999999,
+            "alive": 51.35,
+            "collision": 0.0,
+            "effort": -2.4765494824122873,
+            "limits": -5.083973887921666,
+            "lin_track": 41.29601443743137,
+            "slip": -1.000510438898693,
+            "smooth": -4.682650711995972,
+            "upright": 44.44489681026659,
+            "yaw_track": 5.67642442324276
+          },
+          "nonfinite": false
+        },
+        "1": {
+          "run_id": "agent-full",
+          "iterations": 30,
+          "timesteps": 61440,
+          "ep_len_last": 90.45,
+          "ep_len_slope_per_iter": 2.3446128021033474,
+          "approx_kl": 0.11433341801166534,
+          "clip_fraction": 0.594970703125,
+          "explained_variance": 0.9493688941001892,
+          "terms_per_episode": {
+            "air_time": -1.6069565217391302,
+            "alive": 88.1304347826087,
+            "collision": 0.0,
+            "effort": -4.9823752397032015,
+            "limits": -15.67861325510861,
+            "lin_track": 62.74008669724298,
+            "slip": -1.476563312544452,
+            "smooth": -8.922132892701768,
+            "upright": 82.59111369598813,
+            "yaw_track": 9.180814321452075
+          },
+          "nonfinite": false
+        },
+        "2": {
+          "run_id": "agent-full",
+          "iterations": 70,
+          "timesteps": 143360,
+          "ep_len_last": 103.89,
+          "ep_len_slope_per_iter": 0.9670940266102545,
+          "approx_kl": 0.15748385488986968,
+          "clip_fraction": 0.637705078125,
+          "explained_variance": 0.9599079728126526,
+          "terms_per_episode": {
+            "air_time": -1.3318421052631577,
+            "alive": 111.15789473684211,
+            "collision": 0.0,
+            "effort": -7.608574866829288,
+            "limits": -17.468549000996124,
+            "lin_track": 83.95728679537945,
+            "slip": -1.452697757788495,
+            "smooth": -14.175278726907248,
+            "upright": 107.13365761158818,
+            "yaw_track": 12.654745409393263
+          },
+          "nonfinite": false
+        }
+      },
+      "rejected": null
+    },
+    "no_upright": {
+      "run": "agent-no_upright",
+      "weights": {
+        "upright": 0.0
+      },
+      "alive": false,
+      "timesteps": 20480,
+      "evals": {
+        "0": {
+          "run_id": "agent-no_upright",
+          "suite": "dev",
+          "timesteps": 20480,
+          "dev_score": 0.006964533568630108,
+          "dev_score_se": 0.003696079726620834,
+          "scenarios": {
+            "stand": {
+              "episodes": 10,
+              "successes": 0,
+              "mean_seconds": 1.335,
+              "rms_speed_err": 0.5476926743455989
+            },
+            "walk_0.5": {
+              "episodes": 10,
+              "successes": 0,
+              "mean_seconds": 0.849,
+              "rms_speed_err": 1.0908001587584817
+            }
+          },
+          "hacking_flags": [],
+          "term_shares": {
+            "alive": 0.34871807449479864,
+            "lin_track": 0.2375703302881406,
+            "yaw_track": 0.10472707942857581,
+            "upright": 0.23416738359437464,
+            "smooth": 7.059831133633837e-05,
+            "effort": 0.0017518820914949784,
+            "slip": 0.0005681829076822681,
+            "collision": 0.0,
+            "limits": 0.07137666864743515,
+            "air_time": 0.0010498002361616172
+          }
+        }
+      },
+      "inspect": {
+        "0": {
+          "run_id": "agent-no_upright",
+          "iterations": 10,
+          "timesteps": 20480,
+          "ep_len_last": 48.36,
+          "ep_len_slope_per_iter": 2.5049531680440773,
+          "approx_kl": 0.08991427272558213,
+          "clip_fraction": 0.55544921875,
+          "explained_variance": 0.8440390825271606,
+          "terms_per_episode": {
+            "air_time": -0.8914285714285713,
+            "alive": 48.857142857142854,
+            "collision": 0.0,
+            "effort": -2.3505236268429344,
+            "limits": -5.408132714152672,
+            "lin_track": 38.91618338344941,
+            "slip": -0.8900446922046098,
+            "smooth": -4.485969111235934,
+            "upright": 0.0,
+            "yaw_track": 6.228725752447939
+          },
+          "nonfinite": false
+        }
+      },
+      "rejected": null
+    },
+    "no_smooth": {
+      "run": "agent-no_smooth",
+      "weights": {
+        "smooth": 0.0
+      },
+      "alive": false,
+      "timesteps": 20480,
+      "evals": {
+        "0": {
+          "run_id": "agent-no_smooth",
+          "suite": "dev",
+          "timesteps": 20480,
+          "dev_score": 0.002095503394293866,
+          "dev_score_se": 0.0017130109545228447,
+          "scenarios": {
+            "stand": {
+              "episodes": 10,
+              "successes": 0,
+              "mean_seconds": 1.5045000000000002,
+              "rms_speed_err": 0.8568938921058604
+            },
+            "walk_0.5": {
+              "episodes": 10,
+              "successes": 0,
+              "mean_seconds": 1.359,
+              "rms_speed_err": 1.2690231385563149
+            }
+          },
+          "hacking_flags": [],
+          "term_shares": {
+            "alive": 0.35943025558381947,
+            "lin_track": 0.20639136513209927,
+            "yaw_track": 0.07729508784409919,
+            "upright": 0.27119438689310504,
+            "smooth": 7.777036765238126e-05,
+            "effort": 0.0021454656710252202,
+            "slip": 0.0006764639084279841,
+            "collision": 0.0,
+            "limits": 0.08017831642877118,
+            "air_time": 0.002610888171000255
+          }
+        }
+      },
+      "inspect": {
+        "0": {
+          "run_id": "agent-no_smooth",
+          "iterations": 10,
+          "timesteps": 20480,
+          "ep_len_last": 54.29,
+          "ep_len_slope_per_iter": 3.021741046831956,
+          "approx_kl": 0.08588529378175735,
+          "clip_fraction": 0.5570703124999999,
+          "explained_variance": 0.8604644298553467,
+          "terms_per_episode": {
+            "air_time": -0.7328571428571428,
+            "alive": 58.94285714285714,
+            "collision": 0.0,
+            "effort": -2.8475532610746783,
+            "limits": -6.770889579159439,
+            "lin_track": 48.13220471306931,
+            "slip": -1.0154095462506814,
+            "smooth": 0.0,
+            "upright": 47.55299705569786,
+            "yaw_track": 7.039400679672556
+          },
+          "nonfinite": false
+        }
+      },
+      "rejected": null
+    },
+    "no_effort": {
+      "run": "agent-no_effort",
+      "weights": {
+        "effort": 0.0
+      },
+      "alive": false,
+      "timesteps": 20480,
+      "evals": {
+        "0": {
+          "run_id": "agent-no_effort",
+          "suite": "dev",
+          "timesteps": 20480,
+          "dev_score": 0.013775045366300193,
+          "dev_score_se": 0.0054730549128680275,
+          "scenarios": {
+            "stand": {
+              "episodes": 10,
+              "successes": 0,
+              "mean_seconds": 1.3365000000000002,
+              "rms_speed_err": 0.5553326834150687
+            },
+            "walk_0.5": {
+              "episodes": 10,
+              "successes": 0,
+              "mean_seconds": 0.9105000000000001,
+              "rms_speed_err": null
+            }
+          },
+          "hacking_flags": [],
+          "term_shares": {
+            "alive": 0.3614542349422224,
+            "lin_track": 0.26542773267847275,
+            "yaw_track": 0.08447540111959478,
+            "upright": 0.2176063051373965,
+            "smooth": 6.217866338432875e-05,
+            "effort": 0.0010947850219495173,
+            "slip": 0.00033400886016190986,
+            "collision": 0.0,
+            "limits": 0.06848785394984727,
+            "air_time": 0.0010574996269704941
+          }
+        }
+      },
+      "inspect": {
+        "0": {
+          "run_id": "agent-no_effort",
+          "iterations": 10,
+          "timesteps": 20480,
+          "ep_len_last": 48.54,
+          "ep_len_slope_per_iter": 2.6223471074380167,
+          "approx_kl": 0.09105737954378128,
+          "clip_fraction": 0.55087890625,
+          "explained_variance": 0.8867915868759155,
+          "terms_per_episode": {
+            "air_time": -0.8273076923076925,
+            "alive": 52.69230769230769,
+            "collision": 0.0,
+            "effort": 0.0,
+            "limits": -4.9483001186414475,
+            "lin_track": 43.88054394215443,
+            "slip": -1.1127774301770406,
+            "smooth": -4.914978207119246,
+            "upright": 43.393472579717354,
+            "yaw_track": 7.108725438285462
+          },
+          "nonfinite": false
+        }
+      },
+      "rejected": null
+    },
+    "no_slip": {
+      "run": "agent-no_slip",
+      "weights": {
+        "slip": 0.0
+      },
+      "alive": false,
+      "timesteps": 61440,
+      "evals": {
+        "0": {
+          "run_id": "agent-no_slip",
+          "suite": "dev",
+          "timesteps": 20480,
+          "dev_score": 0.026828894323944287,
+          "dev_score_se": 0.008578014898060985,
+          "scenarios": {
+            "stand": {
+              "episodes": 10,
+              "successes": 0,
+              "mean_seconds": 1.2135,
+              "rms_speed_err": 0.5495532528862686
+            },
+            "walk_0.5": {
+              "episodes": 10,
+              "successes": 0,
+              "mean_seconds": 1.3755,
+              "rms_speed_err": 0.9211604209827089
+            }
+          },
+          "hacking_flags": [],
+          "term_shares": {
+            "alive": 0.37087054232429734,
+            "lin_track": 0.226831931000196,
+            "yaw_track": 0.052910637879855046,
+            "upright": 0.2729824943875596,
+            "smooth": 6.041311028465116e-05,
+            "effort": 0.0017729507457931646,
+            "slip": 0.0003879836445863134,
+            "collision": 0.0,
+            "limits": 0.0732339745152281,
+            "air_time": 0.0009490723921997794
+          }
+        },
+        "1": {
+          "run_id": "agent-no_slip",
+          "suite": "dev",
+          "timesteps": 61440,
+          "dev_score": 0.026455600963058497,
+          "dev_score_se": 0.007384844091018788,
+          "scenarios": {
+            "stand": {
+              "episodes": 10,
+              "successes": 0,
+              "mean_seconds": 1.5270000000000001,
+              "rms_speed_err": 0.5235578938553285
+            },
+            "walk_0.5": {
+              "episodes": 10,
+              "successes": 0,
+              "mean_seconds": 1.3455,
+              "rms_speed_err": 0.6453100734757751
+            }
+          },
+          "hacking_flags": [],
+          "term_shares": {
+            "alive": 0.31352187852601465,
+            "lin_track": 0.24726368166670878,
+            "yaw_track": 0.08433668398901562,
+            "upright": 0.294419010218104,
+            "smooth": 0.00030597120947684206,
+            "effort": 0.002979285556530706,
+            "slip": 0.0009133623919987332,
+            "collision": 0.0,
+            "limits": 0.052282417075204014,
+            "air_time": 0.003977709366946569
+          }
+        }
+      },
+      "inspect": {
+        "0": {
+          "run_id": "agent-no_slip",
+          "iterations": 10,
+          "timesteps": 20480,
+          "ep_len_last": 52.44,
+          "ep_len_slope_per_iter": 2.8604683195592284,
+          "approx_kl": 0.0847821906208992,
+          "clip_fraction": 0.5446191406249999,
+          "explained_variance": 0.892229962348938,
+          "terms_per_episode": {
+            "air_time": -1.1065714285714288,
+            "alive": 58.31428571428572,
+            "collision": 0.0,
+            "effort": -2.786776450120048,
+            "limits": -6.472334595931946,
+            "lin_track": 44.912852447376814,
+            "slip": 0.0,
+            "smooth": -5.285596987765369,
+            "upright": 46.22356842219449,
+            "yaw_track": 7.697075870372784
+          },
+          "nonfinite": false
+        },
+        "1": {
+          "run_id": "agent-no_slip",
+          "iterations": 30,
+          "timesteps": 61440,
+          "ep_len_last": 86.41,
+          "ep_len_slope_per_iter": 2.2408597431489534,
+          "approx_kl": 0.10897134095430375,
+          "clip_fraction": 0.5954296875,
+          "explained_variance": 0.9493967294692993,
+          "terms_per_episode": {
+            "air_time": -1.615,
+            "alive": 85.20833333333333,
+            "collision": 0.0,
+            "effort": -4.643531466038796,
+            "limits": -12.896527932017483,
+            "lin_track": 57.89411735243877,
+            "slip": 0.0,
+            "smooth": -8.480288347361359,
+            "upright": 76.17376235031932,
+            "yaw_track": 11.083808132609434
+          },
+          "nonfinite": false
+        }
+      },
+      "rejected": null
+    },
+    "no_collision": {
+      "run": "agent-no_collision",
+      "weights": {
+        "collision": 0.0
+      },
+      "alive": false,
+      "timesteps": 143360,
+      "evals": {
+        "0": {
+          "run_id": "agent-no_collision",
+          "suite": "dev",
+          "timesteps": 20480,
+          "dev_score": 0.029220720332049144,
+          "dev_score_se": 0.008912565176819428,
+          "scenarios": {
+            "stand": {
+              "episodes": 10,
+              "successes": 0,
+              "mean_seconds": 1.2345,
+              "rms_speed_err": 0.28725604324757764
+            },
+            "walk_0.5": {
+              "episodes": 10,
+              "successes": 0,
+              "mean_seconds": 0.9390000000000001,
+              "rms_speed_err": 0.6321857179993643
+            }
+          },
+          "hacking_flags": [],
+          "term_shares": {
+            "alive": 0.34014374218861654,
+            "lin_track": 0.27906648466065487,
+            "yaw_track": 0.08824103983805402,
+            "upright": 0.22548341265949987,
+            "smooth": 5.300321595164252e-05,
+            "effort": 0.001468263158624072,
+            "slip": 0.0003829206661002502,
+            "collision": 0.0,
+            "limits": 0.06404293991044047,
+            "air_time": 0.0011181937020583045
+          }
+        },
+        "1": {
+          "run_id": "agent-no_collision",
+          "suite": "dev",
+          "timesteps": 61440,
+          "dev_score": 0.07297327445968117,
+          "dev_score_se": 0.012866263904402445,
+          "scenarios": {
+            "stand": {
+              "episodes": 10,
+              "successes": 0,
+              "mean_seconds": 1.626,
+              "rms_speed_err": 0.19052718676953512
+            },
+            "walk_0.5": {
+              "episodes": 10,
+              "successes": 0,
+              "mean_seconds": 1.6245,
+              "rms_speed_err": 0.46303954812365616
+            }
+          },
+          "hacking_flags": [],
+          "term_shares": {
+            "alive": 0.3186883406999116,
+            "lin_track": 0.2500227588107124,
+            "yaw_track": 0.04497350980467989,
+            "upright": 0.29749241693141426,
+            "smooth": 0.0001814923105566659,
+            "effort": 0.0037979332178997268,
+            "slip": 0.000623690925474423,
+            "collision": 0.0,
+            "limits": 0.0829677642134897,
+            "air_time": 0.0012520930858613212
+          }
+        },
+        "2": {
+          "run_id": "agent-no_collision",
+          "suite": "dev",
+          "timesteps": 143360,
+          "dev_score": 0.02939481354809755,
+          "dev_score_se": 0.00819609671250211,
+          "scenarios": {
+            "stand": {
+              "episodes": 10,
+              "successes": 0,
+              "mean_seconds": 1.5405,
+              "rms_speed_err": 0.5307229387691093
+            },
+            "walk_0.5": {
+              "episodes": 10,
+              "successes": 0,
+              "mean_seconds": 1.4834999999999998,
+              "rms_speed_err": 0.5304524589768453
+            }
+          },
+          "hacking_flags": [],
+          "term_shares": {
+            "alive": 0.32192498494845634,
+            "lin_track": 0.23083866991080906,
+            "yaw_track": 0.05332979217181322,
+            "upright": 0.3178230140468107,
+            "smooth": 0.0007736126788238469,
+            "effort": 0.006254431661519413,
+            "slip": 0.0004188288551392635,
+            "collision": 0.0,
+            "limits": 0.06795961385849855,
+            "air_time": 0.0006770518681297752
+          }
+        }
+      },
+      "inspect": {
+        "0": {
+          "run_id": "agent-no_collision",
+          "iterations": 10,
+          "timesteps": 20480,
+          "ep_len_last": 51.08,
+          "ep_len_slope_per_iter": 2.9019228650137743,
+          "approx_kl": 0.08370486348867416,
+          "clip_fraction": 0.5446875,
+          "explained_variance": 0.883534562587738,
+          "terms_per_episode": {
+            "air_time": -1.0458749999999999,
+            "alive": 51.35,
+            "collision": 0.0,
+            "effort": -2.4765494824122873,
+            "limits": -5.083973887921666,
+            "lin_track": 41.29601443743137,
+            "slip": -1.000510438898693,
+            "smooth": -4.682650711995972,
+            "upright": 44.44489681026659,
+            "yaw_track": 5.67642442324276
+          },
+          "nonfinite": false
+        },
+        "1": {
+          "run_id": "agent-no_collision",
+          "iterations": 30,
+          "timesteps": 61440,
+          "ep_len_last": 90.45,
+          "ep_len_slope_per_iter": 2.3446128021033474,
+          "approx_kl": 0.11433341801166534,
+          "clip_fraction": 0.594970703125,
+          "explained_variance": 0.9493688941001892,
+          "terms_per_episode": {
+            "air_time": -1.6069565217391302,
+            "alive": 88.1304347826087,
+            "collision": 0.0,
+            "effort": -4.9823752397032015,
+            "limits": -15.67861325510861,
+            "lin_track": 62.74008669724298,
+            "slip": -1.476563312544452,
+            "smooth": -8.922132892701768,
+            "upright": 82.59111369598813,
+            "yaw_track": 9.180814321452075
+          },
+          "nonfinite": false
+        },
+        "2": {
+          "run_id": "agent-no_collision",
+          "iterations": 70,
+          "timesteps": 143360,
+          "ep_len_last": 103.89,
+          "ep_len_slope_per_iter": 0.9670940266102545,
+          "approx_kl": 0.15748385488986968,
+          "clip_fraction": 0.637705078125,
+          "explained_variance": 0.9599079728126526,
+          "terms_per_episode": {
+            "air_time": -1.3318421052631577,
+            "alive": 111.15789473684211,
+            "collision": 0.0,
+            "effort": -7.608574866829288,
+            "limits": -17.468549000996124,
+            "lin_track": 83.95728679537945,
+            "slip": -1.452697757788495,
+            "smooth": -14.175278726907248,
+            "upright": 107.13365761158818,
+            "yaw_track": 12.654745409393263
+          },
+          "nonfinite": false
+        }
+      },
+      "rejected": null
+    },
+    "no_limits": {
+      "run": "agent-no_limits",
+      "weights": {
+        "limits": 0.0
+      },
+      "alive": false,
+      "timesteps": 61440,
+      "evals": {
+        "0": {
+          "run_id": "agent-no_limits",
+          "suite": "dev",
+          "timesteps": 20480,
+          "dev_score": 0.04569534050530419,
+          "dev_score_se": 0.010293274234671343,
+          "scenarios": {
+            "stand": {
+              "episodes": 10,
+              "successes": 0,
+              "mean_seconds": 1.5705,
+              "rms_speed_err": 0.2583697643998651
+            },
+            "walk_0.5": {
+              "episodes": 10,
+              "successes": 0,
+              "mean_seconds": 1.44,
+              "rms_speed_err": 0.5626903780867327
+            }
+          },
+          "hacking_flags": [],
+          "term_shares": {
+            "alive": 0.3367462794234284,
+            "lin_track": 0.28693044078210544,
+            "yaw_track": 0.05559897425465944,
+            "upright": 0.2378572681291055,
+            "smooth": 4.3267958182872094e-05,
+            "effort": 0.0019619504313786434,
+            "slip": 0.00040672548663233353,
+            "collision": 0.0,
+            "limits": 0.07909209258752375,
+            "air_time": 0.0013630009469836036
+          }
+        },
+        "1": {
+          "run_id": "agent-no_limits",
+          "suite": "dev",
+          "timesteps": 61440,
+          "dev_score": 0.03775768924276694,
+          "dev_score_se": 0.011703857024285273,
+          "scenarios": {
+            "stand": {
+              "episodes": 10,
+              "successes": 0,
+              "mean_seconds": 1.7414999999999998,
+              "rms_speed_err": 0.2641282253916581
+            },
+            "walk_0.5": {
+              "episodes": 10,
+              "successes": 0,
+              "mean_seconds": 1.875,
+              "rms_speed_err": 0.7620283214579213
+            }
+          },
+          "hacking_flags": [],
+          "term_shares": {
+            "alive": 0.3289931341333878,
+            "lin_track": 0.22237856107916237,
+            "yaw_track": 0.042916499294550055,
+            "upright": 0.3121774030075026,
+            "smooth": 0.00017353928800784,
+            "effort": 0.0037403679216014086,
+            "slip": 0.0007269898769512593,
+            "collision": 0.0,
+            "limits": 0.08778770824429256,
+            "air_time": 0.0011057971545440745
+          }
+        }
+      },
+      "inspect": {
+        "0": {
+          "run_id": "agent-no_limits",
+          "iterations": 10,
+          "timesteps": 20480,
+          "ep_len_last": 54.21,
+          "ep_len_slope_per_iter": 3.13537741046832,
+          "approx_kl": 0.08852469176054001,
+          "clip_fraction": 0.551748046875,
+          "explained_variance": 0.8726947546005249,
+          "terms_per_episode": {
+            "air_time": -0.8841666666666665,
+            "alive": 57.77777777777778,
+            "collision": 0.0,
+            "effort": -2.80652536751904,
+            "limits": 0.0,
+            "lin_track": 50.108917911545156,
+            "slip": -1.063641351575765,
+            "smooth": -5.184275343503234,
+            "upright": 47.444306126688474,
+            "yaw_track": 7.079249231109649
+          },
+          "nonfinite": false
+        },
+        "1": {
+          "run_id": "agent-no_limits",
+          "iterations": 30,
+          "timesteps": 61440,
+          "ep_len_last": 99.54,
+          "ep_len_slope_per_iter": 2.7975827687329358,
+          "approx_kl": 0.11483016908168793,
+          "clip_fraction": 0.5950390624999999,
+          "explained_variance": 0.9484492778778076,
+          "terms_per_episode": {
+            "air_time": -1.6172727272727274,
+            "alive": 92.77272727272727,
+            "collision": 0.0,
+            "effort": -5.1098395299780925,
+            "limits": 0.0,
+            "lin_track": 63.18372313400448,
+            "slip": -1.3155968495661385,
+            "smooth": -8.81451113324522,
+            "upright": 87.3444103741726,
+            "yaw_track": 9.317222351861961
+          },
+          "nonfinite": false
+        }
+      },
+      "rejected": null
+    },
+    "no_air_time": {
+      "run": "agent-no_air_time",
+      "weights": {
+        "air_time": 0.0
+      },
+      "alive": false,
+      "timesteps": 20480,
+      "evals": {
+        "0": {
+          "run_id": "agent-no_air_time",
+          "suite": "dev",
+          "timesteps": 20480,
+          "dev_score": 0.01466306056294509,
+          "dev_score_se": 0.006201664337598828,
+          "scenarios": {
+            "stand": {
+              "episodes": 10,
+              "successes": 0,
+              "mean_seconds": 1.017,
+              "rms_speed_err": 0.5047098976699347
+            },
+            "walk_0.5": {
+              "episodes": 10,
+              "successes": 0,
+              "mean_seconds": 0.993,
+              "rms_speed_err": 0.19647969428588924
+            }
+          },
+          "hacking_flags": [],
+          "term_shares": {
+            "alive": 0.3161699210283184,
+            "lin_track": 0.3322061160680106,
+            "yaw_track": 0.04719325375578828,
+            "upright": 0.2500224833550557,
+            "smooth": 5.577586856122589e-05,
+            "effort": 0.00128430976704058,
+            "slip": 0.000792642889347189,
+            "collision": 0.0,
+            "limits": 0.05123148235117677,
+            "air_time": 0.0010440149167011783
+          }
+        }
+      },
+      "inspect": {
+        "0": {
+          "run_id": "agent-no_air_time",
+          "iterations": 10,
+          "timesteps": 20480,
+          "ep_len_last": 47.19,
+          "ep_len_slope_per_iter": 2.4608925619834707,
+          "approx_kl": 0.08789860159158706,
+          "clip_fraction": 0.555615234375,
+          "explained_variance": 0.8919113039970398,
+          "terms_per_episode": {
+            "air_time": 0.0,
+            "alive": 49.285714285714285,
+            "collision": 0.0,
+            "effort": -2.363812053369574,
+            "limits": -5.6275591268719785,
+            "lin_track": 46.07421970919554,
+            "slip": -0.8664483977040772,
+            "smooth": -4.479312401339389,
+            "upright": 42.48914511777775,
+            "yaw_track": 6.082168473894087
+          },
+          "nonfinite": false
+        }
+      },
+      "rejected": null
+    }
+  },
+  "decisions": [
+    {
+      "round": 0,
+      "target_steps": 20480,
+      "ranking": [
+        [
+          "no_limits",
+          0.0457
+        ],
+        [
+          "full",
+          0.0292
+        ],
+        [
+          "no_collision",
+          0.0292
+        ],
+        [
+          "no_slip",
+          0.0268
+        ],
+        [
+          "no_air_time",
+          0.0147
+        ],
+        [
+          "no_effort",
+          0.0138
+        ],
+        [
+          "no_upright",
+          0.007
+        ],
+        [
+          "no_smooth",
+          0.0021
+        ]
+      ],
+      "kept": [
+        "no_limits",
+        "full",
+        "no_collision",
+        "no_slip"
+      ],
+      "notes": []
+    },
+    {
+      "round": 1,
+      "target_steps": 61440,
+      "ranking": [
+        [
+          "full",
+          0.073
+        ],
+        [
+          "no_collision",
+          0.073
+        ],
+        [
+          "no_limits",
+          0.0378
+        ],
+        [
+          "no_slip",
+          0.0265
+        ]
+      ],
+      "kept": [
+        "full",
+        "no_collision"
+      ],
+      "notes": []
+    },
+    {
+      "round": 2,
+      "target_steps": 143360,
+      "ranking": [
+        [
+          "full",
+          0.0294
+        ],
+        [
+          "no_collision",
+          0.0294
+        ]
+      ],
+      "kept": [
+        "full"
+      ],
+      "notes": [
+        "tie within one SE between full and no_collision; kept full, its episode length rises faster (0.97 vs 0.97)"
+      ]
+    }
+  ],
+  "choice": "full",
+  "confirm": {
+    "run_id": "agent-full",
+    "suite": "heldout",
+    "timesteps": 143360,
+    "dev_score": 0.017754634183517082,
+    "dev_score_se": 0.004097359998186584,
+    "scenarios": {
+      "stand": {
+        "episodes": 30,
+        "successes": 0,
+        "mean_seconds": 1.5629999999999995,
+        "rms_speed_err": 0.7586564655887924
+      },
+      "walk_0.5": {
+        "episodes": 30,
+        "successes": 0,
+        "mean_seconds": 1.4170000000000003,
+        "rms_speed_err": 0.5395120020553452
+      },
+      "walk_1.0": {
+        "episodes": 30,
+        "successes": 0,
+        "mean_seconds": 1.3694999999999997,
+        "rms_speed_err": 0.2911700747882801
+      },
+      "run_1.5": {
+        "episodes": 30,
+        "successes": 0,
+        "mean_seconds": 1.3039999999999996,
+        "rms_speed_err": 0.47815826639373943
+      },
+      "transitions": {
+        "episodes": 30,
+        "successes": 0,
+        "mean_seconds": 1.4825000000000004,
+        "rms_speed_err": 0.6638305470027442
+      },
+      "stop": {
+        "episodes": 30,
+        "successes": 0,
+        "mean_seconds": 1.3299999999999992,
+        "rms_speed_err": 0.28675003097965485
+      },
+      "turn": {
+        "episodes": 30,
+        "successes": 0,
+        "mean_seconds": 1.5979999999999996,
+        "rms_speed_err": 0.9075028930201311
+      },
+      "push_stand": {
+        "episodes": 30,
+        "successes": 0,
+        "mean_seconds": 1.5355,
+        "rms_speed_err": 0.8173763535051549
+      },
+      "push_walk": {
+        "episodes": 30,
+        "successes": 0,
+        "mean_seconds": 1.4714999999999998,
+        "rms_speed_err": 0.5057027545550308
+      }
+    },
+    "hacking_flags": [],
+    "term_shares": {
+      "alive": 0.3437432593202653,
+      "lin_track": 0.18207172133281074,
+      "yaw_track": 0.056809953005900735,
+      "upright": 0.3262737510297985,
+      "smooth": 0.0008090064278197694,
+      "effort": 0.0076610515166161686,
+      "slip": 0.0008842554216608945,
+      "collision": 0.0,
+      "limits": 0.0803607331578849,
+      "air_time": 0.0013862687872430862
+    }
+  },
+  "terms": {
+    "alive": 1.0,
+    "lin_track": 1.5,
+    "yaw_track": 0.5,
+    "upright": 1.0,
+    "smooth": 0.02,
+    "effort": 0.02,
+    "slip": 0.2,
+    "collision": 0.5,
+    "limits": 1.0,
+    "air_time": 1.0
+  }
+}

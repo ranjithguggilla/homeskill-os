@@ -1,0 +1,194 @@
+{
+  "actions": 17,
+  "ok": 17,
+  "obs_dim": 64,
+  "rows": [
+    {
+      "action": 0,
+      "actuator": "abdomen_y",
+      "joint": "abdomen_y",
+      "expected_dof": 7,
+      "max_force_dof": 7,
+      "force": 40.0,
+      "expected_force": 40.0,
+      "leak": 0.0,
+      "ok": true
+    },
+    {
+      "action": 1,
+      "actuator": "abdomen_z",
+      "joint": "abdomen_z",
+      "expected_dof": 6,
+      "max_force_dof": 6,
+      "force": 40.0,
+      "expected_force": 40.0,
+      "leak": 0.0,
+      "ok": true
+    },
+    {
+      "action": 2,
+      "actuator": "abdomen_x",
+      "joint": "abdomen_x",
+      "expected_dof": 8,
+      "max_force_dof": 8,
+      "force": 40.0,
+      "expected_force": 40.0,
+      "leak": 0.0,
+      "ok": true
+    },
+    {
+      "action": 3,
+      "actuator": "right_hip_x",
+      "joint": "right_hip_x",
+      "expected_dof": 9,
+      "max_force_dof": 9,
+      "force": 40.0,
+      "expected_force": 40.0,
+      "leak": 0.0,
+      "ok": true
+    },
+    {
+      "action": 4,
+      "actuator": "right_hip_z",
+      "joint": "right_hip_z",
+      "expected_dof": 10,
+      "max_force_dof": 10,
+      "force": 40.0,
+      "expected_force": 40.0,
+      "leak": 0.0,
+      "ok": true
+    },
+    {
+      "action": 5,
+      "actuator": "right_hip_y",
+      "joint": "right_hip_y",
+      "expected_dof": 11,
+      "max_force_dof": 11,
+      "force": 120.0,
+      "expected_force": 120.0,
+      "leak": 0.0,
+      "ok": true
+    },
+    {
+      "action": 6,
+      "actuator": "right_knee",
+      "joint": "right_knee",
+      "expected_dof": 12,
+      "max_force_dof": 12,
+      "force": 80.0,
+      "expected_force": 80.0,
+      "leak": 0.0,
+      "ok": true
+    },
+    {
+      "action": 7,
+      "actuator": "left_hip_x",
+      "joint": "left_hip_x",
+      "expected_dof": 13,
+      "max_force_dof": 13,
+      "force": 40.0,
+      "expected_force": 40.0,
+      "leak": 0.0,
+      "ok": true
+    },
+    {
+      "action": 8,
+      "actuator": "left_hip_z",
+      "joint": "left_hip_z",
+      "expected_dof": 14,
+      "max_force_dof": 14,
+      "force": 40.0,
+      "expected_force": 40.0,
+      "leak": 0.0,
+      "ok": true
+    },
+    {
+      "action": 9,
+      "actuator": "left_hip_y",
+      "joint": "left_hip_y",
+      "expected_dof": 15,
+      "max_force_dof": 15,
+      "force": 120.0,
+      "expected_force": 120.0,
+      "leak": 0.0,
+      "ok": true
+    },
+    {
+      "action": 10,
+      "actuator": "left_knee",
+      "joint": "left_knee",
+      "expected_dof": 16,
+      "max_force_dof": 16,
+      "force": 80.0,
+      "expected_force": 80.0,
+      "leak": 0.0,
+      "ok": true
+    },
+    {
+      "action": 11,
+      "actuator": "right_shoulder1",
+      "joint": "right_shoulder1",
+      "expected_dof": 17,
+      "max_force_dof": 17,
+      "force": 10.0,
+      "expected_force": 10.0,
+      "leak": 0.0,
+      "ok": true
+    },
+    {
+      "action": 12,
+      "actuator": "right_shoulder2",
+      "joint": "right_shoulder2",
+      "expected_dof": 18,
+      "max_force_dof": 18,
+      "force": 10.0,
+      "expected_force": 10.0,
+      "leak": 0.0,
+      "ok": true
+    },
+    {
+      "action": 13,
+      "actuator": "right_elbow",
+      "joint": "right_elbow",
+      "expected_dof": 19,
+      "max_force_dof": 19,
+      "force": 10.0,
+      "expected_force": 10.0,
+      "leak": 0.0,
+      "ok": true
+    },
+    {
+      "action": 14,
+      "actuator": "left_shoulder1",
+      "joint": "left_shoulder1",
+      "expected_dof": 20,
+      "max_force_dof": 20,
+      "force": 10.0,
+      "expected_force": 10.0,
+      "leak": 0.0,
+      "ok": true
+    },
+    {
+      "action": 15,
+      "actuator": "left_shoulder2",
+      "joint": "left_shoulder2",
+      "expected_dof": 21,
+      "max_force_dof": 21,
+      "force": 10.0,
+      "expected_force": 10.0,
+      "leak": 0.0,
+      "ok": true
+    },
+    {
+      "action": 16,
+      "actuator": "left_elbow",
+      "joint": "left_elbow",
+      "expected_dof": 22,
+      "max_force_dof": 22,
+      "force": 10.0,
+      "expected_force": 10.0,
+      "leak": 0.0,
+      "ok": true
+    }
+  ]
+}
