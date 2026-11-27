@@ -1,0 +1,73 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          pip install torch==2.9.1 --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements-dev.txt
+          pip install -e . --no-deps
+      - name: Lint
+        run: |
+          ruff check src tests scripts
+          ruff format --check src tests scripts
+      - name: Test
+        run: pytest --cov=robot_learning --cov-report=term
+
+  smoke-train:
+    # main only: smoke checks, CI-sized PPO runs (stock and HomeStride), reload parity,
+    # baselines and the report, uploaded as an artifact so every merge leaves a runnable
+    # checkpoint behind
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: test
+    runs-on: ubuntu-latest
+    env:
+      MUJOCO_GL: egl
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install
+        run: |
+          sudo apt-get update && sudo apt-get install -y libegl1 libgl1
+          python -m pip install --upgrade pip
+          pip install torch==2.9.1 --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements.txt
+          pip install -e . --no-deps
+      - name: Smoke, train, evaluate, report
+        run: |
+          mkdir -p ci_out && cd ci_out
+          python -m robot_learning.smoke --video reports/smoke.mp4
+          python -m robot_learning.train --config ../configs/smoke/ppo_humanoid.yaml
+          python -m robot_learning.evaluate --run ppo_smoke-s0 --suite smoke --check-reload
+          for b in random zero pd_stand; do python -m robot_learning.evaluate --baseline $b --suite smoke; done
+          python -m robot_learning.benchmark --suite smoke
+          python -m robot_learning.train --config ../configs/smoke/homestride.yaml
+          python -m robot_learning.evaluate --run hs_smoke-s0 --suite hs_smoke
+          python -m robot_learning.evaluate --baseline pd_hold --suite hs_smoke
+      - uses: actions/upload-artifact@v4
+        with:
+          name: smoke-run
+          path: |
+            ci_out/runs/ppo_smoke-s0/final
+            ci_out/runs/hs_smoke-s0/final
+            ci_out/runs/hs_smoke-s0/hs_eval_hs_smoke.json
+            ci_out/metrics.json
+            ci_out/reports
+            ci_out/assets
+            ci_out/experiments/ledger.csv
