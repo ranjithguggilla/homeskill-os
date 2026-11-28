@@ -1,0 +1,57 @@
+{
+  "stage": "isolate",
+  "runs": [
+    "hs_long_kl8-s0",
+    "hs_long_kl8-s1",
+    "hs_long_kl8-s2",
+    "hs_long_kl8-s3",
+    "hs_long_kl8-s4"
+  ],
+  "conditions": [
+    {
+      "condition": "only_joints_1",
+      "scenario": "stand",
+      "episodes": 150,
+      "successes": 62,
+      "success_rate": 0.41333333333333333,
+      "success_ci95": [
+        0.32666666666666666,
+        0.49333333333333335
+      ],
+      "falls": 93,
+      "stops": 0,
+      "mean_seconds": 8.2305,
+      "per_seed_success": {
+        "hs_long_kl8-s0": 0.9333,
+        "hs_long_kl8-s1": 0.1333,
+        "hs_long_kl8-s2": 0.5667,
+        "hs_long_kl8-s3": 0.0,
+        "hs_long_kl8-s4": 0.4333
+      }
+    },
+    {
+      "condition": "only_joints_1",
+      "scenario": "walk_0.5",
+      "episodes": 150,
+      "successes": 33,
+      "success_rate": 0.22,
+      "success_ci95": [
+        0.15333333333333332,
+        0.2866666666666667
+      ],
+      "falls": 95,
+      "stops": 0,
+      "mean_seconds": 5.924800000000001,
+      "per_seed_success": {
+        "hs_long_kl8-s0": 0.8667,
+        "hs_long_kl8-s1": 0.0333,
+        "hs_long_kl8-s2": 0.0333,
+        "hs_long_kl8-s3": 0.0,
+        "hs_long_kl8-s4": 0.1667
+      }
+    }
+  ],
+  "pooled_success": {
+    "only_joints_1": 0.31666666666666665
+  }
+}

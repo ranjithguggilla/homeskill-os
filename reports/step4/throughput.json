@@ -1,0 +1,302 @@
+{
+  "aarch64-4cpu-py3.10.12": {
+    "hs_unified": {
+      "collect": {
+        "dummy1": {
+          "median_sps": 2113.5,
+          "q1": 2112.1,
+          "q3": 2123.9,
+          "min": 1795.0,
+          "max": 2133.2,
+          "cv": 0.0635,
+          "repeats": 5,
+          "speedup_vs_sequential": 0.954
+        },
+        "dummy4": {
+          "median_sps": 3274.3,
+          "q1": 3264.2,
+          "q3": 3282.7,
+          "min": 3222.2,
+          "max": 3300.1,
+          "cv": 0.008,
+          "repeats": 5,
+          "speedup_vs_sequential": 1.478
+        },
+        "dummy8": {
+          "median_sps": 3625.8,
+          "q1": 3611.0,
+          "q3": 3639.0,
+          "min": 3596.5,
+          "max": 3642.8,
+          "cv": 0.0048,
+          "repeats": 5,
+          "speedup_vs_sequential": 1.637
+        },
+        "sequential": {
+          "median_sps": 2215.1,
+          "q1": 2196.3,
+          "q3": 2219.7,
+          "min": 2194.6,
+          "max": 2227.5,
+          "cv": 0.0059,
+          "repeats": 5,
+          "speedup_vs_sequential": 1.0
+        },
+        "subproc4": {
+          "median_sps": 4365.8,
+          "q1": 4345.9,
+          "q3": 4375.5,
+          "min": 3929.3,
+          "max": 4456.6,
+          "cv": 0.0434,
+          "repeats": 5,
+          "speedup_vs_sequential": 1.971
+        },
+        "subproc8": {
+          "median_sps": 5959.0,
+          "q1": 5895.3,
+          "q3": 5984.1,
+          "min": 5686.3,
+          "max": 6117.2,
+          "cv": 0.0238,
+          "repeats": 5,
+          "speedup_vs_sequential": 2.69
+        }
+      },
+      "ppo": {
+        "dummy1": {
+          "median_sps": 1323.8,
+          "q1": 1312.8,
+          "q3": 1338.2,
+          "min": 1290.6,
+          "max": 1343.2,
+          "cv": 0.0143,
+          "repeats": 5,
+          "speedup_vs_sequential": 1.006
+        },
+        "dummy4": {
+          "median_sps": 2058.2,
+          "q1": 1963.0,
+          "q3": 2066.6,
+          "min": 1769.7,
+          "max": 2092.3,
+          "cv": 0.0596,
+          "repeats": 5,
+          "speedup_vs_sequential": 1.564
+        },
+        "dummy8": {
+          "median_sps": 2260.7,
+          "q1": 2243.4,
+          "q3": 2269.9,
+          "min": 2140.3,
+          "max": 2270.5,
+          "cv": 0.022,
+          "repeats": 5,
+          "speedup_vs_sequential": 1.718
+        },
+        "sequential": {
+          "median_sps": 1315.8,
+          "q1": 1313.1,
+          "q3": 1326.5,
+          "min": 1278.2,
+          "max": 1330.9,
+          "cv": 0.0141,
+          "repeats": 5,
+          "speedup_vs_sequential": 1.0
+        },
+        "subproc4": {
+          "median_sps": 2452.9,
+          "q1": 2447.9,
+          "q3": 2458.4,
+          "min": 2164.4,
+          "max": 2484.7,
+          "cv": 0.0497,
+          "repeats": 5,
+          "speedup_vs_sequential": 1.864
+        },
+        "subproc8": {
+          "median_sps": 3015.5,
+          "q1": 3008.8,
+          "q3": 3024.4,
+          "min": 2126.8,
+          "max": 3031.1,
+          "cv": 0.1258,
+          "repeats": 5,
+          "speedup_vs_sequential": 2.292
+        }
+      }
+    },
+    "hs_unified_kl": {
+      "collect": {
+        "dummy1": {
+          "median_sps": 2154.7,
+          "q1": 2148.3,
+          "q3": 2156.9,
+          "min": 2122.5,
+          "max": 2224.3,
+          "cv": 0.0156,
+          "repeats": 5,
+          "speedup_vs_sequential": 0.965
+        },
+        "dummy4": {
+          "median_sps": 3329.4,
+          "q1": 3306.9,
+          "q3": 3333.9,
+          "min": 3304.2,
+          "max": 3411.8,
+          "cv": 0.0117,
+          "repeats": 5,
+          "speedup_vs_sequential": 1.492
+        },
+        "dummy8": {
+          "median_sps": 3647.3,
+          "q1": 3641.2,
+          "q3": 3661.2,
+          "min": 3587.3,
+          "max": 3752.8,
+          "cv": 0.0147,
+          "repeats": 5,
+          "speedup_vs_sequential": 1.634
+        },
+        "sequential": {
+          "median_sps": 2231.9,
+          "q1": 2231.5,
+          "q3": 2259.9,
+          "min": 2215.9,
+          "max": 2350.1,
+          "cv": 0.0214,
+          "repeats": 5,
+          "speedup_vs_sequential": 1.0
+        },
+        "subproc4": {
+          "median_sps": 4429.2,
+          "q1": 4425.0,
+          "q3": 4468.1,
+          "min": 4254.4,
+          "max": 4491.9,
+          "cv": 0.0189,
+          "repeats": 5,
+          "speedup_vs_sequential": 1.984
+        },
+        "subproc8": {
+          "median_sps": 5931.4,
+          "q1": 5891.0,
+          "q3": 6059.8,
+          "min": 5881.4,
+          "max": 6120.1,
+          "cv": 0.016,
+          "repeats": 5,
+          "speedup_vs_sequential": 2.658
+        }
+      },
+      "ppo": {
+        "dummy1": {
+          "median_sps": 1337.9,
+          "q1": 1337.8,
+          "q3": 1354.2,
+          "min": 1324.3,
+          "max": 1395.3,
+          "cv": 0.0182,
+          "repeats": 5,
+          "speedup_vs_sequential": 0.998
+        },
+        "dummy4": {
+          "median_sps": 2078.4,
+          "q1": 2070.2,
+          "q3": 2081.5,
+          "min": 2067.9,
+          "max": 2149.5,
+          "cv": 0.0146,
+          "repeats": 5,
+          "speedup_vs_sequential": 1.55
+        },
+        "dummy8": {
+          "median_sps": 2272.5,
+          "q1": 2262.0,
+          "q3": 2287.2,
+          "min": 2238.5,
+          "max": 2316.7,
+          "cv": 0.0115,
+          "repeats": 5,
+          "speedup_vs_sequential": 1.694
+        },
+        "sequential": {
+          "median_sps": 1341.2,
+          "q1": 1336.6,
+          "q3": 1345.2,
+          "min": 1311.9,
+          "max": 1391.5,
+          "cv": 0.0192,
+          "repeats": 5,
+          "speedup_vs_sequential": 1.0
+        },
+        "subproc4": {
+          "median_sps": 2499.1,
+          "q1": 2469.5,
+          "q3": 2528.6,
+          "min": 2454.8,
+          "max": 2571.9,
+          "cv": 0.0168,
+          "repeats": 5,
+          "speedup_vs_sequential": 1.863
+        },
+        "subproc8": {
+          "median_sps": 3077.9,
+          "q1": 3073.5,
+          "q3": 3104.2,
+          "min": 2966.5,
+          "max": 3125.5,
+          "cv": 0.0179,
+          "repeats": 5,
+          "speedup_vs_sequential": 2.295
+        }
+      }
+    },
+    "hs_unified_kl+nojit": {
+      "collect": {
+        "dummy8": {
+          "median_sps": 338.1,
+          "q1": 335.2,
+          "q3": 338.5,
+          "min": 332.4,
+          "max": 338.8,
+          "cv": 0.0086,
+          "repeats": 3,
+          "speedup_vs_sequential": 1.003
+        },
+        "sequential": {
+          "median_sps": 337.2,
+          "q1": 320.8,
+          "q3": 380.1,
+          "min": 304.4,
+          "max": 423.0,
+          "cv": 0.1409,
+          "repeats": 3,
+          "speedup_vs_sequential": 1.0
+        }
+      },
+      "ppo": {
+        "dummy8": {
+          "median_sps": 361.2,
+          "q1": 357.8,
+          "q3": 362.9,
+          "min": 354.4,
+          "max": 364.6,
+          "cv": 0.0118,
+          "repeats": 3,
+          "speedup_vs_sequential": 1.064
+        },
+        "sequential": {
+          "median_sps": 339.6,
+          "q1": 324.5,
+          "q3": 340.0,
+          "min": 309.4,
+          "max": 340.4,
+          "cv": 0.0437,
+          "repeats": 3,
+          "speedup_vs_sequential": 1.0
+        }
+      }
+    }
+  }
+}

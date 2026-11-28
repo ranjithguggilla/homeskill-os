@@ -1,0 +1,98 @@
+{
+  "run_id": "hs_long_kl8-s3",
+  "config": "hs_long_kl8",
+  "config_hash": "7ad60043e00a",
+  "source_hash": "dac6225c98df",
+  "seed": 3,
+  "timesteps": 3686400,
+  "obs_layout": [
+    [
+      "command",
+      2
+    ],
+    [
+      "projected_gravity",
+      3
+    ],
+    [
+      "base_ang_vel",
+      3
+    ],
+    [
+      "base_lin_vel",
+      3
+    ],
+    [
+      "joint_pos",
+      17
+    ],
+    [
+      "joint_vel",
+      17
+    ],
+    [
+      "prev_action",
+      17
+    ],
+    [
+      "foot_contact",
+      2
+    ]
+  ],
+  "joint_order": [
+    "abdomen_y",
+    "abdomen_z",
+    "abdomen_x",
+    "right_hip_x",
+    "right_hip_z",
+    "right_hip_y",
+    "right_knee",
+    "left_hip_x",
+    "left_hip_z",
+    "left_hip_y",
+    "left_knee",
+    "right_shoulder1",
+    "right_shoulder2",
+    "right_elbow",
+    "left_shoulder1",
+    "left_shoulder2",
+    "left_elbow"
+  ],
+  "action_scale": 0.4,
+  "control_dt_s": 0.015,
+  "deterministic": true,
+  "onnx_path": "runs/hs_long_kl8-s3/export/policy.onnx",
+  "onnx_sha256": "a0320410d7900fa2e105aa8566d3c720dbd224901dd253187ed8b3fe59bf0607",
+  "onnx_bytes": 349646,
+  "opset": 17,
+  "obs_dim": 64,
+  "act_dim": 17,
+  "normalisation_sha256": "96705cc1ed7e38d1bebb81bbd7f8104db37aa7cba8a75ee691697eadebbcd1d3",
+  "normalisation_clip": 10.0,
+  "normalisation_eps": 1e-08,
+  "normalisation_frozen_from": "vecnormalize.pkl",
+  "checkpoint": "runs/hs_long_kl8-s3/final",
+  "checkpoint_sha256": "d01dbd75ebf0cd97fc5a445161c3a883051ba97ae8b8b0ea46c679aa79bd491e",
+  "parity": {
+    "observations": 4843,
+    "max_abs_diff": 1.1920928955078125e-06,
+    "p999_abs_diff": 7.450580596923828e-07,
+    "mean_abs_diff": 1.1727447484920132e-07,
+    "gate": 0.0001,
+    "passed": true
+  },
+  "versions": {
+    "python": "3.10.12",
+    "numpy": "2.2.6",
+    "torch": "2.9.1",
+    "gymnasium": "1.4.0",
+    "mujoco": "3.17.0",
+    "stable-baselines3": "2.9.2",
+    "duckdb": "1.5.6",
+    "pandas": "2.3.3",
+    "fastmcp": "",
+    "opensimplex": "0.4.5.1"
+  },
+  "tier": "S1",
+  "hardware_tested": "not tested (S4, S5)"
+}

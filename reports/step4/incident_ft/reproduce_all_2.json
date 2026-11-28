@@ -1,0 +1,45 @@
+{
+  "stage": "reproduce",
+  "runs": [
+    "hs_long_delay_ft-s1"
+  ],
+  "conditions": [
+    {
+      "condition": "all_2",
+      "scenario": "stand",
+      "episodes": 30,
+      "successes": 0,
+      "success_rate": 0.0,
+      "success_ci95": [
+        0.0,
+        0.0
+      ],
+      "falls": 30,
+      "stops": 0,
+      "mean_seconds": 1.5214999999999999,
+      "per_seed_success": {
+        "hs_long_delay_ft-s1": 0.0
+      }
+    },
+    {
+      "condition": "all_2",
+      "scenario": "walk_0.5",
+      "episodes": 30,
+      "successes": 0,
+      "success_rate": 0.0,
+      "success_ci95": [
+        0.0,
+        0.0
+      ],
+      "falls": 30,
+      "stops": 0,
+      "mean_seconds": 1.8760000000000001,
+      "per_seed_success": {
+        "hs_long_delay_ft-s1": 0.0
+      }
+    }
+  ],
+  "pooled_success": {
+    "all_2": 0.0
+  }
+}
