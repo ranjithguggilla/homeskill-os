@@ -1,0 +1,1589 @@
+{
+  "cases": [
+    {
+      "case_seed": 1,
+      "hidden": {
+        "mass_scale": 1.0023643249400513,
+        "damping_scale": 1.2702782177955614,
+        "strength_scale": 0.9288319225439268,
+        "motor_tau_s": 0.01897298894274488,
+        "friction_scale": 0.8494651616083884,
+        "payload_kg": 1.269979346917727
+      },
+      "estimate": {
+        "mass_scale": 1.0480601261490512,
+        "damping_scale": 1.3307797935905628,
+        "strength_scale": 0.9671845777771733,
+        "motor_tau_s": 0.018798025675723883,
+        "friction_scale": 0.8492670051814266,
+        "payload_kg": 1.1270179434067416
+      },
+      "grid_estimate": {
+        "mass_scale": 1.2,
+        "damping_scale": 1.4,
+        "strength_scale": 1.0,
+        "motor_tau_s": 0.015,
+        "friction_scale": 0.9,
+        "payload_kg": 1.0
+      },
+      "abs_error": {
+        "mass_scale": 0.04569580120899985,
+        "damping_scale": 0.06050157579500137,
+        "strength_scale": 0.03835265523324649,
+        "motor_tau_s": 0.0001749632670209958,
+        "friction_scale": 0.00019815642696174862,
+        "payload_kg": 0.1429614035109854
+      },
+      "grid_abs_error": {
+        "mass_scale": 0.1976356750599486,
+        "damping_scale": 0.12972178220443853,
+        "strength_scale": 0.07116807745607323,
+        "motor_tau_s": 0.003972988942744879,
+        "friction_scale": 0.05053483839161166,
+        "payload_kg": 0.26997934691772696
+      },
+      "stderr": {
+        "mass_scale": null,
+        "damping_scale": null,
+        "strength_scale": null,
+        "motor_tau_s": null,
+        "friction_scale": 2.360906108486281e-06,
+        "payload_kg": 0.018770296394354534
+      },
+      "heldout_rms": {
+        "nominal": {
+          "gantry_multisine": 0.1946369906136944,
+          "gantry_steps": 0.12280362913523168,
+          "drag_multisine": 0.07706402352127581,
+          "floor_multisine": 0.024233207088130513
+        },
+        "grid": {
+          "gantry_multisine": 0.05496132484211691,
+          "gantry_steps": 0.034389121564622836,
+          "drag_multisine": 0.03774280406688773,
+          "floor_multisine": 0.004536449736784012
+        },
+        "fitted": {
+          "gantry_multisine": 0.006580330509354899,
+          "gantry_steps": 0.005788932445438277,
+          "drag_multisine": 0.006011081789862561,
+          "floor_multisine": 0.0022247264389170436
+        },
+        "true": {
+          "gantry_multisine": 0.001937073136565233,
+          "gantry_steps": 0.0019402156176362847,
+          "drag_multisine": 0.0019832949015643865,
+          "floor_multisine": 0.0020022617595432043
+        }
+      },
+      "evals": {
+        "grid": 94,
+        "least_squares": 499
+      },
+      "sensitivity": {
+        "gantry": {
+          "params": [
+            "mass_scale",
+            "damping_scale",
+            "strength_scale",
+            "motor_tau_s",
+            "friction_scale",
+            "payload_kg"
+          ],
+          "norm": {
+            "mass_scale": 6264.06099664383,
+            "damping_scale": 11801.76200263862,
+            "strength_scale": 11117.785804157234,
+            "motor_tau_s": 6439.490008491778,
+            "friction_scale": 0.0,
+            "payload_kg": 5.172327393518302e-10
+          },
+          "visible": {
+            "mass_scale": true,
+            "damping_scale": true,
+            "strength_scale": true,
+            "motor_tau_s": true,
+            "friction_scale": false,
+            "payload_kg": false
+          },
+          "condition_number": 4.533562660858831,
+          "visible_params": [
+            "mass_scale",
+            "damping_scale",
+            "strength_scale",
+            "motor_tau_s"
+          ],
+          "correlation": [
+            [
+              1.0000000000000002,
+              0.429267024323941,
+              0.5733813404748198,
+              -0.24294267461714786
+            ],
+            [
+              0.42926702432394076,
+              1.0,
+              0.7587242189212825,
+              -0.08376883338863268
+            ],
+            [
+              0.5733813404748194,
+              0.7587242189212825,
+              1.0,
+              0.22081285986079957
+            ],
+            [
+              -0.24294267461714833,
+              -0.08376883338863282,
+              0.22081285986079932,
+              1.0
+            ]
+          ]
+        },
+        "drag": {
+          "params": [
+            "mass_scale",
+            "damping_scale",
+            "strength_scale",
+            "motor_tau_s",
+            "friction_scale",
+            "payload_kg"
+          ],
+          "norm": {
+            "mass_scale": 12441.292120789985,
+            "damping_scale": 41871.48745949955,
+            "strength_scale": 39558.628028642466,
+            "motor_tau_s": 3161.379764503382,
+            "friction_scale": 28776.157767592915,
+            "payload_kg": 2.5661676588730747e-09
+          },
+          "visible": {
+            "mass_scale": true,
+            "damping_scale": true,
+            "strength_scale": true,
+            "motor_tau_s": true,
+            "friction_scale": true,
+            "payload_kg": false
+          },
+          "condition_number": 26.66725354431338,
+          "visible_params": [
+            "mass_scale",
+            "damping_scale",
+            "strength_scale",
+            "motor_tau_s",
+            "friction_scale"
+          ],
+          "correlation": [
+            [
+              1.0,
+              0.5642610617243806,
+              -0.10279751407946856,
+              0.08437509880915998,
+              0.14827126176387664
+            ],
+            [
+              0.5642610617243669,
+              1.0,
+              -0.8163853942606053,
+              -0.0802655405506146,
+              0.4284604638776234
+            ],
+            [
+              -0.10279751407945287,
+              -0.8163853942605983,
+              0.9999999999999998,
+              -0.08142473111911336,
+              -0.2880851596743368
+            ],
+            [
+              0.08437509880916141,
+              -0.08026554055061175,
+              -0.08142473111911602,
+              0.9999999999999999,
+              0.08993223211738184
+            ],
+            [
+              0.14827126176386982,
+              0.42846046387762277,
+              -0.28808515967433423,
+              0.08993223211738095,
+              1.0
+            ]
+          ]
+        },
+        "floor": {
+          "params": [
+            "mass_scale",
+            "damping_scale",
+            "strength_scale",
+            "motor_tau_s",
+            "friction_scale",
+            "payload_kg"
+          ],
+          "norm": {
+            "mass_scale": 453.96261830786506,
+            "damping_scale": 878.8658137993453,
+            "strength_scale": 532.672250180044,
+            "motor_tau_s": 657.0798495253252,
+            "friction_scale": 152.9450531104642,
+            "payload_kg": 249.88643596653802
+          },
+          "visible": {
+            "mass_scale": true,
+            "damping_scale": true,
+            "strength_scale": true,
+            "motor_tau_s": true,
+            "friction_scale": true,
+            "payload_kg": true
+          },
+          "condition_number": 12.040919157878315,
+          "visible_params": [
+            "mass_scale",
+            "damping_scale",
+            "strength_scale",
+            "motor_tau_s",
+            "friction_scale",
+            "payload_kg"
+          ],
+          "correlation": [
+            [
+              1.0000000000000002,
+              0.25168854734912227,
+              0.47071770126418844,
+              -0.5368795082462297,
+              0.3109293767712235,
+              -0.8220376463388249
+            ],
+            [
+              0.25168854734912216,
+              1.0000000000000002,
+              0.6409651798301487,
+              -0.5317925711336503,
+              0.19468551769518702,
+              0.07909845977435338
+            ],
+            [
+              0.4707177012641885,
+              0.640965179830149,
+              0.9999999999999999,
+              -0.23688303478477193,
+              0.011493845147228446,
+              -0.2936218682842455
+            ],
+            [
+              -0.5368795082462297,
+              -0.5317925711336506,
+              -0.23688303478477202,
+              1.0,
+              -0.3108675338758786,
+              0.40730582430843915
+            ],
+            [
+              0.3109293767712233,
+              0.1946855176951869,
+              0.01149384514722833,
+              -0.3108675338758785,
+              1.0,
+              -0.2970640754117223
+            ],
+            [
+              -0.8220376463388257,
+              0.07909845977435298,
+              -0.2936218682842459,
+              0.40730582430843987,
+              -0.29706407541172275,
+              1.0000000000000002
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "case_seed": 2,
+      "hidden": {
+        "mass_scale": 0.9523224268498633,
+        "damping_scale": 0.879094686048474,
+        "strength_scale": 1.062845148118856,
+        "motor_tau_s": 0.0018383188427019382,
+        "friction_scale": 1.0800804207725232,
+        "payload_kg": 2.185681580435384
+      },
+      "estimate": {
+        "mass_scale": 1.100832711015878,
+        "damping_scale": 1.0209340779888523,
+        "strength_scale": 1.213169351662137,
+        "motor_tau_s": 0.0014355425542081212,
+        "friction_scale": 1.085790619696236,
+        "payload_kg": 1.593928132981406
+      },
+      "grid_estimate": {
+        "mass_scale": 1.0,
+        "damping_scale": 1.0,
+        "strength_scale": 1.2,
+        "motor_tau_s": 0.0,
+        "friction_scale": 1.1,
+        "payload_kg": 2.0
+      },
+      "abs_error": {
+        "mass_scale": 0.14851028416601464,
+        "damping_scale": 0.1418393919403783,
+        "strength_scale": 0.1503242035432808,
+        "motor_tau_s": 0.00040277628849381703,
+        "friction_scale": 0.005710198923712717,
+        "payload_kg": 0.5917534474539781
+      },
+      "grid_abs_error": {
+        "mass_scale": 0.047677573150136654,
+        "damping_scale": 0.12090531395152604,
+        "strength_scale": 0.13715485188114385,
+        "motor_tau_s": 0.0018383188427019382,
+        "friction_scale": 0.01991957922747689,
+        "payload_kg": 0.18568158043538396
+      },
+      "stderr": {
+        "mass_scale": 0.0005834154388268701,
+        "damping_scale": 0.00014503539181858613,
+        "strength_scale": 0.0002426150633586165,
+        "motor_tau_s": 4.31064889355708e-05,
+        "friction_scale": 0.00019874992504158404,
+        "payload_kg": 0.064299206900291
+      },
+      "heldout_rms": {
+        "nominal": {
+          "gantry_multisine": 0.05386293602133759,
+          "gantry_steps": 0.10298242595078692,
+          "drag_multisine": 0.03202030774792525,
+          "floor_multisine": 0.023153298129542414
+        },
+        "grid": {
+          "gantry_multisine": 0.0224735796084124,
+          "gantry_steps": 0.06931532489655473,
+          "drag_multisine": 0.019041204770956128,
+          "floor_multisine": 0.007525413592038247
+        },
+        "fitted": {
+          "gantry_multisine": 0.009065504611264145,
+          "gantry_steps": 0.021546371538919574,
+          "drag_multisine": 0.00840279667019349,
+          "floor_multisine": 0.00393098848736389
+        },
+        "true": {
+          "gantry_multisine": 0.001976513121467724,
+          "gantry_steps": 0.0019967060367257843,
+          "drag_multisine": 0.001994629967666724,
+          "floor_multisine": 0.0020233327699026426
+        }
+      },
+      "evals": {
+        "grid": 94,
+        "least_squares": 452
+      },
+      "sensitivity": {
+        "gantry": {
+          "params": [
+            "mass_scale",
+            "damping_scale",
+            "strength_scale",
+            "motor_tau_s",
+            "friction_scale",
+            "payload_kg"
+          ],
+          "norm": {
+            "mass_scale": 17158.737392377247,
+            "damping_scale": 27476.697483189422,
+            "strength_scale": 12332.231495187463,
+            "motor_tau_s": 15928.663210533958,
+            "friction_scale": 0.0,
+            "payload_kg": 1.3007556665221041e-09
+          },
+          "visible": {
+            "mass_scale": true,
+            "damping_scale": true,
+            "strength_scale": true,
+            "motor_tau_s": true,
+            "friction_scale": false,
+            "payload_kg": false
+          },
+          "condition_number": 4.0478968943940625,
+          "visible_params": [
+            "mass_scale",
+            "damping_scale",
+            "strength_scale",
+            "motor_tau_s"
+          ],
+          "correlation": [
+            [
+              1.0,
+              -0.4197076735553016,
+              0.1596434004487235,
+              -0.42134006543232616
+            ],
+            [
+              -0.41970767355530186,
+              1.0000000000000002,
+              0.30316698074000314,
+              -0.406441222567607
+            ],
+            [
+              0.1596434004487233,
+              0.30316698074000303,
+              1.0,
+              -0.3901585739655962
+            ],
+            [
+              -0.42134006543232616,
+              -0.4064412225676068,
+              -0.39015857396559606,
+              1.0000000000000002
+            ]
+          ]
+        },
+        "drag": {
+          "params": [
+            "mass_scale",
+            "damping_scale",
+            "strength_scale",
+            "motor_tau_s",
+            "friction_scale",
+            "payload_kg"
+          ],
+          "norm": {
+            "mass_scale": 5208.608333806516,
+            "damping_scale": 12804.938125014845,
+            "strength_scale": 3625.3670380110148,
+            "motor_tau_s": 4667.1333887833425,
+            "friction_scale": 19134.24778380582,
+            "payload_kg": 4.727485478848192e-09
+          },
+          "visible": {
+            "mass_scale": true,
+            "damping_scale": true,
+            "strength_scale": true,
+            "motor_tau_s": true,
+            "friction_scale": true,
+            "payload_kg": false
+          },
+          "condition_number": 10.062314708443434,
+          "visible_params": [
+            "mass_scale",
+            "damping_scale",
+            "strength_scale",
+            "motor_tau_s",
+            "friction_scale"
+          ],
+          "correlation": [
+            [
+              0.9999999999999999,
+              0.8489765582339314,
+              0.4487955461383006,
+              -0.2764392031409174,
+              0.17643293496010035
+            ],
+            [
+              0.8489765582339307,
+              1.0000000000000002,
+              0.41976976723275516,
+              -0.1391172777879622,
+              0.042706094675785615
+            ],
+            [
+              0.448795546138301,
+              0.4197697672327557,
+              0.9999999999999999,
+              0.38607342860642857,
+              0.08468917015109433
+            ],
+            [
+              -0.27643920314091736,
+              -0.13911727778796254,
+              0.38607342860642735,
+              0.9999999999999999,
+              -0.4799104265390944
+            ],
+            [
+              0.17643293496009949,
+              0.042706094675785046,
+              0.08468917015109374,
+              -0.4799104265390944,
+              1.0
+            ]
+          ]
+        },
+        "floor": {
+          "params": [
+            "mass_scale",
+            "damping_scale",
+            "strength_scale",
+            "motor_tau_s",
+            "friction_scale",
+            "payload_kg"
+          ],
+          "norm": {
+            "mass_scale": 535.548311608446,
+            "damping_scale": 1003.4812979468489,
+            "strength_scale": 1047.1656163961784,
+            "motor_tau_s": 1296.4313963819852,
+            "friction_scale": 791.6263581676944,
+            "payload_kg": 229.9446114695473
+          },
+          "visible": {
+            "mass_scale": true,
+            "damping_scale": true,
+            "strength_scale": true,
+            "motor_tau_s": true,
+            "friction_scale": true,
+            "payload_kg": true
+          },
+          "condition_number": 8.077236755866714,
+          "visible_params": [
+            "mass_scale",
+            "damping_scale",
+            "strength_scale",
+            "motor_tau_s",
+            "friction_scale",
+            "payload_kg"
+          ],
+          "correlation": [
+            [
+              1.0,
+              0.20247929999413738,
+              0.5517585376102625,
+              -0.22833503686607562,
+              -0.024312343878391145,
+              -0.1660267706844965
+            ],
+            [
+              0.2024792999941372,
+              1.0000000000000002,
+              0.6942632878424917,
+              -0.46042820346110996,
+              -0.14682496498401124,
+              0.12155846007823504
+            ],
+            [
+              0.5517585376102624,
+              0.6942632878424916,
+              1.0,
+              -0.6801840241822182,
+              0.1830739135240971,
+              0.05775146936801431
+            ],
+            [
+              -0.22833503686607565,
+              -0.46042820346110963,
+              -0.6801840241822182,
+              1.0000000000000002,
+              -0.6410533713239154,
+              0.24388704193939842
+            ],
+            [
+              -0.024312343878391766,
+              -0.1468249649840127,
+              0.1830739135240956,
+              -0.6410533713239142,
+              1.0000000000000002,
+              -0.34667561058420276
+            ],
+            [
+              -0.16602677068449614,
+              0.12155846007823548,
+              0.05775146936801493,
+              0.24388704193939784,
+              -0.3466756105842024,
+              0.9999999999999999
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "case_seed": 3,
+      "hidden": {
+        "mass_scale": 0.9171298334287249,
+        "damping_scale": 0.8420863039576598,
+        "strength_scale": 1.0602548930412794,
+        "motor_tau_s": 0.011643240721287355,
+        "friction_scale": 0.6753029137923193,
+        "payload_kg": 1.2993808207094215
+      },
+      "estimate": {
+        "mass_scale": 1.0465193657949992,
+        "damping_scale": 0.9770861409706875,
+        "strength_scale": 1.1884467658028097,
+        "motor_tau_s": 0.006840179220438107,
+        "friction_scale": 0.7001893149478974,
+        "payload_kg": 0.05520488481787815
+      },
+      "grid_estimate": {
+        "mass_scale": 1.0,
+        "damping_scale": 1.0,
+        "strength_scale": 1.2,
+        "motor_tau_s": 0.015,
+        "friction_scale": 0.7,
+        "payload_kg": 0.0
+      },
+      "abs_error": {
+        "mass_scale": 0.12938953236627426,
+        "damping_scale": 0.13499983701302765,
+        "strength_scale": 0.12819187276153032,
+        "motor_tau_s": 0.004803061500849248,
+        "friction_scale": 0.024886401155578053,
+        "payload_kg": 1.2441759358915434
+      },
+      "grid_abs_error": {
+        "mass_scale": 0.0828701665712751,
+        "damping_scale": 0.15791369604234018,
+        "strength_scale": 0.13974510695872056,
+        "motor_tau_s": 0.003356759278712644,
+        "friction_scale": 0.02469708620768063,
+        "payload_kg": 1.2993808207094215
+      },
+      "stderr": {
+        "mass_scale": 0.0006001855468224166,
+        "damping_scale": 0.0005892080050257361,
+        "strength_scale": 0.00017036960299280838,
+        "motor_tau_s": 3.674581978757594e-06,
+        "friction_scale": 0.00021821492100875485,
+        "payload_kg": 0.05068016180822501
+      },
+      "heldout_rms": {
+        "nominal": {
+          "gantry_multisine": 0.07177497561032695,
+          "gantry_steps": 0.08855614618021744,
+          "drag_multisine": 0.04399649122194975,
+          "floor_multisine": 0.0026099339028612953
+        },
+        "grid": {
+          "gantry_multisine": 0.028462075984502466,
+          "gantry_steps": 0.04291064766356222,
+          "drag_multisine": 0.02189767788838388,
+          "floor_multisine": 0.010801685189529054
+        },
+        "fitted": {
+          "gantry_multisine": 0.01742807723332961,
+          "gantry_steps": 0.027215801997106236,
+          "drag_multisine": 0.013499128987593288,
+          "floor_multisine": 0.0023109750296798183
+        },
+        "true": {
+          "gantry_multisine": 0.002005978229328268,
+          "gantry_steps": 0.0020106343287661214,
+          "drag_multisine": 0.0019585264322525484,
+          "floor_multisine": 0.0019068104321012256
+        }
+      },
+      "evals": {
+        "grid": 94,
+        "least_squares": 370
+      },
+      "sensitivity": {
+        "gantry": {
+          "params": [
+            "mass_scale",
+            "damping_scale",
+            "strength_scale",
+            "motor_tau_s",
+            "friction_scale",
+            "payload_kg"
+          ],
+          "norm": {
+            "mass_scale": 21417.67612456632,
+            "damping_scale": 44308.078818659524,
+            "strength_scale": 27372.083888563546,
+            "motor_tau_s": 13778.434331455855,
+            "friction_scale": 0.0,
+            "payload_kg": 2.224337162180089e-09
+          },
+          "visible": {
+            "mass_scale": true,
+            "damping_scale": true,
+            "strength_scale": true,
+            "motor_tau_s": true,
+            "friction_scale": false,
+            "payload_kg": false
+          },
+          "condition_number": 5.735514752845581,
+          "visible_params": [
+            "mass_scale",
+            "damping_scale",
+            "strength_scale",
+            "motor_tau_s"
+          ],
+          "correlation": [
+            [
+              0.9999999999999999,
+              -0.7099686301217175,
+              -0.11023725617222356,
+              0.14592398276130278
+            ],
+            [
+              -0.7099686301217172,
+              1.0,
+              0.422293511495772,
+              -0.2656761194030937
+            ],
+            [
+              -0.11023725617222337,
+              0.42229351149577204,
+              1.0,
+              0.44500452922197403
+            ],
+            [
+              0.1459239827613024,
+              -0.26567611940309344,
+              0.44500452922197414,
+              1.0
+            ]
+          ]
+        },
+        "drag": {
+          "params": [
+            "mass_scale",
+            "damping_scale",
+            "strength_scale",
+            "motor_tau_s",
+            "friction_scale",
+            "payload_kg"
+          ],
+          "norm": {
+            "mass_scale": 5283.324057469451,
+            "damping_scale": 13578.975189812616,
+            "strength_scale": 3866.455336159651,
+            "motor_tau_s": 3510.8946895853396,
+            "friction_scale": 8618.494478073613,
+            "payload_kg": 1.5351504874634839e-09
+          },
+          "visible": {
+            "mass_scale": true,
+            "damping_scale": true,
+            "strength_scale": true,
+            "motor_tau_s": true,
+            "friction_scale": true,
+            "payload_kg": false
+          },
+          "condition_number": 7.314697513888763,
+          "visible_params": [
+            "mass_scale",
+            "damping_scale",
+            "strength_scale",
+            "motor_tau_s",
+            "friction_scale"
+          ],
+          "correlation": [
+            [
+              1.0,
+              0.8627646148350034,
+              0.45481498750931204,
+              -0.1550991309164337,
+              -0.001863582902590341
+            ],
+            [
+              0.8627646148350039,
+              1.0,
+              0.4778923416919285,
+              -0.014260390377190194,
+              0.0036342306517035223
+            ],
+            [
+              0.4548149875093141,
+              0.47789234169193,
+              1.0000000000000002,
+              0.5135597437302599,
+              -0.04198765891389622
+            ],
+            [
+              -0.1550991309164315,
+              -0.01426039037718813,
+              0.5135597437302614,
+              1.0,
+              -0.0628398608224813
+            ],
+            [
+              -0.0018635829025902746,
+              0.00363423065170349,
+              -0.041987658913896254,
+              -0.0628398608224817,
+              1.0
+            ]
+          ]
+        },
+        "floor": {
+          "params": [
+            "mass_scale",
+            "damping_scale",
+            "strength_scale",
+            "motor_tau_s",
+            "friction_scale",
+            "payload_kg"
+          ],
+          "norm": {
+            "mass_scale": 859.3953531854177,
+            "damping_scale": 1860.108404368855,
+            "strength_scale": 1277.084882756685,
+            "motor_tau_s": 892.8579758097915,
+            "friction_scale": 702.2824935526256,
+            "payload_kg": 420.100145039584
+          },
+          "visible": {
+            "mass_scale": true,
+            "damping_scale": true,
+            "strength_scale": true,
+            "motor_tau_s": true,
+            "friction_scale": true,
+            "payload_kg": true
+          },
+          "condition_number": 12.282675351757817,
+          "visible_params": [
+            "mass_scale",
+            "damping_scale",
+            "strength_scale",
+            "motor_tau_s",
+            "friction_scale",
+            "payload_kg"
+          ],
+          "correlation": [
+            [
+              1.0,
+              0.4124201226483632,
+              0.7238140847521161,
+              -0.457495658376542,
+              -0.08894317248350427,
+              -0.6274662191815945
+            ],
+            [
+              0.41242012264836336,
+              1.0,
+              0.6225620816401674,
+              -0.3062914286992846,
+              -0.09432056590009609,
+              -0.35402008203851526
+            ],
+            [
+              0.7238140847521175,
+              0.6225620816401678,
+              1.0000000000000002,
+              -0.06622826939733625,
+              0.31530265740873253,
+              -0.748217438705451
+            ],
+            [
+              -0.4574956583765411,
+              -0.306291428699284,
+              -0.06622826939733513,
+              1.0,
+              0.2622125446131913,
+              -0.04896367553691733
+            ],
+            [
+              -0.08894317248350192,
+              -0.09432056590009483,
+              0.31530265740873475,
+              0.262212544613191,
+              1.0000000000000002,
+              -0.3695755689719464
+            ],
+            [
+              -0.6274662191815964,
+              -0.3540200820385162,
+              -0.7482174387054518,
+              -0.04896367553691618,
+              -0.36957556897194455,
+              0.9999999999999998
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "case_seed": 4,
+      "hidden": {
+        "mass_scale": 1.0886112211144736,
+        "damping_scale": 1.006796531688617,
+        "strength_scale": 1.0952487411415408,
+        "motor_tau_s": 0.0016167204779120436,
+        "friction_scale": 1.0858846655960237,
+        "payload_kg": 1.1294597531318176
+      },
+      "estimate": {
+        "mass_scale": 1.1235478385248232,
+        "damping_scale": 1.0475248934796277,
+        "strength_scale": 1.1346010317446587,
+        "motor_tau_s": 0.0019078858718071048,
+        "friction_scale": 1.0953175764475576,
+        "payload_kg": 0.9985245449033716
+      },
+      "grid_estimate": {
+        "mass_scale": 1.0,
+        "damping_scale": 1.0,
+        "strength_scale": 1.0,
+        "motor_tau_s": 0.0,
+        "friction_scale": 1.1,
+        "payload_kg": 1.0
+      },
+      "abs_error": {
+        "mass_scale": 0.03493661741034959,
+        "damping_scale": 0.0407283617910108,
+        "strength_scale": 0.039352290603117845,
+        "motor_tau_s": 0.00029116539389506123,
+        "friction_scale": 0.00943291085153386,
+        "payload_kg": 0.13093520822844595
+      },
+      "grid_abs_error": {
+        "mass_scale": 0.08861122111447362,
+        "damping_scale": 0.006796531688616936,
+        "strength_scale": 0.0952487411415408,
+        "motor_tau_s": 0.0016167204779120436,
+        "friction_scale": 0.014115334403976387,
+        "payload_kg": 0.12945975313181757
+      },
+      "stderr": {
+        "mass_scale": 0.0002441517720795006,
+        "damping_scale": 0.00023599341283869242,
+        "strength_scale": 9.214237475252685e-05,
+        "motor_tau_s": 1.6615194315851197e-05,
+        "friction_scale": 0.0001675652762401028,
+        "payload_kg": 0.030792538351256348
+      },
+      "heldout_rms": {
+        "nominal": {
+          "gantry_multisine": 0.036566834650895545,
+          "gantry_steps": 0.022236676823166657,
+          "drag_multisine": 0.02163098465243589,
+          "floor_multisine": 0.005143858392470691
+        },
+        "grid": {
+          "gantry_multisine": 0.03656683465089539,
+          "gantry_steps": 0.022236676823166657,
+          "drag_multisine": 0.018935101533471905,
+          "floor_multisine": 0.003061755660030116
+        },
+        "fitted": {
+          "gantry_multisine": 0.005445942105121551,
+          "gantry_steps": 0.0042802686439938975,
+          "drag_multisine": 0.003139977318368554,
+          "floor_multisine": 0.002140135384225324
+        },
+        "true": {
+          "gantry_multisine": 0.0020235722045048236,
+          "gantry_steps": 0.0019560333860340817,
+          "drag_multisine": 0.002013176201761569,
+          "floor_multisine": 0.0019000225666997621
+        }
+      },
+      "evals": {
+        "grid": 94,
+        "least_squares": 460
+      },
+      "sensitivity": {
+        "gantry": {
+          "params": [
+            "mass_scale",
+            "damping_scale",
+            "strength_scale",
+            "motor_tau_s",
+            "friction_scale",
+            "payload_kg"
+          ],
+          "norm": {
+            "mass_scale": 7111.039332458551,
+            "damping_scale": 14064.270035715703,
+            "strength_scale": 12591.65925035374,
+            "motor_tau_s": 7883.902469109129,
+            "friction_scale": 0.0,
+            "payload_kg": 7.645805249953219e-10
+          },
+          "visible": {
+            "mass_scale": true,
+            "damping_scale": true,
+            "strength_scale": true,
+            "motor_tau_s": true,
+            "friction_scale": false,
+            "payload_kg": false
+          },
+          "condition_number": 3.963633446617972,
+          "visible_params": [
+            "mass_scale",
+            "damping_scale",
+            "strength_scale",
+            "motor_tau_s"
+          ],
+          "correlation": [
+            [
+              1.0,
+              0.16120815342652528,
+              0.2877031680504239,
+              -0.5553894118996867
+            ],
+            [
+              0.16120815342652448,
+              1.0000000000000002,
+              0.5462622987983952,
+              -0.27907363542810637
+            ],
+            [
+              0.287703168050423,
+              0.5462622987983953,
+              0.9999999999999999,
+              -0.003641560991117689
+            ],
+            [
+              -0.5553894118996865,
+              -0.27907363542810687,
+              -0.0036415609911184415,
+              1.0
+            ]
+          ]
+        },
+        "drag": {
+          "params": [
+            "mass_scale",
+            "damping_scale",
+            "strength_scale",
+            "motor_tau_s",
+            "friction_scale",
+            "payload_kg"
+          ],
+          "norm": {
+            "mass_scale": 4135.71925018842,
+            "damping_scale": 11508.74110263908,
+            "strength_scale": 2469.51847028853,
+            "motor_tau_s": 3676.958947678802,
+            "friction_scale": 8253.918768060363,
+            "payload_kg": 4.8465955797075536e-09
+          },
+          "visible": {
+            "mass_scale": true,
+            "damping_scale": true,
+            "strength_scale": true,
+            "motor_tau_s": true,
+            "friction_scale": true,
+            "payload_kg": false
+          },
+          "condition_number": 10.964799109454345,
+          "visible_params": [
+            "mass_scale",
+            "damping_scale",
+            "strength_scale",
+            "motor_tau_s",
+            "friction_scale"
+          ],
+          "correlation": [
+            [
+              1.0,
+              0.9202403212797945,
+              0.7170405063262166,
+              -0.5751879136839373,
+              -0.3048556303073707
+            ],
+            [
+              0.920240321279795,
+              1.0000000000000002,
+              0.7511891116530401,
+              -0.5971991600062385,
+              -0.3855717543878337
+            ],
+            [
+              0.7170405063262175,
+              0.7511891116530405,
+              1.0000000000000002,
+              -0.2807179028127318,
+              -0.3753870117655893
+            ],
+            [
+              -0.5751879136839377,
+              -0.5971991600062385,
+              -0.28071790281273157,
+              1.0,
+              0.24671324759256458
+            ],
+            [
+              -0.3048556303073696,
+              -0.3855717543878325,
+              -0.37538701176558825,
+              0.2467132475925635,
+              1.0
+            ]
+          ]
+        },
+        "floor": {
+          "params": [
+            "mass_scale",
+            "damping_scale",
+            "strength_scale",
+            "motor_tau_s",
+            "friction_scale",
+            "payload_kg"
+          ],
+          "norm": {
+            "mass_scale": 581.7664799524348,
+            "damping_scale": 1404.550025650717,
+            "strength_scale": 1145.5022158104518,
+            "motor_tau_s": 790.6442035732418,
+            "friction_scale": 265.0193058829917,
+            "payload_kg": 376.5396323443264
+          },
+          "visible": {
+            "mass_scale": true,
+            "damping_scale": true,
+            "strength_scale": true,
+            "motor_tau_s": true,
+            "friction_scale": true,
+            "payload_kg": true
+          },
+          "condition_number": 8.369453053832892,
+          "visible_params": [
+            "mass_scale",
+            "damping_scale",
+            "strength_scale",
+            "motor_tau_s",
+            "friction_scale",
+            "payload_kg"
+          ],
+          "correlation": [
+            [
+              1.0,
+              0.2767046794812416,
+              0.8510728967707702,
+              0.14652220653222275,
+              0.23646764689486202,
+              -0.22180783791832154
+            ],
+            [
+              0.2767046794812423,
+              0.9999999999999998,
+              0.27751768030230783,
+              -0.4827954843056826,
+              -0.13451299785807935,
+              0.20640101866488278
+            ],
+            [
+              0.8510728967707702,
+              0.2775176803023069,
+              1.0,
+              0.38232037302677335,
+              0.3382469697401066,
+              -0.15631820453698653
+            ],
+            [
+              0.1465222065322226,
+              -0.4827954843056829,
+              0.38232037302677313,
+              0.9999999999999998,
+              0.30673301595736635,
+              -0.2382416619323701
+            ],
+            [
+              0.23646764689486152,
+              -0.13451299785807982,
+              0.33824696974010593,
+              0.3067330159573661,
+              1.0,
+              0.09478509881306059
+            ],
+            [
+              -0.2218078379183214,
+              0.20640101866488286,
+              -0.1563182045369863,
+              -0.2382416619323699,
+              0.09478509881306094,
+              1.0
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "case_seed": 5,
+      "hidden": {
+        "mass_scale": 1.0610005847490762,
+        "damping_scale": 1.1847644738418963,
+        "strength_scale": 1.0030651122084284,
+        "motor_tau_s": 0.005716027601762832,
+        "friction_scale": 0.6431445619053251,
+        "payload_kg": 1.1501066423565547
+      },
+      "estimate": {
+        "mass_scale": 1.2275097369214474,
+        "damping_scale": 1.3939498151335268,
+        "strength_scale": 1.165630114302038,
+        "motor_tau_s": 0.004619700416208429,
+        "friction_scale": 0.7129201721844561,
+        "payload_kg": 1.9999999999999998e-10
+      },
+      "grid_estimate": {
+        "mass_scale": 1.2,
+        "damping_scale": 1.4,
+        "strength_scale": 1.2,
+        "motor_tau_s": 0.015,
+        "friction_scale": 0.7,
+        "payload_kg": 0.0
+      },
+      "abs_error": {
+        "mass_scale": 0.16650915217237117,
+        "damping_scale": 0.20918534129163047,
+        "strength_scale": 0.16256500209360958,
+        "motor_tau_s": 0.0010963271855544028,
+        "friction_scale": 0.06977561027913104,
+        "payload_kg": 1.1501066421565547
+      },
+      "grid_abs_error": {
+        "mass_scale": 0.13899941525092374,
+        "damping_scale": 0.2152355261581036,
+        "strength_scale": 0.19693488779157153,
+        "motor_tau_s": 0.009283972398237167,
+        "friction_scale": 0.05685543809467486,
+        "payload_kg": 1.1501066423565547
+      },
+      "stderr": {
+        "mass_scale": 0.0007678585541865156,
+        "damping_scale": 0.0007753207171937146,
+        "strength_scale": 0.00010374883189985514,
+        "motor_tau_s": 5.8425751715927736e-05,
+        "friction_scale": 0.0004718708374949069,
+        "payload_kg": 0.03488253464721653
+      },
+      "heldout_rms": {
+        "nominal": {
+          "gantry_multisine": 0.058684957265824136,
+          "gantry_steps": 0.07002086623757857,
+          "drag_multisine": 0.07171518383127845,
+          "floor_multisine": 0.005696734325608159
+        },
+        "grid": {
+          "gantry_multisine": 0.028923883219764038,
+          "gantry_steps": 0.034374561552148644,
+          "drag_multisine": 0.013113250553281717,
+          "floor_multisine": 0.01673879583047667
+        },
+        "fitted": {
+          "gantry_multisine": 0.010661843075457582,
+          "gantry_steps": 0.010633458791922238,
+          "drag_multisine": 0.00976372697699804,
+          "floor_multisine": 0.006806578793866425
+        },
+        "true": {
+          "gantry_multisine": 0.00204712736616974,
+          "gantry_steps": 0.001978279549471055,
+          "drag_multisine": 0.001979428021762439,
+          "floor_multisine": 0.0020923440611671194
+        }
+      },
+      "evals": {
+        "grid": 94,
+        "least_squares": 388
+      },
+      "sensitivity": {
+        "gantry": {
+          "params": [
+            "mass_scale",
+            "damping_scale",
+            "strength_scale",
+            "motor_tau_s",
+            "friction_scale",
+            "payload_kg"
+          ],
+          "norm": {
+            "mass_scale": 6908.58601325139,
+            "damping_scale": 23741.22249991498,
+            "strength_scale": 16735.919697521083,
+            "motor_tau_s": 9298.691383626014,
+            "friction_scale": 0.0,
+            "payload_kg": 1.0109176662525044e-09
+          },
+          "visible": {
+            "mass_scale": true,
+            "damping_scale": true,
+            "strength_scale": true,
+            "motor_tau_s": true,
+            "friction_scale": false,
+            "payload_kg": false
+          },
+          "condition_number": 7.938706315207582,
+          "visible_params": [
+            "mass_scale",
+            "damping_scale",
+            "strength_scale",
+            "motor_tau_s"
+          ],
+          "correlation": [
+            [
+              1.0000000000000002,
+              0.5115710285737863,
+              0.590152529022943,
+              -0.6240662173059527
+            ],
+            [
+              0.511571028573786,
+              1.0,
+              0.8727566050991313,
+              -0.5791832401904591
+            ],
+            [
+              0.5901525290229428,
+              0.8727566050991314,
+              1.0000000000000002,
+              -0.4313902859242933
+            ],
+            [
+              -0.6240662173059526,
+              -0.5791832401904592,
+              -0.4313902859242933,
+              0.9999999999999999
+            ]
+          ]
+        },
+        "drag": {
+          "params": [
+            "mass_scale",
+            "damping_scale",
+            "strength_scale",
+            "motor_tau_s",
+            "friction_scale",
+            "payload_kg"
+          ],
+          "norm": {
+            "mass_scale": 3862.365975771105,
+            "damping_scale": 9627.508793574569,
+            "strength_scale": 4457.020702478252,
+            "motor_tau_s": 4591.005596732612,
+            "friction_scale": 9605.776441924088,
+            "payload_kg": 3.1542528248571104e-08
+          },
+          "visible": {
+            "mass_scale": true,
+            "damping_scale": true,
+            "strength_scale": true,
+            "motor_tau_s": true,
+            "friction_scale": true,
+            "payload_kg": false
+          },
+          "condition_number": 6.0207541776646165,
+          "visible_params": [
+            "mass_scale",
+            "damping_scale",
+            "strength_scale",
+            "motor_tau_s",
+            "friction_scale"
+          ],
+          "correlation": [
+            [
+              1.0,
+              0.8293660121286582,
+              0.336297641741859,
+              -0.19308848154973046,
+              0.059053806866992915
+            ],
+            [
+              0.8293660121286581,
+              0.9999999999999999,
+              0.4269059818861179,
+              -0.25020021057322556,
+              0.1518870436393576
+            ],
+            [
+              0.3362976417418591,
+              0.4269059818861179,
+              1.0000000000000002,
+              0.48805027915534926,
+              0.3162525272004978
+            ],
+            [
+              -0.19308848154973016,
+              -0.25020021057322533,
+              0.48805027915534954,
+              1.0,
+              -0.16845495641745206
+            ],
+            [
+              0.059053806866993026,
+              0.15188704363935748,
+              0.31625252720049746,
+              -0.16845495641745262,
+              1.0000000000000002
+            ]
+          ]
+        },
+        "floor": {
+          "params": [
+            "mass_scale",
+            "damping_scale",
+            "strength_scale",
+            "motor_tau_s",
+            "friction_scale",
+            "payload_kg"
+          ],
+          "norm": {
+            "mass_scale": 602.3095472578369,
+            "damping_scale": 1029.0419387984539,
+            "strength_scale": 790.5629637642253,
+            "motor_tau_s": 654.1458457808651,
+            "friction_scale": 486.78243118220587,
+            "payload_kg": 339.8816038722073
+          },
+          "visible": {
+            "mass_scale": true,
+            "damping_scale": true,
+            "strength_scale": true,
+            "motor_tau_s": true,
+            "friction_scale": true,
+            "payload_kg": true
+          },
+          "condition_number": 6.522826051580617,
+          "visible_params": [
+            "mass_scale",
+            "damping_scale",
+            "strength_scale",
+            "motor_tau_s",
+            "friction_scale",
+            "payload_kg"
+          ],
+          "correlation": [
+            [
+              1.0,
+              0.4736326110134944,
+              0.5646754252945255,
+              -0.13831306358784415,
+              -0.4798369429376898,
+              -0.3832103142991739
+            ],
+            [
+              0.47363261101349435,
+              0.9999999999999999,
+              0.7180606337489749,
+              0.1148925865802112,
+              -0.2282752743776833,
+              0.20386769360973672
+            ],
+            [
+              0.5646754252945241,
+              0.7180606337489709,
+              1.0,
+              0.39550507362121606,
+              -0.1718398862197621,
+              -0.23830355924045968
+            ],
+            [
+              -0.13831306358784526,
+              0.11489258658020463,
+              0.3955050736212095,
+              1.0,
+              -0.25547649452985904,
+              -0.1207651555059313
+            ],
+            [
+              -0.47983694293769086,
+              -0.22827527437768588,
+              -0.17183988621976176,
+              -0.2554764945298529,
+              1.0000000000000002,
+              -0.06502025698612181
+            ],
+            [
+              -0.3832103142991738,
+              0.20386769360973714,
+              -0.23830355924045837,
+              -0.12076515550592899,
+              -0.06502025698612167,
+              1.0
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "summary": {
+    "params": {
+      "mass_scale": {
+        "mean_abs_error": 0.1050082774648019,
+        "max_abs_error": 0.16650915217237117,
+        "grid_mean_abs_error": 0.11115881022935155,
+        "mean_abs_error_pct_of_range": 17.50137957746698
+      },
+      "damping_scale": {
+        "mean_abs_error": 0.11745090156620971,
+        "max_abs_error": 0.20918534129163047,
+        "grid_mean_abs_error": 0.12611457000900506,
+        "mean_abs_error_pct_of_range": 8.389350111872123
+      },
+      "strength_scale": {
+        "mean_abs_error": 0.10375720484695701,
+        "max_abs_error": 0.16256500209360958,
+        "grid_mean_abs_error": 0.12805033304580998,
+        "mean_abs_error_pct_of_range": 17.292867474492834
+      },
+      "motor_tau_s": {
+        "mean_abs_error": 0.001353658727162705,
+        "max_abs_error": 0.004803061500849248,
+        "grid_mean_abs_error": 0.004013751988061734,
+        "mean_abs_error_pct_of_range": 2.70731745432541
+      },
+      "friction_scale": {
+        "mean_abs_error": 0.022000655527383485,
+        "max_abs_error": 0.06977561027913104,
+        "grid_mean_abs_error": 0.03322445526508409,
+        "mean_abs_error_pct_of_range": 1.2222586404101936
+      },
+      "payload_kg": {
+        "mean_abs_error": 0.6519865274483015,
+        "max_abs_error": 1.2441759358915434,
+        "grid_mean_abs_error": 0.606921628710181,
+        "mean_abs_error_pct_of_range": 10.86644212413836
+      }
+    },
+    "heldout_rms": {
+      "gantry_multisine": {
+        "nominal": 0.08310533883241572,
+        "grid": 0.034277539661138244,
+        "fitted": 0.009836339506905559,
+        "true": 0.0019980528116071575,
+        "reduction_vs_nominal_pct": 88.16401010440399,
+        "fitted_over_true": 4.9229627213875204
+      },
+      "gantry_steps": {
+        "nominal": 0.08131994886539626,
+        "grid": 0.040645266500011025,
+        "fitted": 0.013892966683476043,
+        "true": 0.0019763737837266656,
+        "reduction_vs_nominal_pct": 82.91567213541639,
+        "fitted_over_true": 7.029523867332099
+      },
+      "drag_multisine": {
+        "nominal": 0.04928539819497303,
+        "grid": 0.022146007762596273,
+        "fitted": 0.008163342348603187,
+        "true": 0.001985811105001533,
+        "reduction_vs_nominal_pct": 83.43659045563759,
+        "fitted_over_true": 4.1108352793690734
+      },
+      "floor_multisine": {
+        "nominal": 0.012167406367722615,
+        "grid": 0.008532820001771621,
+        "fitted": 0.0034826808268104996,
+        "true": 0.001984954317882791,
+        "reduction_vs_nominal_pct": 71.37696628552436,
+        "fitted_over_true": 1.754539535461565
+      }
+    },
+    "ratios": {
+      "strength_scale/mass_scale": {
+        "mean_abs_rel_error": 0.008499115556929882,
+        "max_abs_rel_error": 0.017679970806509848
+      },
+      "damping_scale/mass_scale": {
+        "mean_abs_rel_error": 0.009709308129252525,
+        "max_abs_rel_error": 0.016964500413414685
+      },
+      "mass_scale": {
+        "mean_abs_rel_error": 0.10632862587744149,
+        "max_abs_rel_error": 0.15693596645071617
+      }
+    }
+  },
+  "meas_noise": {
+    "rad": 0.002,
+    "m": 0.002
+  },
+  "quick": false,
+  "wall_time_s": 232.7244795900001,
+  "tier": "S0"
+}

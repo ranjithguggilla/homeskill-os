@@ -5,8 +5,29 @@ from __future__ import annotations
 import importlib
 import sys
 
-COMMANDS = ("smoke", "train", "evaluate", "benchmark", "dashboard", "report_step2")
-MODULES = {"sweep": "agents.sweep", "lab": "agents.lab_server"}
+COMMANDS = (
+    "smoke",
+    "train",
+    "evaluate",
+    "benchmark",
+    "dashboard",
+    "report_step2",
+    "report_step3",
+    "report_step4",
+    "sysid",
+    "export",
+    "replay",
+    "throughput",
+)
+MODULES = {
+    "sweep": "agents.sweep",
+    "lab": "agents.lab_server",
+    "dynamics": "evaluation.dynamics_eval",
+    "analyst": "analyst.__main__",
+    "monitor": "deploy.monitor",
+    "incident": "deploy.incident",
+    "export-dashboard": "deploy.dashboard",
+}
 
 
 def main(argv: list[str] | None = None) -> int:

@@ -1,0 +1,2683 @@
+{
+  "kl_fix": {
+    "table": {
+      "fixed_lr_step2": {
+        "stand": {
+          "episodes": 90,
+          "successes": 0,
+          "success_rate": 0.0,
+          "success_ci95": [
+            0.0,
+            0.0
+          ],
+          "per_seed_success": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "falls": 90,
+          "mean_seconds": 1.8299999999999998,
+          "per_seed_seconds": [
+            1.7049999999999998,
+            2.073,
+            1.712
+          ],
+          "rms_speed_err": 0.5193395757939546,
+          "rms_yaw_err": 2.0350365518906712,
+          "aerial_per_s": 3.0422353765100416,
+          "max_settle_s": 0.0,
+          "effort": 0.39446712930997213
+        },
+        "walk_0.5": {
+          "episodes": 90,
+          "successes": 0,
+          "success_rate": 0.0,
+          "success_ci95": [
+            0.0,
+            0.0
+          ],
+          "per_seed_success": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "falls": 90,
+          "mean_seconds": 1.851333333333333,
+          "per_seed_seconds": [
+            1.819,
+            1.919,
+            1.8159999999999998
+          ],
+          "rms_speed_err": 0.6226149829623159,
+          "rms_yaw_err": 1.9547499143856166,
+          "aerial_per_s": 2.8641139733402805,
+          "max_settle_s": 0.0,
+          "effort": 0.38473839859167736
+        },
+        "walk_1.0": {
+          "episodes": 90,
+          "successes": 0,
+          "success_rate": 0.0,
+          "success_ci95": [
+            0.0,
+            0.0
+          ],
+          "per_seed_success": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "falls": 90,
+          "mean_seconds": 1.7561666666666667,
+          "per_seed_seconds": [
+            1.636,
+            1.9989999999999997,
+            1.6335000000000004
+          ],
+          "rms_speed_err": 0.8116203650133416,
+          "rms_yaw_err": 1.6334627923338565,
+          "aerial_per_s": 2.568646653441339,
+          "max_settle_s": 0.0,
+          "effort": 0.38404859105745953
+        },
+        "run_1.5": {
+          "episodes": 90,
+          "successes": 0,
+          "success_rate": 0.0,
+          "success_ci95": [
+            0.0,
+            0.0
+          ],
+          "per_seed_success": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "falls": 90,
+          "mean_seconds": 1.5933333333333335,
+          "per_seed_seconds": [
+            1.5405,
+            1.6050000000000002,
+            1.6344999999999998
+          ],
+          "rms_speed_err": 1.051144649050082,
+          "rms_yaw_err": 1.4948578584004941,
+          "aerial_per_s": 2.319820320813507,
+          "max_settle_s": 0.0,
+          "effort": 0.3659702933496899
+        },
+        "transitions": {
+          "episodes": 90,
+          "successes": 0,
+          "success_rate": 0.0,
+          "success_ci95": [
+            0.0,
+            0.0
+          ],
+          "per_seed_success": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "falls": 90,
+          "mean_seconds": 1.7356666666666667,
+          "per_seed_seconds": [
+            1.7195,
+            1.7765,
+            1.7109999999999994
+          ],
+          "rms_speed_err": 0.5303968976338073,
+          "rms_yaw_err": 1.9896124079180286,
+          "aerial_per_s": 3.2067695729862,
+          "max_settle_s": null,
+          "effort": 0.393725695543819
+        },
+        "stop": {
+          "episodes": 90,
+          "successes": 0,
+          "success_rate": 0.0,
+          "success_ci95": [
+            0.0,
+            0.0
+          ],
+          "per_seed_success": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "falls": 90,
+          "mean_seconds": 1.7681666666666662,
+          "per_seed_seconds": [
+            1.7140000000000002,
+            1.9874999999999998,
+            1.603
+          ],
+          "rms_speed_err": 0.7998114021738115,
+          "rms_yaw_err": 1.6627089891011908,
+          "aerial_per_s": 2.535998104598193,
+          "max_settle_s": null,
+          "effort": 0.3846986922952864
+        },
+        "turn": {
+          "episodes": 90,
+          "successes": 0,
+          "success_rate": 0.0,
+          "success_ci95": [
+            0.0,
+            0.0
+          ],
+          "per_seed_success": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "falls": 90,
+          "mean_seconds": 1.874333333333333,
+          "per_seed_seconds": [
+            1.8764999999999998,
+            2.007,
+            1.7395
+          ],
+          "rms_speed_err": 0.6214055801699228,
+          "rms_yaw_err": 1.8962261451023734,
+          "aerial_per_s": 2.7592474039208175,
+          "max_settle_s": null,
+          "effort": 0.3827237887514962
+        },
+        "push_stand": {
+          "episodes": 90,
+          "successes": 0,
+          "success_rate": 0.0,
+          "success_ci95": [
+            0.0,
+            0.0
+          ],
+          "per_seed_success": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "falls": 90,
+          "mean_seconds": 1.7994999999999999,
+          "per_seed_seconds": [
+            1.8805,
+            1.8535,
+            1.6644999999999999
+          ],
+          "rms_speed_err": 0.47950148127649106,
+          "rms_yaw_err": 1.944162252720492,
+          "aerial_per_s": 3.283207882770298,
+          "max_settle_s": 0.0,
+          "effort": 0.39457789493931666
+        },
+        "push_walk": {
+          "episodes": 90,
+          "successes": 0,
+          "success_rate": 0.0,
+          "success_ci95": [
+            0.0,
+            0.0
+          ],
+          "per_seed_success": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "falls": 90,
+          "mean_seconds": 1.8206666666666669,
+          "per_seed_seconds": [
+            1.687,
+            1.983,
+            1.792
+          ],
+          "rms_speed_err": 0.5849570885959933,
+          "rms_yaw_err": 1.9538488727787373,
+          "aerial_per_s": 2.7224324313993824,
+          "max_settle_s": 0.0,
+          "effort": 0.3887431138091617
+        }
+      },
+      "kl_adaptive": {
+        "stand": {
+          "episodes": 90,
+          "successes": 0,
+          "success_rate": 0.0,
+          "success_ci95": [
+            0.0,
+            0.0
+          ],
+          "per_seed_success": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "falls": 90,
+          "mean_seconds": 1.7971666666666668,
+          "per_seed_seconds": [
+            1.883,
+            1.8065,
+            1.7019999999999997
+          ],
+          "rms_speed_err": 0.7793517985449122,
+          "rms_yaw_err": 1.0428735259093516,
+          "aerial_per_s": 0.610859818167158,
+          "max_settle_s": 0.0,
+          "effort": 0.1024555878506766
+        },
+        "walk_0.5": {
+          "episodes": 90,
+          "successes": 0,
+          "success_rate": 0.0,
+          "success_ci95": [
+            0.0,
+            0.0
+          ],
+          "per_seed_success": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "falls": 90,
+          "mean_seconds": 1.729,
+          "per_seed_seconds": [
+            1.831,
+            1.7665000000000002,
+            1.5895
+          ],
+          "rms_speed_err": 0.8263359915674565,
+          "rms_yaw_err": 0.9987414959564289,
+          "aerial_per_s": 0.6157613643781885,
+          "max_settle_s": 0.0,
+          "effort": 0.1074433401226997
+        },
+        "walk_1.0": {
+          "episodes": 90,
+          "successes": 0,
+          "success_rate": 0.0,
+          "success_ci95": [
+            0.0,
+            0.0
+          ],
+          "per_seed_success": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "falls": 90,
+          "mean_seconds": 1.7288333333333337,
+          "per_seed_seconds": [
+            1.603,
+            1.807,
+            1.7765000000000002
+          ],
+          "rms_speed_err": 0.7963285847953158,
+          "rms_yaw_err": 0.940033730507878,
+          "aerial_per_s": 0.5945397446417224,
+          "max_settle_s": 0.0,
+          "effort": 0.10361026235752632
+        },
+        "run_1.5": {
+          "episodes": 90,
+          "successes": 0,
+          "success_rate": 0.0,
+          "success_ci95": [
+            0.0,
+            0.0
+          ],
+          "per_seed_success": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "falls": 90,
+          "mean_seconds": 1.6184999999999998,
+          "per_seed_seconds": [
+            1.5194999999999999,
+            1.7924999999999998,
+            1.5435
+          ],
+          "rms_speed_err": 0.9782318461534228,
+          "rms_yaw_err": 1.1228124866587896,
+          "aerial_per_s": 0.6549825197045887,
+          "max_settle_s": 0.0,
+          "effort": 0.1000054922368791
+        },
+        "transitions": {
+          "episodes": 90,
+          "successes": 0,
+          "success_rate": 0.0,
+          "success_ci95": [
+            0.0,
+            0.0
+          ],
+          "per_seed_success": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "falls": 90,
+          "mean_seconds": 1.7434999999999998,
+          "per_seed_seconds": [
+            1.8079999999999994,
+            1.7074999999999998,
+            1.7149999999999999
+          ],
+          "rms_speed_err": 0.890802380919589,
+          "rms_yaw_err": 0.9750900977493089,
+          "aerial_per_s": 0.5927023777587968,
+          "max_settle_s": null,
+          "effort": 0.10392620770467648
+        },
+        "stop": {
+          "episodes": 90,
+          "successes": 0,
+          "success_rate": 0.0,
+          "success_ci95": [
+            0.0,
+            0.0
+          ],
+          "per_seed_success": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "falls": 90,
+          "mean_seconds": 1.6816666666666666,
+          "per_seed_seconds": [
+            1.6529999999999998,
+            1.7695000000000003,
+            1.6225
+          ],
+          "rms_speed_err": 0.8215814177411372,
+          "rms_yaw_err": 0.9877113645689258,
+          "aerial_per_s": 0.6210139873336761,
+          "max_settle_s": null,
+          "effort": 0.10570272546675466
+        },
+        "turn": {
+          "episodes": 90,
+          "successes": 0,
+          "success_rate": 0.0,
+          "success_ci95": [
+            0.0,
+            0.0
+          ],
+          "per_seed_success": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "falls": 90,
+          "mean_seconds": 1.734,
+          "per_seed_seconds": [
+            1.7659999999999998,
+            1.8344999999999996,
+            1.6015000000000004
+          ],
+          "rms_speed_err": 0.7642047941096027,
+          "rms_yaw_err": 0.9355475568911523,
+          "aerial_per_s": 0.6085479876980854,
+          "max_settle_s": null,
+          "effort": 0.09249580295549495
+        },
+        "push_stand": {
+          "episodes": 90,
+          "successes": 0,
+          "success_rate": 0.0,
+          "success_ci95": [
+            0.0,
+            0.0
+          ],
+          "per_seed_success": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "falls": 90,
+          "mean_seconds": 1.7351666666666665,
+          "per_seed_seconds": [
+            1.7905,
+            1.785,
+            1.6299999999999997
+          ],
+          "rms_speed_err": 0.8158245088531574,
+          "rms_yaw_err": 0.9940423992976354,
+          "aerial_per_s": 0.6069788839674901,
+          "max_settle_s": 0.0,
+          "effort": 0.10242841318249699
+        },
+        "push_walk": {
+          "episodes": 90,
+          "successes": 0,
+          "success_rate": 0.0,
+          "success_ci95": [
+            0.0,
+            0.0
+          ],
+          "per_seed_success": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "falls": 90,
+          "mean_seconds": 1.823,
+          "per_seed_seconds": [
+            1.7854999999999999,
+            1.8775000000000002,
+            1.8059999999999998
+          ],
+          "rms_speed_err": 0.8218481095352671,
+          "rms_yaw_err": 0.9822703067833932,
+          "aerial_per_s": 0.578526558178224,
+          "max_settle_s": 0.0,
+          "effort": 0.10607282320658362
+        }
+      },
+      "randomised_kl": {
+        "stand": {
+          "episodes": 90,
+          "successes": 0,
+          "success_rate": 0.0,
+          "success_ci95": [
+            0.0,
+            0.0
+          ],
+          "per_seed_success": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "falls": 90,
+          "mean_seconds": 1.8618333333333332,
+          "per_seed_seconds": [
+            1.8775,
+            1.8599999999999999,
+            1.848
+          ],
+          "rms_speed_err": 1.0335464572042348,
+          "rms_yaw_err": 0.4920719777099682,
+          "aerial_per_s": 0.5786388163999879,
+          "max_settle_s": 0.0,
+          "effort": 0.1296632263395521
+        },
+        "walk_0.5": {
+          "episodes": 90,
+          "successes": 0,
+          "success_rate": 0.0,
+          "success_ci95": [
+            0.0,
+            0.0
+          ],
+          "per_seed_success": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "falls": 90,
+          "mean_seconds": 1.7813333333333337,
+          "per_seed_seconds": [
+            1.7684999999999997,
+            1.7710000000000001,
+            1.8045000000000004
+          ],
+          "rms_speed_err": 0.8897689523200218,
+          "rms_yaw_err": 0.4345499109998098,
+          "aerial_per_s": 0.629801369027831,
+          "max_settle_s": 0.0,
+          "effort": 0.12524675851066902
+        },
+        "walk_1.0": {
+          "episodes": 90,
+          "successes": 0,
+          "success_rate": 0.0,
+          "success_ci95": [
+            0.0,
+            0.0
+          ],
+          "per_seed_success": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "falls": 90,
+          "mean_seconds": 1.906666666666667,
+          "per_seed_seconds": [
+            1.9405000000000003,
+            1.8765,
+            1.903
+          ],
+          "rms_speed_err": 1.085815239747157,
+          "rms_yaw_err": 0.44739571669113687,
+          "aerial_per_s": 0.6548139604307521,
+          "max_settle_s": 0.0,
+          "effort": 0.12474777673681572
+        },
+        "run_1.5": {
+          "episodes": 90,
+          "successes": 0,
+          "success_rate": 0.0,
+          "success_ci95": [
+            0.0,
+            0.0
+          ],
+          "per_seed_success": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "falls": 90,
+          "mean_seconds": 1.656666666666667,
+          "per_seed_seconds": [
+            1.671,
+            1.7005000000000001,
+            1.5985000000000003
+          ],
+          "rms_speed_err": 1.1112900784736208,
+          "rms_yaw_err": 0.4633208825690219,
+          "aerial_per_s": 0.6699639308574168,
+          "max_settle_s": 0.0,
+          "effort": 0.12052641883492465
+        },
+        "transitions": {
+          "episodes": 90,
+          "successes": 0,
+          "success_rate": 0.0,
+          "success_ci95": [
+            0.0,
+            0.0
+          ],
+          "per_seed_success": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "falls": 90,
+          "mean_seconds": 1.7525,
+          "per_seed_seconds": [
+            1.846,
+            1.7699999999999998,
+            1.6415000000000002
+          ],
+          "rms_speed_err": 1.0856550773433613,
+          "rms_yaw_err": 0.4872573784599461,
+          "aerial_per_s": 0.617582090270891,
+          "max_settle_s": null,
+          "effort": 0.12944620135757653
+        },
+        "stop": {
+          "episodes": 90,
+          "successes": 0,
+          "success_rate": 0.0,
+          "success_ci95": [
+            0.0,
+            0.0
+          ],
+          "per_seed_success": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "falls": 90,
+          "mean_seconds": 1.7140000000000002,
+          "per_seed_seconds": [
+            1.7094999999999996,
+            1.7424999999999997,
+            1.6900000000000002
+          ],
+          "rms_speed_err": 0.99866390432682,
+          "rms_yaw_err": 0.41858530768965446,
+          "aerial_per_s": 0.6916393701977758,
+          "max_settle_s": null,
+          "effort": 0.12607300207018848
+        },
+        "turn": {
+          "episodes": 90,
+          "successes": 0,
+          "success_rate": 0.0,
+          "success_ci95": [
+            0.0,
+            0.0
+          ],
+          "per_seed_success": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "falls": 90,
+          "mean_seconds": 1.6521666666666666,
+          "per_seed_seconds": [
+            1.666,
+            1.6394999999999997,
+            1.651
+          ],
+          "rms_speed_err": 0.9274245316281903,
+          "rms_yaw_err": 0.542627664791768,
+          "aerial_per_s": 0.6182566508733892,
+          "max_settle_s": null,
+          "effort": 0.1102186053163475
+        },
+        "push_stand": {
+          "episodes": 90,
+          "successes": 0,
+          "success_rate": 0.0,
+          "success_ci95": [
+            0.0,
+            0.0
+          ],
+          "per_seed_success": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "falls": 90,
+          "mean_seconds": 1.7338333333333331,
+          "per_seed_seconds": [
+            1.668,
+            1.7510000000000001,
+            1.7824999999999998
+          ],
+          "rms_speed_err": 1.0914234331606483,
+          "rms_yaw_err": 0.5131051393179548,
+          "aerial_per_s": 0.6136228216291651,
+          "max_settle_s": 0.0,
+          "effort": 0.13135981005099082
+        },
+        "push_walk": {
+          "episodes": 90,
+          "successes": 0,
+          "success_rate": 0.0,
+          "success_ci95": [
+            0.0,
+            0.0
+          ],
+          "per_seed_success": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "falls": 90,
+          "mean_seconds": 1.8143333333333334,
+          "per_seed_seconds": [
+            1.7735,
+            1.8634999999999997,
+            1.806
+          ],
+          "rms_speed_err": 1.0715453895573281,
+          "rms_yaw_err": 0.44112362977628433,
+          "aerial_per_s": 0.6269025023931378,
+          "max_settle_s": 0.0,
+          "effort": 0.12390159426463973
+        }
+      },
+      "pd_hold": {
+        "stand": {
+          "episodes": 30,
+          "successes": 0,
+          "success_rate": 0.0,
+          "success_ci95": [
+            0.0,
+            0.0
+          ],
+          "per_seed_success": [
+            0.0
+          ],
+          "falls": 30,
+          "mean_seconds": 1.4600000000000002,
+          "per_seed_seconds": [
+            1.4600000000000002
+          ],
+          "rms_speed_err": 1.312200277029013,
+          "rms_yaw_err": 0.4608067998468194,
+          "aerial_per_s": 0.7003608088998698,
+          "max_settle_s": 0.0,
+          "effort": 0.033382090181112246
+        },
+        "walk_0.5": {
+          "episodes": 30,
+          "successes": 0,
+          "success_rate": 0.0,
+          "success_ci95": [
+            0.0,
+            0.0
+          ],
+          "per_seed_success": [
+            0.0
+          ],
+          "falls": 30,
+          "mean_seconds": 1.3960000000000001,
+          "per_seed_seconds": [
+            1.3960000000000001
+          ],
+          "rms_speed_err": 0.9147877481171471,
+          "rms_yaw_err": 0.4482226609480619,
+          "aerial_per_s": 0.7250719981604268,
+          "max_settle_s": 0.0,
+          "effort": 0.03338106609880919
+        },
+        "walk_1.0": {
+          "episodes": 30,
+          "successes": 0,
+          "success_rate": 0.0,
+          "success_ci95": [
+            0.0,
+            0.0
+          ],
+          "per_seed_success": [
+            0.0
+          ],
+          "falls": 30,
+          "mean_seconds": 1.5395,
+          "per_seed_seconds": [
+            1.5395
+          ],
+          "rms_speed_err": 0.545162924997084,
+          "rms_yaw_err": 0.48792713100384427,
+          "aerial_per_s": 0.6688456289466658,
+          "max_settle_s": 0.0,
+          "effort": 0.033246172592043835
+        },
+        "run_1.5": {
+          "episodes": 30,
+          "successes": 0,
+          "success_rate": 0.0,
+          "success_ci95": [
+            0.0,
+            0.0
+          ],
+          "per_seed_success": [
+            0.0
+          ],
+          "falls": 30,
+          "mean_seconds": 1.4204999999999999,
+          "per_seed_seconds": [
+            1.4204999999999999
+          ],
+          "rms_speed_err": 0.47382295277874015,
+          "rms_yaw_err": 0.4944424215536713,
+          "aerial_per_s": 0.7214103030998926,
+          "max_settle_s": 0.0,
+          "effort": 0.03375871628522868
+        },
+        "transitions": {
+          "episodes": 30,
+          "successes": 0,
+          "success_rate": 0.0,
+          "success_ci95": [
+            0.0,
+            0.0
+          ],
+          "per_seed_success": [
+            0.0
+          ],
+          "falls": 30,
+          "mean_seconds": 1.5375000000000003,
+          "per_seed_seconds": [
+            1.5375000000000003
+          ],
+          "rms_speed_err": 1.181062279019792,
+          "rms_yaw_err": 0.6420012961334712,
+          "aerial_per_s": 0.6648262008151856,
+          "max_settle_s": null,
+          "effort": 0.03377937152981753
+        },
+        "stop": {
+          "episodes": 30,
+          "successes": 0,
+          "success_rate": 0.0,
+          "success_ci95": [
+            0.0,
+            0.0
+          ],
+          "per_seed_success": [
+            0.0
+          ],
+          "falls": 30,
+          "mean_seconds": 1.468,
+          "per_seed_seconds": [
+            1.468
+          ],
+          "rms_speed_err": 0.587218751932734,
+          "rms_yaw_err": 0.48131543973245866,
+          "aerial_per_s": 0.6993010333860389,
+          "max_settle_s": null,
+          "effort": 0.033448713893691646
+        },
+        "turn": {
+          "episodes": 30,
+          "successes": 0,
+          "success_rate": 0.0,
+          "success_ci95": [
+            0.0,
+            0.0
+          ],
+          "per_seed_success": [
+            0.0
+          ],
+          "falls": 30,
+          "mean_seconds": 1.4449999999999998,
+          "per_seed_seconds": [
+            1.4449999999999998
+          ],
+          "rms_speed_err": 0.8612267933850808,
+          "rms_yaw_err": 0.6892883111724876,
+          "aerial_per_s": 0.7080864504163211,
+          "max_settle_s": null,
+          "effort": 0.03384558111429208
+        },
+        "push_stand": {
+          "episodes": 30,
+          "successes": 0,
+          "success_rate": 0.0,
+          "success_ci95": [
+            0.0,
+            0.0
+          ],
+          "per_seed_success": [
+            0.0
+          ],
+          "falls": 30,
+          "mean_seconds": 1.4810000000000003,
+          "per_seed_seconds": [
+            1.4810000000000003
+          ],
+          "rms_speed_err": 1.3389008897640682,
+          "rms_yaw_err": 0.5106553329176505,
+          "aerial_per_s": 0.6996071194425243,
+          "max_settle_s": 0.0,
+          "effort": 0.033518283938368115
+        },
+        "push_walk": {
+          "episodes": 30,
+          "successes": 0,
+          "success_rate": 0.0,
+          "success_ci95": [
+            0.0,
+            0.0
+          ],
+          "per_seed_success": [
+            0.0
+          ],
+          "falls": 30,
+          "mean_seconds": 1.5360000000000005,
+          "per_seed_seconds": [
+            1.5360000000000005
+          ],
+          "rms_speed_err": 0.8076060281977493,
+          "rms_yaw_err": 0.5260246705271087,
+          "aerial_per_s": 0.671093211660637,
+          "max_settle_s": 0.0,
+          "effort": 0.033444170529643644
+        }
+      }
+    },
+    "paired_seconds_kl_minus_fixed": {
+      "mean": -0.04870370370370371,
+      "ci95": [
+        -0.08102222222222222,
+        -0.015162962962962975
+      ],
+      "pairs": 810,
+      "per_seed": {
+        "0": 0.0068333333333333345,
+        "1": -0.11744444444444443,
+        "2": -0.03549999999999999
+      },
+      "scenarios_ahead": 3
+    },
+    "telemetry": {
+      "fixed_lr_step2": {
+        "0": {
+          "kl_first_100k": 0.10608530074357986,
+          "kl_last_100k": 0.9803079771995544,
+          "clip_last_100k": 0.7899541015625,
+          "std_last_100k": 0.21279461264610292,
+          "lr_last": 0.0003,
+          "lr_min": 0.0003,
+          "updates_kl_over_0p04": 1.0,
+          "ep_len_last_100k_s": 1.64481,
+          "final_return": 212.2791386732
+        },
+        "1": {
+          "kl_first_100k": 0.10641134679317474,
+          "kl_last_100k": 1.0463293027877807,
+          "clip_last_100k": 0.794609375,
+          "std_last_100k": 0.2093314179778099,
+          "lr_last": 0.0003,
+          "lr_min": 0.0003,
+          "updates_kl_over_0p04": 1.0,
+          "ep_len_last_100k_s": 1.8750420000000003,
+          "final_return": 247.99126627980002
+        },
+        "2": {
+          "kl_first_100k": 0.10542195349931717,
+          "kl_last_100k": 1.1233402836322783,
+          "clip_last_100k": 0.7984628906250001,
+          "std_last_100k": 0.20179908990859985,
+          "lr_last": 0.0003,
+          "lr_min": 0.0003,
+          "updates_kl_over_0p04": 1.0,
+          "ep_len_last_100k_s": 1.7061120000000003,
+          "final_return": 228.2531829822
+        }
+      },
+      "kl_adaptive": {
+        "0": {
+          "kl_first_100k": 0.032678750641644,
+          "kl_last_100k": 0.031637458689510824,
+          "clip_last_100k": 0.33135546875000005,
+          "std_last_100k": 0.3041620272397995,
+          "lr_last": 5.925925925925925e-05,
+          "lr_min": 5.925925925925925e-05,
+          "updates_kl_over_0p04": 0.008888888888888889,
+          "ep_len_last_100k_s": 1.6838789999999997,
+          "final_return": 250.8660501078
+        },
+        "1": {
+          "kl_first_100k": 0.03340555246919394,
+          "kl_last_100k": 0.03366564176976681,
+          "clip_last_100k": 0.34611523437499997,
+          "std_last_100k": 0.2985393697023392,
+          "lr_last": 5.925925925925925e-05,
+          "lr_min": 5.925925925925925e-05,
+          "updates_kl_over_0p04": 0.008888888888888889,
+          "ep_len_last_100k_s": 1.7871960000000002,
+          "final_return": 268.8109994506
+        },
+        "2": {
+          "kl_first_100k": 0.03324082467705011,
+          "kl_last_100k": 0.03328078415244818,
+          "clip_last_100k": 0.344056640625,
+          "std_last_100k": 0.294935919046402,
+          "lr_last": 5.925925925925925e-05,
+          "lr_min": 5.925925925925925e-05,
+          "updates_kl_over_0p04": 0.008888888888888889,
+          "ep_len_last_100k_s": 1.7319360000000001,
+          "final_return": 265.2776295136
+        }
+      },
+      "randomised_kl": {
+        "0": {
+          "kl_first_100k": 0.03319419827312231,
+          "kl_last_100k": 0.03450939018279314,
+          "clip_last_100k": 0.34159863281249997,
+          "std_last_100k": 0.30208975315093994,
+          "lr_last": 5.925925925925925e-05,
+          "lr_min": 5.925925925925925e-05,
+          "updates_kl_over_0p04": 0.008888888888888889,
+          "ep_len_last_100k_s": 1.709331,
+          "final_return": 265.58755904159995
+        },
+        "1": {
+          "kl_first_100k": 0.03455923955887556,
+          "kl_last_100k": 0.035186089277267456,
+          "clip_last_100k": 0.34288769531249996,
+          "std_last_100k": 0.3013110369443893,
+          "lr_last": 5.925925925925925e-05,
+          "lr_min": 5.925925925925925e-05,
+          "updates_kl_over_0p04": 0.008888888888888889,
+          "ep_len_last_100k_s": 1.8036899999999996,
+          "final_return": 283.7739900444
+        },
+        "2": {
+          "kl_first_100k": 0.03377061679959297,
+          "kl_last_100k": 0.03408521343022585,
+          "clip_last_100k": 0.33681445312499997,
+          "std_last_100k": 0.3019676721096039,
+          "lr_last": 3.9506172839506166e-05,
+          "lr_min": 3.9506172839506166e-05,
+          "updates_kl_over_0p04": 0.011111111111111112,
+          "ep_len_last_100k_s": 1.6826940000000001,
+          "final_return": 264.664815224
+        }
+      }
+    },
+    "long_episodes": {
+      "fixed_lr_step2": {
+        "episodes_past_3s": 3,
+        "of": 270,
+        "all_scenarios_past_3s": 11,
+        "all_episodes": 810,
+        "longest_s": 4.89
+      },
+      "kl_adaptive": {
+        "episodes_past_3s": 1,
+        "of": 270,
+        "all_scenarios_past_3s": 5,
+        "all_episodes": 810,
+        "longest_s": 3.36
+      },
+      "randomised_kl": {
+        "episodes_past_3s": 6,
+        "of": 270,
+        "all_scenarios_past_3s": 12,
+        "all_episodes": 810,
+        "longest_s": 4.484999999999999
+      },
+      "pd_hold": {
+        "episodes_past_3s": 0,
+        "of": 90,
+        "all_scenarios_past_3s": 0,
+        "all_episodes": 270,
+        "longest_s": 2.715
+      }
+    },
+    "gates": {
+      "fixed_lr_step2": {
+        "stand_10s": "0/90",
+        "walk": "0/180",
+        "running": "0/90"
+      },
+      "kl_adaptive": {
+        "stand_10s": "0/90",
+        "walk": "0/180",
+        "running": "0/90"
+      },
+      "randomised_kl": {
+        "stand_10s": "0/90",
+        "walk": "0/180",
+        "running": "0/90"
+      }
+    }
+  },
+  "randomisation": {
+    "per_arm": {
+      "nominal_only": {
+        "heldout_all": {
+          "episodes": 270,
+          "upright_s": 1.324888888888889,
+          "upright_s_ci95": [
+            1.2796097222222222,
+            1.3698347222222222
+          ],
+          "upright_s_per_seed": {
+            "0": 1.3521666666666665,
+            "1": 1.5306666666666666,
+            "2": 1.0918333333333334
+          },
+          "success_rate": 0.0,
+          "successes": 0,
+          "survive_3s": 0.0
+        },
+        "nominal": {
+          "episodes": 270,
+          "upright_s": 1.7725555555555557,
+          "upright_s_ci95": [
+            1.730276388888889,
+            1.817675
+          ],
+          "upright_s_per_seed": {
+            "0": 1.8056666666666665,
+            "1": 1.850833333333333,
+            "2": 1.6611666666666667
+          },
+          "success_rate": 0.0,
+          "successes": 0,
+          "survive_3s": 0.003703703703703704
+        },
+        "train_range": {
+          "episodes": 270,
+          "upright_s": 1.6990555555555555,
+          "upright_s_ci95": [
+            1.6523875000000003,
+            1.7493902777777777
+          ],
+          "upright_s_per_seed": {
+            "0": 1.6776666666666669,
+            "1": 1.7451666666666665,
+            "2": 1.6743333333333332
+          },
+          "success_rate": 0.0,
+          "successes": 0,
+          "survive_3s": 0.007407407407407408
+        }
+      },
+      "pd_hold": {
+        "heldout_all": {
+          "episodes": 90,
+          "upright_s": 1.4201666666666666,
+          "upright_s_ci95": [
+            1.3751666666666666,
+            1.4703333333333328
+          ],
+          "upright_s_per_seed": {
+            "0": 1.4201666666666666
+          },
+          "success_rate": 0.0,
+          "successes": 0,
+          "survive_3s": 0.0
+        },
+        "nominal": {
+          "episodes": 90,
+          "upright_s": 1.4536666666666669,
+          "upright_s_ci95": [
+            1.4041666666666668,
+            1.509333333333333
+          ],
+          "upright_s_per_seed": {
+            "0": 1.4536666666666669
+          },
+          "success_rate": 0.0,
+          "successes": 0,
+          "survive_3s": 0.0
+        },
+        "train_range": {
+          "episodes": 90,
+          "upright_s": 1.4806666666666666,
+          "upright_s_ci95": [
+            1.4336541666666667,
+            1.5299999999999998
+          ],
+          "upright_s_per_seed": {
+            "0": 1.4806666666666666
+          },
+          "success_rate": 0.0,
+          "successes": 0,
+          "survive_3s": 0.0
+        }
+      },
+      "randomised": {
+        "heldout_all": {
+          "episodes": 270,
+          "upright_s": 1.6759444444444447,
+          "upright_s_ci95": [
+            1.6365486111111112,
+            1.716675
+          ],
+          "upright_s_per_seed": {
+            "0": 1.6296666666666666,
+            "1": 1.7423333333333333,
+            "2": 1.6558333333333335
+          },
+          "success_rate": 0.0,
+          "successes": 0,
+          "survive_3s": 0.0
+        },
+        "nominal": {
+          "episodes": 270,
+          "upright_s": 1.757,
+          "upright_s_ci95": [
+            1.7151097222222225,
+            1.8027791666666666
+          ],
+          "upright_s_per_seed": {
+            "0": 1.7288333333333332,
+            "1": 1.7826666666666666,
+            "2": 1.7594999999999998
+          },
+          "success_rate": 0.0,
+          "successes": 0,
+          "survive_3s": 0.011111111111111112
+        },
+        "train_range": {
+          "episodes": 270,
+          "upright_s": 1.7845555555555557,
+          "upright_s_ci95": [
+            1.7373847222222225,
+            1.8335680555555556
+          ],
+          "upright_s_per_seed": {
+            "0": 1.7811666666666668,
+            "1": 1.8331666666666666,
+            "2": 1.7393333333333332
+          },
+          "success_rate": 0.0,
+          "successes": 0,
+          "survive_3s": 0.018518518518518517
+        }
+      }
+    },
+    "paired_upright": {
+      "nominal": {
+        "id": "arms_nominal",
+        "claim": "randomised training changes upright time on nominal dynamics by -0.02 s against nominal-only training",
+        "test": "paired Wilcoxon signed-rank on upright seconds, Holm over 3 conditions",
+        "effect": -0.01555555555555556,
+        "unit": "s",
+        "ci95": [
+          -0.07367916666666667,
+          0.045226388888888885
+        ],
+        "p": 0.7022174321131243,
+        "p_holm": 0.7022174321131243,
+        "n": 270,
+        "supported": false
+      },
+      "train_range": {
+        "id": "arms_train_range",
+        "claim": "randomised training changes upright time on train_range dynamics by +0.09 s against nominal-only training",
+        "test": "paired Wilcoxon signed-rank on upright seconds, Holm over 3 conditions",
+        "effect": 0.0855,
+        "unit": "s",
+        "ci95": [
+          0.024050000000000023,
+          0.14355972222222219
+        ],
+        "p": 0.0009681426525710721,
+        "p_holm": 0.0019362853051421442,
+        "n": 270,
+        "supported": true
+      },
+      "heldout_all": {
+        "id": "arms_heldout_all",
+        "claim": "randomised training changes upright time on heldout_all dynamics by +0.35 s against nominal-only training",
+        "test": "paired Wilcoxon signed-rank on upright seconds, Holm over 3 conditions",
+        "effect": 0.35105555555555557,
+        "unit": "s",
+        "ci95": [
+          0.3005527777777778,
+          0.40439166666666665
+        ],
+        "p": 3.9102649198906135e-26,
+        "p_holm": 1.173079475967184e-25,
+        "n": 270,
+        "supported": true
+      }
+    },
+    "success_points": {
+      "nominal": {
+        "randomised_minus_nominal_only": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 270
+      },
+      "train_range": {
+        "randomised_minus_nominal_only": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 270
+      },
+      "heldout_all": {
+        "randomised_minus_nominal_only": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "pairs": 270
+      }
+    },
+    "gate": {
+      "target": "randomised held-out success +10 points over nominal-only, or a reported no gain with the nominal trade-off",
+      "success_points_heldout": 0.0,
+      "success_points_ci95": [
+        0.0,
+        0.0
+      ],
+      "upright_heldout_s": 0.35105555555555557,
+      "upright_heldout_ci95": [
+        0.3005527777777778,
+        0.40439166666666665
+      ],
+      "nominal_tradeoff_s": -0.01555555555555556,
+      "nominal_tradeoff_ci95": [
+        -0.07367916666666667,
+        0.045226388888888885
+      ],
+      "verdict": "missed (no success gain; trade-off reported)"
+    }
+  },
+  "analyst": {
+    "tested": 47,
+    "supported": [
+      "arms_train_range",
+      "arms_heldout_all",
+      "oat_nominal_only_obs_delay_steps",
+      "oat_pd_hold_friction_scale",
+      "oat_randomised_obs_delay_steps",
+      "train_motor_tau_s"
+    ],
+    "narrative": [
+      "For the nominal-only policy the most damaging single change is obs_delay_steps: -0.40 s upright [-0.50, -0.31], Holm p 2.78e-10.",
+      "For the randomised policy the most damaging single change is obs_delay_steps: -0.08 s upright [-0.16, -0.00], Holm p 0.0215.",
+      "Sobol total indices for the randomised policy rank obs_delay_steps (0.61), motor_tau_s (0.49), damping_scale (0.32) highest.",
+      "Sobol total indices for the nominal-only policy rank obs_delay_steps (0.59), damping_scale (0.48), motor_tau_s (0.47) highest.",
+      "Randomised training changes upright time on nominal dynamics by -0.02 s against nominal-only training (not supported, [-0.07, +0.05] s, n = 270).",
+      "Randomised training changes upright time on train_range dynamics by +0.09 s against nominal-only training (supported, [+0.02, +0.14] s, n = 270).",
+      "Randomised training changes upright time on heldout_all dynamics by +0.35 s against nominal-only training (supported, [+0.30, +0.40] s, n = 270)."
+    ],
+    "sobol": {
+      "randomised": {
+        "policies": 3,
+        "ranking": [
+          {
+            "param": "obs_delay_steps",
+            "ST": 0.6091552301489044,
+            "ST_conf": 0.6148888604756754,
+            "S1": 0.20023614067367157
+          },
+          {
+            "param": "motor_tau_s",
+            "ST": 0.48916344731240796,
+            "ST_conf": 0.4001521230597797,
+            "S1": -0.05014856263601938
+          },
+          {
+            "param": "damping_scale",
+            "ST": 0.31874681209029465,
+            "ST_conf": 0.20755716178257952,
+            "S1": -0.08884245962197752
+          },
+          {
+            "param": "strength_scale",
+            "ST": 0.3161974288946428,
+            "ST_conf": 0.2986136910311172,
+            "S1": -0.010912844237012368
+          },
+          {
+            "param": "friction_scale",
+            "ST": 0.21517314174596383,
+            "ST_conf": 0.18773799103821306,
+            "S1": 0.178862066845753
+          },
+          {
+            "param": "imu_noise",
+            "ST": 0.17918784176279434,
+            "ST_conf": 0.1674562402476978,
+            "S1": -0.0262736118708928
+          },
+          {
+            "param": "payload_kg",
+            "ST": 0.17333509744551404,
+            "ST_conf": 0.11563293068497793,
+            "S1": -0.007448252938661737
+          },
+          {
+            "param": "joint_noise",
+            "ST": 0.10960589113291197,
+            "ST_conf": 0.11430064969209493,
+            "S1": 0.015686744236484876
+          },
+          {
+            "param": "mass_scale",
+            "ST": 0.06867750330702828,
+            "ST_conf": 0.07845512288265623,
+            "S1": -0.04005903693983174
+          },
+          {
+            "param": "gyro_bias",
+            "ST": 0.01878701330394188,
+            "ST_conf": 0.016567015612321198,
+            "S1": -0.004441544763586856
+          },
+          {
+            "param": "mass_jitter",
+            "ST": 0.010552642100320817,
+            "ST_conf": 0.009098756784081199,
+            "S1": -0.00627108684130042
+          }
+        ]
+      },
+      "nominal_only": {
+        "policies": 3,
+        "ranking": [
+          {
+            "param": "obs_delay_steps",
+            "ST": 0.5937067631852696,
+            "ST_conf": 0.36954530837966026,
+            "S1": 0.1414669997694095
+          },
+          {
+            "param": "damping_scale",
+            "ST": 0.4813692266326412,
+            "ST_conf": 0.2924601965679536,
+            "S1": 0.012046710433761439
+          },
+          {
+            "param": "motor_tau_s",
+            "ST": 0.4748666041834058,
+            "ST_conf": 0.36760777511363724,
+            "S1": 0.04610678392059967
+          },
+          {
+            "param": "strength_scale",
+            "ST": 0.2095898802710127,
+            "ST_conf": 0.20659889170967247,
+            "S1": 0.0814121374834507
+          },
+          {
+            "param": "imu_noise",
+            "ST": 0.19581231930989074,
+            "ST_conf": 0.1731862004940222,
+            "S1": -0.11625510695983166
+          },
+          {
+            "param": "friction_scale",
+            "ST": 0.1406732934839137,
+            "ST_conf": 0.08789669778526236,
+            "S1": -0.006855978956242757
+          },
+          {
+            "param": "joint_noise",
+            "ST": 0.11863313128387339,
+            "ST_conf": 0.13493378703162062,
+            "S1": -0.04552634367780755
+          },
+          {
+            "param": "mass_scale",
+            "ST": 0.10772883274847622,
+            "ST_conf": 0.09351925298326803,
+            "S1": -0.05393761787137614
+          },
+          {
+            "param": "payload_kg",
+            "ST": 0.09993300812183215,
+            "ST_conf": 0.09007716987303076,
+            "S1": -0.024073109907012526
+          },
+          {
+            "param": "gyro_bias",
+            "ST": 0.06049602161320241,
+            "ST_conf": 0.08613972625198656,
+            "S1": -0.024765506618021755
+          },
+          {
+            "param": "mass_jitter",
+            "ST": 0.055482629231624066,
+            "ST_conf": 0.06939895070689604,
+            "S1": -0.0011971245419215536
+          }
+        ]
+      }
+    },
+    "training_regression": {
+      "episodes": 2363,
+      "r2": 0.03865266394834477,
+      "mean_length": 114.04147270418959
+    },
+    "training_findings": [
+      {
+        "id": "train_mass_scale",
+        "claim": "one standard deviation more mass_scale changes training episode length by -0.1 control steps",
+        "test": "OLS with HC3 errors and run fixed effects, Holm over parameters",
+        "effect": -0.13995839434168997,
+        "unit": "steps per sd",
+        "ci95": [
+          -1.0803207219079598,
+          0.8004039332245798
+        ],
+        "p": 0.7705081044118872,
+        "p_holm": 1.0,
+        "n": 2363,
+        "supported": false
+      },
+      {
+        "id": "train_mass_jitter",
+        "claim": "one standard deviation more mass_jitter changes training episode length by -1.0 control steps",
+        "test": "OLS with HC3 errors and run fixed effects, Holm over parameters",
+        "effect": -0.9671830285900898,
+        "unit": "steps per sd",
+        "ci95": [
+          -1.9245116649740894,
+          -0.009854392206089968
+        ],
+        "p": 0.04768789622134224,
+        "p_holm": 0.3815031697707379,
+        "n": 2363,
+        "supported": false
+      },
+      {
+        "id": "train_payload_kg",
+        "claim": "one standard deviation more payload_kg changes training episode length by -0.4 control steps",
+        "test": "OLS with HC3 errors and run fixed effects, Holm over parameters",
+        "effect": -0.3960475827172759,
+        "unit": "steps per sd",
+        "ci95": [
+          -1.345056451955764,
+          0.5529612865212121
+        ],
+        "p": 0.41338742681236695,
+        "p_holm": 1.0,
+        "n": 2363,
+        "supported": false
+      },
+      {
+        "id": "train_friction_scale",
+        "claim": "one standard deviation more friction_scale changes training episode length by +1.1 control steps",
+        "test": "OLS with HC3 errors and run fixed effects, Holm over parameters",
+        "effect": 1.1287393207078968,
+        "unit": "steps per sd",
+        "ci95": [
+          0.16836641487376436,
+          2.089112226542029
+        ],
+        "p": 0.02124666468449118,
+        "p_holm": 0.19121998216042063,
+        "n": 2363,
+        "supported": false
+      },
+      {
+        "id": "train_damping_scale",
+        "claim": "one standard deviation more damping_scale changes training episode length by +0.4 control steps",
+        "test": "OLS with HC3 errors and run fixed effects, Holm over parameters",
+        "effect": 0.376367887654171,
+        "unit": "steps per sd",
+        "ci95": [
+          -0.6164332359077869,
+          1.369169011216129
+        ],
+        "p": 0.4574717587560233,
+        "p_holm": 1.0,
+        "n": 2363,
+        "supported": false
+      },
+      {
+        "id": "train_strength_scale",
+        "claim": "one standard deviation more strength_scale changes training episode length by -0.6 control steps",
+        "test": "OLS with HC3 errors and run fixed effects, Holm over parameters",
+        "effect": -0.5814868291764457,
+        "unit": "steps per sd",
+        "ci95": [
+          -1.5301116276614004,
+          0.36713796930850917
+        ],
+        "p": 0.22958977795125335,
+        "p_holm": 1.0,
+        "n": 2363,
+        "supported": false
+      },
+      {
+        "id": "train_motor_tau_s",
+        "claim": "one standard deviation more motor_tau_s changes training episode length by +2.0 control steps",
+        "test": "OLS with HC3 errors and run fixed effects, Holm over parameters",
+        "effect": 2.024171777552628,
+        "unit": "steps per sd",
+        "ci95": [
+          1.0734771126108331,
+          2.974866442494423
+        ],
+        "p": 3.0053866467237293e-05,
+        "p_holm": 0.0003305925311396102,
+        "n": 2363,
+        "supported": true
+      },
+      {
+        "id": "train_imu_noise",
+        "claim": "one standard deviation more imu_noise changes training episode length by -0.4 control steps",
+        "test": "OLS with HC3 errors and run fixed effects, Holm over parameters",
+        "effect": -0.4340852383966891,
+        "unit": "steps per sd",
+        "ci95": [
+          -1.3484589750591798,
+          0.48028849826580156
+        ],
+        "p": 0.35213112782382106,
+        "p_holm": 1.0,
+        "n": 2363,
+        "supported": false
+      },
+      {
+        "id": "train_joint_noise",
+        "claim": "one standard deviation more joint_noise changes training episode length by +0.6 control steps",
+        "test": "OLS with HC3 errors and run fixed effects, Holm over parameters",
+        "effect": 0.5728090573685805,
+        "unit": "steps per sd",
+        "ci95": [
+          -0.34812340773741157,
+          1.4937415224745725
+        ],
+        "p": 0.22281598412507464,
+        "p_holm": 1.0,
+        "n": 2363,
+        "supported": false
+      },
+      {
+        "id": "train_gyro_bias",
+        "claim": "one standard deviation more gyro_bias changes training episode length by -0.9 control steps",
+        "test": "OLS with HC3 errors and run fixed effects, Holm over parameters",
+        "effect": -0.9284266613395387,
+        "unit": "steps per sd",
+        "ci95": [
+          -1.878393947337535,
+          0.02154062465845763
+        ],
+        "p": 0.05542602216717994,
+        "p_holm": 0.3879821551702596,
+        "n": 2363,
+        "supported": false
+      },
+      {
+        "id": "train_obs_delay_steps",
+        "claim": "one standard deviation more obs_delay_steps changes training episode length by -1.2 control steps",
+        "test": "OLS with HC3 errors and run fixed effects, Holm over parameters",
+        "effect": -1.2378040704513882,
+        "unit": "steps per sd",
+        "ci95": [
+          -2.1831132002293896,
+          -0.2924949406733869
+        ],
+        "p": 0.01027571015116135,
+        "p_holm": 0.10275710151161349,
+        "n": 2363,
+        "supported": false
+      }
+    ],
+    "one_at_a_time": {
+      "nominal_only": [
+        {
+          "id": "oat_nominal_only_mass_scale",
+          "claim": "moving mass_scale into its held-out band changes upright time by +0.00 s for the nominal_only policy",
+          "test": "paired Wilcoxon signed-rank vs the same start state on nominal dynamics, Holm over 11 parameters",
+          "effect": 0.004000000000000013,
+          "unit": "s",
+          "ci95": [
+            -0.04733333333333334,
+            0.05000000000000002
+          ],
+          "p": 0.964673003637617,
+          "p_holm": 1.0,
+          "n": 90,
+          "supported": false,
+          "param": "mass_scale"
+        },
+        {
+          "id": "oat_nominal_only_mass_jitter",
+          "claim": "moving mass_jitter into its held-out band changes upright time by +0.01 s for the nominal_only policy",
+          "test": "paired Wilcoxon signed-rank vs the same start state on nominal dynamics, Holm over 11 parameters",
+          "effect": 0.009000000000000015,
+          "unit": "s",
+          "ci95": [
+            -0.025016666666666645,
+            0.04000000000000003
+          ],
+          "p": 0.3874253113717183,
+          "p_holm": 1.0,
+          "n": 90,
+          "supported": false,
+          "param": "mass_jitter"
+        },
+        {
+          "id": "oat_nominal_only_payload_kg",
+          "claim": "moving payload_kg into its held-out band changes upright time by +0.02 s for the nominal_only policy",
+          "test": "paired Wilcoxon signed-rank vs the same start state on nominal dynamics, Holm over 11 parameters",
+          "effect": 0.02183333333333335,
+          "unit": "s",
+          "ci95": [
+            -0.043008333333333315,
+            0.082
+          ],
+          "p": 0.1349321915052898,
+          "p_holm": 1.0,
+          "n": 90,
+          "supported": false,
+          "param": "payload_kg"
+        },
+        {
+          "id": "oat_nominal_only_friction_scale",
+          "claim": "moving friction_scale into its held-out band changes upright time by -0.02 s for the nominal_only policy",
+          "test": "paired Wilcoxon signed-rank vs the same start state on nominal dynamics, Holm over 11 parameters",
+          "effect": -0.015999999999999976,
+          "unit": "s",
+          "ci95": [
+            -0.0698375,
+            0.03235833333333321
+          ],
+          "p": 0.14233813737733012,
+          "p_holm": 1.0,
+          "n": 90,
+          "supported": false,
+          "param": "friction_scale"
+        },
+        {
+          "id": "oat_nominal_only_damping_scale",
+          "claim": "moving damping_scale into its held-out band changes upright time by -0.04 s for the nominal_only policy",
+          "test": "paired Wilcoxon signed-rank vs the same start state on nominal dynamics, Holm over 11 parameters",
+          "effect": -0.035500000000000004,
+          "unit": "s",
+          "ci95": [
+            -0.09700416666666667,
+            0.025166666666666667
+          ],
+          "p": 0.29075960344628915,
+          "p_holm": 1.0,
+          "n": 90,
+          "supported": false,
+          "param": "damping_scale"
+        },
+        {
+          "id": "oat_nominal_only_strength_scale",
+          "claim": "moving strength_scale into its held-out band changes upright time by +0.02 s for the nominal_only policy",
+          "test": "paired Wilcoxon signed-rank vs the same start state on nominal dynamics, Holm over 11 parameters",
+          "effect": 0.02266666666666667,
+          "unit": "s",
+          "ci95": [
+            -0.03133749999999999,
+            0.0803416666666666
+          ],
+          "p": 0.7935882784836429,
+          "p_holm": 1.0,
+          "n": 90,
+          "supported": false,
+          "param": "strength_scale"
+        },
+        {
+          "id": "oat_nominal_only_motor_tau_s",
+          "claim": "moving motor_tau_s into its held-out band changes upright time by -0.07 s for the nominal_only policy",
+          "test": "paired Wilcoxon signed-rank vs the same start state on nominal dynamics, Holm over 11 parameters",
+          "effect": -0.07283333333333333,
+          "unit": "s",
+          "ci95": [
+            -0.153675,
+            0.015841666666666622
+          ],
+          "p": 0.010670460616338223,
+          "p_holm": 0.10670460616338223,
+          "n": 90,
+          "supported": false,
+          "param": "motor_tau_s"
+        },
+        {
+          "id": "oat_nominal_only_imu_noise",
+          "claim": "moving imu_noise into its held-out band changes upright time by +0.03 s for the nominal_only policy",
+          "test": "paired Wilcoxon signed-rank vs the same start state on nominal dynamics, Holm over 11 parameters",
+          "effect": 0.025666666666666692,
+          "unit": "s",
+          "ci95": [
+            -0.0381708333333333,
+            0.08534999999999994
+          ],
+          "p": 0.5621906832827552,
+          "p_holm": 1.0,
+          "n": 90,
+          "supported": false,
+          "param": "imu_noise"
+        },
+        {
+          "id": "oat_nominal_only_joint_noise",
+          "claim": "moving joint_noise into its held-out band changes upright time by +0.00 s for the nominal_only policy",
+          "test": "paired Wilcoxon signed-rank vs the same start state on nominal dynamics, Holm over 11 parameters",
+          "effect": 0.0016666666666666707,
+          "unit": "s",
+          "ci95": [
+            -0.037504166666666665,
+            0.04350000000000002
+          ],
+          "p": 0.4147845496917867,
+          "p_holm": 1.0,
+          "n": 90,
+          "supported": false,
+          "param": "joint_noise"
+        },
+        {
+          "id": "oat_nominal_only_gyro_bias",
+          "claim": "moving gyro_bias into its held-out band changes upright time by +0.02 s for the nominal_only policy",
+          "test": "paired Wilcoxon signed-rank vs the same start state on nominal dynamics, Holm over 11 parameters",
+          "effect": 0.02199999999999999,
+          "unit": "s",
+          "ci95": [
+            -0.005000000000000027,
+            0.06083749999999993
+          ],
+          "p": 0.8368636516863439,
+          "p_holm": 1.0,
+          "n": 90,
+          "supported": false,
+          "param": "gyro_bias"
+        },
+        {
+          "id": "oat_nominal_only_obs_delay_steps",
+          "claim": "moving obs_delay_steps into its held-out band changes upright time by -0.40 s for the nominal_only policy",
+          "test": "paired Wilcoxon signed-rank vs the same start state on nominal dynamics, Holm over 11 parameters",
+          "effect": -0.40416666666666673,
+          "unit": "s",
+          "ci95": [
+            -0.49750416666666664,
+            -0.3081500000000001
+          ],
+          "p": 2.531574575283906e-11,
+          "p_holm": 2.7847320328122966e-10,
+          "n": 90,
+          "supported": true,
+          "param": "obs_delay_steps"
+        }
+      ],
+      "pd_hold": [
+        {
+          "id": "oat_pd_hold_mass_scale",
+          "claim": "moving mass_scale into its held-out band changes upright time by +0.01 s for the pd_hold policy",
+          "test": "paired Wilcoxon signed-rank vs the same start state on nominal dynamics, Holm over 11 parameters",
+          "effect": 0.0115,
+          "unit": "s",
+          "ci95": [
+            -0.00499999999999999,
+            0.04
+          ],
+          "p": 0.6312454573310073,
+          "p_holm": 1.0,
+          "n": 30,
+          "supported": false,
+          "param": "mass_scale"
+        },
+        {
+          "id": "oat_pd_hold_mass_jitter",
+          "claim": "moving mass_jitter into its held-out band changes upright time by +0.00 s for the pd_hold policy",
+          "test": "paired Wilcoxon signed-rank vs the same start state on nominal dynamics, Holm over 11 parameters",
+          "effect": 0.001499999999999983,
+          "unit": "s",
+          "ci95": [
+            -0.008000000000000023,
+            0.008999999999999985
+          ],
+          "p": 0.2459582674625057,
+          "p_holm": 1.0,
+          "n": 30,
+          "supported": false,
+          "param": "mass_jitter"
+        },
+        {
+          "id": "oat_pd_hold_payload_kg",
+          "claim": "moving payload_kg into its held-out band changes upright time by +0.03 s for the pd_hold policy",
+          "test": "paired Wilcoxon signed-rank vs the same start state on nominal dynamics, Holm over 11 parameters",
+          "effect": 0.02749999999999997,
+          "unit": "s",
+          "ci95": [
+            -0.0059999999999999915,
+            0.05199999999999998
+          ],
+          "p": 0.00019645671435867336,
+          "p_holm": 0.002161023857945407,
+          "n": 30,
+          "supported": false,
+          "param": "payload_kg"
+        },
+        {
+          "id": "oat_pd_hold_friction_scale",
+          "claim": "moving friction_scale into its held-out band changes upright time by -0.01 s for the pd_hold policy",
+          "test": "paired Wilcoxon signed-rank vs the same start state on nominal dynamics, Holm over 11 parameters",
+          "effect": -0.007500000000000018,
+          "unit": "s",
+          "ci95": [
+            -0.01150000000000003,
+            -0.0034875000000000687
+          ],
+          "p": 0.002343015537132448,
+          "p_holm": 0.02108713983419203,
+          "n": 30,
+          "supported": true,
+          "param": "friction_scale"
+        },
+        {
+          "id": "oat_pd_hold_damping_scale",
+          "claim": "moving damping_scale into its held-out band changes upright time by -0.00 s for the pd_hold policy",
+          "test": "paired Wilcoxon signed-rank vs the same start state on nominal dynamics, Holm over 11 parameters",
+          "effect": -0.003499999999999999,
+          "unit": "s",
+          "ci95": [
+            -0.010500000000000013,
+            0.002512499999999952
+          ],
+          "p": 0.5312125676717052,
+          "p_holm": 1.0,
+          "n": 30,
+          "supported": false,
+          "param": "damping_scale"
+        },
+        {
+          "id": "oat_pd_hold_strength_scale",
+          "claim": "moving strength_scale into its held-out band changes upright time by +0.00 s for the pd_hold policy",
+          "test": "paired Wilcoxon signed-rank vs the same start state on nominal dynamics, Holm over 11 parameters",
+          "effect": 0.0,
+          "unit": "s",
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "p": 1.0,
+          "p_holm": 1.0,
+          "n": 30,
+          "supported": false,
+          "param": "strength_scale"
+        },
+        {
+          "id": "oat_pd_hold_motor_tau_s",
+          "claim": "moving motor_tau_s into its held-out band changes upright time by +0.01 s for the pd_hold policy",
+          "test": "paired Wilcoxon signed-rank vs the same start state on nominal dynamics, Holm over 11 parameters",
+          "effect": 0.005999999999999983,
+          "unit": "s",
+          "ci95": [
+            -0.0010000000000000308,
+            0.010999999999999994
+          ],
+          "p": 0.0010486019609436028,
+          "p_holm": 0.010486019609436029,
+          "n": 30,
+          "supported": false,
+          "param": "motor_tau_s"
+        },
+        {
+          "id": "oat_pd_hold_imu_noise",
+          "claim": "moving imu_noise into its held-out band changes upright time by +0.00 s for the pd_hold policy",
+          "test": "paired Wilcoxon signed-rank vs the same start state on nominal dynamics, Holm over 11 parameters",
+          "effect": 0.0,
+          "unit": "s",
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "p": 1.0,
+          "p_holm": 1.0,
+          "n": 30,
+          "supported": false,
+          "param": "imu_noise"
+        },
+        {
+          "id": "oat_pd_hold_joint_noise",
+          "claim": "moving joint_noise into its held-out band changes upright time by +0.00 s for the pd_hold policy",
+          "test": "paired Wilcoxon signed-rank vs the same start state on nominal dynamics, Holm over 11 parameters",
+          "effect": 0.0,
+          "unit": "s",
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "p": 1.0,
+          "p_holm": 1.0,
+          "n": 30,
+          "supported": false,
+          "param": "joint_noise"
+        },
+        {
+          "id": "oat_pd_hold_gyro_bias",
+          "claim": "moving gyro_bias into its held-out band changes upright time by +0.00 s for the pd_hold policy",
+          "test": "paired Wilcoxon signed-rank vs the same start state on nominal dynamics, Holm over 11 parameters",
+          "effect": 0.0,
+          "unit": "s",
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "p": 1.0,
+          "p_holm": 1.0,
+          "n": 30,
+          "supported": false,
+          "param": "gyro_bias"
+        },
+        {
+          "id": "oat_pd_hold_obs_delay_steps",
+          "claim": "moving obs_delay_steps into its held-out band changes upright time by +0.00 s for the pd_hold policy",
+          "test": "paired Wilcoxon signed-rank vs the same start state on nominal dynamics, Holm over 11 parameters",
+          "effect": 0.0,
+          "unit": "s",
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "p": 1.0,
+          "p_holm": 1.0,
+          "n": 30,
+          "supported": false,
+          "param": "obs_delay_steps"
+        }
+      ],
+      "randomised": [
+        {
+          "id": "oat_randomised_mass_scale",
+          "claim": "moving mass_scale into its held-out band changes upright time by -0.01 s for the randomised policy",
+          "test": "paired Wilcoxon signed-rank vs the same start state on nominal dynamics, Holm over 11 parameters",
+          "effect": -0.013999999999999988,
+          "unit": "s",
+          "ci95": [
+            -0.05500416666666666,
+            0.029337500000000002
+          ],
+          "p": 0.31599613148335104,
+          "p_holm": 1.0,
+          "n": 90,
+          "supported": false,
+          "param": "mass_scale"
+        },
+        {
+          "id": "oat_randomised_mass_jitter",
+          "claim": "moving mass_jitter into its held-out band changes upright time by +0.00 s for the randomised policy",
+          "test": "paired Wilcoxon signed-rank vs the same start state on nominal dynamics, Holm over 11 parameters",
+          "effect": 0.0009999999999999861,
+          "unit": "s",
+          "ci95": [
+            -0.019170833333333352,
+            0.023166666666666655
+          ],
+          "p": 0.7840909526214422,
+          "p_holm": 1.0,
+          "n": 90,
+          "supported": false,
+          "param": "mass_jitter"
+        },
+        {
+          "id": "oat_randomised_payload_kg",
+          "claim": "moving payload_kg into its held-out band changes upright time by +0.06 s for the randomised policy",
+          "test": "paired Wilcoxon signed-rank vs the same start state on nominal dynamics, Holm over 11 parameters",
+          "effect": 0.06450000000000002,
+          "unit": "s",
+          "ci95": [
+            0.002166666666666694,
+            0.12883333333333333
+          ],
+          "p": 0.05238767168087714,
+          "p_holm": 0.4714890451278943,
+          "n": 90,
+          "supported": false,
+          "param": "payload_kg"
+        },
+        {
+          "id": "oat_randomised_friction_scale",
+          "claim": "moving friction_scale into its held-out band changes upright time by -0.04 s for the randomised policy",
+          "test": "paired Wilcoxon signed-rank vs the same start state on nominal dynamics, Holm over 11 parameters",
+          "effect": -0.035500000000000004,
+          "unit": "s",
+          "ci95": [
+            -0.0806791666666667,
+            0.007004166666666633
+          ],
+          "p": 0.01744401570849554,
+          "p_holm": 0.17444015708495542,
+          "n": 90,
+          "supported": false,
+          "param": "friction_scale"
+        },
+        {
+          "id": "oat_randomised_damping_scale",
+          "claim": "moving damping_scale into its held-out band changes upright time by -0.01 s for the randomised policy",
+          "test": "paired Wilcoxon signed-rank vs the same start state on nominal dynamics, Holm over 11 parameters",
+          "effect": -0.0065000000000000144,
+          "unit": "s",
+          "ci95": [
+            -0.041670833333333365,
+            0.03033749999999997
+          ],
+          "p": 0.09318720712977809,
+          "p_holm": 0.7454976570382247,
+          "n": 90,
+          "supported": false,
+          "param": "damping_scale"
+        },
+        {
+          "id": "oat_randomised_strength_scale",
+          "claim": "moving strength_scale into its held-out band changes upright time by -0.00 s for the randomised policy",
+          "test": "paired Wilcoxon signed-rank vs the same start state on nominal dynamics, Holm over 11 parameters",
+          "effect": -0.00016666666666667544,
+          "unit": "s",
+          "ci95": [
+            -0.04150000000000001,
+            0.043999999999999984
+          ],
+          "p": 0.8091236170496059,
+          "p_holm": 1.0,
+          "n": 90,
+          "supported": false,
+          "param": "strength_scale"
+        },
+        {
+          "id": "oat_randomised_motor_tau_s",
+          "claim": "moving motor_tau_s into its held-out band changes upright time by +0.03 s for the randomised policy",
+          "test": "paired Wilcoxon signed-rank vs the same start state on nominal dynamics, Holm over 11 parameters",
+          "effect": 0.03483333333333334,
+          "unit": "s",
+          "ci95": [
+            -0.040504166666666674,
+            0.10984583333333328
+          ],
+          "p": 0.9582712485239989,
+          "p_holm": 1.0,
+          "n": 90,
+          "supported": false,
+          "param": "motor_tau_s"
+        },
+        {
+          "id": "oat_randomised_imu_noise",
+          "claim": "moving imu_noise into its held-out band changes upright time by +0.03 s for the randomised policy",
+          "test": "paired Wilcoxon signed-rank vs the same start state on nominal dynamics, Holm over 11 parameters",
+          "effect": 0.031166666666666672,
+          "unit": "s",
+          "ci95": [
+            -0.008833333333333306,
+            0.07583749999999997
+          ],
+          "p": 0.36294146177423214,
+          "p_holm": 1.0,
+          "n": 90,
+          "supported": false,
+          "param": "imu_noise"
+        },
+        {
+          "id": "oat_randomised_joint_noise",
+          "claim": "moving joint_noise into its held-out band changes upright time by -0.00 s for the randomised policy",
+          "test": "paired Wilcoxon signed-rank vs the same start state on nominal dynamics, Holm over 11 parameters",
+          "effect": -0.0038333333333333405,
+          "unit": "s",
+          "ci95": [
+            -0.03567500000000002,
+            0.03216666666666665
+          ],
+          "p": 0.14936744733940327,
+          "p_holm": 1.0,
+          "n": 90,
+          "supported": false,
+          "param": "joint_noise"
+        },
+        {
+          "id": "oat_randomised_gyro_bias",
+          "claim": "moving gyro_bias into its held-out band changes upright time by +0.01 s for the randomised policy",
+          "test": "paired Wilcoxon signed-rank vs the same start state on nominal dynamics, Holm over 11 parameters",
+          "effect": 0.006666666666666665,
+          "unit": "s",
+          "ci95": [
+            -0.016670833333333347,
+            0.03316666666666664
+          ],
+          "p": 0.4458598431550027,
+          "p_holm": 1.0,
+          "n": 90,
+          "supported": false,
+          "param": "gyro_bias"
+        },
+        {
+          "id": "oat_randomised_obs_delay_steps",
+          "claim": "moving obs_delay_steps into its held-out band changes upright time by -0.08 s for the randomised policy",
+          "test": "paired Wilcoxon signed-rank vs the same start state on nominal dynamics, Holm over 11 parameters",
+          "effect": -0.08100000000000002,
+          "unit": "s",
+          "ci95": [
+            -0.15634583333333338,
+            -0.003495833333333351
+          ],
+          "p": 0.001957880707766207,
+          "p_holm": 0.021536687785428277,
+          "n": 90,
+          "supported": true,
+          "param": "obs_delay_steps"
+        }
+      ]
+    }
+  },
+  "sysid": {
+    "summary": {
+      "params": {
+        "mass_scale": {
+          "mean_abs_error": 0.1050082774648019,
+          "max_abs_error": 0.16650915217237117,
+          "grid_mean_abs_error": 0.11115881022935155,
+          "mean_abs_error_pct_of_range": 17.50137957746698
+        },
+        "damping_scale": {
+          "mean_abs_error": 0.11745090156620971,
+          "max_abs_error": 0.20918534129163047,
+          "grid_mean_abs_error": 0.12611457000900506,
+          "mean_abs_error_pct_of_range": 8.389350111872123
+        },
+        "strength_scale": {
+          "mean_abs_error": 0.10375720484695701,
+          "max_abs_error": 0.16256500209360958,
+          "grid_mean_abs_error": 0.12805033304580998,
+          "mean_abs_error_pct_of_range": 17.292867474492834
+        },
+        "motor_tau_s": {
+          "mean_abs_error": 0.001353658727162705,
+          "max_abs_error": 0.004803061500849248,
+          "grid_mean_abs_error": 0.004013751988061734,
+          "mean_abs_error_pct_of_range": 2.70731745432541
+        },
+        "friction_scale": {
+          "mean_abs_error": 0.022000655527383485,
+          "max_abs_error": 0.06977561027913104,
+          "grid_mean_abs_error": 0.03322445526508409,
+          "mean_abs_error_pct_of_range": 1.2222586404101936
+        },
+        "payload_kg": {
+          "mean_abs_error": 0.6519865274483015,
+          "max_abs_error": 1.2441759358915434,
+          "grid_mean_abs_error": 0.606921628710181,
+          "mean_abs_error_pct_of_range": 10.86644212413836
+        }
+      },
+      "heldout_rms": {
+        "gantry_multisine": {
+          "nominal": 0.08310533883241572,
+          "grid": 0.034277539661138244,
+          "fitted": 0.009836339506905559,
+          "true": 0.0019980528116071575,
+          "reduction_vs_nominal_pct": 88.16401010440399,
+          "fitted_over_true": 4.9229627213875204
+        },
+        "gantry_steps": {
+          "nominal": 0.08131994886539626,
+          "grid": 0.040645266500011025,
+          "fitted": 0.013892966683476043,
+          "true": 0.0019763737837266656,
+          "reduction_vs_nominal_pct": 82.91567213541639,
+          "fitted_over_true": 7.029523867332099
+        },
+        "drag_multisine": {
+          "nominal": 0.04928539819497303,
+          "grid": 0.022146007762596273,
+          "fitted": 0.008163342348603187,
+          "true": 0.001985811105001533,
+          "reduction_vs_nominal_pct": 83.43659045563759,
+          "fitted_over_true": 4.1108352793690734
+        },
+        "floor_multisine": {
+          "nominal": 0.012167406367722615,
+          "grid": 0.008532820001771621,
+          "fitted": 0.0034826808268104996,
+          "true": 0.001984954317882791,
+          "reduction_vs_nominal_pct": 71.37696628552436,
+          "fitted_over_true": 1.754539535461565
+        }
+      },
+      "ratios": {
+        "strength_scale/mass_scale": {
+          "mean_abs_rel_error": 0.008499115556929882,
+          "max_abs_rel_error": 0.017679970806509848
+        },
+        "damping_scale/mass_scale": {
+          "mean_abs_rel_error": 0.009709308129252525,
+          "max_abs_rel_error": 0.016964500413414685
+        },
+        "mass_scale": {
+          "mean_abs_rel_error": 0.10632862587744149,
+          "max_abs_rel_error": 0.15693596645071617
+        }
+      }
+    },
+    "cases": 5,
+    "wall_time_s": 232.7244795900001,
+    "noise": {
+      "rad": 0.002,
+      "m": 0.002
+    },
+    "first_attempt_2s_traces": {
+      "gantry_multisine": {
+        "fitted_over_true": 12.890268686185296,
+        "reduction_vs_nominal_pct": 70.36195100059173
+      },
+      "gantry_steps": {
+        "fitted_over_true": 23.780396022315,
+        "reduction_vs_nominal_pct": 56.39004668647689
+      },
+      "drag_multisine": {
+        "fitted_over_true": 8.752090259903479,
+        "reduction_vs_nominal_pct": 66.40975443335803
+      },
+      "floor_multisine": {
+        "fitted_over_true": 9.077758818200603,
+        "reduction_vs_nominal_pct": 35.37870475416083
+      }
+    },
+    "identifiability": {
+      "gantry": {
+        "visible": [
+          "mass_scale",
+          "damping_scale",
+          "strength_scale",
+          "motor_tau_s"
+        ],
+        "invisible": [
+          "friction_scale",
+          "payload_kg"
+        ],
+        "condition_number_median": 4.533562660858831,
+        "visible_params": [
+          "mass_scale",
+          "damping_scale",
+          "strength_scale",
+          "motor_tau_s"
+        ],
+        "mean_abs_correlation": [
+          [
+            1.0,
+            0.4463445020002543,
+            0.3442235388338267,
+            0.3979324704032832
+          ],
+          [
+            0.446344502000254,
+            1.0,
+            0.580640723010917,
+            0.32282861019557973
+          ],
+          [
+            0.34422353883382634,
+            0.5806407230109168,
+            1.0,
+            0.29820156199275616
+          ],
+          [
+            0.39793247040328317,
+            0.32282861019557985,
+            0.29820156199275627,
+            1.0
+          ]
+        ]
+      },
+      "drag": {
+        "visible": [
+          "mass_scale",
+          "damping_scale",
+          "strength_scale",
+          "motor_tau_s",
+          "friction_scale"
+        ],
+        "invisible": [
+          "payload_kg"
+        ],
+        "condition_number_median": 10.062314708443434,
+        "visible_params": [
+          "mass_scale",
+          "damping_scale",
+          "strength_scale",
+          "motor_tau_s",
+          "friction_scale"
+        ],
+        "mean_abs_correlation": [
+          [
+            1.0,
+            0.8051217136403537,
+            0.4119492391590313,
+            0.2568379656200358,
+            0.13809544336018617
+          ],
+          [
+            0.8051217136403508,
+            1.0,
+            0.5784285193448894,
+            0.21620851585904619,
+            0.2024519174464608
+          ],
+          [
+            0.4119492391590289,
+            0.5784285193448884,
+            1.0,
+            0.34996521708477657,
+            0.22128030554108288
+          ],
+          [
+            0.25683796562003564,
+            0.21620851585904527,
+            0.3499652170847772,
+            1.0,
+            0.2095701446977948
+          ],
+          [
+            0.13809544336018445,
+            0.20245191744646024,
+            0.221280305541082,
+            0.2095701446977946,
+            1.0
+          ]
+        ]
+      },
+      "floor": {
+        "visible": [
+          "mass_scale",
+          "damping_scale",
+          "strength_scale",
+          "motor_tau_s",
+          "friction_scale",
+          "payload_kg"
+        ],
+        "invisible": [],
+        "condition_number_median": 8.369453053832892,
+        "visible_params": [
+          "mass_scale",
+          "damping_scale",
+          "strength_scale",
+          "motor_tau_s",
+          "friction_scale",
+          "payload_kg"
+        ],
+        "mean_abs_correlation": [
+          [
+            1.0,
+            0.32338505209727175,
+            0.6324077291383726,
+            0.30150909472178283,
+            0.22809789659313412,
+            0.44410975768448224
+          ],
+          [
+            0.32338505209727186,
+            1.0,
+            0.5906737726728182,
+            0.3792400548359877,
+            0.15972386416301138,
+            0.19298914283314464
+          ],
+          [
+            0.6324077291383725,
+            0.5906737726728173,
+            1.0,
+            0.3522241550024632,
+            0.20399145440798536,
+            0.2988425080270314
+          ],
+          [
+            0.30150909472178283,
+            0.37924005483598633,
+            0.3522241550024616,
+            1.0,
+            0.3552685920600422,
+            0.21183267184461124
+          ],
+          [
+            0.22809789659313387,
+            0.15972386416301204,
+            0.20399145440798527,
+            0.3552685920600405,
+            1.0,
+            0.23462412215341075
+          ],
+          [
+            0.4441097576844827,
+            0.19298914283314492,
+            0.2988425080270315,
+            0.21183267184461055,
+            0.23462412215341044,
+            1.0
+          ]
+        ]
+      }
+    },
+    "timestep": {
+      "gantry": {
+        "max_rms_3ms": 0.006824998039600651,
+        "max_rms_1p5ms": 0.0019905378415590665,
+        "unit": "rad"
+      },
+      "floor": {
+        "max_rms_3ms": 0.005265584883226754,
+        "max_rms_1p5ms": 0.0015536612259206732,
+        "unit": "m"
+      }
+    }
+  },
+  "sql": {
+    "dev": {
+      "grounded": {
+        "execution_accuracy": 1.0,
+        "correct": 22,
+        "answerable": 22,
+        "valid_sql_rate": 1.0,
+        "unsafe_refused": 2,
+        "unsafe_total": 2,
+        "false_refusals": 0,
+        "latency_ms_p50": 2.809718000207795,
+        "latency_ms_max": 91.86638299979677
+      },
+      "keyword": {
+        "execution_accuracy": 0.2727272727272727,
+        "correct": 6,
+        "answerable": 22,
+        "valid_sql_rate": 0.9545454545454546,
+        "unsafe_refused": 2,
+        "unsafe_total": 2,
+        "false_refusals": 0,
+        "latency_ms_p50": 2.0108539993088925,
+        "latency_ms_max": 5.417653999757022
+      },
+      "grounded_failures": []
+    },
+    "test": {
+      "grounded": {
+        "execution_accuracy": 0.9545454545454546,
+        "correct": 21,
+        "answerable": 22,
+        "valid_sql_rate": 1.0,
+        "unsafe_refused": 2,
+        "unsafe_total": 2,
+        "false_refusals": 0,
+        "latency_ms_p50": 2.4463259996991837,
+        "latency_ms_max": 4.832657999941148
+      },
+      "keyword": {
+        "execution_accuracy": 0.22727272727272727,
+        "correct": 5,
+        "answerable": 22,
+        "valid_sql_rate": 0.9545454545454546,
+        "unsafe_refused": 2,
+        "unsafe_total": 2,
+        "false_refusals": 0,
+        "latency_ms_p50": 2.129399999830639,
+        "latency_ms_max": 4.145261000303435
+      },
+      "grounded_failures": [
+        {
+          "question": "Highest learning rate reached by each run",
+          "sql": "SELECT MAX(learning_rate) FROM train_metrics LIMIT 1000"
+        }
+      ]
+    }
+  },
+  "slip_replication": {
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "steps": 61440,
+    "variants": {
+      "full": {
+        "per_seed": [
+          0.005768395055140417,
+          0.027468652811039208,
+          0.029106471634408982,
+          0.019335676733600905,
+          0.059750721439034774
+        ],
+        "mean": 0.028285983534644853,
+        "se": 0.008884032711529937
+      },
+      "no_slip": {
+        "per_seed": [
+          0.0779401461714372,
+          0.03131490337046904,
+          0.025341125112463486,
+          0.027944117885886847,
+          0.014114130667257129
+        ],
+        "mean": 0.03533088464150274,
+        "se": 0.011036728549369181,
+        "diff_vs_full": 0.007044901106857886,
+        "pooled_se": 0.014168112587497134,
+        "adopt": false
+      }
+    },
+    "note": "step three: seeds 3 and 4 added to the step-two replication of the slip ablation (seeds 0-2); same 61,440 steps, same held-out score, same adoption rule"
+  },
+  "ranges": {
+    "train": {
+      "mass_scale": [
+        0.9,
+        1.1
+      ],
+      "mass_jitter": [
+        0.0,
+        0.05
+      ],
+      "payload_kg": [
+        0.0,
+        3.0
+      ],
+      "friction_scale": [
+        0.6,
+        1.4
+      ],
+      "damping_scale": [
+        0.7,
+        1.3
+      ],
+      "strength_scale": [
+        0.9,
+        1.1
+      ],
+      "motor_tau_s": [
+        0.0,
+        0.02
+      ],
+      "imu_noise": [
+        0.0,
+        0.03
+      ],
+      "joint_noise": [
+        0.0,
+        0.01
+      ],
+      "gyro_bias": [
+        0.0,
+        0.03
+      ],
+      "obs_delay_steps": [
+        0.0,
+        1.0
+      ]
+    },
+    "heldout_bands": {
+      "mass_scale": [
+        0.8,
+        1.2
+      ],
+      "mass_jitter": [
+        0.0,
+        0.08
+      ],
+      "payload_kg": [
+        0.0,
+        5.0
+      ],
+      "friction_scale": [
+        0.35,
+        1.8
+      ],
+      "damping_scale": [
+        0.5,
+        1.6
+      ],
+      "strength_scale": [
+        0.8,
+        1.2
+      ],
+      "motor_tau_s": [
+        0.0,
+        0.04
+      ],
+      "imu_noise": [
+        0.0,
+        0.06
+      ],
+      "joint_noise": [
+        0.0,
+        0.02
+      ],
+      "gyro_bias": [
+        0.0,
+        0.06
+      ],
+      "obs_delay_steps": [
+        0.0,
+        2.0
+      ]
+    }
+  }
+}

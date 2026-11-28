@@ -1,0 +1,47 @@
+{
+  "control_dt": 0.015,
+  "cases": [
+    {
+      "kind": "gantry",
+      "seed": 0,
+      "rms_3ms_vs_0p75ms": 0.004123752043383094,
+      "rms_1p5ms_vs_0p75ms": 0.0019905378415590665,
+      "unit": "rad"
+    },
+    {
+      "kind": "gantry",
+      "seed": 1,
+      "rms_3ms_vs_0p75ms": 0.006824998039600651,
+      "rms_1p5ms_vs_0p75ms": 0.00180930191407648,
+      "unit": "rad"
+    },
+    {
+      "kind": "gantry",
+      "seed": 2,
+      "rms_3ms_vs_0p75ms": 0.002966298618700344,
+      "rms_1p5ms_vs_0p75ms": 0.0010479922909626507,
+      "unit": "rad"
+    },
+    {
+      "kind": "floor",
+      "seed": 0,
+      "rms_3ms_vs_0p75ms": 0.0005475854025442262,
+      "rms_1p5ms_vs_0p75ms": 0.0006239018042025116,
+      "unit": "m"
+    },
+    {
+      "kind": "floor",
+      "seed": 1,
+      "rms_3ms_vs_0p75ms": 0.005265584883226754,
+      "rms_1p5ms_vs_0p75ms": 0.0015536612259206732,
+      "unit": "m"
+    },
+    {
+      "kind": "floor",
+      "seed": 2,
+      "rms_3ms_vs_0p75ms": 0.0014415881493893595,
+      "rms_1p5ms_vs_0p75ms": 0.0007190940487491893,
+      "unit": "m"
+    }
+  ]
+}

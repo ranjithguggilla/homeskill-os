@@ -1,0 +1,16 @@
+{"tool": "train", "args": {"name": "rep-full-s3", "total_timesteps": 61440, "weights": {}, "seed": 3, "session_budget_s": 3600}, "ok": true, "latency_s": 381.173}
+{"tool": "train", "args": {"name": "rep-full-s4", "total_timesteps": 61440, "weights": {}, "seed": 4, "session_budget_s": 3600}, "ok": true, "latency_s": 384.779}
+{"tool": "train", "args": {"name": "rep-no_slip-s4", "total_timesteps": 61440, "weights": {"slip": 0.0}, "seed": 4, "session_budget_s": 3600}, "ok": true, "latency_s": 389.076}
+{"tool": "train", "args": {"name": "rep-no_slip-s3", "total_timesteps": 61440, "weights": {"slip": 0.0}, "seed": 3, "session_budget_s": 3600}, "ok": true, "latency_s": 392.644}
+{"tool": "evaluate", "args": {"run_id": "rep-full-s3", "suite": "heldout", "checkpoint": "final"}, "ok": true, "latency_s": 353.231}
+{"tool": "evaluate", "args": {"run_id": "rep-full-s4", "suite": "heldout", "checkpoint": "final"}, "ok": true, "latency_s": 355.279}
+{"tool": "evaluate", "args": {"run_id": "rep-no_slip-s3", "suite": "heldout", "checkpoint": "final"}, "ok": true, "latency_s": 343.413}
+{"tool": "evaluate", "args": {"run_id": "rep-no_slip-s4", "suite": "heldout", "checkpoint": "final"}, "ok": true, "latency_s": 371.556}
+{"tool": "train", "args": {"name": "rep-full-s3", "total_timesteps": 61440, "weights": {}, "seed": 3, "session_budget_s": 3600}, "ok": true, "latency_s": 5.412}
+{"tool": "train", "args": {"name": "rep-full-s4", "total_timesteps": 61440, "weights": {}, "seed": 4, "session_budget_s": 3600}, "ok": true, "latency_s": 5.414}
+{"tool": "train", "args": {"name": "rep-no_slip-s3", "total_timesteps": 61440, "weights": {"slip": 0.0}, "seed": 3, "session_budget_s": 3600}, "ok": true, "latency_s": 5.005}
+{"tool": "train", "args": {"name": "rep-no_slip-s4", "total_timesteps": 61440, "weights": {"slip": 0.0}, "seed": 4, "session_budget_s": 3600}, "ok": true, "latency_s": 5.025}
+{"tool": "evaluate", "args": {"run_id": "rep-full-s3", "suite": "heldout", "checkpoint": "final"}, "ok": true, "latency_s": 216.459}
+{"tool": "evaluate", "args": {"run_id": "rep-full-s4", "suite": "heldout", "checkpoint": "final"}, "ok": true, "latency_s": 240.01}
+{"tool": "evaluate", "args": {"run_id": "rep-no_slip-s3", "suite": "heldout", "checkpoint": "final"}, "ok": true, "latency_s": 238.212}
+{"tool": "evaluate", "args": {"run_id": "rep-no_slip-s4", "suite": "heldout", "checkpoint": "final"}, "ok": true, "latency_s": 233.48}
