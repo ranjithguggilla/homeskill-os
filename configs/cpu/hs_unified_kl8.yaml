@@ -1,0 +1,25 @@
+# Vectorised twin of hs_unified_kl for the learning-curve study: same 921,600 steps, update,
+# reward and curriculum, collected from 8 in-process environments (n_steps 256 x 8 = 2,048
+# samples per iteration). Compared with hs_unified_kl at matched steps and at matched wall time.
+name: hs_unified_kl8
+env_id: HomeStride-v0
+total_timesteps: 921600
+n_envs: 8
+vec_env: dummy
+checkpoint_every: 102400
+wall_clock_budget_s: 20000
+torch_threads: 1
+eval_suite: heldout
+env_kwargs:
+  mode: unified
+ppo:
+  learning_rate: 0.0003
+  n_steps: 256
+  batch_size: 256
+  n_epochs: 10
+  target_kl: null
+  kl_adaptive_target: 0.02
+  net_arch:
+  - 256
+  - 256
+  log_std_init: -1.0

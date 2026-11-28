@@ -1,0 +1,28 @@
+# Step-four fix attempt for the stand / walk / running gates (carried from step three): the
+# KL-adaptive unified policy of hs_unified_kl with 4x the steps (3,686,400), collected from 8
+# environments stepped in the training process (one batched policy call per step). n_steps is
+# cut to 256 so one PPO iteration still holds 2,048 samples and the update is unchanged. Each
+# environment runs its own curriculum sized on its share of the steps. Five seeds: these are
+# the final HomeStride policies.
+name: hs_long_kl8
+env_id: HomeStride-v0
+total_timesteps: 3686400
+n_envs: 8
+vec_env: dummy
+checkpoint_every: 409600
+wall_clock_budget_s: 40000
+torch_threads: 1
+eval_suite: heldout
+env_kwargs:
+  mode: unified
+ppo:
+  learning_rate: 0.0003
+  n_steps: 256
+  batch_size: 256
+  n_epochs: 10
+  target_kl: null
+  kl_adaptive_target: 0.02
+  net_arch:
+  - 256
+  - 256
+  log_std_init: -1.0
