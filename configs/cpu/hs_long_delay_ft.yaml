@@ -1,0 +1,30 @@
+# Training-side fix for the step-four sensor-delay incident: fine-tune each final HomeStride
+# policy (hs_long_kl8, same seed) for 409,600 more steps with only the observation delay
+# randomised, drawn from its training range (0 or 1 control step, 0 or 15 ms, half the episodes
+# each). Everything else (reward, curriculum state, update, 8 in-process envs) carries over.
+name: hs_long_delay_ft
+env_id: HomeStride-v0
+total_timesteps: 409600
+n_envs: 8
+vec_env: dummy
+checkpoint_every: 204800
+wall_clock_budget_s: 20000
+torch_threads: 1
+eval_suite: heldout
+init_from: hs_long_kl8-s{seed}
+env_kwargs:
+  mode: unified
+  randomize: train
+  randomize_only:
+  - obs_delay_steps
+ppo:
+  learning_rate: 0.0003
+  n_steps: 256
+  batch_size: 256
+  n_epochs: 10
+  target_kl: null
+  kl_adaptive_target: 0.02
+  net_arch:
+  - 256
+  - 256
+  log_std_init: -1.0
