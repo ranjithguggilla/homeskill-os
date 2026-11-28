@@ -54,6 +54,25 @@ CREATE TABLE IF NOT EXISTS train_terms (
     term VARCHAR,
     mean_per_episode DOUBLE  -- weighted reward term summed over an episode, averaged
 );
+CREATE TABLE IF NOT EXISTS train_episodes (
+    run_id VARCHAR,
+    timesteps BIGINT,        -- run step count when the episode ended
+    stage VARCHAR,
+    length INTEGER,          -- control steps
+    fell BOOLEAN,            -- terminated by the height check (not a time-limit truncation)
+    rms_speed_err DOUBLE,
+    mass_scale DOUBLE,
+    mass_jitter DOUBLE,
+    payload_kg DOUBLE,
+    friction_scale DOUBLE,
+    damping_scale DOUBLE,
+    strength_scale DOUBLE,
+    motor_tau_s DOUBLE,
+    imu_noise DOUBLE,
+    joint_noise DOUBLE,
+    gyro_bias DOUBLE,
+    obs_delay_steps DOUBLE
+);
 CREATE TABLE IF NOT EXISTS eval_episodes (
     run_id VARCHAR,
     policy VARCHAR,
@@ -84,6 +103,20 @@ TRAIN_COLUMNS = (
     "policy_gradient_loss",
     "explained_variance",
     "std",
+    "learning_rate",
+)
+DYNAMICS_COLUMNS = (
+    "mass_scale",
+    "mass_jitter",
+    "payload_kg",
+    "friction_scale",
+    "damping_scale",
+    "strength_scale",
+    "motor_tau_s",
+    "imu_noise",
+    "joint_noise",
+    "gyro_bias",
+    "obs_delay_steps",
 )
 
 EVAL_COLUMNS = (
@@ -107,6 +140,8 @@ def connect(path: str | Path, read_only: bool = False) -> duckdb.DuckDBPyConnect
     con = duckdb.connect(str(path), read_only=read_only)
     if not read_only:
         con.execute(SCHEMA)
+        # added in step three; older databases get the column with NULLs
+        con.execute("ALTER TABLE train_metrics ADD COLUMN IF NOT EXISTS learning_rate DOUBLE")
     return con
 
 
@@ -152,8 +187,39 @@ def finish_run(
 
 def log_train_row(con, run_id: str, row: dict[str, float]) -> None:
     values = [row.get(col) for col in TRAIN_COLUMNS]
+    cols = ", ".join(("run_id", *TRAIN_COLUMNS))
     placeholders = ", ".join(["?"] * (len(TRAIN_COLUMNS) + 1))
-    con.execute(f"INSERT INTO train_metrics VALUES ({placeholders})", [run_id, *values])
+    con.execute(f"INSERT INTO train_metrics ({cols}) VALUES ({placeholders})", [run_id, *values])
+
+
+def truncate_after(con, run_id: str, timesteps: int) -> int:
+    """Drop training rows logged after ``timesteps`` (the step count of the checkpoint a run
+    resumes from). A session that dies between checkpoints leaves such rows behind; without this
+    they would be logged a second time when the run replays those steps. Returns rows removed.
+    """
+    removed = 0
+    for table in ("train_metrics", "train_terms", "train_episodes"):
+        n = con.execute(
+            f"SELECT count(*) FROM {table} WHERE run_id = ? AND timesteps > ?", [run_id, timesteps]
+        ).fetchone()[0]
+        if n:
+            con.execute(
+                f"DELETE FROM {table} WHERE run_id = ? AND timesteps > ?", [run_id, timesteps]
+            )
+        removed += int(n)
+    return removed
+
+
+def log_train_episodes(con, run_id: str, rows: list[dict[str, Any]]) -> None:
+    """One row per finished training episode with the dynamics it was played under."""
+    if not rows:
+        return
+    cols = ("timesteps", "stage", "length", "fell", "rms_speed_err", *DYNAMICS_COLUMNS)
+    con.executemany(
+        f"INSERT INTO train_episodes (run_id, {', '.join(cols)}) "
+        f"VALUES ({', '.join(['?'] * (len(cols) + 1))})",
+        [[run_id, *[r.get(c) for c in cols]] for r in rows],
+    )
 
 
 def log_term_rows(
@@ -202,10 +268,12 @@ def merge_into(target: str | Path, sources: list[str | Path]) -> int:
             ).fetchall()
         ]
         for table in [
-            t for t in ("runs", "train_metrics", "train_terms", "eval_episodes") if t in tables
+            t
+            for t in ("runs", "train_metrics", "train_terms", "train_episodes", "eval_episodes")
+            if t in tables
         ]:
             con.execute(f"DELETE FROM {table} WHERE run_id IN (SELECT run_id FROM src.runs)")
-            con.execute(f"INSERT INTO {table} SELECT * FROM src.{table}")
+            con.execute(f"INSERT INTO {table} BY NAME SELECT * FROM src.{table}")
         con.execute("DETACH src")
         merged += len(run_ids)
     if os.environ.get("HOMESKILL_LEDGER_DATES") != "1":

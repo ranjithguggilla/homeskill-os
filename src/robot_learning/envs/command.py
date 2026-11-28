@@ -34,6 +34,8 @@ import numpy as np
 from gymnasium import spaces
 from gymnasium.envs.mujoco.humanoid_v5 import HumanoidEnv
 
+from robot_learning.physics import randomization as rz
+
 ENV_ID = "HomeStride-v0"
 CONTROL_DT = 0.015
 ACTION_SCALE = 0.4  # Humanoid-v5 ctrlrange is [-0.4, 0.4]; the policy acts in [-1, 1]
@@ -328,12 +330,24 @@ class CommandHumanoidEnv(gym.Env):
         total_timesteps: int = 1_000_000,
         render_mode: str | None = None,
         reset_noise_scale: float = 1e-2,
+        randomize: str | None = None,
+        randomize_only: list[str] | None = None,
     ):
         if mode not in ("unified", "scenario", *SKILLS):
             raise ValueError(f"unknown mode {mode!r}")
         unknown = set(weights or {}) - set(DEFAULT_WEIGHTS)
         if unknown:
             raise ValueError(f"unknown reward terms {sorted(unknown)}")
+        if randomize not in (None, "train", "heldout"):
+            raise ValueError("randomize must be None, 'train' or 'heldout'")
+        bad = set(randomize_only or []) - set(rz.PARAMS)
+        if bad:
+            raise ValueError(f"unknown dynamics parameters {sorted(bad)}")
+        self.randomize = randomize
+        self.randomize_only = tuple(randomize_only) if randomize_only else None
+        # Evaluation sets ``env.dynamics`` before reset to pin one parameter set per episode;
+        # when it is None and ``randomize`` is set, every reset draws a fresh set.
+        self.dynamics: rz.Dynamics | None = None
         self.mode = mode
         self.weights = {**DEFAULT_WEIGHTS, **(weights or {})}
         self.max_steps = max_steps
@@ -352,6 +366,15 @@ class CommandHumanoidEnv(gym.Env):
         self.scenario: Scenario | None = None
         self._setup_indices()
         self._rng = np.random.default_rng()
+        self.nominal_model = rz.NominalModel.capture(self.model)
+        offsets = np.cumsum([0] + [n for _, n in OBS_LAYOUT])
+        self.obs_slices = {
+            name: slice(int(offsets[i]), int(offsets[i + 1]))
+            for i, (name, _) in enumerate(OBS_LAYOUT)
+        }
+        self.active_dynamics = rz.Dynamics()
+        self.sensor: rz.SensorModel | None = None
+        self.lag: rz.ActuatorLag | None = None
 
     # ---- model bookkeeping ---------------------------------------------------------------
     def _setup_indices(self) -> None:
@@ -414,7 +437,13 @@ class CommandHumanoidEnv(gym.Env):
             "yaw_rate": float(ang_w[2]),
         }
 
-    def _obs(self, f: dict[str, Any], feet: np.ndarray) -> np.ndarray:
+    def _obs(self, f: dict[str, Any], feet: np.ndarray, reset: bool = False) -> np.ndarray:
+        raw = self._true_obs(f, feet)
+        if self.sensor is not None and self.sensor.active:
+            return self.sensor(raw, reset=reset)
+        return raw
+
+    def _true_obs(self, f: dict[str, Any], feet: np.ndarray) -> np.ndarray:
         d = self.data
         return np.concatenate(
             [
@@ -481,6 +510,7 @@ class CommandHumanoidEnv(gym.Env):
         self.active = self._next_scenario()
         heights = terrain_heights(inner_seed, self.active.terrain_amplitude)
         self.model.hfield_data[:] = heights.ravel()
+        self._apply_dynamics(inner_seed)
         self.inner.reset(seed=inner_seed)
         self.q_default = self.inner.init_qpos[self.qidx].copy()
         self.t = 0
@@ -492,7 +522,8 @@ class CommandHumanoidEnv(gym.Env):
         self.ep_terms = dict.fromkeys(DEFAULT_WEIGHTS, 0.0)
         self.ep_sq_err, self.ep_err_n = 0.0, 0
         feet, _ = self._contacts()
-        return self._obs(self._frames(), feet), {"stage": self.active.stage}
+        obs = self._obs(self._frames(), feet, reset=True)
+        return obs, {"stage": self.active.stage, "dynamics": self.active_dynamics.values}
 
     def step(self, action):
         action = np.clip(np.asarray(action, dtype=float), -1.0, 1.0)
@@ -500,7 +531,8 @@ class CommandHumanoidEnv(gym.Env):
         for p in self.active.pushes:
             if p.step <= self.t < p.step + p.duration_steps:
                 self.data.xfrc_applied[self.torso, 0:2] = p.force
-        _, _, terminated, _, _ = self.inner.step(action * ACTION_SCALE)
+        applied = self.lag(action) if self.lag is not None else action
+        _, _, terminated, _, _ = self.inner.step(applied * ACTION_SCALE)
         self.t += 1
         f = self._frames()
         feet, other = self._contacts()
@@ -533,13 +565,47 @@ class CommandHumanoidEnv(gym.Env):
                 "length": self.t,
                 "survive_frac": self.t / self.active.max_steps,
                 "rms_speed_err": rms,
+                "terminated": bool(terminated),
             }
             info["episode_terms"] = dict(self.ep_terms)
             info["episode_summary"] = episode | {"stage": self.active.stage}
+            info["episode_dynamics"] = self.active_dynamics.to_dict()
             if self.curriculum is not None:
                 self.curriculum.record(episode, self.active.stage)
                 info["curriculum_stage"] = self.curriculum.stage_name
         return obs, reward, bool(terminated), bool(truncated), info
+
+    def _apply_dynamics(self, seed: int) -> None:
+        """Pick this episode's dynamics, write them into the model and set up sensing.
+
+        Order of precedence: a pinned ``self.dynamics`` (evaluation), then a fresh draw when
+        ``randomize`` is set (training), then nominal. Per-body mass jitter and sensor noise use
+        a generator derived from the episode seed, so an episode replays exactly.
+        """
+        rng = np.random.default_rng([int(seed), 7])
+        if self.dynamics is not None:
+            d = self.dynamics
+        elif self.randomize:
+            d = rz.sample(rng, self.randomize, self.randomize_only, seed=int(seed))
+        else:
+            d = rz.Dynamics()
+        self.active_dynamics = d
+        rz.apply(
+            self.model,
+            self.data,
+            self.nominal_model,
+            d,
+            torso=self.torso,
+            floor=self.floor,
+            dofs=self.didx,
+            rng=rng,
+        )
+        self.lag = (
+            None
+            if d["motor_tau_s"] <= 0
+            else rz.ActuatorLag(d["motor_tau_s"], CONTROL_DT, self.model.nu)
+        )
+        self.sensor = rz.SensorModel(d, self.obs_slices, rng)
 
     def render(self):
         return self.inner.render()
