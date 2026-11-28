@@ -60,6 +60,12 @@ jobs:
           python -m robot_learning.train --config ../configs/smoke/homestride.yaml
           python -m robot_learning.evaluate --run hs_smoke-s0 --suite hs_smoke
           python -m robot_learning.evaluate --baseline pd_hold --suite hs_smoke
+          python -m robot_learning.export --run hs_smoke-s0 --format onnx --parity-episodes 1
+          python -m robot_learning.replay --run hs_smoke-s0 --scenario stand --backend onnx \
+            --max-seconds 2 --video reports/hs_smoke_stand.gif
+          python -m robot_learning.deploy.monitor probe --runs hs_smoke-s0
+          python -m robot_learning.throughput run --config ../configs/smoke/homestride.yaml \
+            --modes sequential,dummy4 --repeats 1 --measure 512 --ppo-iterations 1
       - uses: actions/upload-artifact@v4
         with:
           name: smoke-run
@@ -67,6 +73,7 @@ jobs:
             ci_out/runs/ppo_smoke-s0/final
             ci_out/runs/hs_smoke-s0/final
             ci_out/runs/hs_smoke-s0/hs_eval_hs_smoke.json
+            ci_out/runs/hs_smoke-s0/export
             ci_out/metrics.json
             ci_out/reports
             ci_out/assets
