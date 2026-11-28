@@ -1,0 +1,25 @@
+# Randomised arm: identical to hs_unified_kl except that every training episode draws its
+# dynamics and sensing from the training ranges in physics/randomization.py (mass and inertia,
+# payload, friction, damping, actuator strength and lag, IMU and joint noise, gyro bias, delay).
+name: hs_dr_kl
+env_id: HomeStride-v0
+total_timesteps: 921600
+n_envs: 1
+checkpoint_every: 102400
+wall_clock_budget_s: 20000
+torch_threads: 1
+eval_suite: heldout
+env_kwargs:
+  mode: unified
+  randomize: train
+ppo:
+  learning_rate: 0.0003
+  n_steps: 2048
+  batch_size: 256
+  n_epochs: 10
+  target_kl: null
+  kl_adaptive_target: 0.02
+  net_arch:
+  - 256
+  - 256
+  log_std_init: -1.0
