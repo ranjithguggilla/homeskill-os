@@ -11,30 +11,407 @@ simulation first. It has three modules that share one Python package:
 - MotionBridge, retargeting and whole-body loco-manipulation on a humanoid model.
 - HomeSkill OS proper, vision to action and a log-to-retrain loop.
 
-The repo now holds two HomeStride steps. Step one built the plumbing: a smoke runner that proves
-Humanoid-v5 behaves as documented, a PPO baseline with the stock reward, three no-learning
-baselines, an append-only experiment ledger, DuckDB telemetry for every PPO update and every
-evaluation episode, and a monitoring dashboard with health rules. Step two, written up first
-below, replaces the stock task with HomeStride-v0: the same body, driven by a speed and yaw-rate
-command, seeing only signals a real robot can measure, trained on a reward whose ten terms are
-logged one by one, through a five-stage curriculum. It also adds an MCP server that exposes the
-lab (train, evaluate, inspect) as tools, and a sweep agent that uses those tools to run the
-reward ablations, raced against a plain fixed grid on the same budget.
+The repo now holds all four HomeStride steps. Step one built the plumbing: a smoke runner that
+proves Humanoid-v5 behaves as documented, a PPO baseline with the stock reward, three
+no-learning baselines, an append-only experiment ledger, DuckDB telemetry and a monitoring
+dashboard. Step two replaced the stock task with HomeStride-v0, a command-conditioned version of
+the same body that sees only signals a real robot can measure, trained through a five-stage
+curriculum, plus an MCP lab server and a reward-sweep agent. Step three goes after the reality
+gap: eleven dynamics and sensing parameters with training ranges and
+separate held-out bands, a nominal-only policy against a randomised one at the same budget,
+synthetic system identification against hidden robots, a data analyst that tests which
+parameters make the robot fall, and a SQL assistant that answers questions about the telemetry
+database without ever running text it was not able to validate. Step four, written up first
+below, trains four times longer from vectorised environments, measures throughput, exports the
+policies to ONNX, runs them through a software-in-the-loop runtime with an injected sensor
+delay, monitors the exported policies, and reads every gate on five seeds.
 
-The short version of step two: none of the policies stands for ten seconds yet, so every
-locomotion gate reads 0%, and I can now say why with numbers rather than guesses. The fixed
-learning rate turns into an ever larger step as the policy's action noise shrinks (approx KL per
-update rises about tenfold over a run and tracks 1/std^2 with a correlation of 0.95 to 0.97).
-The unified policy outlasts the three separate per-skill policies on 8 of 9 held-out scenarios
-at the same step budget, by 0.13 s on average. And the sweep agent lost to the plain grid on the
-held-out data, while a replication on two more seeds showed the grid's winning ablation was
-mostly one lucky seed.
+The short version of step four. More samples were what the robot needed: at 3,686,400 steps the
+five final policies stand for 10 s in 113 of 150 held-out episodes and walk at 0.5 m/s within
+0.25 m/s RMS in 120 of 150, after three steps in which nothing succeeded. That is still short of
+the stand (90%) and walk (80%) gates, running never succeeds, and the seeds disagree a lot. Eight
+vectorised environments give 1.69x the PPO throughput (2.29x in subprocesses), the ONNX export
+matches PyTorch to 1.2e-6, and one control step (15 ms) of sensor delay takes stand plus walk
+success from 76% to 16%, almost all of it through the joint encoders.
+
+The short version of step three. The fix I tried first for the missed gates, a KL-adaptive
+learning rate, held approx KL per update at 0.03 instead of letting it climb to 1.0, and the
+policy still falls at 1.7 s; the update size was not the problem. Randomised training is the
+real result: on dynamics outside everything it trained on, it stays up 0.35 s longer
+[0.30, 0.40] than the nominal-only policy, and it gives up nothing on nominal dynamics
+(-0.02 s, interval spanning zero). Neither policy succeeds at any task yet, so the
+randomisation gate, written in success points, reads "no gain". System identification cut the
+error on held-out command traces by 71 to 88% against the nominal model, and showed that mass,
+strength and damping can only be pinned down as ratios on these rigs. The SQL assistant answered
+21 of 22 frozen test questions correctly against 5 for a literal keyword parser.
 
 Everything here is simulation. Each result carries a validation tier (S0 unit or synthetic, S1
 nominal simulation, S2 unseen dynamics or a second simulator, S3 software-in-the-loop timing).
 Physical tiers S4 (lab robot) and S5 (real home) are not tested, and nothing in this repo sends
 commands to a real robot. See [HARDWARE_TESTING.md](HARDWARE_TESTING.md) if you own one and want
 to help.
+
+## Step four results: longer training, throughput, export and a sensor-delay incident
+
+All step-four numbers come from `reports/step4/summary.json` and the `homestride_step4` block of
+`metrics.json`. The final HomeStride policy is `hs_long_kl8`: the step-three KL-adaptive unified
+policy with four times the steps (3,686,400 per seed) collected from eight environments stepped
+inside the training process, five seeds. Every gate below is read on those five seeds, 30
+held-out episodes per scenario per seed. Tiers: S1 for nominal evaluation, S2 off nominal, S3
+for the software-in-the-loop runtime.
+
+### The carried fix attempt: more samples
+
+Step three's diagnosis was that the update size was not the problem and sample budget might be.
+It was. At 921,600 steps every policy I trained, whatever the learning rate, the dynamics or the
+number of environments, fell at 1.7 to 1.9 s and succeeded at nothing. Every seed of the long run
+left that plateau somewhere between 1.22M and 1.86M steps and ended with training episodes near
+13 s.
+
+![Held-out success, final policies against the step-three ones](assets/hs4_final_gates.png)
+
+| Scenario (150 episodes each) | Success | 95% interval | Falls | Per seed (s0..s4) |
+|---|---|---|---|---|
+| stand 10 s | 113 (75.3%) | 68.0 to 82.0 | 41 | 30, 27, 11, 15, 30 |
+| walk 0.5 m/s | 120 (80.0%) | 73.3 to 86.0 | 0 | 30, 30, 30, 0, 30 |
+| walk 1.0 m/s | 60 (40.0%) | 32.0 to 48.0 | 0 | 30, 0, 30, 0, 0 |
+| run 1.5 m/s (gait criterion) | 0 | | 3 | 0 everywhere |
+| transitions 0-0.5-1.0-0.5-0 | 47 (31.3%) | | 21 | 30, 0, 17, 0, 0 |
+| stop from 1.0 m/s | 47 (31.3%) | | 7 | 18, 0, 29, 0, 0 |
+| turn | 0 | | 0 | 0 everywhere |
+| push while standing | 10 (6.7%) | | 140 | 6, 2, 1, 0, 1 |
+| push while walking | 18 (12.0%) | | 132 | 7, 1, 5, 3, 2 |
+
+Over 1,350 paired episodes the final policies stay up 6.6 s longer [6.45, 6.75] than the
+921,600-step KL-adaptive policies of step three. Those are the first task successes in this
+project, and they still miss the gates: stand reaches 75.3% against 90%, walking 60.0% against
+80%, running 0%. The seeds disagree a lot. Two stand in every episode and two do not, and seed 3
+learned to stand still when asked to walk; the reward-hacking check flags it (`ignores_command`,
+0.49). Walking at 1.0 m/s undershoots (0.64 m/s on average). Running fails on speed rather than
+gait: aerial phases come 3.7 times a second, but the robot only reaches 0.82 of the commanded
+1.5 m/s. Transition quality is finally measurable, since 129 of 150 transition episodes survive
+the full 15 s, but no episode settles all four speed changes to within 0.2 m/s. Pushes of 150 to
+250 N still knock the robot over in 272 of 300 episodes.
+
+### Throughput, and the profile that mattered more
+
+On the 4-core aarch64 VM, with the curriculum pinned to its last (most expensive) stage,
+rendering off, a warm-up that is not timed and five repeats per mode:
+
+![Throughput by rollout mode](assets/hs4_throughput.png)
+
+| Mode | Rollout only (steps/s) | Whole PPO iterations (steps/s) | Speedup (PPO) |
+|---|---|---|---|
+| sequential loop | 2,232 | 1,341 | 1.00x |
+| 1 env, in-process | 2,155 | 1,338 | 1.00x |
+| 4 envs, in-process | 3,329 | 2,078 | 1.55x |
+| 8 envs, in-process | 3,647 | 2,273 | 1.69x |
+| 4 envs, subprocess | 4,429 | 2,499 | 1.86x |
+| 8 envs, subprocess | 5,931 | 3,078 | 2.29x |
+
+Medians for the step-three configuration; the step-two configuration gives 1.72x and 2.29x
+(`reports/step4/throughput.json` has quartiles, min, max and coefficient of variation for both).
+The throughput gate (1.5x) is met by eight in-process environments, which is what the long runs
+used on the 2-core machine where eight subprocesses would only fight over two cores.
+
+Before any of that, profiling one training run found the real cost. The uneven-terrain height
+field is regenerated at every reset of the last curriculum stage, and the pure-Python noise took
+about 0.5 s per reset, longer than the short episodes it was generating ground for. The same
+noise library has a JIT backend that produces identical values (maximum difference 0.0): 6.6x
+faster rollout and 3.95x faster PPO iterations on the VM, and 122 to 707 steps per second for the
+same configuration on the 2-core x86_64 machine that ran step three.
+
+### Learning curves against steps and wall time
+
+![Training episode length against samples and wall time](assets/hs4_learning_curves.png)
+
+At the same 921,600 steps, eight environments finished 1.62x sooner than one (median 804 s
+against 1,303 s, same machine, same load of two runs at a time) and learned about as much per
+sample: final training episodes averaged 121 control steps against 117, and on the held-out
+suite the eight-environment policies stayed up 0.06 s longer [0.02, 0.10] over 810 paired
+episodes. At the moment the eight-environment runs finished, the single-environment ones had
+covered only 570,368 steps.
+Neither reached the 2.25 s threshold I set for samples-to-threshold and time-to-threshold, so
+those two numbers exist only for the long runs: 1.22M to 1.86M samples, and 18 to 26 minutes of
+wall time on the x86_64 machine (the two VM seeds are not compared on time).
+
+### ONNX export and replay
+
+`python -m robot_learning.export` writes the deterministic actor with the observation
+normaliser and both clips inside the graph, so the exported file takes the raw 64-value
+observation. Parity is checked on observations from closed-loop held-out episodes (up to 5,001
+per seed): the worst maximum absolute action difference over the five final seeds is 1.19e-6
+against the 1e-4 gate. Each export carries a bundle (layout, joint order, action scale, control
+period, checksums of the model file and the normalisation statistics, versions, parity) and a
+model card (`reports/step4/exports/`). The loader refuses a model file whose checksum does not
+match its bundle. Single-observation inference is 0.010 ms at the median and 0.012 to 0.016 ms
+at p99 in ONNX Runtime against 0.15 ms median in PyTorch, far inside the 15 ms control period.
+
+`python -m robot_learning.replay` replays any held-out episode exactly (by scenario and index
+into the evaluator's seed list) with either backend and can write a trace and a video in which
+every frame is labelled as simulation:
+
+| Stand | Walk 0.5 m/s | Transitions |
+|---|---|---|
+| ![stand](assets/hs4_stand.gif) | ![walk](assets/hs4_walk.gif) | ![transitions](assets/hs4_transitions.gif) |
+
+| Failure: push while standing | Failure: 30 ms delay on every sensor |
+|---|---|
+| ![push](assets/hs4_push_fail.gif) | ![delay](assets/hs4_delay_fail.gif) |
+
+### Incident: 15 ms of sensor delay
+
+The full report is [reports/step4/INCIDENT_sensor_delay.md](reports/step4/INCIDENT_sensor_delay.md).
+I ran the exported policies through a software-in-the-loop runtime that assembles the
+observation from time-stamped sensor packets, then held packets back on purpose.
+
+![Incident: reproduce, isolate, fix](assets/hs4_incident.png)
+
+One control step of delay on every sensor cut success on stand plus walk_0.5 from 76.3% to
+16.3% (300 episodes each); two steps cut it to zero. Delaying one sensor group at a time put the
+blame on the joint encoders: alone they drop success to 31.7%, and with only them fresh the
+policies keep 67.3%. Compensation (joint positions extrapolated with their velocity, gravity
+rotated forward with the gyro) raised success at 15 ms to 28.7%, which passes the adoption rule
+I wrote before running it (+10 points, no cost without delay), but per seed it helped two, did
+nothing for two and hurt one. The freshness guard is the change I trust: with the maximum
+observation age set to half a control step, all 300 delayed episodes end in a controlled stop
+instead of 262 falls. A delay-randomised fine-tune of one seed did not help (50% with no delay,
+1.7% at 15 ms) and was not adopted. Regression tests pin the pipeline, the compensation, the
+guard and the delay-free runtime matching the evaluator step for step.
+
+### Monitoring the exported policies (ML pipelines and monitoring track)
+
+`python -m robot_learning.deploy.monitor` probes each exported policy (latency streamed into a
+DDSketch, observation drift against the frozen normaliser under nominal and held-out dynamics),
+gathers the throughput lines, the training speeds, the export bundles and every runtime episode
+into `reports/step4/monitor.duckdb`, applies six health rules and writes a Prometheus text file
+(`reports/step4/policy_metrics.prom`). `python -m robot_learning.deploy.dashboard` serves the
+same tables with Panel; the snapshot below is drawn from the database.
+
+![Exported-policy monitor](assets/hs4_monitor.png)
+
+| Rule | Fires when | Reading |
+|---|---|---|
+| parity | ONNX vs PyTorch above 1e-4 | quiet (1.19e-6 worst) |
+| latency | ONNX p99 above 7.5 ms (warning) or 15 ms (critical) | quiet (0.016 ms worst) |
+| throughput | a mode's median below 0.8x the stored reference | quiet |
+| closed_loop | runtime success more than 10 points below the evaluator's | quiet (worst gap 6.7 points, seed 3) |
+| drift | a block's mean abs z above 3 | quiet, which was the problem |
+| drift_ratio | a block's mean abs z more than 2x its nominal value | 21 alerts, every seed under held-out dynamics |
+| stale_stops | the safety monitor stopped on stale telemetry | 5 (300 stops, all from the guard runs) |
+
+The drift rule is a lesson in itself. Under held-out dynamics the final policies stand in 0 of
+150 episodes, yet no observation block came near three standard deviations. What did move was
+each block relative to its own nominal level: projected gravity by 2.6 to 7.3 times, the gyro
+and joint positions by 2 to 3.5 times. I added the ratio rule after seeing that, and the table
+says so. On the dynamics suites (S2) the final policies go from 108 of 150 stand successes on
+nominal dynamics to 46 with parameters drawn from the training ranges and 0 on the held-out
+bands. They never trained with randomisation, and it shows.
+
+### Five-seed finals of every gate
+
+| Gate | Target | Reading | Verdict |
+|---|---|---|---|
+| Stand | 90% of nominal episodes reach 10 s | 113 of 150 (75.3%, [68.0, 82.0]) | missed |
+| Walk | 80% of 10 s walks with RMS speed error at most 0.25 m/s | 180 of 300 (60.0%, [54.3, 65.3]) | missed |
+| Running | gait criterion (80% used) | 0 of 150 | missed |
+| Unified vs separate | per-command success and transition quality | step-two policies now on 5 seeds: 0 successes either way, separate 0.08 s shorter upright [-0.11, -0.05] | reported |
+| Randomisation | +10 points held-out success, or no gain with the trade-off | step-three arms now on 5 seeds: 0 vs 0; +0.32 s upright [0.28, 0.37] held-out, +0.01 s [-0.04, +0.05] nominal | missed, trade-off reported |
+| Throughput | 1.5x from vectorisation | 1.69x in-process, 2.29x subprocess | met |
+| ONNX parity | at most 1e-4 | 1.19e-6 | met |
+| Episode counts | at least 30 per scenario per seed | exactly 30 in all 45 seed-scenario pairs | met |
+
+This closes the four HomeStride steps. The gates it misses carry into MotionBridge, which moves
+to the G1 body with real feet and ankles; the research note
+([reports/step4/RESEARCH_NOTE.md](reports/step4/RESEARCH_NOTE.md)) says what I think the four
+steps showed and what the next experiment is.
+
+### Cost and time
+
+The long runs took 51 to 59 minutes each on the 2-core x86_64 machine (two at a time) and 31 to
+32 minutes on the 4-core VM (`run.json` and the ledger record which machine ran what). The
+921,600-step reruns took 13 to 22 minutes. No GPU.
+
+## Step three results: reality gap, system identification, analyst
+
+All step-three numbers below come from `reports/step3/summary.json` and the `homestride_step3`
+block of `metrics.json`. Two arms trained for 921,600 steps on each of three seeds with the same
+curriculum, reward, network and KL-adaptive PPO: `hs_unified_kl` on nominal dynamics and
+`hs_dr_kl` with every training episode drawn from the training ranges in the configuration
+table further down. Tiers: S1 for nominal evaluation, S2 for anything off nominal, S0 for the
+synthetic system identification and the SQL evaluation.
+
+### Carried from step two: a KL-adaptive learning rate
+
+Step two ended with a diagnosis: with a fixed learning rate the policy's updates grow as its
+action noise shrinks, and approx KL per update climbed from 0.11 to about 1.0. So the first
+thing I tried was the standard remedy, a rate that is divided by 1.5 when an update overshoots
+twice the target KL of 0.02 and multiplied by 1.5 when it undershoots half of it.
+
+![KL-adaptive learning rate](assets/hs3_kl_fix.png)
+
+It worked as a controller. Over the last 100k steps approx KL sat at 0.031 to 0.034 on all three
+seeds (step two: 0.98 to 1.12), inside the 0.01 to 0.04 band where the rule leaves the rate alone, the clip fraction fell from 0.79 to about 0.34, and the rate
+settled at 6e-5 after four cuts. It did nothing for the task.
+
+| Held-out scenario (mean seconds before falling) | Fixed rate (step two) | KL-adaptive | KL-adaptive, randomised | PD hold (privileged) |
+|---|---|---|---|---|
+| stand | 1.83 | 1.80 | 1.86 | 1.46 |
+| walk 0.5 m/s | 1.85 | 1.73 | 1.78 | 1.40 |
+| walk 1.0 m/s | 1.76 | 1.73 | 1.91 | 1.54 |
+| run 1.5 m/s | 1.59 | 1.62 | 1.66 | 1.42 |
+| transitions | 1.74 | 1.74 | 1.75 | 1.54 |
+| stop | 1.77 | 1.68 | 1.71 | 1.47 |
+| turn | 1.87 | 1.73 | 1.65 | 1.44 |
+| push while standing | 1.80 | 1.74 | 1.73 | 1.48 |
+| push while walking | 1.82 | 1.82 | 1.81 | 1.54 |
+| episodes | 810 | 810 | 810 | 270 |
+
+Paired episode by episode (same scenario, same start), the KL-adaptive policy is 0.049 s worse
+[-0.081, -0.015] over 810 pairs, ahead on only 3 of 9 scenarios, and the per-seed differences
+are +0.007, -0.117 and -0.035 s. Every gate still reads zero: stand 0 of 90, walk 0 of 180,
+running 0 of 90. Only 1 of the 270 transition and push episodes lasted past 3 s, so transition
+settle times and push recovery are still unmeasured.
+
+![Held-out scenarios](assets/hs3_heldout_seconds.png)
+
+What I take from this: the update size was real but not the bottleneck. The remaining suspects
+are the sample budget (921,600 steps is small for this body, and step four's parallel
+environments are how I buy more) and the body itself, which has sphere feet and no ankles.
+
+### Nominal-only against randomised training
+
+Eleven parameters each get a training range and a held-out band outside it on both sides
+(one-sided for those that start at zero). The dynamics suites score each policy on the step-two
+stand, walk 0.5 and walk 1.0 scenarios under nominal dynamics, under fresh draws from the
+training ranges, under draws from the held-out bands for every parameter at once, and with one
+parameter at a time in its band. Every policy meets exactly the same robots and start states,
+so the arms are compared pair by pair.
+
+| Upright seconds (of 10), 270 episodes per arm per row | Nominal-only | Randomised | Paired difference [95% CI] |
+|---|---|---|---|
+| nominal dynamics | 1.77 | 1.76 | -0.02 [-0.07, +0.05] |
+| fresh draws from the training ranges | 1.70 | 1.79 | +0.09 [+0.02, +0.14] |
+| every parameter in its held-out band | 1.33 | 1.68 | +0.35 [+0.30, +0.40] |
+| successes in any row | 0 | 0 | 0 points |
+
+Per seed on the held-out bands the nominal-only policies stay up 1.35, 1.53 and 1.09 s and the
+randomised ones 1.63, 1.74 and 1.66 s, so the gap is not one lucky seed. The privileged PD hold
+barely notices (1.45 s nominal, 1.42 s held-out), because it reads the true joint state, divides
+by the true gear and has nothing to delay. Both Wilcoxon tests on the training-range and
+held-out rows survive Holm correction; the nominal one does not.
+
+The randomisation gate asked for +10 points of held-out success, or a reported no gain with the
+nominal trade-off. Success is zero for both arms, so it is a no gain on its own terms, with a
+trade-off of -0.02 s that is not distinguishable from zero. The upright time is the part that
+moved.
+
+![Randomisation results](assets/hs3_randomisation.png)
+
+One parameter at a time, the nominal-only policy has exactly one supported weakness: two steps
+(30 ms) of observation delay cost it 0.40 s [0.31, 0.50] of its 1.8 s. Randomised training cuts
+that to 0.08 s [0.00, 0.16]. None of the other ten parameters has a supported effect on either
+learned policy at its held-out band, which says the held-out-band loss for the nominal-only
+policy comes mostly from delay plus parameters acting together.
+
+The Sobol study spans the full held-out range of all eleven parameters at once (a Saltelli design
+of 416 robots per policy, walk 0.5, one fixed start state) and asks how much of the variance in
+upright time each parameter accounts for, including its interactions. For both arms the same
+three come out on top: observation delay (total index 0.61 randomised, 0.59 nominal-only),
+actuator lag (0.49, 0.47) and joint damping (0.32, 0.48). Mass scale, gyro bias and per-body mass
+jitter sit at 0.11 or below. With 32 base samples the intervals are wide (plus or minus 0.4 to
+0.6 on the top indices), so I read the ranking, not the decimals: the timing of the loop matters
+far more to this body than how heavy it is. A first pass gave every design row a fresh start
+state and every index came out near 1; start-state noise was swamping the parameters, so the
+rerun holds the start fixed, and the first pass is kept in `reports/step3/sobol_first_pass/`.
+
+![Sobol indices](assets/hs3_sobol.png)
+
+Inside the randomised runs' own training data (2,363 episodes from the last curriculum stage, OLS
+with run fixed effects and HC3 errors), the parameters explain 3.9% of the variance in episode
+length. One coefficient survives Holm: a standard deviation more actuator lag goes with 2.0 more
+control steps [1.1, 3.0] per episode, which I read as lag smoothing out the policy's jerkier
+actions rather than lag being good for balance; it is a correlation in training data, not a
+controlled test.
+
+### Synthetic system identification
+
+Five hidden robots, drawn from the training ranges, each produce sensor traces with 2 mrad or
+2 mm of noise. The identifier sees only those traces and fits six parameters in three stages:
+the robot hung on a gantry (mass, damping, strength, actuator lag), the robot bolted low so its
+feet drag on the floor (friction), and the free robot pushed sideways (payload). It is scored on
+commands it never fitted on (multisine and step sequences).
+
+| Held-out trace (mean of 5 robots) | Nominal model | Grid search | Grid + least squares | True parameters | Reduction vs nominal |
+|---|---|---|---|---|---|
+| gantry multisine [rad] | 0.0831 | 0.0343 | 0.0098 | 0.0020 | 88% |
+| gantry steps [rad] | 0.0813 | 0.0406 | 0.0139 | 0.0020 | 83% |
+| drag multisine [rad, m] | 0.0493 | 0.0221 | 0.0082 | 0.0020 | 83% |
+| floor multisine [m] | 0.0122 | 0.0085 | 0.0035 | 0.0020 | 71% |
+
+| Parameter | Mean abs error | Grid only | % of search range |
+|---|---|---|---|
+| mass_scale | 0.105 | 0.111 | 17.5 |
+| damping_scale | 0.118 | 0.126 | 8.4 |
+| strength_scale | 0.104 | 0.128 | 17.3 |
+| motor_tau_s | 0.0014 s | 0.0040 s | 2.7 |
+| friction_scale | 0.022 | 0.033 | 1.2 |
+| payload_kg | 0.65 kg | 0.61 kg | 10.9 |
+
+The interesting line is mass. In every case the mass, strength and damping errors had the same
+size and sign, because scaling all three together barely changes how a hanging limb moves (only
+joint stiffness and armature break the symmetry). The ratios are what the rigs pin down:
+strength over mass to 0.85% on average (worst 1.8%) and damping over mass to 0.97% (worst 1.7%),
+while absolute mass is off by up to 16%. Payload inherits the mass error, which is why least
+squares does not beat the grid on it. Friction is invisible on the gantry and payload on both
+bolted rigs; the sensitivity matrix shows exactly zero columns for them, and the median condition
+numbers are 4.5 (gantry), 10.1 (drag) and 8.4 (floor). The first version of this study fitted
+2 s traces and stopped in local minima (held-out error 9 to 24 times the noise floor); 1 s
+windows and three starts per stage fixed it, and both runs are kept. The 3 ms physics step
+differs from a 0.75 ms reference by at most 0.0068 rad on the gantry and 0.0053 m on the floor
+trace, and 1.5 ms halves that, so 3 ms is kept.
+
+![System identification](assets/hs3_sysid.png)
+
+### The data analyst and the SQL assistant
+
+The analyst (`python -m robot_learning.analyst findings`) runs 47 pre-registered tests over the
+analysis database and marks a finding supported only when its Holm-adjusted p-value is under
+0.05 and its 95% interval excludes zero; 6 are supported, and the other 41 are reported as not
+supported in `reports/step3/findings.json`. Its plain-language summary is the source of the
+paragraphs above.
+
+The SQL assistant turns a question into one validated SELECT. It links words to columns through
+the schema read from DuckDB plus a phrase lexicon, grounds literals against values that are
+actually stored (run ids, scenarios, conditions, arms), and understands grouping, "which ... has
+the highest", rates of boolean columns and numeric comparisons. The baseline uses the same rules
+with literal column names only.
+
+| Labelled questions | Grounded parser | Keyword baseline |
+|---|---|---|
+| dev, 22 answerable (lexicon tuned here) | 22 / 22 | 6 / 22 |
+| test, 22 answerable (frozen before tuning) | 21 / 22 | 5 / 22 |
+| unsafe requests refused (delete, drop, update, insert) | 4 / 4 | 4 / 4 |
+| false refusals | 0 | 0 |
+| median latency | 2.8 ms | 2.0 ms |
+
+The one test miss is "Highest learning rate reached by each run": the phrase "by each run" was
+read as the start of a grouping clause that pointed at the word "each", so it returned one
+maximum instead of one per run. I left it in rather than patch the parser against the test set.
+
+![SQL assistant](assets/hs3_sql.png)
+
+### Carried items and the slip ablation
+
+Step two's sweep picked the no-slip reward on one seed and a two-seed replication could not
+confirm it. Two more seeds (3 and 4) bring it to five: no_slip scores 0.035 against 0.028 for the
+full reward, a difference of 0.5 pooled standard errors, so the full reward stays. The next sweep
+gives every variant two seeds at its first rung. The rerun of step two on the 4-core aarch64 VM
+moves to step four, which measures throughput on that machine anyway.
+
+The six 921,600-step runs took 7,406 to 7,652 s of wall time each, all six at once on a 2-core
+x86_64 machine (5.53M environment steps in total), in 18 or 19 resumable sessions; the machine
+restarted once along the way, and the runs resumed from their last saved state.
 
 ## Step two results: command-conditioned HomeStride
 
@@ -401,6 +778,44 @@ instance the compute bill is small; the waiting is what matters.
    sweep agent (3 rounds, inspect,          fixed grid (8 variants x 61,440)
    reject flagged, halve)                   same 491,520 steps
           \_____________ experiments/sweeps/*_state.json, *.tools.jsonl __/
+
+  Step three: reality gap, system identification, analyst
+
+   physics/randomization.py: 11 parameters, training range + held-out band outside it
+     mass x inertia, payload, friction, damping, strength, motor lag | IMU / joint noise,
+     gyro bias, observation delay (sensing only, never the reward)
+        |                                   |
+        v per training episode              v pinned per evaluation episode
+   hs_dr_kl (randomised) vs hs_unified_kl (nominal-only), both KL-adaptive PPO
+        |                                   |
+   train_episodes table               dynamics_eval: nominal / training ranges / held-out
+   (dynamics + outcome of every         bands / one parameter at a time / Sobol design
+    training episode)                       |
+        +----------------+------------------+        physics/sysid.py
+                         v                           hidden robot -> gantry, drag, floor
+            reports/step3/analysis.duckdb  <-------- traces -> grid + bounded least squares
+                 |                   |
+     analyst/findings.py      analyst/sql_assistant.py
+     Wilcoxon + Holm, Sobol,  question -> schema-grounded parse -> sqlglot / sqlparse
+     OLS with HC3             validation -> read-only DuckDB (keyword parser as baseline)
+
+  Step four: long runs, export, runtime and monitoring
+
+   8 in-process envs (own curricula) --> PPO, 2,048 samples per update --> runs/<id>/final
+                                                                              |
+                                  export: actor + frozen normaliser + clips -> policy.onnx
+                                  bundle.json (checksums, layout, parity), MODEL_CARD.md
+                                                                              |
+   sensor packets (IMU, velocity estimate,      +-----------------------------v-----------+
+   joints, foot switches), time-stamped ------> | runtime: ObservationPipeline (delay     |
+   command + previous action (never late) ----> | injection, compensation) -> ONNX policy |
+                                                | -> SafetyMonitor (freshness, limits)    |
+                                                +----------------+------------------------+
+                                                                 | per-episode rows
+   throughput lines (VM) ---+                                    v
+   training speeds ---------+--> monitor.duckdb --> health rules --> policy_metrics.prom
+   latency sketches, drift -+          |                               (Prometheus text)
+                                       +--> Panel dashboard, assets/hs4_monitor.png
 ```
 
 ## Installation
@@ -490,7 +905,72 @@ pip install -e . --no-deps
    python -m robot_learning.agents.lab_server
    ```
 
-`homeskill <command>` is a shortcut for the same commands (`homeskill sweep`, `homeskill lab`). `python scripts/tune_pd_gains.py`
+8. Step three: train both arms, evaluate them on the held-out command suite and the dynamics
+   suites, run system identification, build the analysis database, then the analyst, the SQL
+   evaluation and the report.
+
+   ```bash
+   for s in 0 1 2; do
+     python -m robot_learning.train --config configs/cpu/hs_unified_kl.yaml --seed $s
+     python -m robot_learning.train --config configs/cpu/hs_dr_kl.yaml --seed $s
+   done
+   for r in hs_unified_kl-s0 hs_unified_kl-s1 hs_unified_kl-s2 hs_dr_kl-s0 hs_dr_kl-s1 hs_dr_kl-s2; do
+     python -m robot_learning.evaluate --run $r --suite heldout
+     python -m robot_learning.evaluation.dynamics_eval --run $r
+     python -m robot_learning.evaluation.dynamics_eval --run $r --sobol 32
+   done
+   python -m robot_learning.evaluation.dynamics_eval --baseline pd_hold
+   python -m robot_learning.sysid --cases 5
+   python -m robot_learning.analyst build-db
+   python -m robot_learning.analyst findings
+   python -m robot_learning.analyst eval-sql
+   python -m robot_learning.report_step3
+   python scripts/log_step3_ledger.py
+   ```
+
+   Ask the telemetry database a question (the validated SQL is printed with the rows):
+
+   ```bash
+   python -m robot_learning.analyst ask "Which condition has the lowest average upright time?"
+   ```
+
+9. Step four: the long runs and the learning-curve runs through a resumable two-worker queue,
+   the throughput study, export, evaluation, the incident and the report.
+
+   ```bash
+   python scripts/step4_queue.py --workers 2          # hs_long_kl8, hs_unified_kl8, extra seeds
+   python -m robot_learning.throughput run --config configs/cpu/hs_unified_kl.yaml --repeats 5
+   NUMBA_DISABLE_JIT=1 python -m robot_learning.throughput run \
+       --config configs/cpu/hs_unified_kl.yaml --modes sequential,dummy8 --repeats 3 --tag nojit
+   python -m robot_learning.throughput summarise
+   for s in 0 1 2 3 4; do
+     python -m robot_learning.evaluate --run hs_long_kl8-s$s --suite heldout
+     python -m robot_learning.evaluation.dynamics_eval --run hs_long_kl8-s$s \
+       --conditions nominal,train_range,heldout_all
+     python -m robot_learning.export --run hs_long_kl8-s$s --format onnx
+     python -m robot_learning.deploy.monitor probe --runs hs_long_kl8-s$s
+   done
+   RUNS=hs_long_kl8-s0,hs_long_kl8-s1,hs_long_kl8-s2,hs_long_kl8-s3,hs_long_kl8-s4
+   python -m robot_learning.deploy.incident reproduce --runs $RUNS
+   python -m robot_learning.deploy.incident isolate --runs $RUNS --delay 1
+   python -m robot_learning.deploy.incident fix --runs $RUNS --delay 1 --tolerated 0
+   python -m robot_learning.train --config configs/cpu/hs_long_delay_ft.yaml --seed 1
+   python -m robot_learning.report_step4 && python scripts/log_step4_ledger.py
+   ```
+
+   Replay an episode with a labelled video, or serve the export monitor at http://localhost:5007:
+
+   ```bash
+   python -m robot_learning.replay --run hs_long_kl8-s0 --scenario walk_0.5 --backend onnx \
+       --video reports/walk.gif --trace reports/walk.csv
+   python -m robot_learning.replay --run hs_long_kl8-s0 --scenario stand --delay joints=1
+   python -m robot_learning.deploy.dashboard --db reports/step4/monitor.duckdb
+   ```
+
+`homeskill <command>` is a shortcut for the same commands (`homeskill sweep`, `homeskill lab`,
+`homeskill dynamics`, `homeskill sysid`, `homeskill analyst`, `homeskill report_step3`,
+`homeskill export`, `homeskill replay`, `homeskill throughput`, `homeskill monitor`,
+`homeskill incident`, `homeskill report_step4`). `python scripts/tune_pd_gains.py`
 reruns the PD gain grid on tuning seeds 0 to 4, and `python scripts/replay_check.py` records a
 cross-machine replay.
 
@@ -518,6 +998,37 @@ HomeStride-v0 configs (`configs/cpu/hs_*.yaml`, `configs/smoke/homestride.yaml`)
 step-one hashes did not change. The unified config is 921,600 steps with a checkpoint every
 102,400; each per-skill config is 307,200.
 
+Step three adds `env_kwargs.randomize` (`train` draws every episode's dynamics from the training
+ranges, `heldout` from the held-out bands) with an optional `randomize_only` list, and
+`ppo.kl_adaptive_target` with `ppo.lr_min` and `ppo.lr_max` (the rate is divided by 1.5 when an
+update's approx KL is above twice the target and multiplied by 1.5 when it is below half, inside
+[1e-5, 1e-3]). Unset, neither enters the config hash, so the step-two hash of `hs_unified.yaml`
+(274517ceecfe) is unchanged; a test pins it. The ranges themselves live in
+`physics/randomization.py`:
+
+| Parameter | Training range | Held-out band |
+|---|---|---|
+| mass_scale (inertia scaled with it) | 0.9 to 1.1 | 0.8 to 0.9 and 1.1 to 1.2 |
+| mass_jitter (per body) | 0 to 5% | 5 to 8% |
+| payload_kg (torso, 0.1 m sphere) | 0 to 3 | 3 to 5 |
+| friction_scale (every geom) | 0.6 to 1.4 | 0.35 to 0.6 and 1.4 to 1.8 |
+| damping_scale | 0.7 to 1.3 | 0.5 to 0.7 and 1.3 to 1.6 |
+| strength_scale (actuator gear) | 0.9 to 1.1 | 0.8 to 0.9 and 1.1 to 1.2 |
+| motor_tau_s (first-order lag) | 0 to 0.02 | 0.02 to 0.04 |
+| imu_noise (std) | 0 to 0.03 | 0.03 to 0.06 |
+| joint_noise (rad std) | 0 to 0.01 | 0.01 to 0.02 |
+| gyro_bias (rad/s, per episode) | 0 to 0.03 | 0.03 to 0.06 |
+| obs_delay_steps (15 ms each) | 0 or 1 | 2 |
+
+Step four adds two top-level keys. `vec_env` picks how `n_envs > 1` environments run:
+`subproc` (one process each, the default since step one) or `dummy` (stepped in turn inside the
+training process with one batched policy call). Each environment's curriculum is sized on its own
+share of the steps (`total_timesteps // n_envs`). `init_from` starts a run from another run's
+final checkpoint (`{seed}` is replaced by the run's seed), which is how the delay fine-tune
+works. Both stay out of the config hash at their defaults, and a test pins the step-two and
+step-three hashes. `hs_long_kl8.yaml` is 3,686,400 steps from 8 in-process environments with
+`n_steps` 256, so each update still sees 2,048 samples.
+
 `configs/smoke` is the 4,096-step CI run, `configs/cpu/ppo_humanoid_telemetry*.yaml` are the two
 102,400-step runs from the table above, and `configs/gpu` is a 10M-step, 16-environment setup
 that has not been run yet. `HOMESKILL_LEDGER_DATES=1` fills the ledger's date column; the
@@ -540,14 +1051,25 @@ reports/
   step2/                       update_size, sweeps, unified_vs_separate, kl_vs_std,
                                checkpoint_trend, late_decline, action_joint_check (.json) and
                                heldout_episodes.csv (every held-out episode of every policy)
-experiments/sweeps/            grid and agent state, tool-call logs, replicate.json
+  step3/                       summary, findings, sysid, sysid_2s_traces, timestep_check,
+                               sql_eval (.json) and analysis.duckdb (every table the analyst
+                               and the SQL assistant read)
+runs/<run_id>/dyn_eval.{json,csv}  dynamics-suite summary and per-episode rows with parameters
+runs/<run_id>/dyn_sobol.csv        Sobol design rows
+runs/<run_id>/export/          policy.onnx, bundle.json, MODEL_CARD.md, probe.json
+reports/step4/                 summary.json, throughput.json, throughput_lines.jsonl,
+                               incident/ (per-condition rows and all_rows.csv), incident_ft/,
+                               exports/<run>/ (bundle, model card, probe), monitor.duckdb,
+                               policy_metrics.prom, RESEARCH_NOTE.md, INCIDENT_sensor_delay.md
+experiments/sweeps/            grid and agent state, tool-call logs, replicate.json,
+                               replicate_step3.json (slip ablation on five seeds)
   smoke_report.json            every smoke check with details
   checkpoint_diagnostics.csv   std, KL and diagnostic return per checkpoint
   pd_gain_grid.csv             PD baseline tuning grid
   replay_check.json            cross-machine replay records
 experiments/ledger.csv         one row per experiment, sixteen fixed columns
 metrics.json                   everything the README quotes
-assets/*.png                   README charts
+assets/*.png, assets/*.gif      README charts and simulation-labelled replays
 ```
 
 ## Project structure
@@ -558,16 +1080,26 @@ src/robot_learning/
   envs/        humanoid.py (schema, actuator map), smoke.py, backend.py (RobotBackend,
                SafetyMonitor, SimBackend, HardwareBackend), command.py (HomeStride-v0)
   agents/      lab_server.py (MCP tools), sweep.py (agent and grid), replicate.py
+  physics/     randomization.py (ranges, bands, mass/inertia writer, actuator lag, sensor
+               model), sysid.py (gantry, drag and floor rigs, excitations, fitting,
+               identifiability, timestep check)
+  analyst/     database.py, findings.py (tested findings), sql_assistant.py (parsers,
+               validator, evaluation), labelled_questions.json, __main__.py (CLI)
   policies/    ppo.py (SB3 adapter, resumable training, LoadedPPO), baselines.py
-  evaluation/  scenarios, rollout, metrics, health, checkpoints, dashboard, command_eval
+  evaluation/  scenarios, rollout, metrics, health, checkpoints, dashboard, command_eval,
+               dynamics_eval (dynamics suites and the Sobol design)
   policies/    command_baselines.py (random, zero, PD hold, per-skill switcher)
-  smoke.py train.py evaluate.py benchmark.py dashboard.py report.py report_step2.py cli.py
-projects/01_homestride/README.md   module question, milestones and gates
+  deploy/      runtime.py (observation pipeline, delay injection, compensation, runtime loop),
+               incident.py (reproduce / isolate / fix), monitor.py (probes, health rules,
+               DuckDB store, Prometheus file), dashboard.py (Panel app and snapshot)
+  smoke.py train.py evaluate.py benchmark.py dashboard.py report.py report_step2.py
+  report_step3.py report_step4.py sysid.py cli.py throughput.py export.py replay.py
+projects/01_homestride/README.md   module question, milestones and final gates
 configs/  scripts/  tests/  experiments/  reports/  assets/
 PROGRESS.md  HARDWARE_TESTING.md  THIRD_PARTY_NOTICES.md
 ```
 
-Later steps add `physics/`, `motion/`, `data_engine/`, `fleet/`, a C++ runtime and a ROS 2
+Later steps add `motion/`, `data_engine/`, `fleet/`, a C++ runtime and a ROS 2
 bridge; [PROGRESS.md](PROGRESS.md) tracks each milestone.
 
 ## Technical details
@@ -622,10 +1154,67 @@ sweep dev score is `min(seconds, 10)/10 x max(0, 1 - RMS/0.5)` per episode, aver
 Prior work: Schulman et al., Proximal Policy Optimization Algorithms (arXiv 1707.06347, 2017);
 Rudin et al., Learning to Walk in Minutes Using Massively Parallel Deep RL (CoRL 2021);
 Radosavovic et al., Real-world humanoid locomotion with reinforcement learning (Science Robotics,
-2024); Peng et al., DeepMimic (SIGGRAPH 2018); van Marum et al., Revisiting Reward Design and Evaluation for Robust Humanoid Standing
+2024); Peng et al., DeepMimic (SIGGRAPH 2018); Tobin et al., Domain Randomization for Transferring Deep
+Neural Networks from Simulation to the Real World (arXiv 1703.06907, 2017); Peng et al.,
+Sim-to-Real Transfer of Robotic Control with Dynamics Randomization (arXiv 1710.06537, 2018);
+Sampling-Based System Identification with Active Exploration for Legged Robot Sim2Real Learning
+(arXiv 2505.14266, 2025); Sim-to-Real of Humanoid Locomotion Policies via Joint Torque Space
+Perturbation Injection (arXiv 2504.06585, 2025); Saltelli et al., Variance based sensitivity
+analysis of model output (Computer Physics Communications, 2010) for the Sobol design;
+SLM-SQL: An Exploration of Small Language Models for Text-to-SQL (arXiv 2507.22478, 2025) for
+the text-to-SQL framing; van Marum et al., Revisiting Reward Design and Evaluation for Robust Humanoid Standing
 and Walking (arXiv 2404.19173, 2024); Li, Jamieson et al., Hyperband (JMLR 2018) for the
 successive-halving idea the agent uses. Engineering references: the Gymnasium Humanoid
 documentation, the MuJoCo programming guide and the Model Context Protocol specification.
+
+Reality gap (step three). Mass is changed by scaling each body's mass and its inertia tensor by
+the same factor, which is what a uniform density change does, so the inertia stays physically
+consistent (a test checks the triangle inequality on every body after every draw). Payload is a
+solid 0.1 m sphere at the torso's centre of mass. Friction scales every geom, not only the floor:
+MuJoCo uses the larger of the two coefficients in a contact pair, and the first version, which
+scaled only the floor, silently did nothing below 1.0. The system identification sensitivity
+check caught that (friction had exactly zero effect on the drag traces) before any randomised
+run had finished, and the randomised runs were restarted with the fix. Actuator lag is a
+first-order filter on the commanded action. Sensor corruption acts on the observation only: white
+noise on projected gravity, gyro and joints, a per-episode gyro bias and a whole-step delay
+buffer; the operator command and the previous action are never delayed. Every episode's
+parameters and seed go into `train_episodes`, so any training episode can be replayed.
+
+System identification fits a model simulator to traces from a hidden one. The gantry rig removes
+the free joint and bolts the torso in the air; the drag rig bolts it 3 cm low so the feet press
+on the floor while only hip abduction and rotation move (with hip flexion in the sweep the feet
+touched the floor only about 30% of the time); the floor rig is the free robot under an
+open-loop sequence and a 120 N sideways push. Traces get 2 mm or 2 mrad of noise. Each stage
+scores a coarse grid, starts trust-region least squares (lmfit) from the three best points and
+keeps the lowest cost; the later stages hold earlier estimates fixed. Identifiability comes from
+the Jacobian of the residuals with each column scaled by its search range. The timestep check
+reruns the same actions at 1.5 ms and 0.75 ms physics steps with the 15 ms control period fixed.
+
+The SQL assistant never runs text from the question. The parser builds a query from linked
+columns, stored values, aggregate words, grouping phrases and numeric comparisons; the validator
+then requires a single statement (sqlparse), a DuckDB SELECT with no DDL, DML, PRAGMA, COPY,
+SET or ATTACH node (sqlglot), only known tables and columns, adds a LIMIT of 1,000 and runs it on
+a read-only connection. Write requests are refused before parsing. No language model is used:
+none could be downloaded in the environment this was built in, and the deterministic parser
+keeps the assistant and its tests offline. The labelled questions were split into dev and test
+and the test split was written before the parser's lexicon was tuned on dev.
+
+Step four. The vectorised runs step eight environments inside the training process
+(Stable-Baselines3's DummyVecEnv) and give each its own curriculum; with `n_steps` 256 an update
+still sees 2,048 samples in minibatches of 256 for 10 epochs, so only collection changed. The
+throughput benchmark pins the curriculum to its last stage, takes a 2,048-step warm-up that is
+not timed and then times 8,192 rollout steps or three whole PPO iterations; each mode starts from
+a fresh policy and environment. The terrain fix is the numba backend of the OpenSimplex package,
+installed alongside it; nothing in this repo changed the noise itself, and a check shows the
+height fields are identical. The ONNX export goes through the torch.export-based exporter
+(opset 17) with a dynamic batch dimension. The runtime keeps a short history of measurements
+and builds each policy input from the newest packet of every sensor group, or an older one when a
+delay is injected; freshness is judged on simulator time so results do not depend on how fast the
+machine is, while inference latency is real wall time. Gravity compensation is an exact rotation
+of the late gravity vector by the late gyro rate over the delay (Rodrigues' formula). Latency
+quantiles come from a DDSketch with 1% relative accuracy over 2,000 calls after 200 warm-up calls,
+one thread. Drift is the mean absolute z-score of each observation block against the normaliser
+frozen in the export.
 
 ## Testing
 
@@ -634,27 +1223,50 @@ ruff check src tests scripts && ruff format --check src tests scripts
 pytest --cov=robot_learning
 ```
 
-86 tests, 93% line coverage, about 90 s on a 2-core CPU (the MCP sweep tests train real tiny
-runs through the tools). Step one's tests cover the schema and actuator map, seeded determinism,
-every safety stop condition and its latching, the hardware gate, ledger guards, telemetry merges,
-each health rule firing and staying quiet, bootstrap intervals, the full train, resume, evaluate,
-reload-parity, benchmark and dashboard loop, and regressions for both training-loop bugs. Step two
-adds the HomeStride observation contract (torso height must not be in it), the per-action joint
-check, reward-term logging and weight scaling, command schedules and pushes, terrain, earned and
-forced curriculum promotions and their survival across a resume, every scenario's success rule,
-each reward-hacking flag firing and staying quiet, the switcher, the MCP tool guardrails, a
-train / evaluate / inspect round trip through the server, both sweeps run to the end and resumed
-from a session too short to do anything, the agent's rejection and tie-break rules, the
-update-size and replication decision rules, and the step-two report on synthetic run folders.
+167 tests (one skips on machines without EGL), 94% line coverage, about 150 s on a 2-core CPU (the
+MCP sweep tests train real tiny runs through the tools). Step one's tests cover the schema and
+actuator map, seeded determinism, every safety stop condition and its latching, the hardware
+gate, ledger guards, telemetry merges, each health rule firing and staying quiet, bootstrap
+intervals, the full train, resume, evaluate, reload-parity, benchmark and dashboard loop, and
+regressions for both training-loop bugs. Step two adds the HomeStride observation contract
+(torso height must not be in it), the per-action joint check, reward-term logging, command
+schedules and pushes, terrain, curriculum promotions across a resume, every scenario's success
+rule, each reward-hacking flag, the switcher, the MCP tool guardrails, both sweeps run to the end
+and resumed, and the step-two report. Step three adds draws landing inside the training ranges
+and outside them for the held-out bands, consistent mass and inertia after every draw, friction
+scaling every geom, reproducible per-body jitter, the actuator lag, sensor delay that never
+delays the command, noise that never touches the command or contacts, episode replay from the
+recorded dynamics, a nominal env matching the plain one bit for bit, the KL rule's shrink, grow
+and clamp cases, the step-two config hash staying put, a randomised KL-adaptive run that pauses,
+resumes with its saved rate and logs every episode's dynamics, dropping telemetry rows from a lost
+session, paired seeds in the dynamics suites, identification recovering friction and lag while
+the gantry stays blind to friction and payload, the timestep check, the analyst's Holm
+correction and support rule, every validator rejection (DDL, two statements, unknown column or
+table, unparsable text), refusals, the grounded parser beating the keyword one on the dev split,
+the analysis database build and the step-three report on synthetic run folders. Step four
+adds the old config hashes staying put, per-env curriculum budgets, a vectorised tiny run with
+one curriculum per environment, a fine-tune that starts exactly where its source ended, ONNX
+parity on a tiny policy including saturated inputs, the export CLI failing on a parity breach,
+the checksum loader refusing a changed file, replay reproducing the evaluated episode, the
+observation pipeline (exact delays, compensation, gravity rotation), the runtime matching the
+evaluator step for step, the freshness guard, the incident CLI, every monitoring rule quiet and
+firing, the Prometheus file, the dashboard frames and snapshot, the throughput benchmark end to
+end and the step-four report on synthetic run folders.
 CI runs lint and tests on every push and pull request; on `main` it also runs the smoke checks,
 a 4,096-step PPO run, reload parity, the baselines and the report, then a 1,024-step HomeStride
-run with its scenario evaluation, and uploads all of it as an artifact.
+run with its scenario evaluation, exports that run to ONNX, replays it through the ONNX
+backend, probes it and runs a two-mode throughput measurement, and uploads all of it as an
+artifact.
 
 ## Credits
 
 The Humanoid model and environment come from Gymnasium (Farama Foundation, MIT), simulated with
 MuJoCo (Apache-2.0). PPO is from Stable-Baselines3 (MIT). The MCP server and client use FastMCP
-(Apache-2.0) and the terrain uses OpenSimplex (MIT). No external dataset is used. Full list in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+(Apache-2.0) and the terrain uses OpenSimplex (MIT). Step three adds SciPy (BSD-3-Clause), lmfit
+(BSD-3-Clause), SALib (MIT), statsmodels (BSD-3-Clause), sqlglot (MIT) and sqlparse
+(BSD-3-Clause). Step four adds numba (BSD-2-Clause), ONNX (Apache-2.0), onnxscript (MIT), ONNX
+Runtime (MIT), DDSketch (Apache-2.0) and prometheus_client (Apache-2.0). No external dataset is
+used. Full list in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ## License
 

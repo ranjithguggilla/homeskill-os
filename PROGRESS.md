@@ -95,12 +95,121 @@ Carried into step 3, to be done first and reported there:
 4. Rerun the step-two numbers on the 4-core aarch64 VM once it is reachable, so the HomeStride
    steps share one machine for wall-clock comparisons.
 
-### Steps 3 and 4
+### Step 3: KL-adaptive fix attempt, reality gap, system identification, analyst and SQL
 
-| Step | Content | Status |
+Training note: the 4-core aarch64 VM was reachable for this step, but its 180 s shell limit
+would have split each 921,600-step run into about twenty polled sessions, so all six runs
+trained on the same 2-core x86_64 machine as step two (hardware recorded per run). The cloud
+machine restarted once mid-training; the runs resumed from their last `latest/` checkpoint and
+the telemetry rows the lost session had written past it were dropped (a new `truncate_after`
+step on resume, with a test), so no update is counted twice.
+
+| Milestone | Status | Evidence |
 |---|---|---|
-| 3 | KL-adaptive rerun (carried), domain randomisation, held-out dynamics, synthetic system identification; data analyst and text-to-SQL over telemetry | planned |
-| 4 | Vectorised throughput, ONNX export and parity, replay CLI, model card, incident report, final 5-seed gates | planned |
+| KL-adaptive learning rate (target 0.02, factor 1.5, bounds 1e-5 to 1e-3), resume-safe | implemented and tested | `policies/ppo.py`, `tests/test_kl_adaptive.py` |
+| Fix attempt for the step-two gates (carried item 1): unified policy, 921,600 steps x 3 seeds | benchmarked (S1) | KL per update 0.98-1.12 -> 0.031-0.034, clip fraction 0.79 -> 0.33-0.35; upright time not better: -0.049 s [-0.081, -0.015] over 810 paired episodes; all gates still 0 |
+| Transition and push metrics once episodes pass 3 s (carried item 2) | blocked by survival | 1 of 270 transition/push episodes passes 3 s (KL-adaptive), 6 of 270 (randomised); settle times stay unmeasured |
+| Slip ablation re-test on more seeds (carried item 3) | benchmarked (S1) | seeds 3 and 4 added: no_slip +0.007 over full at 0.5 pooled SE, not adopted; the next sweep uses two seeds per variant at the first rung |
+| Step-two numbers on the aarch64 VM (carried item 4) | carried to step 4 | step 4 measures throughput on that VM anyway; the reruns go there |
+| Reality-gap model: mass with consistent inertia, payload, friction, damping, strength, actuator lag, IMU and joint noise, gyro bias, delay | implemented and tested (S0) | `physics/randomization.py`, 10 tests |
+| Training ranges and separate held-out bands, sampled parameters and seeds recorded per episode | implemented and tested | `train_episodes` table, 2,363 last-stage episodes analysed |
+| Timestep check (3 ms vs 1.5 ms vs 0.75 ms at the same 15 ms control period) | benchmarked (S0) | worst RMS 0.0068 rad (gantry), 0.0053 m (floor) at 3 ms |
+| Nominal-only vs randomised training (matched 921,600 steps x 3 seeds), held-out bands, nominal trade-off | benchmarked (S2) | held-out bands +0.35 s [+0.30, +0.40] upright; nominal -0.02 s [-0.07, +0.05]; success 0 for both |
+| Synthetic system identification: hidden robots, gantry / drag / floor traces, grid + bounded least squares, held-out commands, identifiability | benchmarked (S0) | held-out trace error cut 71-88% vs the nominal model over 5 hidden robots; mass, strength and damping only identifiable as ratios (ratio error under 1.8%, absolute mass error up to 16%) |
+| Data analyst with tested findings (Wilcoxon + Holm, OLS with HC3, Sobol) | benchmarked | 47 tests, 6 supported; `reports/step3/findings.json` |
+| Text-to-SQL over the telemetry database with schema grounding and validation | benchmarked (S0) | test split 21/22 vs keyword baseline 5/22; 4 of 4 unsafe requests refused, 0 false refusals |
+
+Incidents found in this step:
+
+1. Friction randomisation did nothing below 1.0: MuJoCo uses the larger coefficient of a contact
+   pair and only the floor was scaled. The system identification sensitivity check showed
+   exactly zero friction sensitivity on the drag traces. Fixed (every geom is scaled), test
+   added, and the randomised runs, then five minutes old, were restarted.
+2. The first system identification fitted two 2 s traces per experiment and stopped in local
+   minima (held-out error 9-24x the noise floor, kept in `reports/step3/sysid_2s_traces.json`).
+   Three 1 s windows and three starts per stage brought it to 1.8-7x.
+3. The first Sobol pass gave every design row its own start state, so start-state noise swamped
+   the parameters (all total indices near 1, intervals +-0.5 to 0.8; kept in
+   `reports/step3/sobol_first_pass/`). Rerun with one fixed start state.
+4. A machine restart in the middle of training left telemetry rows past the last checkpoint;
+   resumed runs now drop them before continuing.
+
+Gates after step 3:
+
+| Gate | Target | Reading | Verdict |
+|---|---|---|---|
+| Stand 10 s | at least 90% of nominal episodes | 0 of 90 KL-adaptive, 0 of 90 randomised | missed |
+| Walk | RMS speed error at most 0.25 m/s in at least 80% of 10 s episodes | 0 of 180 for both | missed |
+| Running | gait criterion | 0 of 90 for both | missed |
+| Randomisation | randomised held-out success +10 points over nominal-only, or a reported no gain with the trade-off | success 0 vs 0 (no gain); upright +0.35 s on held-out bands, -0.02 s on nominal | missed on success, trade-off reported |
+| Episode counts | at least 30 per scenario per final seed | exactly 30 | met |
+
+Diagnosis: the KL-adaptive rate did what it was meant to (KL near the target for the whole run)
+and changed nothing on the task, so the update size was not what kept the policy down. Every
+learned policy still falls at 1.7 to 1.9 s, about 0.3 s later than the privileged PD hold. The
+remaining suspects are sample budget (921,600 steps is small for this body; the parallel-env
+throughput work in step 4 is the way to buy more) and the body itself (sphere feet, no ankles).
+
+Carried into step 4, done first and reported there:
+
+1. A longer unified KL-adaptive run using the vectorised environments step 4 measures (at least
+   4x the steps), same held-out suite, as the next fix attempt for the stand and walk gates.
+2. Transition settle times and push recovery, still waiting on survival past 3 s.
+3. The step-two and step-three throughput numbers on the 4-core aarch64 VM.
+
+### Step 4: long fix attempt, throughput, ONNX export, sensor-delay incident, five-seed finals
+
+Training note: the long runs and the learning-curve study trained on the 2-core x86_64 machine,
+two runs at a time (seeds 0 to 2 of the long run, all 921,600-step runs); seeds 3 and 4 of the
+long run, the extra seeds of the step-two and step-three arms and the delay fine-tune trained on
+the 4-core aarch64 VM in 140 s resumable sessions. Hardware is recorded per run and no
+wall-clock number crosses machines. Exports, held-out and dynamics evaluations of the final
+policies, the throughput study and the incident ran on the VM.
+
+| Milestone | Status | Evidence |
+|---|---|---|
+| Carried item 1: unified KL-adaptive run at 4x the steps (3,686,400) from 8 in-process envs, 5 seeds | benchmarked (S1) | first successes in the project: stand 113 of 150, walk_0.5 120 of 150, walk_1.0 60 of 150; +6.6 s upright [6.45, 6.75] over the 921,600-step policies on 1,350 paired episodes |
+| Carried item 2: transition settle times and push recovery | benchmarked (S1) | transitions survive 15 s in 129 of 150 and succeed in 47; no episode settles all four speed changes within 0.2 m/s (the 1.0 m/s segment is never tracked that closely); pushes recovered 10 of 150 standing, 18 of 150 walking |
+| Carried item 3: step-two and step-three throughput on the aarch64 VM | benchmarked | both configs, 6 modes x 2 measures x 5 repeats, `reports/step4/throughput.json` |
+| Profiling: terrain noise was 0.5 s per reset in pure Python | fixed and benchmarked | JIT backend, identical values (max abs diff 0.0); 6.6x rollout, 3.95x PPO on the VM; 122 -> 707 steps/s for hs_unified_kl on the x86_64 machine |
+| Vectorised training: per-env curricula, in-process envs, unchanged update size | implemented and tested | `common/config.py` (`vec_env`), `policies/ppo.py`, old config hashes pinned by a test |
+| Throughput: sequential vs 1, 4, 8 envs, in-process and subprocess, warm-up, medians and spread | benchmarked | PPO iterations 1.69x (8 in-process), 2.29x (8 subprocess) |
+| Learning curves against steps and wall time; samples- and time-to-threshold | benchmarked (S1) | 1 env and 8 envs never reach the 2.25 s threshold in 921,600 steps; the long runs reach it at 1.22M-1.86M steps; 8 envs finished the same 921,600 steps 1.62x sooner on the same machine |
+| ONNX export of actor plus frozen normalisation, parity test, checksum-verified loader | benchmarked (S1) | worst max abs action difference 1.19e-6 over 5 seeds (gate 1e-4) |
+| Replay CLI and sim-labelled videos (stand, walk, transitions, push failure, delay failure) | implemented and tested | `replay.py`, `assets/hs4_*.gif` |
+| Model cards | implemented | `reports/step4/exports/*/MODEL_CARD.md` |
+| Incident: sensor delay reproduced, isolated, fixed, regression-tested (S3) | benchmarked | `reports/step4/INCIDENT_sensor_delay.md`; 76.3% -> 16.3% at 15 ms; joints are the culprit; compensation adopted by the written rule (+12.3 points, mixed per seed); guard turns 262 falls into 300 stops |
+| Delay-randomised fine-tune of one seed (incident fix attempt) | benchmarked (S1) | not adopted: nominal stand 27 -> 0 of 30, 1.7% at 15 ms |
+| Exported-policy monitoring: latency sketches, drift, six health rules, Prometheus file, Panel dashboard | implemented and tested | `deploy/monitor.py`, `deploy/dashboard.py`, `reports/step4/monitor.duckdb`, `policy_metrics.prom` |
+| Research note | written | `reports/step4/RESEARCH_NOTE.md` |
+| Five-seed finals of every gate | benchmarked | table below |
+
+Gates after step 4 (five final seeds, 30 episodes per scenario per seed):
+
+| Gate | Target | Reading | Verdict |
+|---|---|---|---|
+| Stand 10 s | at least 90% of nominal episodes | 113 of 150, 75.3% [68.0, 82.0]; per seed 30, 27, 11, 15, 30 | missed |
+| Walk | RMS speed error at most 0.25 m/s in at least 80% of 10 s episodes | 180 of 300, 60.0% (0.5 m/s 120 of 150, 1.0 m/s 60 of 150) | missed |
+| Unified vs separate (step-two policies, now 5 seeds) | per-command success and transition quality | success 0 for both; separate 0.08 s shorter upright [-0.11, -0.05] over 1,350 pairs; transitions never reached by either | reported |
+| Running | gait criterion (80% used) | 0 of 150 | missed |
+| Randomisation (step-three arms, now 5 seeds) | +10 points held-out success, or no gain with the trade-off | success 0 vs 0; upright +0.32 s [0.28, 0.37] on held-out bands, +0.01 s [-0.04, +0.05] nominal | missed, trade-off reported |
+| Throughput | at least 1.5x steps per second from vectorisation | 1.69x (8 in-process), 2.29x (8 subprocess), PPO iterations, VM | met |
+| ONNX parity | max abs action difference at most 1e-4 (FP32) | 1.19e-6 worst of 5 | met |
+| Episode counts | at least 30 per scenario per final seed | exactly 30 for all 45 seed-scenario pairs | met |
+
+Diagnosis for the gates still missed: sample budget was the bottleneck for staying up (the
+long run is the first change that moved any gate), and now the spread between seeds is the
+problem. Two seeds stand in every episode and two do not; one learned to ignore the walk
+command (flagged by the reward-hacking check at 0.49). Walking at 1.0 m/s undershoots (0.64 m/s
+mean) and running fails on speed, not gait: aerial phases come 3.7 times a second, but the
+robot only reaches 0.82 m/s of the commanded 1.5 (RMS error 0.70). HomeStride's four planned
+steps are done; these gates carry into MotionBridge, which moves to the G1 body with real feet:
+
+1. Rerun the stand / walk / running gates on the G1 locomotion controller (MotionBridge steps 7
+   and 8) with the long budget and sensing randomised from the start.
+2. Seed spread: report the fraction of seeds that pass, not only pooled rates, and test whether
+   a longer stand stage or a command-following term removes the ignore-command mode.
+3. Push recovery and the 15 ms delay stay on the regression list for every new policy.
 
 ## MotionBridge (retargeting and loco-manipulation)
 
