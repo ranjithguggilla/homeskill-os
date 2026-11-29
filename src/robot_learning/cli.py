@@ -18,6 +18,7 @@ COMMANDS = (
     "export",
     "replay",
     "throughput",
+    "report_step5",
 )
 MODULES = {
     "sweep": "agents.sweep",
@@ -27,6 +28,10 @@ MODULES = {
     "monitor": "deploy.monitor",
     "incident": "deploy.incident",
     "export-dashboard": "deploy.dashboard",
+    "asset": "motion.asset",
+    "kinematics": "motion.checks",
+    "skeleton": "motion.skeleton",
+    "assistant": "assistant.evaluate",
 }
 
 

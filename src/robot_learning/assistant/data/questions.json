@@ -1,0 +1,1387 @@
+[
+ {
+  "category": "asset",
+  "phrasing": "literal",
+  "question": "What is the range of left_knee_joint?",
+  "gold": [
+   "projects/02_motionbridge/G1_MODEL.md#left-knee-joint",
+   "projects/02_motionbridge/G1_HANDS_MODEL.md#left-knee-joint"
+  ],
+  "answer": [
+   "-0.0873",
+   "2.8798"
+  ],
+  "id": "q000",
+  "split": "dev"
+ },
+ {
+  "category": "asset",
+  "phrasing": "paraphrase",
+  "question": "How far can the left knee bend, in degrees?",
+  "gold": [
+   "projects/02_motionbridge/G1_MODEL.md#left-knee-joint",
+   "projects/02_motionbridge/G1_HANDS_MODEL.md#left-knee-joint"
+  ],
+  "answer": [
+   "165.0"
+  ],
+  "id": "q001",
+  "split": "test"
+ },
+ {
+  "category": "asset",
+  "phrasing": "literal",
+  "question": "What is the torque limit of right_hip_roll_joint?",
+  "gold": [
+   "projects/02_motionbridge/G1_MODEL.md#right-hip-roll-joint",
+   "projects/02_motionbridge/G1_HANDS_MODEL.md#right-hip-roll-joint"
+  ],
+  "answer": [
+   "139.0 Nm"
+  ],
+  "id": "q002",
+  "split": "test"
+ },
+ {
+  "category": "asset",
+  "phrasing": "paraphrase",
+  "question": "How much torque can the right hip roll motor produce?",
+  "gold": [
+   "projects/02_motionbridge/G1_MODEL.md#right-hip-roll-joint",
+   "projects/02_motionbridge/G1_HANDS_MODEL.md#right-hip-roll-joint"
+  ],
+  "answer": [
+   "139.0 Nm"
+  ],
+  "id": "q003",
+  "split": "dev"
+ },
+ {
+  "category": "asset",
+  "phrasing": "literal",
+  "question": "What axis does left_elbow_joint rotate about?",
+  "gold": [
+   "projects/02_motionbridge/G1_MODEL.md#left-elbow-joint",
+   "projects/02_motionbridge/G1_HANDS_MODEL.md#left-elbow-joint"
+  ],
+  "answer": [
+   "[0.0, 1.0, 0.0]"
+  ],
+  "id": "q004",
+  "split": "test"
+ },
+ {
+  "category": "asset",
+  "phrasing": "paraphrase",
+  "question": "Which way does the left elbow hinge point?",
+  "gold": [
+   "projects/02_motionbridge/G1_MODEL.md#left-elbow-joint",
+   "projects/02_motionbridge/G1_HANDS_MODEL.md#left-elbow-joint"
+  ],
+  "answer": [
+   "[0.0, 1.0, 0.0]"
+  ],
+  "id": "q005",
+  "split": "test"
+ },
+ {
+  "category": "asset",
+  "phrasing": "literal",
+  "question": "What is the qpos index of waist_yaw_joint?",
+  "gold": [
+   "projects/02_motionbridge/G1_MODEL.md#waist-yaw-joint",
+   "projects/02_motionbridge/G1_HANDS_MODEL.md#waist-yaw-joint"
+  ],
+  "answer": [
+   "qpos index 19"
+  ],
+  "id": "q006",
+  "split": "dev"
+ },
+ {
+  "category": "asset",
+  "phrasing": "paraphrase",
+  "question": "Where in the position vector does the waist yaw angle live?",
+  "gold": [
+   "projects/02_motionbridge/G1_MODEL.md#waist-yaw-joint",
+   "projects/02_motionbridge/G1_HANDS_MODEL.md#waist-yaw-joint"
+  ],
+  "answer": [
+   "qpos index 19"
+  ],
+  "id": "q007",
+  "split": "test"
+ },
+ {
+  "category": "asset",
+  "phrasing": "literal",
+  "question": "What is the range of left_wrist_pitch_joint?",
+  "gold": [
+   "projects/02_motionbridge/G1_MODEL.md#left-wrist-pitch-joint",
+   "projects/02_motionbridge/G1_HANDS_MODEL.md#left-wrist-pitch-joint"
+  ],
+  "answer": [
+   "-1.6144",
+   "1.6144"
+  ],
+  "id": "q008",
+  "split": "test"
+ },
+ {
+  "category": "asset",
+  "phrasing": "paraphrase",
+  "question": "How far can the left wrist tilt up and down?",
+  "gold": [
+   "projects/02_motionbridge/G1_MODEL.md#left-wrist-pitch-joint",
+   "projects/02_motionbridge/G1_HANDS_MODEL.md#left-wrist-pitch-joint"
+  ],
+  "answer": [
+   "-92.5",
+   "92.5"
+  ],
+  "id": "q009",
+  "split": "dev"
+ },
+ {
+  "category": "asset",
+  "phrasing": "literal",
+  "question": "What is the torque limit of left_wrist_yaw_joint?",
+  "gold": [
+   "projects/02_motionbridge/G1_MODEL.md#left-wrist-yaw-joint",
+   "projects/02_motionbridge/G1_HANDS_MODEL.md#left-wrist-yaw-joint"
+  ],
+  "answer": [
+   "5.0 Nm"
+  ],
+  "id": "q010",
+  "split": "test"
+ },
+ {
+  "category": "asset",
+  "phrasing": "paraphrase",
+  "question": "Which wrist motors are the weakest and how strong are they?",
+  "gold": [
+   "projects/02_motionbridge/G1_MODEL.md#left-wrist-yaw-joint",
+   "projects/02_motionbridge/G1_HANDS_MODEL.md#left-wrist-yaw-joint",
+   "projects/02_motionbridge/G1_MODEL.md#left-wrist-pitch-joint",
+   "projects/02_motionbridge/G1_HANDS_MODEL.md#left-wrist-pitch-joint",
+   "projects/02_motionbridge/G1_MODEL.md#right-wrist-yaw-joint",
+   "projects/02_motionbridge/G1_HANDS_MODEL.md#right-wrist-yaw-joint",
+   "projects/02_motionbridge/G1_MODEL.md#right-wrist-pitch-joint",
+   "projects/02_motionbridge/G1_HANDS_MODEL.md#right-wrist-pitch-joint"
+  ],
+  "answer": [
+   "5.0 Nm"
+  ],
+  "id": "q011",
+  "split": "test"
+ },
+ {
+  "category": "asset",
+  "phrasing": "literal",
+  "question": "What is the range of right_hip_roll_joint?",
+  "gold": [
+   "projects/02_motionbridge/G1_MODEL.md#right-hip-roll-joint",
+   "projects/02_motionbridge/G1_HANDS_MODEL.md#right-hip-roll-joint"
+  ],
+  "answer": [
+   "-2.9671",
+   "0.5236"
+  ],
+  "id": "q012",
+  "split": "dev"
+ },
+ {
+  "category": "asset",
+  "phrasing": "paraphrase",
+  "question": "How far can the right leg swing out sideways at the hip?",
+  "gold": [
+   "projects/02_motionbridge/G1_MODEL.md#right-hip-roll-joint",
+   "projects/02_motionbridge/G1_HANDS_MODEL.md#right-hip-roll-joint"
+  ],
+  "answer": [
+   "-170.0"
+  ],
+  "id": "q013",
+  "split": "test"
+ },
+ {
+  "category": "asset",
+  "phrasing": "literal",
+  "question": "What is the range of waist_pitch_joint?",
+  "gold": [
+   "projects/02_motionbridge/G1_MODEL.md#waist-pitch-joint",
+   "projects/02_motionbridge/G1_HANDS_MODEL.md#waist-pitch-joint"
+  ],
+  "answer": [
+   "-0.5200",
+   "0.5200"
+  ],
+  "id": "q014",
+  "split": "test"
+ },
+ {
+  "category": "asset",
+  "phrasing": "paraphrase",
+  "question": "How much can the torso lean forward at the waist?",
+  "gold": [
+   "projects/02_motionbridge/G1_MODEL.md#waist-pitch-joint",
+   "projects/02_motionbridge/G1_HANDS_MODEL.md#waist-pitch-joint"
+  ],
+  "answer": [
+   "0.5200"
+  ],
+  "id": "q015",
+  "split": "dev"
+ },
+ {
+  "category": "asset",
+  "phrasing": "literal",
+  "question": "What is the parent body of left_ankle_roll_link?",
+  "gold": [
+   "projects/02_motionbridge/G1_MODEL.md#left-ankle-roll-joint",
+   "projects/02_motionbridge/G1_HANDS_MODEL.md#left-ankle-roll-joint"
+  ],
+  "answer": [
+   "left_ankle_pitch_link"
+  ],
+  "id": "q016",
+  "split": "test"
+ },
+ {
+  "category": "asset",
+  "phrasing": "paraphrase",
+  "question": "Which link does the left foot roll joint attach to?",
+  "gold": [
+   "projects/02_motionbridge/G1_MODEL.md#left-ankle-roll-joint",
+   "projects/02_motionbridge/G1_HANDS_MODEL.md#left-ankle-roll-joint"
+  ],
+  "answer": [
+   "left_ankle_pitch_link"
+  ],
+  "id": "q017",
+  "split": "test"
+ },
+ {
+  "category": "asset",
+  "phrasing": "literal",
+  "question": "What is the armature of right_shoulder_yaw_joint?",
+  "gold": [
+   "projects/02_motionbridge/G1_MODEL.md#right-shoulder-yaw-joint",
+   "projects/02_motionbridge/G1_HANDS_MODEL.md#right-shoulder-yaw-joint"
+  ],
+  "answer": [
+   "Armature 0.01"
+  ],
+  "id": "q018",
+  "split": "dev"
+ },
+ {
+  "category": "asset",
+  "phrasing": "paraphrase",
+  "question": "What friction loss does the right shoulder yaw have?",
+  "gold": [
+   "projects/02_motionbridge/G1_MODEL.md#right-shoulder-yaw-joint",
+   "projects/02_motionbridge/G1_HANDS_MODEL.md#right-shoulder-yaw-joint"
+  ],
+  "answer": [
+   "0.3 Nm"
+  ],
+  "id": "q019",
+  "split": "test"
+ },
+ {
+  "category": "asset",
+  "phrasing": "literal",
+  "question": "What is the physics timestep of the g1 model?",
+  "gold": [
+   "projects/02_motionbridge/G1_MODEL.md#timing-and-size",
+   "projects/02_motionbridge/G1_HANDS_MODEL.md#timing-and-size"
+  ],
+  "answer": [
+   "0.002 s"
+  ],
+  "id": "q020",
+  "split": "test"
+ },
+ {
+  "category": "asset",
+  "phrasing": "paraphrase",
+  "question": "How often does the G1 simulation step?",
+  "gold": [
+   "projects/02_motionbridge/G1_MODEL.md#timing-and-size",
+   "projects/02_motionbridge/G1_HANDS_MODEL.md#timing-and-size"
+  ],
+  "answer": [
+   "0.002 s"
+  ],
+  "id": "q021",
+  "split": "dev"
+ },
+ {
+  "category": "asset",
+  "phrasing": "literal",
+  "question": "Which integrator does the g1 model use?",
+  "gold": [
+   "projects/02_motionbridge/G1_MODEL.md#timing-and-size",
+   "projects/02_motionbridge/G1_HANDS_MODEL.md#timing-and-size"
+  ],
+  "answer": [
+   "IMPLICITFAST"
+  ],
+  "id": "q022",
+  "split": "test"
+ },
+ {
+  "category": "asset",
+  "phrasing": "literal",
+  "question": "What is the total mass of the g1 model?",
+  "gold": [
+   "projects/02_motionbridge/G1_MODEL.md#timing-and-size"
+  ],
+  "answer": [
+   "33.3411 kg"
+  ],
+  "id": "q023",
+  "split": "test"
+ },
+ {
+  "category": "asset",
+  "phrasing": "paraphrase",
+  "question": "How heavy is the robot with the three-finger hands?",
+  "gold": [
+   "projects/02_motionbridge/G1_HANDS_MODEL.md#timing-and-size"
+  ],
+  "answer": [
+   "34.3942 kg"
+  ],
+  "id": "q024",
+  "split": "dev"
+ },
+ {
+  "category": "asset",
+  "phrasing": "literal",
+  "question": "How many actuators does g1_hands have?",
+  "gold": [
+   "projects/02_motionbridge/G1_HANDS_MODEL.md#timing-and-size"
+  ],
+  "answer": [
+   "nu = 43"
+  ],
+  "id": "q025",
+  "split": "test"
+ },
+ {
+  "category": "asset",
+  "phrasing": "literal",
+  "question": "What height is the pelvis in the stand keyframe?",
+  "gold": [
+   "projects/02_motionbridge/G1_MODEL.md#stand-keyframe",
+   "projects/02_motionbridge/G1_HANDS_MODEL.md#stand-keyframe"
+  ],
+  "answer": [
+   "0.79 m"
+  ],
+  "id": "q026",
+  "split": "test"
+ },
+ {
+  "category": "asset",
+  "phrasing": "paraphrase",
+  "question": "How high does the hip sit when the robot starts standing?",
+  "gold": [
+   "projects/02_motionbridge/G1_MODEL.md#stand-keyframe",
+   "projects/02_motionbridge/G1_HANDS_MODEL.md#stand-keyframe"
+  ],
+  "answer": [
+   "0.79 m"
+  ],
+  "id": "q027",
+  "split": "dev"
+ },
+ {
+  "category": "asset",
+  "phrasing": "literal",
+  "question": "What is the elbow angle in the stand keyframe?",
+  "gold": [
+   "projects/02_motionbridge/G1_MODEL.md#stand-keyframe",
+   "projects/02_motionbridge/G1_HANDS_MODEL.md#stand-keyframe"
+  ],
+  "answer": [
+   "1.28"
+  ],
+  "id": "q028",
+  "split": "test"
+ },
+ {
+  "category": "asset",
+  "phrasing": "literal",
+  "question": "What are the actuator semantics of the g1 position servos?",
+  "gold": [
+   "projects/02_motionbridge/G1_MODEL.md#actuators",
+   "projects/02_motionbridge/G1_HANDS_MODEL.md#actuators"
+  ],
+  "answer": [
+   "kp = 500",
+   "dampratio = 1"
+  ],
+  "id": "q029",
+  "split": "test"
+ },
+ {
+  "category": "asset",
+  "phrasing": "paraphrase",
+  "question": "Does a control value mean a torque or a target angle on this robot?",
+  "gold": [
+   "projects/02_motionbridge/G1_MODEL.md#actuators",
+   "projects/02_motionbridge/G1_HANDS_MODEL.md#actuators"
+  ],
+  "answer": [
+   "target angle in radians"
+  ],
+  "id": "q030",
+  "split": "dev"
+ },
+ {
+  "category": "asset",
+  "phrasing": "literal",
+  "question": "What quaternion order does the g1 model use?",
+  "gold": [
+   "projects/02_motionbridge/G1_MODEL.md#units-and-conventions",
+   "projects/02_motionbridge/G1_HANDS_MODEL.md#units-and-conventions"
+  ],
+  "answer": [
+   "w, x, y, z"
+  ],
+  "id": "q031",
+  "split": "test"
+ },
+ {
+  "category": "asset",
+  "phrasing": "paraphrase",
+  "question": "Is the free joint angular velocity expressed in the world or the pelvis frame?",
+  "gold": [
+   "projects/02_motionbridge/G1_MODEL.md#units-and-conventions",
+   "projects/02_motionbridge/G1_HANDS_MODEL.md#units-and-conventions"
+  ],
+  "answer": [
+   "pelvis frame"
+  ],
+  "id": "q032",
+  "split": "test"
+ },
+ {
+  "category": "asset",
+  "phrasing": "literal",
+  "question": "Which sensors are mounted at imu_in_torso?",
+  "gold": [
+   "projects/02_motionbridge/G1_MODEL.md#sensors",
+   "projects/02_motionbridge/G1_HANDS_MODEL.md#sensors"
+  ],
+  "answer": [
+   "imu-torso-angular-velocity",
+   "imu-torso-linear-acceleration"
+  ],
+  "id": "q033",
+  "split": "dev"
+ },
+ {
+  "category": "asset",
+  "phrasing": "paraphrase",
+  "question": "What is the gyro noise level on the robot's IMUs?",
+  "gold": [
+   "projects/02_motionbridge/G1_MODEL.md#sensors",
+   "projects/02_motionbridge/G1_HANDS_MODEL.md#sensors"
+  ],
+  "answer": [
+   "noise 0.0005"
+  ],
+  "id": "q034",
+  "split": "test"
+ },
+ {
+  "category": "asset",
+  "phrasing": "literal",
+  "question": "What is the range of right_hand_thumb_2_joint?",
+  "gold": [
+   "projects/02_motionbridge/G1_HANDS_MODEL.md#right-hand-thumb-2-joint"
+  ],
+  "answer": [
+   "-1.7453",
+   "0.0000"
+  ],
+  "id": "q035",
+  "split": "test"
+ },
+ {
+  "category": "asset",
+  "phrasing": "paraphrase",
+  "question": "How strong is the motor on the left index finger base?",
+  "gold": [
+   "projects/02_motionbridge/G1_HANDS_MODEL.md#left-hand-index-0-joint"
+  ],
+  "answer": [
+   "1.4 Nm"
+  ],
+  "id": "q036",
+  "split": "dev"
+ },
+ {
+  "category": "asset",
+  "phrasing": "literal",
+  "question": "Where is the left_hand site on the g1 model?",
+  "gold": [
+   "projects/02_motionbridge/G1_MODEL.md#sites"
+  ],
+  "answer": [
+   "left_wrist_yaw_link"
+  ],
+  "id": "q037",
+  "split": "test"
+ },
+ {
+  "category": "asset",
+  "phrasing": "literal",
+  "question": "Which bodies does the g1_hands model add for the hands?",
+  "gold": [
+   "projects/02_motionbridge/G1_HANDS_MODEL.md#bodies"
+  ],
+  "answer": [
+   "left_hand_thumb_0_link"
+  ],
+  "id": "q038",
+  "split": "test"
+ },
+ {
+  "category": "asset",
+  "phrasing": "literal",
+  "question": "What licence is the unitree_g1 Menagerie model released under?",
+  "gold": [
+   "third_party/mujoco_menagerie/unitree_g1/README.md#license"
+  ],
+  "answer": [
+   "BSD-3-Clause"
+  ],
+  "id": "q039",
+  "split": "dev"
+ },
+ {
+  "category": "asset",
+  "phrasing": "paraphrase",
+  "question": "What changed in the most recent revision of the G1 asset?",
+  "gold": [
+   "third_party/mujoco_menagerie/unitree_g1/CHANGELOG.md#2026-11-02"
+  ],
+  "answer": [
+   "forcerange"
+  ],
+  "id": "q040",
+  "split": "test"
+ },
+ {
+  "category": "asset",
+  "phrasing": "paraphrase",
+  "question": "Were the position actuator gains in the G1 model tuned?",
+  "gold": [
+   "third_party/mujoco_menagerie/unitree_g1/README.md#mjcf-derivation-steps"
+  ],
+  "answer": [
+   "needs tuning"
+  ],
+  "id": "q041",
+  "split": "test"
+ },
+ {
+  "category": "docs",
+  "phrasing": "literal",
+  "question": "What does the timestep attribute of option do and what is its default?",
+  "gold": [
+   "mujoco/doc/XMLreference.rst#option-timestep"
+  ],
+  "answer": [
+   "0.002"
+  ],
+  "id": "q042",
+  "split": "dev"
+ },
+ {
+  "category": "docs",
+  "phrasing": "paraphrase",
+  "question": "What is MuJoCo's default simulation step size?",
+  "gold": [
+   "mujoco/doc/XMLreference.rst#option-timestep"
+  ],
+  "answer": [
+   "0.002"
+  ],
+  "id": "q043",
+  "split": "test"
+ },
+ {
+  "category": "docs",
+  "phrasing": "literal",
+  "question": "What does the implicitfast integrator drop?",
+  "gold": [
+   "mujoco/doc/XMLreference.rst#option-integrator"
+  ],
+  "answer": [
+   "Coriolis"
+  ],
+  "id": "q044",
+  "split": "test"
+ },
+ {
+  "category": "docs",
+  "phrasing": "literal",
+  "question": "What does the compiler angle attribute control?",
+  "gold": [
+   "mujoco/doc/XMLreference.rst#compiler-angle"
+  ],
+  "answer": [
+   "degree"
+  ],
+  "id": "q045",
+  "split": "dev"
+ },
+ {
+  "category": "docs",
+  "phrasing": "paraphrase",
+  "question": "If I write angles in an MJCF file without saying anything, are they degrees or radians?",
+  "gold": [
+   "mujoco/doc/XMLreference.rst#compiler-angle"
+  ],
+  "answer": [
+   "degree"
+  ],
+  "id": "q046",
+  "split": "test"
+ },
+ {
+  "category": "docs",
+  "phrasing": "literal",
+  "question": "What is joint armature?",
+  "gold": [
+   "mujoco/doc/XMLreference.rst#body-joint-armature"
+  ],
+  "answer": [
+   "rotor"
+  ],
+  "id": "q047",
+  "split": "test"
+ },
+ {
+  "category": "docs",
+  "phrasing": "paraphrase",
+  "question": "What extra inertia does a geared motor add to a joint and how is it modelled?",
+  "gold": [
+   "mujoco/doc/XMLreference.rst#body-joint-armature"
+  ],
+  "answer": [
+   "armature"
+  ],
+  "id": "q048",
+  "split": "dev"
+ },
+ {
+  "category": "docs",
+  "phrasing": "literal",
+  "question": "What does frictionloss model on a joint?",
+  "gold": [
+   "mujoco/doc/XMLreference.rst#body-joint-frictionloss"
+  ],
+  "answer": [
+   "dry friction"
+  ],
+  "id": "q049",
+  "split": "test"
+ },
+ {
+  "category": "docs",
+  "phrasing": "literal",
+  "question": "What does inheritrange do on a position actuator?",
+  "gold": [
+   "mujoco/doc/XMLreference.rst#actuator-position-inheritrange"
+  ],
+  "answer": [
+   "ctrlrange"
+  ],
+  "id": "q050",
+  "split": "test"
+ },
+ {
+  "category": "docs",
+  "phrasing": "paraphrase",
+  "question": "How can a position servo copy its control limits from the joint it drives?",
+  "gold": [
+   "mujoco/doc/XMLreference.rst#actuator-position-inheritrange"
+  ],
+  "answer": [
+   "ctrlrange"
+  ],
+  "id": "q051",
+  "split": "dev"
+ },
+ {
+  "category": "docs",
+  "phrasing": "literal",
+  "question": "What does dampratio mean on a position actuator?",
+  "gold": [
+   "mujoco/doc/XMLreference.rst#actuator-position-dampratio"
+  ],
+  "answer": [
+   "damping ratio"
+  ],
+  "id": "q052",
+  "split": "test"
+ },
+ {
+  "category": "docs",
+  "phrasing": "paraphrase",
+  "question": "How do I make a position servo critically damped without picking kv by hand?",
+  "gold": [
+   "mujoco/doc/XMLreference.rst#actuator-position-dampratio"
+  ],
+  "answer": [
+   "dampratio"
+  ],
+  "id": "q053",
+  "split": "test"
+ },
+ {
+  "category": "docs",
+  "phrasing": "literal",
+  "question": "What does the position actuator kp attribute set?",
+  "gold": [
+   "mujoco/doc/XMLreference.rst#actuator-position-kp"
+  ],
+  "answer": [
+   "gain"
+  ],
+  "id": "q054",
+  "split": "dev"
+ },
+ {
+  "category": "docs",
+  "phrasing": "literal",
+  "question": "What does actuator forcerange do?",
+  "gold": [
+   "mujoco/doc/XMLreference.rst#actuator-general-forcerange"
+  ],
+  "answer": [
+   "clamp"
+  ],
+  "id": "q055",
+  "split": "test"
+ },
+ {
+  "category": "docs",
+  "phrasing": "literal",
+  "question": "How many numbers make up the position and velocity of a free joint?",
+  "gold": [
+   "mujoco/doc/overview.rst#Floating"
+  ],
+  "answer": [
+   "7 numbers",
+   "6 numbers"
+  ],
+  "id": "q056",
+  "split": "test"
+ },
+ {
+  "category": "docs",
+  "phrasing": "paraphrase",
+  "question": "For a floating base, is the angular velocity in the global or the local frame?",
+  "gold": [
+   "mujoco/doc/overview.rst#Floating"
+  ],
+  "answer": [
+   "local"
+  ],
+  "id": "q057",
+  "split": "dev"
+ },
+ {
+  "category": "docs",
+  "phrasing": "literal",
+  "question": "What does the freejoint element create?",
+  "gold": [
+   "mujoco/doc/XMLreference.rst#body-freejoint"
+  ],
+  "answer": [
+   "free joint"
+  ],
+  "id": "q058",
+  "split": "test"
+ },
+ {
+  "category": "docs",
+  "phrasing": "literal",
+  "question": "What does mj_jacSite compute?",
+  "gold": [
+   "mujoco/doc/APIreference/functions.rst#mj_jacSite"
+  ],
+  "answer": [
+   "Jacobian"
+  ],
+  "id": "q059",
+  "split": "test"
+ },
+ {
+  "category": "docs",
+  "phrasing": "paraphrase",
+  "question": "Which function gives me the Jacobian of a site?",
+  "gold": [
+   "mujoco/doc/APIreference/functions.rst#mj_jacSite"
+  ],
+  "answer": [
+   "site"
+  ],
+  "id": "q060",
+  "split": "dev"
+ },
+ {
+  "category": "docs",
+  "phrasing": "literal",
+  "question": "What does mj_kinematics compute?",
+  "gold": [
+   "mujoco/doc/APIreference/functions.rst#mj_kinematics"
+  ],
+  "answer": [
+   "kinematics"
+  ],
+  "id": "q061",
+  "split": "test"
+ },
+ {
+  "category": "docs",
+  "phrasing": "literal",
+  "question": "What does mj_integratePos do?",
+  "gold": [
+   "mujoco/doc/APIreference/functions.rst#mj_integratePos"
+  ],
+  "answer": [
+   "qvel"
+  ],
+  "id": "q062",
+  "split": "test"
+ },
+ {
+  "category": "docs",
+  "phrasing": "paraphrase",
+  "question": "How do I add a velocity step to qpos correctly when there are quaternions in it?",
+  "gold": [
+   "mujoco/doc/APIreference/functions.rst#mj_integratePos",
+   "mujoco/doc/APIreference/functions.rst#mj_differentiatePos"
+  ],
+  "answer": [
+   "quaternion"
+  ],
+  "id": "q063",
+  "split": "dev"
+ },
+ {
+  "category": "docs",
+  "phrasing": "literal",
+  "question": "What does mj_differentiatePos do?",
+  "gold": [
+   "mujoco/doc/APIreference/functions.rst#mj_differentiatePos"
+  ],
+  "answer": [
+   "subtracts"
+  ],
+  "id": "q064",
+  "split": "test"
+ },
+ {
+  "category": "docs",
+  "phrasing": "literal",
+  "question": "What does mju_subQuat return?",
+  "gold": [
+   "mujoco/doc/APIreference/functions.rst#mju_subQuat"
+  ],
+  "answer": [
+   "quaternion"
+  ],
+  "id": "q065",
+  "split": "test"
+ },
+ {
+  "category": "docs",
+  "phrasing": "literal",
+  "question": "What does the gyro sensor output?",
+  "gold": [
+   "mujoco/doc/XMLreference.rst#sensor-gyro"
+  ],
+  "answer": [
+   "angular velocity"
+  ],
+  "id": "q066",
+  "split": "dev"
+ },
+ {
+  "category": "docs",
+  "phrasing": "paraphrase",
+  "question": "In which frame does a gyroscope sensor report angular velocity?",
+  "gold": [
+   "mujoco/doc/XMLreference.rst#sensor-gyro"
+  ],
+  "answer": [
+   "local coordinates"
+  ],
+  "id": "q067",
+  "split": "test"
+ },
+ {
+  "category": "docs",
+  "phrasing": "literal",
+  "question": "What does the accelerometer sensor measure?",
+  "gold": [
+   "mujoco/doc/XMLreference.rst#sensor-accelerometer"
+  ],
+  "answer": [
+   "acceleration"
+  ],
+  "id": "q068",
+  "split": "test"
+ },
+ {
+  "category": "docs",
+  "phrasing": "literal",
+  "question": "What does sensor cutoff do?",
+  "gold": [
+   "mujoco/doc/modeling.rst#sensor-cutoff"
+  ],
+  "answer": [
+   "absolute value"
+  ],
+  "id": "q069",
+  "split": "dev"
+ },
+ {
+  "category": "docs",
+  "phrasing": "literal",
+  "question": "What does geom condim set?",
+  "gold": [
+   "mujoco/doc/XMLreference.rst#body-geom-condim"
+  ],
+  "answer": [
+   "contact"
+  ],
+  "id": "q070",
+  "split": "test"
+ },
+ {
+  "category": "docs",
+  "phrasing": "literal",
+  "question": "What does geom priority decide?",
+  "gold": [
+   "mujoco/doc/XMLreference.rst#body-geom-priority"
+  ],
+  "answer": [
+   "combined"
+  ],
+  "id": "q071",
+  "split": "test"
+ },
+ {
+  "category": "docs",
+  "phrasing": "paraphrase",
+  "question": "When two touching geoms have different friction, which one wins?",
+  "gold": [
+   "mujoco/doc/XMLreference.rst#body-geom-priority",
+   "mujoco/doc/XMLreference.rst#body-geom-solmix"
+  ],
+  "answer": [
+   "priority"
+  ],
+  "id": "q072",
+  "split": "dev"
+ },
+ {
+  "category": "docs",
+  "phrasing": "literal",
+  "question": "What happens if a body has no inertial element?",
+  "gold": [
+   "mujoco/doc/XMLreference.rst#body-inertial"
+  ],
+  "answer": [
+   "inferred from the geoms"
+  ],
+  "id": "q073",
+  "split": "test"
+ },
+ {
+  "category": "docs",
+  "phrasing": "literal",
+  "question": "What does keyframe qpos hold?",
+  "gold": [
+   "mujoco/doc/XMLreference.rst#keyframe-key-qpos"
+  ],
+  "answer": [
+   "mjData.qpos"
+  ],
+  "id": "q074",
+  "split": "test"
+ },
+ {
+  "category": "docs",
+  "phrasing": "paraphrase",
+  "question": "How do I store a standing pose that the simulation can reset to?",
+  "gold": [
+   "mujoco/doc/XMLreference.rst#keyframe-key-qpos",
+   "mujoco/doc/XMLreference.rst#keyframe",
+   "mujoco/doc/XMLreference.rst#keyframe-key"
+  ],
+  "answer": [
+   "keyframe"
+  ],
+  "id": "q075",
+  "split": "dev"
+ },
+ {
+  "category": "docs",
+  "phrasing": "literal",
+  "question": "What units does MuJoCo use?",
+  "gold": [
+   "mujoco/doc/overview.rst#Units"
+  ],
+  "answer": [
+   "Units are unspecified"
+  ],
+  "id": "q076",
+  "split": "test"
+ },
+ {
+  "category": "docs",
+  "phrasing": "paraphrase",
+  "question": "Does MuJoCo force me to use metres and kilograms?",
+  "gold": [
+   "mujoco/doc/overview.rst#Units"
+  ],
+  "answer": [
+   "unspecified"
+  ],
+  "id": "q077",
+  "split": "test"
+ },
+ {
+  "category": "docs",
+  "phrasing": "literal",
+  "question": "How is the kinematic tree stored in mjModel?",
+  "gold": [
+   "mujoco/doc/overview.rst#Kinematic"
+  ],
+  "answer": [
+   "body_parentid"
+  ],
+  "id": "q078",
+  "split": "dev"
+ },
+ {
+  "category": "docs",
+  "phrasing": "literal",
+  "question": "What is the range attribute of a joint?",
+  "gold": [
+   "mujoco/doc/XMLreference.rst#body-joint-range"
+  ],
+  "answer": [
+   "range"
+  ],
+  "id": "q079",
+  "split": "test"
+ },
+ {
+  "category": "docs",
+  "phrasing": "literal",
+  "question": "What does the joint axis attribute specify?",
+  "gold": [
+   "mujoco/doc/XMLreference.rst#body-joint-axis"
+  ],
+  "answer": [
+   "axis"
+  ],
+  "id": "q080",
+  "split": "test"
+ },
+ {
+  "category": "docs",
+  "phrasing": "literal",
+  "question": "How are frame orientations specified with xyaxes?",
+  "gold": [
+   "mujoco/doc/modeling.rst#COrientation"
+  ],
+  "answer": [
+   "X axis"
+  ],
+  "id": "q081",
+  "split": "dev"
+ },
+ {
+  "category": "docs",
+  "phrasing": "literal",
+  "question": "In which frame does mj_objectVelocity report a 6D velocity?",
+  "gold": [
+   "mujoco/doc/programming/simulation.rst#siCoordinate"
+  ],
+  "answer": [
+   "aligned with the world"
+  ],
+  "id": "q082",
+  "split": "test"
+ },
+ {
+  "category": "notes",
+  "phrasing": "literal",
+  "question": "What does the hardware backend need before it starts?",
+  "gold": [
+   "HARDWARE_TESTING.md#what-exists-today"
+  ],
+  "answer": [
+   "enable=True",
+   "checklist"
+  ],
+  "id": "q083",
+  "split": "test"
+ },
+ {
+  "category": "notes",
+  "phrasing": "paraphrase",
+  "question": "Can the code drive a real robot out of the box?",
+  "gold": [
+   "HARDWARE_TESTING.md#what-exists-today"
+  ],
+  "answer": [
+   "refuses to start"
+  ],
+  "id": "q084",
+  "split": "dev"
+ },
+ {
+  "category": "notes",
+  "phrasing": "literal",
+  "question": "Which stop conditions does SafetyMonitor run?",
+  "gold": [
+   "HARDWARE_TESTING.md#what-exists-today"
+  ],
+  "answer": [
+   "stale telemetry"
+  ],
+  "id": "q085",
+  "split": "test"
+ },
+ {
+  "category": "notes",
+  "phrasing": "literal",
+  "question": "What is the required safety setup for hardware testing?",
+  "gold": [
+   "HARDWARE_TESTING.md#required-safety-setup"
+  ],
+  "answer": [
+   "emergency stop"
+  ],
+  "id": "q086",
+  "split": "test"
+ },
+ {
+  "category": "notes",
+  "phrasing": "paraphrase",
+  "question": "What has to be within the operator's reach during a hardware session?",
+  "gold": [
+   "HARDWARE_TESTING.md#required-safety-setup"
+  ],
+  "answer": [
+   "emergency stop"
+  ],
+  "id": "q087",
+  "split": "dev"
+ },
+ {
+  "category": "notes",
+  "phrasing": "literal",
+  "question": "How much did 15 ms of sensor delay cut stand and walk success?",
+  "gold": [
+   "reports/step4/INCIDENT_sensor_delay.md#summary",
+   "README.md#incident-15-ms-of-sensor-delay"
+  ],
+  "answer": [
+   "76.3%",
+   "16.3%"
+  ],
+  "id": "q088",
+  "split": "test"
+ },
+ {
+  "category": "notes",
+  "phrasing": "paraphrase",
+  "question": "Which sensors mattered most when the observations were delayed?",
+  "gold": [
+   "reports/step4/INCIDENT_sensor_delay.md#summary",
+   "reports/step4/INCIDENT_sensor_delay.md#isolate",
+   "README.md#incident-15-ms-of-sensor-delay"
+  ],
+  "answer": [
+   "joint"
+  ],
+  "id": "q089",
+  "split": "test"
+ },
+ {
+  "category": "notes",
+  "phrasing": "literal",
+  "question": "What were the throughput speedups from vectorised environments?",
+  "gold": [
+   "README.md#throughput-and-the-profile-that-mattered-more"
+  ],
+  "answer": [
+   "2.29x"
+  ],
+  "id": "q090",
+  "split": "dev"
+ },
+ {
+  "category": "notes",
+  "phrasing": "paraphrase",
+  "question": "How much faster did 8 subprocess environments make PPO on the VM?",
+  "gold": [
+   "README.md#throughput-and-the-profile-that-mattered-more"
+  ],
+  "answer": [
+   "2.29x"
+  ],
+  "id": "q091",
+  "split": "test"
+ },
+ {
+  "category": "notes",
+  "phrasing": "literal",
+  "question": "What are the limits of the HomeStride benchmark?",
+  "gold": [
+   "reports/step4/RESEARCH_NOTE.md#limits-of-this-benchmark"
+  ],
+  "answer": [
+   "sphere feet"
+  ],
+  "id": "q092",
+  "split": "test"
+ },
+ {
+  "category": "notes",
+  "phrasing": "paraphrase",
+  "question": "Why is the old humanoid body a poor stand-in for a real robot?",
+  "gold": [
+   "reports/step4/RESEARCH_NOTE.md#limits-of-this-benchmark",
+   "reports/step4/RESEARCH_NOTE.md#ppo-spaces-and-the-body"
+  ],
+  "answer": [
+   "sphere feet"
+  ],
+  "id": "q093",
+  "split": "dev"
+ },
+ {
+  "category": "notes",
+  "phrasing": "literal",
+  "question": "What is the next experiment after HomeStride?",
+  "gold": [
+   "reports/step4/RESEARCH_NOTE.md#next-experiment"
+  ],
+  "answer": [
+   "sensing randomised"
+  ],
+  "id": "q094",
+  "split": "test"
+ },
+ {
+  "category": "notes",
+  "phrasing": "literal",
+  "question": "How long did the long training runs take?",
+  "gold": [
+   "README.md#cost-and-time"
+  ],
+  "answer": [
+   "51 to 59 minutes"
+  ],
+  "id": "q095",
+  "split": "test"
+ },
+ {
+  "category": "notes",
+  "phrasing": "literal",
+  "question": "What was the worst ONNX parity error?",
+  "gold": [
+   "README.md#onnx-export-and-replay"
+  ],
+  "answer": [
+   "1.19e-6"
+  ],
+  "id": "q096",
+  "split": "dev"
+ },
+ {
+  "category": "notes",
+  "phrasing": "paraphrase",
+  "question": "How close are the exported policies to the PyTorch ones?",
+  "gold": [
+   "README.md#onnx-export-and-replay"
+  ],
+  "answer": [
+   "1.19e-6"
+  ],
+  "id": "q097",
+  "split": "test"
+ },
+ {
+  "category": "notes",
+  "phrasing": "literal",
+  "question": "What does the HomeStride observation contain?",
+  "gold": [
+   "README.md#the-environment-and-what-was-checked-first"
+  ],
+  "answer": [
+   "64 numbers"
+  ],
+  "id": "q098",
+  "split": "test"
+ },
+ {
+  "category": "notes",
+  "phrasing": "paraphrase",
+  "question": "Does the walking policy get to see its own torso height?",
+  "gold": [
+   "README.md#the-environment-and-what-was-checked-first"
+  ],
+  "answer": [
+   "No torso height"
+  ],
+  "id": "q099",
+  "split": "dev"
+ },
+ {
+  "category": "notes",
+  "phrasing": "literal",
+  "question": "How much did system identification cut held-out trace error?",
+  "gold": [
+   "README.md#synthetic-system-identification",
+   "PROGRESS.md#step-3-kl-adaptive-fix-attempt-reality-gap-system-identification-analyst-and-sql"
+  ],
+  "answer": [
+   "88%"
+  ],
+  "id": "q100",
+  "split": "test"
+ },
+ {
+  "category": "notes",
+  "phrasing": "literal",
+  "question": "Which validation tiers are never tested by the runs?",
+  "gold": [
+   "PROGRESS.md#progress"
+  ],
+  "answer": [
+   "S4",
+   "S5"
+  ],
+  "id": "q101",
+  "split": "test"
+ }
+]
