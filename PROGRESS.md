@@ -213,9 +213,51 @@ steps are done; these gates carry into MotionBridge, which moves to the G1 body 
 
 ## MotionBridge (retargeting and loco-manipulation)
 
-Steps 5 to 10: humanoid model and kinematics, motion data engineering and retargeting, household
-carry task, imitation and RL comparison, sensing and robustness, C++ runtime and ROS 2 bridge.
-All planned.
+Research question: do dynamically feasible human motion references and imitation cut the RL
+steps needed for pick-carry-place while keeping balance under changed object mass and placement?
+
+### Step 5: G1 model, kinematics, retrieval assistant (RAG track)
+
+Machine note: every number below ran on the 2-core x86_64 machine (Python 3.13, MuJoCo 3.17.0).
+The quick kinematics suite and the motion and assistant tests were repeated on the 4-core
+aarch64 VM; see the last row. All results are tier S0 (kinematics and text only).
+
+| Milestone | Status | Evidence |
+|---|---|---|
+| G1 from MuJoCo Menagerie at a pinned commit, SHA-256 of every file read, licence checked (BSD-3-Clause) | implemented and tested | `motion/asset.py`, `THIRD_PARTY_NOTICES.md` |
+| Hands inspected | done: usable (7 position-actuated joints per hand, finger and palm collision meshes); no simplified gripper needed | `G1_HANDS_MODEL.md` |
+| Mesh-free kinematic variants committed (bodies, joints, inertials, actuators, sensors, keyframe unchanged; task sites added) | implemented and tested | masses equal, FK equal to the full model to 1e-12 m |
+| Frames, units, joint order, limits, timestep and actuator semantics documented | written, generated from the compiled model | `projects/02_motionbridge/G1_MODEL.md`, `G1_HANDS_MODEL.md` |
+| Asset finding: hands-model stand keyframe has both thumb_1 joints 0.0028 rad past their limit | reported, tested | sheet note; clamp before using as a seed or target |
+| FK with tested link transforms: NumPy tree walk vs MuJoCo vs Pinocchio, 500 poses per variant | benchmarked (S0) | worst 1.3e-15 m |
+| Finite-difference Jacobian checks (5 sites, 40 poses per variant) | benchmarked (S0) | 5.2e-10 against `mj_jacSite`; NumPy and Pinocchio within 2.2e-15 |
+| Damped least-squares IK: joint limits, null-space posture, residual checks, honest status, chain-local restarts | implemented and tested | `motion/ik.py`, 18 tests |
+| FK/IK round trips | benchmarked (S0) | arm 100%, leg 100%, whole body 80%, floating 95% with restarts; 80.5 / 46.0 / 5 / 20% from one start |
+| Warm-started tracking of smooth whole-body motions | benchmarked (S0) | 97.0% fixed pelvis, 98.5% floating base (600 frames each) |
+| Singular targets (straight elbow, wrist pitch 90 degrees) | benchmarked (S0) | pseudo-inverse asks for 707 rad steps at 1e-4 rad from the wrist singularity, adaptive damping 0.47 rad |
+| Unreachable targets | benchmarked (S0) | 150 of 150 unreachable reported `unreachable`, 150 of 150 reachable `converged` |
+| Skeleton visualisation | done | `assets/mb5_skeleton.png` |
+| Retrieval assistant over the asset, MuJoCo docs and project notes, with citations | benchmarked (S0) | test MRR 0.684 vs BM25 0.497 (+0.186 [+0.083, +0.295]); hit@5 0.809 vs 0.618 |
+| Quick suite and tests on the 4-core aarch64 VM (Python 3.10, light venv without torch) | validated | 27 motion and assistant tests pass, 1 skips (full asset not fetched there); every quick-suite count and p95 error identical to the x86_64 run |
+
+Gates: MotionBridge's gates are measured from step six on (retargeting error) to step ten
+(runtime). Step five has no gate of its own; every check above passes.
+
+Carried, unchanged, from HomeStride into MotionBridge steps 7 and 8: the stand, walk and running
+gates on the G1 locomotion controller with sensing randomised from the start; the fraction of
+seeds that pass reported next to pooled rates; push recovery and the 15 ms delay on the
+regression list.
+
+Carried into step 6 from step 5:
+
+1. Retargeting starts from warm-started tracking with restarts on a miss; the frames that still
+   miss (3.0% fixed pelvis, 1.5% floating) are the first candidates for the rejected-frame report.
+2. Clamp the hands-model keyframe before it is used as a seed or a target.
+3. Self-collision is not checked by the IK yet; step six adds it with the retargeting
+   constraints.
+
+Steps 6 to 10 (motion data engineering and retargeting, household carry task, imitation and RL
+comparison, sensing and robustness, C++ runtime and ROS 2 bridge) are planned.
 
 ## HomeSkill OS (vision to action and continuous learning)
 

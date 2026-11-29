@@ -11,7 +11,7 @@ simulation first. It has three modules that share one Python package:
 - MotionBridge, retargeting and whole-body loco-manipulation on a humanoid model.
 - HomeSkill OS proper, vision to action and a log-to-retrain loop.
 
-The repo now holds all four HomeStride steps. Step one built the plumbing: a smoke runner that
+The repo holds all four HomeStride steps and the first MotionBridge step. Step one built the plumbing: a smoke runner that
 proves Humanoid-v5 behaves as documented, a PPO baseline with the stock reward, three
 no-learning baselines, an append-only experiment ledger, DuckDB telemetry and a monitoring
 dashboard. Step two replaced the stock task with HomeStride-v0, a command-conditioned version of
@@ -21,10 +21,22 @@ gap: eleven dynamics and sensing parameters with training ranges and
 separate held-out bands, a nominal-only policy against a randomised one at the same budget,
 synthetic system identification against hidden robots, a data analyst that tests which
 parameters make the robot fall, and a SQL assistant that answers questions about the telemetry
-database without ever running text it was not able to validate. Step four, written up first
-below, trains four times longer from vectorised environments, measures throughput, exports the
+database without ever running text it was not able to validate. Step four trains four times longer from vectorised environments, measures throughput, exports the
 policies to ONNX, runs them through a software-in-the-loop runtime with an injected sensor
-delay, monitors the exported policies, and reads every gate on five seeds.
+delay, monitors the exported policies, and reads every gate on five seeds. Step five, written up
+first below, starts MotionBridge on the Unitree G1 model: a pinned and documented asset, forward
+and inverse kinematics checked against MuJoCo, Pinocchio and finite differences, and a retrieval
+assistant over the asset, the MuJoCo docs and these notes.
+
+The short version of step five. My NumPy forward kinematics, MuJoCo and Pinocchio agree to
+1e-15 m on 500 random poses, and finite-difference Jacobians agree to 5e-10. The damped
+least-squares IK solves 100% of random single-arm and single-leg round trips with restarts (80.5%
+and 46.0% from one start), 95% of floating-base whole-body ones, and 98.5% of frames when it
+tracks smooth whole-body motions. It said `unreachable` on all 150 unreachable targets and
+`converged` on all 150 reachable ones. Next to the wrist singularity the plain pseudo-inverse
+asks for 707 rad steps where the damped solver asks for 0.47. The retrieval assistant lifts MRR
+from 0.497 (BM25) to 0.684 on 68 frozen test questions, mostly by understanding identifiers and
+paraphrases; on MuJoCo doc questions plain BM25 is just as good.
 
 The short version of step four. More samples were what the robot needed: at 3,686,400 steps the
 five final policies stand for 10 s in 113 of 150 held-out episodes and walk at 0.5 m/s within
@@ -50,6 +62,241 @@ nominal simulation, S2 unseen dynamics or a second simulator, S3 software-in-the
 Physical tiers S4 (lab robot) and S5 (real home) are not tested, and nothing in this repo sends
 commands to a real robot. See [HARDWARE_TESTING.md](HARDWARE_TESTING.md) if you own one and want
 to help.
+
+## Step five results: the G1 model, kinematics and a retrieval assistant
+
+MotionBridge starts here. Step five brings in the humanoid that the rest of the project will
+carry boxes with, the Unitree G1 description from MuJoCo Menagerie, and builds the kinematics
+everything after it depends on: forward kinematics I can trust, inverse kinematics that says
+honestly when it fails, and Jacobians checked three ways. The concept track for this step is
+retrieval: a small assistant that answers questions about the robot's frames, limits and units
+from the asset, the MuJoCo documentation and this project's own notes, with citations, scored
+against keyword search. All numbers come from `reports/step5/summary.json` (the
+`motionbridge_step5` block of `metrics.json`). Everything in this step is tier S0: kinematics
+and text, no dynamics, no contact, no policy.
+
+### The asset, pinned and inspected
+
+| Item | Value |
+|---|---|
+| Source | MuJoCo Menagerie `unitree_g1/`, commit `79a68d43`, BSD-3-Clause, SHA-256 of every file read checked on load |
+| Variants | `g1` (29 actuated hinges) and `g1_with_hands` (adds two 7-joint three-finger hands, 43 actuators) |
+| Size | nq 36, nv 35, nu 29; 33.34 kg (34.39 kg with hands) |
+| Timing | 0.002 s physics step, implicitfast integrator |
+| Actuators | position servos, kp 500, damping ratio 1, control is a target angle clamped to the joint range, torque clipped at 5 to 139 Nm depending on the joint |
+| Hands | usable: every finger joint is position-actuated and the fingers and palm carry collision meshes, so no simplified gripper is needed for the carry task |
+
+The full asset is 38 MB of meshes, so it is fetched at the pinned commit into `third_party/` and
+never committed. What is committed are two mesh-free kinematic variants built from it with
+MuJoCo's model editing API: every body, joint, inertial, actuator, sensor and keyframe is kept,
+mesh geoms are dropped and five task sites are added (both hands, both feet, head). Total mass
+and every body mass match the full model exactly, and a test checks that FK matches the full
+model to 1e-12 m whenever the asset is present. That is what lets tests and CI run with no
+network.
+
+`python -m robot_learning.motion.asset sheet` writes the model sheet
+([G1_MODEL.md](projects/02_motionbridge/G1_MODEL.md),
+[G1_HANDS_MODEL.md](projects/02_motionbridge/G1_HANDS_MODEL.md)) straight from the compiled
+model: units (metre, radian, kilogram, newton-metre, second), the world frame, the (w, x, y, z)
+quaternion order, the free-joint layout (world-frame linear velocity, pelvis-frame angular
+velocity), joint order, qpos and dof indices, limits, axes, armature, friction loss, actuator
+gains and torque limits, sensors and sites. Writing it found one real problem in the asset: the
+stand keyframe of the model with hands puts both `thumb_1` joints at 1.05 rad, 0.0028 rad past
+their 1.0472 rad limit. MuJoCo does not clamp keyframes, so anything that uses that pose as an
+IK seed or a position target has to clamp it first. It is in the sheet and covered by a test.
+
+![G1 skeleton](assets/mb5_skeleton.png)
+
+### Forward kinematics and Jacobians, checked three ways
+
+I wrote a forward kinematics pass in NumPy that walks the tree from the compiled model's raw
+arrays (body offsets, joint anchors and axes, the free joint), and compared it with MuJoCo's own
+`mj_kinematics` and with Pinocchio's MJCF parser on 500 random in-limit poses per variant, random
+base pose included.
+
+| Check (500 poses, every body) | g1 | g1 with hands |
+|---|---|---|
+| NumPy vs MuJoCo, worst position difference | 8.9e-16 m | 1.1e-15 m |
+| Pinocchio vs MuJoCo, worst position difference | 8.9e-16 m | 1.3e-15 m |
+| NumPy vs MuJoCo, worst rotation-matrix entry | 1.6e-15 | 1.8e-15 |
+| Time per FK call, NumPy / MuJoCo | 0.88 ms / 0.012 ms | 1.31 ms / 0.014 ms |
+
+Pinocchio only agrees after one fix: its free flyer stores the quaternion as (x, y, z, w), MuJoCo
+as (w, x, y, z). A test feeds the unconverted vector on purpose and checks that the pose comes out
+wrong, so the conversion cannot quietly disappear.
+
+Site Jacobians (both hands, both feet, head; 40 poses per variant) agree between my NumPy
+version and `mj_jacSite` to 2.2e-15, with Pinocchio to 1.9e-15 once its base-frame linear
+velocity columns are rotated into the world frame, and with central finite differences taken
+through `mj_integratePos` (so the free-joint quaternion is handled properly) to 5.2e-10 for both
+the translational and the rotational rows. The NumPy version is 70 times slower than MuJoCo's, so
+it stays a reference and the IK solver uses MuJoCo's calls.
+
+### Inverse kinematics
+
+The solver is damped least squares over any set of position and orientation targets at named
+sites: `dq = J^T (J J^T + lambda^2 I)^-1 e`, with a singularity-robust damping that rises as the
+smallest singular value drops below 0.06 and is capped by the current error, so reachable targets
+next to a singular posture still converge. Joints are clipped to their range, and a joint that
+sits on a limit and would be pushed further into it is dropped from that iteration and the step
+re-solved. Any spare freedom goes to an exact null-space pull towards a rest posture. The solver
+returns `converged` only when every target is within 1e-4 m and 1e-3 rad, `unreachable` when the
+error stops improving above tolerance, and `max_iters` otherwise. On a miss it can restart: it
+keeps the best pose so far and resamples only the joints on the chains of the targets that
+still miss.
+
+Round trips: sample a random in-limit pose, take the site poses as targets, solve from the stand
+keyframe. This is a hard test on purpose, because uniform poses over the G1's wide joint ranges
+are far from the start and often sit in a different IK branch.
+
+| Suite (targets) | Cases | One start | 20 chain-local restarts | Median / p95 time with restarts |
+|---|---|---|---|---|
+| Left arm, hand 6D (7 joints) | 200 | 80.5% [74.5, 85.4] | 100% [98.1, 100] | 3 ms / 42 ms |
+| Left leg, foot 6D (6 joints) | 200 | 46.0% [39.2, 52.9] | 100% [98.1, 100] | 10 ms / 42 ms |
+| Whole body, fixed pelvis (hands and feet 6D, head 3D) | 100 | 5% [2.2, 11.2] | 80% [71.1, 86.7] | 170 ms / 727 ms |
+| Whole body, floating base | 100 | 20% [13.3, 28.9] | 95% [88.8, 97.9] | 104 ms / 580 ms |
+| Arm on the model with hands | 200 | | 100% [98.1, 100] | 4 ms / 48 ms |
+
+Every converged case is inside tolerance (p95 position error under 1e-4 m), and no solve moved a
+joint past its limit. On the single-start arm suite the damping rule matters less than I
+expected: plain pseudo-inverse 73.0%, fixed damping 79.0%, adaptive 80.5%. Restarts are what fix
+cold starts, not damping.
+
+Retargeting does not solve cold starts, though. It solves one frame after another, each starting
+from the last. Ten smooth 2 s whole-body motions at 30 frames per second (600 frames each way),
+starting from the stand pose rather than the true first frame:
+
+| Tracking | Frames converged | Median iterations | Median time per frame |
+|---|---|---|---|
+| Fixed pelvis, warm start only | 46.2% [42.2, 50.2] | 17 | 9.0 ms |
+| Fixed pelvis, 4 restarts on a miss | 97.0% [95.3, 98.1] | 4 | 2.0 ms |
+| Floating base, warm start only | 84.8% [81.7, 87.5] | 4 | 2.4 ms |
+| Floating base, 4 restarts on a miss | 98.5% [97.2, 99.2] | 4 | 2.5 ms |
+
+Warm start alone falls apart when the first frame is solved into the wrong branch, because every
+later frame inherits it. Restarting on a miss recovers almost all of it; the remaining misses
+are the cases step six's retargeting has to handle with filtering and rejected-frame reports.
+
+![IK round trips and tracking](assets/mb5_ik_round_trips.png)
+
+### Singular and unreachable targets
+
+Two real singularities show up on the G1 arm. The elbow is straight at 1.463 rad (not 0: at
+zero the forearm is bent about 84 degrees), where the smallest singular value of the 3 x 7 hand
+position Jacobian falls to 0.008. The three wrist joints lose a rotation at 90 degrees of wrist
+pitch, where roll and yaw line up and the smallest singular value of their rotation Jacobian is
+4e-17.
+
+Starting closer and closer to the wrist singularity and asking for a 0.05 rad turn along the lost
+direction:
+
+| Start distance from singular | Pseudo-inverse: largest requested step | Fixed damping | Adaptive damping |
+|---|---|---|---|
+| 0.1 rad | 0.71 rad | 0.47 rad | 0.71 rad |
+| 0.01 rad | 7.1 rad | 0.25 rad | 0.46 rad |
+| 0.001 rad | 70.7 rad | 0.25 rad | 0.47 rad |
+| 0.0001 rad | 707 rad | 0.25 rad | 0.47 rad |
+
+The pseudo-inverse asks for a step that grows as one over the distance; it still converges here
+only because the solver caps any applied step at 0.2 rad per joint, which is a safety net, not a
+method. Both damped rules keep the request under half a radian; fixed damping is smoother but
+takes 31 iterations at 1e-4 rad against 24 for the adaptive rule, and the adaptive rule converges
+faster away from singularities.
+
+Targets along the straight arm, at fractions of its 0.480 m length from the shoulder: up to
+1.0 every rule converges; from 1.02 on every rule reports `unreachable` and stops where the error
+is within 1.5 mm of the distance past the straight-arm length (11.1, 48.7 and 144.5 mm at 1.02,
+1.1 and 1.3 for the adaptive rule), closer than the best of 20,000 random arm poses in every case.
+The pseudo-inverse asks for up to 8.7 rad steps on the way there.
+
+The last check is about honesty: 150 targets that are reachable by construction (hand positions
+of random arm poses) and 150 placed 3 to 20 cm outside the farthest of 30,000 sampled hand
+positions. The solver converged on 150 of 150 reachable ones and said `unreachable` on 150 of 150
+of the others. It never reported success on a target it could not reach.
+
+![Singular and unreachable targets](assets/mb5_singular.png)
+
+### Ask the robot: retrieval over the asset, MuJoCo docs and the project notes (RAG track)
+
+When I start writing the retargeter I will need to look up things like which way the left elbow
+axis points, which qpos index the waist yaw lives at, what `inheritrange` does or what dampratio
+means, over and over. The assistant answers those from three sources, split into 2,393 chunks
+that each carry a citation anchor:
+
+| Source | Chunks |
+|---|---|
+| G1 model sheets (one chunk per joint card, plus units, timing, actuators, sensors, sites) | 97 |
+| Menagerie README and changelog for the G1 | 15 |
+| MuJoCo docs at tag 3.17.0 (XML reference, modeling, overview, computation, simulation, API functions), split at their `.. _label:` anchors with docutils | 2,135 |
+| Project notes (README, PROGRESS, hardware testing guide, HomeStride notes, research note, incident report) | 146 |
+
+The MuJoCo docs are fetched at the tag and never committed; `reports/step5/corpus_manifest.json`
+lists the chunk counts per source and a hash of every chunk. The notes in the corpus are the
+ones from before this write-up (corpus sha256 `330bdeec`, in the summary), because this section
+quotes many of the answers and a corpus rebuilt from it would grade the assistant on its own
+homework. CI rebuilds the corpus from the current tree, so its numbers will drift from these as
+the notes grow.
+
+Six retrievers run over the same chunks: a grep-style word count, BM25 over plain lower-cased
+words (the keyword baseline), BM25 over identifier-aware tokens (`left_knee_joint` also yields
+left, knee and joint; `mj_jacSite` yields jac and site; Porter stems), dense retrieval with the
+potion-base-8M static embedding table in a FAISS index, a reciprocal-rank fusion of those two,
+and the assistant: that fusion on a query rewritten with a small robot lexicon (everyday part
+and motion words to joint names, "how far can it bend" to range, "how strong" to torque limit),
+an exact-entity boost when a joint, function or attribute anchor is fully named, and a small
+source hint. Answers are extractive: the best sentences from the top three chunks, each cited as
+`source#anchor`, and "could not find" when nothing overlaps. A structured lookup over the model
+sheet JSON is the other baseline, the honest ceiling for "what is the limit of joint X" questions.
+
+I wrote 102 questions with gold anchors and required answer strings (42 about the asset, 41 about
+MuJoCo, 19 about the notes; 64 name the identifier, 38 paraphrase it in everyday words), split every
+third one into a dev set of 34, and froze the 68 test questions (file hash in the report) before
+writing the lexicon, which was tuned on dev only. Test split:
+
+| Retriever | Hit@1 | Hit@5 | MRR@10 | Answer correct | Citation correct | p50 latency |
+|---|---|---|---|---|---|---|
+| grep word count | 0.279 | 0.588 | 0.424 | 0.485 | 0.265 | 3.6 ms |
+| BM25, plain words (keyword baseline) | 0.397 | 0.618 | 0.497 | 0.485 | 0.309 | 1.8 ms |
+| BM25, identifier tokens | 0.515 | 0.750 | 0.620 | 0.544 | 0.456 | 1.7 ms |
+| potion dense | 0.441 | 0.691 | 0.528 | 0.471 | 0.412 | 0.7 ms |
+| hybrid (RRF) | 0.544 | 0.735 | 0.638 | 0.574 | 0.515 | 2.6 ms |
+| assistant (hybrid + lexicon) | 0.603 | 0.809 | 0.684 | 0.647 | 0.574 | 3.3 ms |
+| structured lookup (no retrieval) | | | | 0.103 | | |
+
+Against BM25 on the same 68 questions (paired bootstrap, 95%): the assistant's MRR is +0.186
+[+0.083, +0.295], hit@5 +0.191 [+0.088, +0.309] and answer accuracy +0.162 [+0.044, +0.279].
+Most of that comes from two cheap things, not from the embeddings: identifier-aware tokens alone
+give +0.122 MRR [+0.032, +0.217], and dense retrieval on its own is not distinguishable from BM25
+(+0.031 [-0.079, +0.144]). Split by phrasing, plain BM25 holds up when the question names the
+identifier (MRR 0.608 on literal questions) and collapses on paraphrases (0.213), which is the
+failure the assistant was built for (0.712 on paraphrases). On MuJoCo documentation questions
+BM25 is level with the assistant (0.668 against 0.685); the docs use the same words people
+search with. The structured lookup answers literal asset questions it can parse and nothing
+else (25% of asset questions on test).
+
+Two caveats I want on the record. The question set is mine and small, so the intervals are
+wide. And the answers are extractive: "answer correct" means the required number or phrase is
+in the two returned sentences, which is a fair test for limits and indices and a generous one
+for "what does X do" questions.
+
+```bash
+python -m robot_learning.assistant.evaluate ask "how far can the left knee bend?"
+```
+
+![Retrieval results](assets/mb5_retrieval.png)
+
+### Gates and carried items
+
+The MotionBridge gates (wrist error under 5 cm on retargeted clips, 70% full-task success,
+imitation saving 20% of RL steps, 50% success under changed mass and friction, runtime p99 under
+budget) are measured from step six on; step five has none of its own beyond the checks above,
+which all pass. The HomeStride gates that are still missed (stand 75.3% against 90%, walk 60.0%
+against 80%, running 0%) move to the G1 locomotion controller in steps seven and eight, trained
+with sensing randomised from the start, with the fraction of seeds that pass reported next to
+pooled rates and the 15 ms delay and push recovery kept on the regression list. The FK, Jacobian
+and IK numbers above ran on the 2-core x86_64 machine. On the 4-core aarch64 VM the quick suite
+gave the same converged counts and the same p95 errors in every round-trip suite, and the motion
+and assistant tests pass there too (PROGRESS.md).
 
 ## Step four results: longer training, throughput, export and a sensor-delay incident
 
@@ -816,6 +1063,27 @@ instance the compute bill is small; the waiting is what matters.
    training speeds ---------+--> monitor.duckdb --> health rules --> policy_metrics.prom
    latency sketches, drift -+          |                               (Prometheus text)
                                        +--> Panel dashboard, assets/hs4_monitor.png
+
+  Step five: the G1 model, kinematics and the retrieval assistant
+
+   Menagerie unitree_g1 @ pinned commit (SHA-256 checked) -> third_party/ (meshes, 38 MB)
+        |  MjSpec: drop mesh geoms, add hand / foot / head sites
+        v
+   motion/data/g1*_kinematic.xml (committed) --> model sheet (units, frames, joint order,
+        |                                         limits, actuators) -> G1_MODEL.md + json
+        +--> TreeKinematics (NumPy) ---+
+        +--> MuJoCo mj_kinematics -----+--> FK and Jacobian cross-checks, finite differences
+        +--> Pinocchio (MJCF) ---------+
+        +--> solve_ik: damped least squares, limits, null-space posture, chain-local
+             restarts, honest status -> round trips, tracking, singular and unreachable suites
+
+   G1 sheets + Menagerie notes --+
+   MuJoCo docs @ 3.17.0 (rst,    +--> chunks with source#anchor --> grep | BM25 | BM25 ident |
+     docutils, label anchors) ---+                                  potion dense (FAISS) |
+   README, PROGRESS, notes ------+                                  hybrid RRF | assistant
+                                                                           |
+                       labelled questions (dev 34 / frozen test 68) --> hit@k, MRR, answers,
+                                                                        citations, latency
 ```
 
 ## Installation
@@ -967,10 +1235,32 @@ pip install -e . --no-deps
    python -m robot_learning.deploy.dashboard --db reports/step4/monitor.duckdb
    ```
 
+10. Step five: fetch the G1 asset, the MuJoCo docs and the embedding table at their pinned
+    versions (hash-checked), write the model sheets, run the kinematics checks and the retrieval
+    evaluation, then the report.
+
+    ```bash
+    python -m robot_learning.motion.asset fetch            # Menagerie unitree_g1 at the pin
+    python -m robot_learning.motion.asset build            # regenerate the kinematic variants
+    python -m robot_learning.motion.asset sheet            # G1_MODEL.md, G1_HANDS_MODEL.md, json
+    python -m robot_learning.motion.checks run             # about 90 s on 2 cores (--quick: 10 s)
+    python -m robot_learning.motion.skeleton --out assets/mb5_skeleton.png
+    python -m robot_learning.assistant.evaluate fetch --docs   # potion table + MuJoCo docs
+    python -m robot_learning.assistant.evaluate build          # reports/step5/corpus.jsonl
+    python -m robot_learning.assistant.evaluate run --split dev
+    python -m robot_learning.assistant.evaluate run --split test
+    python -m robot_learning.report_step5 && python scripts/log_step5_ledger.py
+    python -m robot_learning.assistant.evaluate ask "what is the qpos index of waist_yaw_joint?"
+    ```
+
+    Without the embedding table the dense retriever falls back to a hashed bag of words (same
+    interface, no network), which is what the tests use.
+
 `homeskill <command>` is a shortcut for the same commands (`homeskill sweep`, `homeskill lab`,
 `homeskill dynamics`, `homeskill sysid`, `homeskill analyst`, `homeskill report_step3`,
 `homeskill export`, `homeskill replay`, `homeskill throughput`, `homeskill monitor`,
-`homeskill incident`, `homeskill report_step4`). `python scripts/tune_pd_gains.py`
+`homeskill incident`, `homeskill report_step4`, `homeskill asset`, `homeskill kinematics`,
+`homeskill skeleton`, `homeskill assistant`, `homeskill report_step5`). `python scripts/tune_pd_gains.py`
 reruns the PD gain grid on tuning seeds 0 to 4, and `python scripts/replay_check.py` records a
 cross-machine replay.
 
@@ -1034,6 +1324,14 @@ step-three hashes. `hs_long_kl8.yaml` is 3,686,400 steps from 8 in-process envir
 that has not been run yet. `HOMESKILL_LEDGER_DATES=1` fills the ledger's date column; the
 published ledger leaves it empty.
 
+Step five has no YAML. The IK settings live in `motion.ik.IKConfig` (tolerances 1e-4 m and
+1e-3 rad, damping rule `adaptive` with lambda up to 0.08 below a smallest singular value of 0.06
+and capped by the error, 0.2 rad per-joint step cap, 0.3 m/rad orientation weight, stall window
+15 iterations, restarts off by default). The asset pin and file hashes are constants in
+`motion/asset.py`; the MuJoCo docs tag and file list in `assistant/corpus.py`; the embedding
+table hashes in `assistant/evaluate.py`; the robot lexicon and boosts in
+`assistant/retrieval.py`.
+
 ## Output structure
 
 ```
@@ -1061,6 +1359,11 @@ reports/step4/                 summary.json, throughput.json, throughput_lines.j
                                incident/ (per-condition rows and all_rows.csv), incident_ft/,
                                exports/<run>/ (bundle, model card, probe), monitor.duckdb,
                                policy_metrics.prom, RESEARCH_NOTE.md, INCIDENT_sensor_delay.md
+reports/step5/                 summary.json, kinematics.json, ik_round_trip_rows.jsonl (every
+                               round-trip case), retrieval_{dev,test}.json (per question:
+                               rank, answer, citations, latency), g1*_model_sheet.json,
+                               corpus_manifest.json; corpus.jsonl is local only (gitignored)
+third_party/                   fetched G1 asset, MuJoCo docs, potion table (gitignored)
 experiments/sweeps/            grid and agent state, tool-call logs, replicate.json,
                                replicate_step3.json (slip ablation on five seeds)
   smoke_report.json            every smoke check with details
@@ -1093,13 +1396,21 @@ src/robot_learning/
                incident.py (reproduce / isolate / fix), monitor.py (probes, health rules,
                DuckDB store, Prometheus file), dashboard.py (Panel app and snapshot)
   smoke.py train.py evaluate.py benchmark.py dashboard.py report.py report_step2.py
-  report_step3.py report_step4.py sysid.py cli.py throughput.py export.py replay.py
+  report_step3.py report_step4.py report_step5.py sysid.py cli.py throughput.py export.py
+  replay.py
+  motion/      asset.py (pin, hashes, kinematic variants, model sheet), kinematics.py (NumPy FK
+               and Jacobians, quaternion helpers), ik.py (damped least-squares IK), checks.py
+               (every step-five kinematics number), skeleton.py, data/ (kinematic MJCF + licence)
+  assistant/   corpus.py (markdown and rst chunking), retrieval.py (six retrievers), answer.py
+               (extractive answers, structured lookup), evaluate.py (fetch, build, run, ask),
+               data/questions.json (frozen labelled questions)
 projects/01_homestride/README.md   module question, milestones and final gates
+projects/02_motionbridge/          module notes, G1_MODEL.md, G1_HANDS_MODEL.md
 configs/  scripts/  tests/  experiments/  reports/  assets/
 PROGRESS.md  HARDWARE_TESTING.md  THIRD_PARTY_NOTICES.md
 ```
 
-Later steps add `motion/`, `data_engine/`, `fleet/`, a C++ runtime and a ROS 2
+Later steps add `data_engine/`, `fleet/`, a C++ runtime and a ROS 2
 bridge; [PROGRESS.md](PROGRESS.md) tracks each milestone.
 
 ## Technical details
@@ -1223,8 +1534,9 @@ ruff check src tests scripts && ruff format --check src tests scripts
 pytest --cov=robot_learning
 ```
 
-167 tests (one skips on machines without EGL), 94% line coverage, about 150 s on a 2-core CPU (the
-MCP sweep tests train real tiny runs through the tools). Step one's tests cover the schema and
+199 tests, 94% line coverage (one skips on machines without EGL, one when the G1 asset has not
+been fetched). The MCP sweep tests train real tiny runs through the tools, so the suite takes a
+few minutes on a 2-core CPU. Step one's tests cover the schema and
 actuator map, seeded determinism, every safety stop condition and its latching, the hardware
 gate, ledger guards, telemetry merges, each health rule firing and staying quiet, bootstrap
 intervals, the full train, resume, evaluate, reload-parity, benchmark and dashboard loop, and
@@ -1251,12 +1563,23 @@ the checksum loader refusing a changed file, replay reproducing the evaluated ep
 observation pipeline (exact delays, compensation, gravity rotation), the runtime matching the
 evaluator step for step, the freshness guard, the incident CLI, every monitoring rule quiet and
 firing, the Prometheus file, the dashboard frames and snapshot, the throughput benchmark end to
-end and the step-four report on synthetic run folders.
+end and the step-four report on synthetic run folders. Step five adds the kinematic variants
+keeping the documented layout and every body mass, FK equal to the full asset when it is
+present, NumPy FK against MuJoCo, the quaternion convention against pytransform3d, Pinocchio
+agreeing only after the quaternion reorder, mirror symmetry at the stand pose, Jacobians against
+finite differences, an arm round trip that stays inside the limits and leaves other joints
+alone, `unreachable` on a far target, bounded steps at the wrist singularity, orientation-only
+targets, chain extraction, the hands-keyframe finding, rst and markdown chunking with docutils,
+the identifier tokeniser, reciprocal-rank fusion, the keyword baseline missing a paraphrase the
+assistant finds, extractive cited answers and the "could not find" path, the structured lookup,
+the evaluation on a small corpus, the frozen question file, the assistant CLI and the step-five
+report.
 CI runs lint and tests on every push and pull request; on `main` it also runs the smoke checks,
 a 4,096-step PPO run, reload parity, the baselines and the report, then a 1,024-step HomeStride
 run with its scenario evaluation, exports that run to ONNX, replays it through the ONNX
-backend, probes it and runs a two-mode throughput measurement, and uploads all of it as an
-artifact.
+backend, probes it and runs a two-mode throughput measurement, fetches the pinned G1 asset,
+MuJoCo docs and embedding table, runs the quick kinematics suite and the retrieval test split,
+and uploads all of it as an artifact.
 
 ## Credits
 
@@ -1265,8 +1588,11 @@ MuJoCo (Apache-2.0). PPO is from Stable-Baselines3 (MIT). The MCP server and cli
 (Apache-2.0) and the terrain uses OpenSimplex (MIT). Step three adds SciPy (BSD-3-Clause), lmfit
 (BSD-3-Clause), SALib (MIT), statsmodels (BSD-3-Clause), sqlglot (MIT) and sqlparse
 (BSD-3-Clause). Step four adds numba (BSD-2-Clause), ONNX (Apache-2.0), onnxscript (MIT), ONNX
-Runtime (MIT), DDSketch (Apache-2.0) and prometheus_client (Apache-2.0). No external dataset is
-used. Full list in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+Runtime (MIT), DDSketch (Apache-2.0) and prometheus_client (Apache-2.0). Step five uses the
+Unitree G1 description from MuJoCo Menagerie (BSD-3-Clause, copyright Unitree Robotics, pinned
+at commit 79a68d43), the MuJoCo documentation at tag 3.17.0 (Apache-2.0) as retrieval text, the
+potion-base-8M static embeddings by MinishLab (MIT), Pinocchio (BSD-2-Clause), pytransform3d
+(BSD-3-Clause), rank-bm25 (Apache-2.0), FAISS (MIT) and docutils. No external dataset is used. Full list in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ## License
 
