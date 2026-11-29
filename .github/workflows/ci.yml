@@ -66,6 +66,16 @@ jobs:
           python -m robot_learning.deploy.monitor probe --runs hs_smoke-s0
           python -m robot_learning.throughput run --config ../configs/smoke/homestride.yaml \
             --modes sequential,dummy4 --repeats 1 --measure 512 --ppo-iterations 1
+      - name: MotionBridge kinematics and retrieval (pinned asset, docs and embeddings)
+        run: |
+          python -m robot_learning.motion.asset fetch
+          python -m robot_learning.motion.asset verify
+          python -m robot_learning.motion.checks run --quick --out ci_out/reports/step5
+          python -m robot_learning.motion.skeleton --out ci_out/assets/mb5_skeleton.png
+          python -m robot_learning.assistant.evaluate fetch --docs
+          python -m robot_learning.assistant.evaluate build --out ci_out/corpus.jsonl
+          python -m robot_learning.assistant.evaluate run --split test \
+            --corpus ci_out/corpus.jsonl --out ci_out/reports/step5
       - uses: actions/upload-artifact@v4
         with:
           name: smoke-run
@@ -78,3 +88,4 @@ jobs:
             ci_out/reports
             ci_out/assets
             ci_out/experiments/ledger.csv
+            !ci_out/corpus.jsonl
