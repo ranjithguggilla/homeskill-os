@@ -19,6 +19,9 @@ PACKAGES = (
     "pandas",
     "fastmcp",
     "opensimplex",
+    "pin",
+    "rank-bm25",
+    "faiss-cpu",
 )
 
 
