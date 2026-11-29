@@ -14,3 +14,7 @@ runs/
 logs/
 *.mp4
 .DS_Store
+# fetched at pinned versions (robot asset, MuJoCo docs, embedding table); never committed
+third_party/
+# the retrieval corpus holds MuJoCo documentation text; reports/step5/corpus_manifest.json lists it
+reports/step5/corpus.jsonl

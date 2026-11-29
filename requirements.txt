@@ -31,3 +31,12 @@ onnxscript==0.7.2
 onnxruntime==1.23.2
 ddsketch==3.0.1
 prometheus_client==0.26.0
+# step five: second kinematics implementation, frame drawing, keyword and dense retrieval, rst
+pin==4.1.0
+pytransform3d==3.18.0
+rank-bm25==0.2.2
+faiss-cpu==1.16.0
+docutils==0.23
+PyStemmer==3.1.0
+tokenizers==0.23.3
+safetensors==0.8.0
