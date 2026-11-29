@@ -1,0 +1,4054 @@
+{
+ "split": "dev",
+ "questions": 34,
+ "chunks": 2393,
+ "embedder": "StaticEmbedder",
+ "index_build_s": 1.6879785039998296,
+ "summary": {
+  "grep": {
+   "all": {
+    "n": 34,
+    "hit@1": 0.35294117647058826,
+    "hit@3": 0.5294117647058824,
+    "hit@5": 0.5588235294117647,
+    "hit@10": 0.6470588235294118,
+    "mrr@10": 0.4411764705882353,
+    "answer_accuracy": 0.5,
+    "citation_accuracy": 0.35294117647058826,
+    "latency_ms_p50": 5.043903499995395,
+    "latency_ms_p95": 6.885892550042172
+   },
+   "category=asset": {
+    "n": 14,
+    "hit@1": 0.5,
+    "hit@3": 0.6428571428571429,
+    "hit@5": 0.6428571428571429,
+    "hit@10": 0.7142857142857143,
+    "mrr@10": 0.5684523809523809,
+    "answer_accuracy": 0.5,
+    "citation_accuracy": 0.5,
+    "latency_ms_p50": 4.457623500002228,
+    "latency_ms_p95": 6.755354900076327
+   },
+   "category=docs": {
+    "n": 14,
+    "hit@1": 0.2857142857142857,
+    "hit@3": 0.42857142857142855,
+    "hit@5": 0.42857142857142855,
+    "hit@10": 0.5,
+    "mrr@10": 0.34226190476190477,
+    "answer_accuracy": 0.5,
+    "citation_accuracy": 0.2857142857142857,
+    "latency_ms_p50": 4.515115499998501,
+    "latency_ms_p95": 7.0876577500939675
+   },
+   "category=notes": {
+    "n": 6,
+    "hit@1": 0.16666666666666666,
+    "hit@3": 0.5,
+    "hit@5": 0.6666666666666666,
+    "hit@10": 0.8333333333333334,
+    "mrr@10": 0.375,
+    "answer_accuracy": 0.5,
+    "citation_accuracy": 0.16666666666666666,
+    "latency_ms_p50": 6.273239999927682,
+    "latency_ms_p95": 6.781637999893064
+   },
+   "phrasing=literal": {
+    "n": 15,
+    "hit@1": 0.4666666666666667,
+    "hit@3": 0.7333333333333333,
+    "hit@5": 0.7333333333333333,
+    "hit@10": 0.8666666666666667,
+    "mrr@10": 0.575,
+    "answer_accuracy": 0.7333333333333333,
+    "citation_accuracy": 0.4666666666666667,
+    "latency_ms_p50": 3.4501959999033716,
+    "latency_ms_p95": 5.295522300025368
+   },
+   "phrasing=paraphrase": {
+    "n": 19,
+    "hit@1": 0.2631578947368421,
+    "hit@3": 0.3684210526315789,
+    "hit@5": 0.42105263157894735,
+    "hit@10": 0.47368421052631576,
+    "mrr@10": 0.3355263157894737,
+    "answer_accuracy": 0.3157894736842105,
+    "citation_accuracy": 0.2631578947368421,
+    "latency_ms_p50": 6.233151999822439,
+    "latency_ms_p95": 6.995249199894714
+   },
+   "vs_bm25": {
+    "mrr_diff": 0.0004551820728290745,
+    "mrr_diff_ci95": [
+     -0.12333245798319328,
+     0.13281337535013996
+    ],
+    "hit5_diff": 0.0,
+    "hit5_diff_ci95": [
+     -0.1470588235294118,
+     0.17647058823529405
+    ],
+    "answer_diff": -0.02941176470588236,
+    "answer_diff_ci95": [
+     -0.1470588235294118,
+     0.08823529411764708
+    ]
+   }
+  },
+  "bm25": {
+   "all": {
+    "n": 34,
+    "hit@1": 0.35294117647058826,
+    "hit@3": 0.5,
+    "hit@5": 0.5588235294117647,
+    "hit@10": 0.6470588235294118,
+    "mrr@10": 0.4407212885154062,
+    "answer_accuracy": 0.5294117647058824,
+    "citation_accuracy": 0.35294117647058826,
+    "latency_ms_p50": 2.4507335000407693,
+    "latency_ms_p95": 3.5498261998895924
+   },
+   "category=asset": {
+    "n": 14,
+    "hit@1": 0.5,
+    "hit@3": 0.5,
+    "hit@5": 0.5,
+    "hit@10": 0.5,
+    "mrr@10": 0.5,
+    "answer_accuracy": 0.5,
+    "citation_accuracy": 0.5,
+    "latency_ms_p50": 2.297099999850616,
+    "latency_ms_p95": 3.0062322999356184
+   },
+   "category=docs": {
+    "n": 14,
+    "hit@1": 0.21428571428571427,
+    "hit@3": 0.5,
+    "hit@5": 0.6428571428571429,
+    "hit@10": 0.7142857142857143,
+    "mrr@10": 0.3726190476190476,
+    "answer_accuracy": 0.5,
+    "citation_accuracy": 0.21428571428571427,
+    "latency_ms_p50": 2.04072450003423,
+    "latency_ms_p95": 3.5498261998895937
+   },
+   "category=notes": {
+    "n": 6,
+    "hit@1": 0.3333333333333333,
+    "hit@3": 0.5,
+    "hit@5": 0.5,
+    "hit@10": 0.8333333333333334,
+    "mrr@10": 0.4613095238095238,
+    "answer_accuracy": 0.6666666666666666,
+    "citation_accuracy": 0.3333333333333333,
+    "latency_ms_p50": 2.8723149999905218,
+    "latency_ms_p95": 3.9870884999686496
+   },
+   "phrasing=literal": {
+    "n": 15,
+    "hit@1": 0.4666666666666667,
+    "hit@3": 0.6666666666666666,
+    "hit@5": 0.8,
+    "hit@10": 0.9333333333333333,
+    "mrr@10": 0.6005555555555555,
+    "answer_accuracy": 0.6666666666666666,
+    "citation_accuracy": 0.4666666666666667,
+    "latency_ms_p50": 1.7241799998828355,
+    "latency_ms_p95": 3.187619899904348
+   },
+   "phrasing=paraphrase": {
+    "n": 19,
+    "hit@1": 0.2631578947368421,
+    "hit@3": 0.3684210526315789,
+    "hit@5": 0.3684210526315789,
+    "hit@10": 0.42105263157894735,
+    "mrr@10": 0.31453634085213034,
+    "answer_accuracy": 0.42105263157894735,
+    "citation_accuracy": 0.2631578947368421,
+    "latency_ms_p50": 2.7811669999664446,
+    "latency_ms_p95": 4.103329999861671
+   }
+  },
+  "bm25_ident": {
+   "all": {
+    "n": 34,
+    "hit@1": 0.4411764705882353,
+    "hit@3": 0.6176470588235294,
+    "hit@5": 0.6764705882352942,
+    "hit@10": 0.7352941176470589,
+    "mrr@10": 0.5370448179271708,
+    "answer_accuracy": 0.5294117647058824,
+    "citation_accuracy": 0.4117647058823529,
+    "latency_ms_p50": 2.0786185000361,
+    "latency_ms_p95": 3.088964449943887
+   },
+   "category=asset": {
+    "n": 14,
+    "hit@1": 0.6428571428571429,
+    "hit@3": 0.7142857142857143,
+    "hit@5": 0.7142857142857143,
+    "hit@10": 0.7857142857142857,
+    "mrr@10": 0.6904761904761905,
+    "answer_accuracy": 0.5714285714285714,
+    "citation_accuracy": 0.6428571428571429,
+    "latency_ms_p50": 2.023562000090351,
+    "latency_ms_p95": 2.9412603499508805
+   },
+   "category=docs": {
+    "n": 14,
+    "hit@1": 0.2857142857142857,
+    "hit@3": 0.42857142857142855,
+    "hit@5": 0.5714285714285714,
+    "hit@10": 0.6428571428571429,
+    "mrr@10": 0.3756802721088435,
+    "answer_accuracy": 0.42857142857142855,
+    "citation_accuracy": 0.21428571428571427,
+    "latency_ms_p50": 1.993343500089395,
+    "latency_ms_p95": 2.8461062500696244
+   },
+   "category=notes": {
+    "n": 6,
+    "hit@1": 0.3333333333333333,
+    "hit@3": 0.8333333333333334,
+    "hit@5": 0.8333333333333334,
+    "hit@10": 0.8333333333333334,
+    "mrr@10": 0.5555555555555555,
+    "answer_accuracy": 0.6666666666666666,
+    "citation_accuracy": 0.3333333333333333,
+    "latency_ms_p50": 2.4305095000727306,
+    "latency_ms_p95": 3.278959000112991
+   },
+   "phrasing=literal": {
+    "n": 15,
+    "hit@1": 0.4666666666666667,
+    "hit@3": 0.6666666666666666,
+    "hit@5": 0.7333333333333333,
+    "hit@10": 0.8666666666666667,
+    "mrr@10": 0.5817460317460318,
+    "answer_accuracy": 0.6666666666666666,
+    "citation_accuracy": 0.4,
+    "latency_ms_p50": 1.8919139999979961,
+    "latency_ms_p95": 2.915780500029541
+   },
+   "phrasing=paraphrase": {
+    "n": 19,
+    "hit@1": 0.42105263157894735,
+    "hit@3": 0.5789473684210527,
+    "hit@5": 0.631578947368421,
+    "hit@10": 0.631578947368421,
+    "mrr@10": 0.5017543859649124,
+    "answer_accuracy": 0.42105263157894735,
+    "citation_accuracy": 0.42105263157894735,
+    "latency_ms_p50": 2.2615310001583566,
+    "latency_ms_p95": 3.2730643001286803
+   },
+   "vs_bm25": {
+    "mrr_diff": 0.09632352941176464,
+    "mrr_diff_ci95": [
+     -0.01757878151260509,
+     0.21887429971988798
+    ],
+    "hit5_diff": 0.11764705882352944,
+    "hit5_diff_ci95": [
+     -0.05882352941176461,
+     0.26470588235294124
+    ],
+    "answer_diff": 0.0,
+    "answer_diff_ci95": [
+     -0.08823529411764708,
+     0.08823529411764708
+    ]
+   }
+  },
+  "dense": {
+   "all": {
+    "n": 34,
+    "hit@1": 0.2647058823529412,
+    "hit@3": 0.47058823529411764,
+    "hit@5": 0.5882352941176471,
+    "hit@10": 0.6764705882352942,
+    "mrr@10": 0.3860294117647059,
+    "answer_accuracy": 0.4411764705882353,
+    "citation_accuracy": 0.35294117647058826,
+    "latency_ms_p50": 0.8615795001105653,
+    "latency_ms_p95": 1.0335913999938384
+   },
+   "category=asset": {
+    "n": 14,
+    "hit@1": 0.42857142857142855,
+    "hit@3": 0.6428571428571429,
+    "hit@5": 0.6428571428571429,
+    "hit@10": 0.7857142857142857,
+    "mrr@10": 0.530952380952381,
+    "answer_accuracy": 0.5,
+    "citation_accuracy": 0.5,
+    "latency_ms_p50": 0.8659029999762424,
+    "latency_ms_p95": 1.0001129001352638
+   },
+   "category=docs": {
+    "n": 14,
+    "hit@1": 0.07142857142857142,
+    "hit@3": 0.2857142857142857,
+    "hit@5": 0.5,
+    "hit@10": 0.5714285714285714,
+    "mrr@10": 0.21011904761904768,
+    "answer_accuracy": 0.42857142857142855,
+    "citation_accuracy": 0.21428571428571427,
+    "latency_ms_p50": 0.856463000104668,
+    "latency_ms_p95": 1.0474209499079734
+   },
+   "category=notes": {
+    "n": 6,
+    "hit@1": 0.3333333333333333,
+    "hit@3": 0.5,
+    "hit@5": 0.6666666666666666,
+    "hit@10": 0.6666666666666666,
+    "mrr@10": 0.4583333333333333,
+    "answer_accuracy": 0.3333333333333333,
+    "citation_accuracy": 0.3333333333333333,
+    "latency_ms_p50": 0.8503720000589965,
+    "latency_ms_p95": 1.0208417498915878
+   },
+   "phrasing=literal": {
+    "n": 15,
+    "hit@1": 0.3333333333333333,
+    "hit@3": 0.5333333333333333,
+    "hit@5": 0.6666666666666666,
+    "hit@10": 0.7333333333333333,
+    "mrr@10": 0.4522222222222222,
+    "answer_accuracy": 0.5333333333333333,
+    "citation_accuracy": 0.4666666666666667,
+    "latency_ms_p50": 0.8637979999548406,
+    "latency_ms_p95": 1.027495799917233
+   },
+   "phrasing=paraphrase": {
+    "n": 19,
+    "hit@1": 0.21052631578947367,
+    "hit@3": 0.42105263157894735,
+    "hit@5": 0.5263157894736842,
+    "hit@10": 0.631578947368421,
+    "mrr@10": 0.3337719298245614,
+    "answer_accuracy": 0.3684210526315789,
+    "citation_accuracy": 0.2631578947368421,
+    "latency_ms_p50": 0.8535350000329345,
+    "latency_ms_p95": 1.0386216998540476
+   },
+   "vs_bm25": {
+    "mrr_diff": -0.05469187675070031,
+    "mrr_diff_ci95": [
+     -0.18764880952380952,
+     0.0815484943977591
+    ],
+    "hit5_diff": 0.02941176470588236,
+    "hit5_diff_ci95": [
+     -0.1470588235294118,
+     0.20588235294117652
+    ],
+    "answer_diff": -0.08823529411764708,
+    "answer_diff_ci95": [
+     -0.2647058823529412,
+     0.08823529411764708
+    ]
+   }
+  },
+  "hybrid": {
+   "all": {
+    "n": 34,
+    "hit@1": 0.4117647058823529,
+    "hit@3": 0.5882352941176471,
+    "hit@5": 0.6470588235294118,
+    "hit@10": 0.7352941176470589,
+    "mrr@10": 0.5201680672268907,
+    "answer_accuracy": 0.47058823529411764,
+    "citation_accuracy": 0.4411764705882353,
+    "latency_ms_p50": 3.0821139999943625,
+    "latency_ms_p95": 4.696357350019298
+   },
+   "category=asset": {
+    "n": 14,
+    "hit@1": 0.5714285714285714,
+    "hit@3": 0.7142857142857143,
+    "hit@5": 0.7142857142857143,
+    "hit@10": 0.7857142857142857,
+    "mrr@10": 0.6547619047619048,
+    "answer_accuracy": 0.5,
+    "citation_accuracy": 0.6428571428571429,
+    "latency_ms_p50": 3.1145340000193755,
+    "latency_ms_p95": 4.289306049906827
+   },
+   "category=docs": {
+    "n": 14,
+    "hit@1": 0.21428571428571427,
+    "hit@3": 0.42857142857142855,
+    "hit@5": 0.5714285714285714,
+    "hit@10": 0.6428571428571429,
+    "mrr@10": 0.34829931972789113,
+    "answer_accuracy": 0.42857142857142855,
+    "citation_accuracy": 0.21428571428571427,
+    "latency_ms_p50": 2.9242775000284382,
+    "latency_ms_p95": 4.368126299902997
+   },
+   "category=notes": {
+    "n": 6,
+    "hit@1": 0.5,
+    "hit@3": 0.6666666666666666,
+    "hit@5": 0.6666666666666666,
+    "hit@10": 0.8333333333333334,
+    "mrr@10": 0.6071428571428571,
+    "answer_accuracy": 0.5,
+    "citation_accuracy": 0.5,
+    "latency_ms_p50": 3.6009030000059283,
+    "latency_ms_p95": 4.6004622499253855
+   },
+   "phrasing=literal": {
+    "n": 15,
+    "hit@1": 0.4666666666666667,
+    "hit@3": 0.6,
+    "hit@5": 0.6666666666666666,
+    "hit@10": 0.8666666666666667,
+    "mrr@10": 0.5657142857142857,
+    "answer_accuracy": 0.5333333333333333,
+    "citation_accuracy": 0.4666666666666667,
+    "latency_ms_p50": 2.8566980001869524,
+    "latency_ms_p95": 4.084403999854658
+   },
+   "phrasing=paraphrase": {
+    "n": 19,
+    "hit@1": 0.3684210526315789,
+    "hit@3": 0.5789473684210527,
+    "hit@5": 0.631578947368421,
+    "hit@10": 0.631578947368421,
+    "mrr@10": 0.4842105263157894,
+    "answer_accuracy": 0.42105263157894735,
+    "citation_accuracy": 0.42105263157894735,
+    "latency_ms_p50": 3.3293670001057762,
+    "latency_ms_p95": 4.750970099871664
+   },
+   "vs_bm25": {
+    "mrr_diff": 0.07944677871148448,
+    "mrr_diff_ci95": [
+     -0.03669555322128849,
+     0.20928046218487395
+    ],
+    "hit5_diff": 0.08823529411764708,
+    "hit5_diff_ci95": [
+     -0.05882352941176472,
+     0.23529411764705888
+    ],
+    "answer_diff": -0.05882352941176472,
+    "answer_diff_ci95": [
+     -0.17647058823529416,
+     0.05882352941176472
+    ]
+   }
+  },
+  "assistant": {
+   "all": {
+    "n": 34,
+    "hit@1": 0.5882352941176471,
+    "hit@3": 0.7352941176470589,
+    "hit@5": 0.7352941176470589,
+    "hit@10": 0.8529411764705882,
+    "mrr@10": 0.6664565826330533,
+    "answer_accuracy": 0.6176470588235294,
+    "citation_accuracy": 0.5,
+    "latency_ms_p50": 4.052713000078256,
+    "latency_ms_p95": 6.369594399996004
+   },
+   "category=asset": {
+    "n": 14,
+    "hit@1": 0.7142857142857143,
+    "hit@3": 0.7857142857142857,
+    "hit@5": 0.7857142857142857,
+    "hit@10": 0.8571428571428571,
+    "mrr@10": 0.7589285714285714,
+    "answer_accuracy": 0.7857142857142857,
+    "citation_accuracy": 0.6428571428571429,
+    "latency_ms_p50": 5.1134569999931045,
+    "latency_ms_p95": 6.817767649977213
+   },
+   "category=docs": {
+    "n": 14,
+    "hit@1": 0.5,
+    "hit@3": 0.7142857142857143,
+    "hit@5": 0.7142857142857143,
+    "hit@10": 0.8571428571428571,
+    "mrr@10": 0.5994047619047619,
+    "answer_accuracy": 0.5714285714285714,
+    "citation_accuracy": 0.35714285714285715,
+    "latency_ms_p50": 3.4608949998755634,
+    "latency_ms_p95": 5.425953000110439
+   },
+   "category=notes": {
+    "n": 6,
+    "hit@1": 0.5,
+    "hit@3": 0.6666666666666666,
+    "hit@5": 0.6666666666666666,
+    "hit@10": 0.8333333333333334,
+    "mrr@10": 0.6071428571428571,
+    "answer_accuracy": 0.3333333333333333,
+    "citation_accuracy": 0.5,
+    "latency_ms_p50": 3.3194280000543586,
+    "latency_ms_p95": 5.529430499962018
+   },
+   "phrasing=literal": {
+    "n": 15,
+    "hit@1": 0.7333333333333333,
+    "hit@3": 0.8,
+    "hit@5": 0.8,
+    "hit@10": 1.0,
+    "mrr@10": 0.7928571428571428,
+    "answer_accuracy": 0.6666666666666666,
+    "citation_accuracy": 0.6666666666666666,
+    "latency_ms_p50": 3.3469249999598105,
+    "latency_ms_p95": 5.600281400006678
+   },
+   "phrasing=paraphrase": {
+    "n": 19,
+    "hit@1": 0.47368421052631576,
+    "hit@3": 0.6842105263157895,
+    "hit@5": 0.6842105263157895,
+    "hit@10": 0.7368421052631579,
+    "mrr@10": 0.5666666666666667,
+    "answer_accuracy": 0.5789473684210527,
+    "citation_accuracy": 0.3684210526315789,
+    "latency_ms_p50": 4.768689999991693,
+    "latency_ms_p95": 6.526571500148745
+   },
+   "vs_bm25": {
+    "mrr_diff": 0.2257352941176471,
+    "mrr_diff_ci95": [
+     0.06109768907563031,
+     0.3872198879551821
+    ],
+    "hit5_diff": 0.17647058823529416,
+    "hit5_diff_ci95": [
+     0.0,
+     0.3529411764705882
+    ],
+    "answer_diff": 0.08823529411764708,
+    "answer_diff_ci95": [
+     -0.08823529411764708,
+     0.2647058823529412
+    ]
+   }
+  },
+  "structured_lookup": {
+   "all": {
+    "n": 34,
+    "hit@1": 0.0,
+    "hit@3": 0.0,
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "mrr@10": 0.0,
+    "answer_accuracy": 0.11764705882352941,
+    "citation_accuracy": 0.0,
+    "latency_ms_p50": 0.0,
+    "latency_ms_p95": 0.0
+   },
+   "category=asset": {
+    "n": 14,
+    "hit@1": 0.0,
+    "hit@3": 0.0,
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "mrr@10": 0.0,
+    "answer_accuracy": 0.21428571428571427,
+    "citation_accuracy": 0.0,
+    "latency_ms_p50": 0.0,
+    "latency_ms_p95": 0.0
+   },
+   "category=docs": {
+    "n": 14,
+    "hit@1": 0.0,
+    "hit@3": 0.0,
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "mrr@10": 0.0,
+    "answer_accuracy": 0.07142857142857142,
+    "citation_accuracy": 0.0,
+    "latency_ms_p50": 0.0,
+    "latency_ms_p95": 0.0
+   },
+   "category=notes": {
+    "n": 6,
+    "hit@1": 0.0,
+    "hit@3": 0.0,
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "mrr@10": 0.0,
+    "answer_accuracy": 0.0,
+    "citation_accuracy": 0.0,
+    "latency_ms_p50": 0.0,
+    "latency_ms_p95": 0.0
+   },
+   "phrasing=literal": {
+    "n": 15,
+    "hit@1": 0.0,
+    "hit@3": 0.0,
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "mrr@10": 0.0,
+    "answer_accuracy": 0.26666666666666666,
+    "citation_accuracy": 0.0,
+    "latency_ms_p50": 0.0,
+    "latency_ms_p95": 0.0
+   },
+   "phrasing=paraphrase": {
+    "n": 19,
+    "hit@1": 0.0,
+    "hit@3": 0.0,
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "mrr@10": 0.0,
+    "answer_accuracy": 0.0,
+    "citation_accuracy": 0.0,
+    "latency_ms_p50": 0.0,
+    "latency_ms_p95": 0.0
+   }
+  }
+ },
+ "per_question": {
+  "grep": [
+   {
+    "id": "q000",
+    "category": "asset",
+    "phrasing": "literal",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 2.2963649998928304,
+    "answer": "Its range is -0.0873 to 2.8798 rad (-5.0 to 165.0 deg). [1] Its range is -0.0873 to 2.8798 rad (-5.0 to 165.0 deg). [2]",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#left-knee-joint",
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#left-knee-joint"
+    ]
+   },
+   {
+    "id": "q003",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 6.811562999928356,
+    "answer": "It is driven by actuator right_hip_roll_joint with kp 500 and a torque limit of 139.0 Nm. [1] It is driven by actuator right_hip_roll_joint with kp 500 and a torque limit of 139.0 Nm. [2]",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#right-hip-roll-joint",
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#right-hip-roll-joint"
+    ]
+   },
+   {
+    "id": "q006",
+    "category": "asset",
+    "phrasing": "literal",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 2.7855230000568554,
+    "answer": "Joint waist_yaw_joint (hinge, joint index 13, qpos index 19, dof index 18) rotates body waist_yaw_link relative to pelvis about axis [0.0, 0.0, 1.0]. [1] Joint waist_yaw_joint (hinge, joint index 13, qpos index 19, dof index 18) rotates body waist_yaw_link relative to pelvis about axis [0.0, 0.0, 1.0]. [2]",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#waist-yaw-joint",
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#waist-yaw-joint"
+    ]
+   },
+   {
+    "id": "q009",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": 2,
+    "rr": 0.5,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 5.678648999946745,
+    "answer": "Joint left_wrist_roll_joint (hinge, joint index 20, qpos index 26, dof index 25) rotates body left_wrist_roll_link relative to left_elbow_link about axis [1.0, 0.0, 0.0]. [1] It is driven by actuator left_wrist_roll_joint with kp 500 and a torque limit of 25.0 Nm. [1]",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#left-wrist-roll-joint"
+    ]
+   },
+   {
+    "id": "q012",
+    "category": "asset",
+    "phrasing": "literal",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 2.1336669999527658,
+    "answer": "Its range is -2.9671 to 0.5236 rad (-170.0 to 30.0 deg). [1] Its range is -2.9671 to 0.5236 rad (-170.0 to 30.0 deg). [2]",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#right-hip-roll-joint",
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#right-hip-roll-joint"
+    ]
+   },
+   {
+    "id": "q015",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": false,
+    "citation_ok": true,
+    "latency_ms": 4.248068000151761,
+    "answer": "Joint waist_pitch_joint (hinge, joint index 15, qpos index 21, dof index 20) rotates body torso_link relative to waist_roll_link about axis [0.0, 1.0, 0.0]. [1] right_hip_roll_link at [0.025001, 0.0, -0.12412] m, quaternion [1.0, 0.0, 0.0, 0.0], mass 1.702 kg, world [0.0462, -0.1165, 0.539] at stand - right_knee_link: child of right_hip_yaw_link at [-0.078273, -0.002149, -0.17734] m, quaternion [0",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#waist-pitch-joint",
+     "projects/02_motionbridge/G1_MODEL.md#bodies"
+    ]
+   },
+   {
+    "id": "q018",
+    "category": "asset",
+    "phrasing": "literal",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 2.4452620000374736,
+    "answer": "Armature 0.01 kg m^2, friction loss 0.3 Nm. [1] Armature 0.01 kg m^2, friction loss 0.3 Nm. [2]",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#right-shoulder-yaw-joint",
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#right-shoulder-yaw-joint"
+    ]
+   },
+   {
+    "id": "q021",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 4.667178999852695,
+    "answer": "Such\nadjustment often requires smaller time steps to keep the simulation stable, because they make the nonlinear dynamics\nmore difficult to integrate numerically. [1] For example, if the simulation timestep is 1.0, and period is 2.5, the sensor will be computed at times\n0.0, 3.0, 5.0, 8.0, 10.0, 13.0, ... with the actual interval alternating between 2 and 3 timesteps. period\ncannot be negative. [2",
+    "citations": [
+     "mujoco/doc/overview.rst#Soft",
+     "mujoco/doc/modeling.rst#sensor-interval"
+    ]
+   },
+   {
+    "id": "q024",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 4.1755239999474725,
+    "answer": "Generated by `python -m robot_learning.motion.asset sheet` from the compiled model; do not edit by hand. [1] This package contains a simplified robot description (MJCF) of the [G1 Humanoid\nRobot](https://www.unitree.com/g1/) developed by [Unitree\nRobotics](https://www.unitree.com/). [2]",
+    "citations": [
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#g1-hands-model-sheet",
+     "third_party/mujoco_menagerie/unitree_g1/README.md#overview"
+    ]
+   },
+   {
+    "id": "q027",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 5.8020090000354685,
+    "answer": "`python -m robot_learning.export` writes the deterministic actor with the observation\nnormaliser and both clips inside the graph, so the exported file takes the raw 64-value\nobservation. [1] Prior work: Schulman et al., Proximal Policy Optimization Algorithms (arXiv 1707.06347, 2017);\nRudin et al., Learning to Walk in Minutes Using Massively Parallel Deep RL (CoRL 2021);\nRadosavovic et al., Real-w",
+    "citations": [
+     "README.md#onnx-export-and-replay",
+     "README.md#technical-details"
+    ]
+   },
+   {
+    "id": "q030",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": 8,
+    "rr": 0.125,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 6.725089000156004,
+    "answer": "For example consider a robot with firmware that supports multiple control modes\ne.g., torque-control and position-control. [1] Note that the length is defined on a circle: after total rotation of more than pi\nit wraps to -pi, and vice-versa. position and\nintvelocity servos on such transmissions interpret their setpoint on the circle, driving\ntowards the nearest representative of the target, so tar",
+    "citations": [
+     "mujoco/doc/modeling.rst#CActDisable",
+     "mujoco/doc/XMLreference.rst#actuator-general-joint"
+    ]
+   },
+   {
+    "id": "q033",
+    "category": "asset",
+    "phrasing": "literal",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 2.7075540001533227,
+    "answer": "- imu-torso-angular-velocity: mjSENS_GYRO at site imu_in_torso, 3 values, noise 0.0005, cutoff 34.9 [1] - imu-torso-linear-acceleration: mjSENS_ACCELEROMETER at site imu_in_torso, 3 values, noise 0.01, cutoff 157.0 [1]",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#sensors"
+    ]
+   },
+   {
+    "id": "q036",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 5.735924999953568,
+    "answer": "Joint left_hip_pitch_joint (hinge, joint index 1, qpos index 7, dof index 6) rotates body left_hip_pitch_link relative to pelvis about axis [0.0, 1.0, 0.0]. [1] Joint left_hip_roll_joint (hinge, joint index 2, qpos index 8, dof index 7) rotates body left_hip_roll_link relative to left_hip_pitch_link about axis [1.0, 0.0, 0.0]. [2]",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#left-hip-pitch-joint",
+     "projects/02_motionbridge/G1_MODEL.md#left-hip-roll-joint"
+    ]
+   },
+   {
+    "id": "q039",
+    "category": "asset",
+    "phrasing": "literal",
+    "rank": 3,
+    "rr": 0.3333333333333333,
+    "answer_ok": true,
+    "citation_ok": false,
+    "latency_ms": 5.009534999999232,
+    "answer": "Source: https://github.com/google-deepmind/mujoco_menagerie unitree_g1 @ 79a68d43c43bf2a2b281495be4c0fe7759506db2 (BSD-3-Clause). [1] Source: https://github.com/google-deepmind/mujoco_menagerie unitree_g1 @ 79a68d43c43bf2a2b281495be4c0fe7759506db2 (BSD-3-Clause). [2]",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#g1-model-sheet",
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#g1-hands-model-sheet"
+    ]
+   },
+   {
+    "id": "q042",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 3.4501959999033716,
+    "answer": "A number of MJCF elements have the optional attribute user, which defines a custom element-specific parameter\narray. [1] The default value of all \"nuser_XXX\" attributes is -1, which\ninstructs the compiler to automatically set this value to the length of the maximum associated user attribute\ndefined in the model. [1]",
+    "citations": [
+     "mujoco/doc/modeling.rst#CUser"
+    ]
+   },
+   {
+    "id": "q045",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": 8,
+    "rr": 0.125,
+    "answer_ok": true,
+    "citation_ok": false,
+    "latency_ms": 3.646226000000752,
+    "answer": "A related attribute is compiler/angle. [1] The last number is the angle of rotation, in degrees\nor radians as specified by the angle attribute of compiler. [2]",
+    "citations": [
+     "mujoco/doc/modeling.rst#CFrame",
+     "mujoco/doc/modeling.rst#COrientation"
+    ]
+   },
+   {
+    "id": "q048",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 6.376812000098653,
+    "answer": "This added inertia is usually\ndue to a rotor (a.k.a armature) spinning faster than the\njoint itself due to a geared transmission. [1] In the illustration, we compare (left) a 2-dof system with an armature\nbody (purple box), coupled with a gear ratio of 3 to the pendulum using a joint\nequality constraint, and (right) a simple 1-dof pendulum with an equivalent armature. [1]",
+    "citations": [
+     "mujoco/doc/XMLreference.rst#body-joint-armature"
+    ]
+   },
+   {
+    "id": "q051",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 6.241970000019137,
+    "answer": "Note that the length is defined on a circle: after total rotation of more than pi\nit wraps to -pi, and vice-versa. position and\nintvelocity servos on such transmissions interpret their setpoint on the circle, driving\ntowards the nearest representative of the target, so targets can be wound continuously through any number of turns\nand no control limits are required to prevent wrapping. [1] As with ",
+    "citations": [
+     "mujoco/doc/XMLreference.rst#actuator-general-joint",
+     "mujoco/doc/XMLreference.rst#actuator-general-refsite"
+    ]
+   },
+   {
+    "id": "q054",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": true,
+    "citation_ok": false,
+    "latency_ms": 5.172006000066176,
+    "answer": "Shortcuts create general actuators implicitly, set their attributes to suitable values, and expose a subset of attributes with possibly different names. [1] For example, position creates a position servo with attribute kp which is the servo gain. [1]",
+    "citations": [
+     "mujoco/doc/modeling.rst#CActShortcuts"
+    ]
+   },
+   {
+    "id": "q057",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 6.85804900012954,
+    "answer": "The linear positions of free joints are in the global frame, as are\nlinear velocities. [1] Angular velocities live in the quaternion tangent space, which is defined locally\nfor a certain orientation, so frame-local angular velocities are the natural parameterization. [1]",
+    "citations": [
+     "mujoco/doc/overview.rst#Floating"
+    ]
+   },
+   {
+    "id": "q060",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": true,
+    "citation_ok": false,
+    "latency_ms": 3.951959000005445,
+    "answer": "The top-level function mj_inverse invokes the following sequence of computations. [1] This and the remaining variants of the Jacobian function call mj_jac internally, with the center of the body, geom or\nsite. [2]",
+    "citations": [
+     "mujoco/doc/computation/index.rst#piInverse",
+     "mujoco/doc/APIreference/functions.rst#mj_jacBody"
+    ]
+   },
+   {
+    "id": "q063",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": true,
+    "citation_ok": false,
+    "latency_ms": 5.35460600008264,
+    "answer": "Additionally, solver warmstarts, quaternions and control clamping are handled\ncorrectly. [1] In the\npresence of quaternions (i.e., when free or ball joints are used), the position vector mjData.qpos has higher\ndimensionality than the velocity vector mjData.qvel and so this is not a simple time-derivative in the sense of\nscalars, but instead takes quaternion algebra into account. [2]",
+    "citations": [
+     "mujoco/doc/computation/index.rst#derivatives",
+     "mujoco/doc/programming/simulation.rst#siPhysicsState"
+    ]
+   },
+   {
+    "id": "q066",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 3.1980579999526526,
+    "answer": "This sensor outputs three numbers, which are the angular velocity of the site in local coordinates. [1] - imu-torso-angular-velocity: mjSENS_GYRO at site imu_in_torso, 3 values, noise 0.0005, cutoff 34.9 [2]",
+    "citations": [
+     "mujoco/doc/XMLreference.rst#sensor-gyro",
+     "projects/02_motionbridge/G1_MODEL.md#sensors"
+    ]
+   },
+   {
+    "id": "q069",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": 3,
+    "rr": 0.3333333333333333,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 2.034157000025516,
+    "answer": "- imu-torso-angular-velocity: mjSENS_GYRO at site imu_in_torso, 3 values, noise 0.0005, cutoff 34.9 [1] - imu-torso-linear-acceleration: mjSENS_ACCELEROMETER at site imu_in_torso, 3 values, noise 0.01, cutoff 157.0 [1]",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#sensors"
+    ]
+   },
+   {
+    "id": "q072",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 7.514074000027904,
+    "answer": "If the two geoms have identical parameters\nthere is nothing to do, but what if their parameters are different? [1] Recall that contacts can have up to 5 friction coefficients: two tangential, one torsional, two rolling. [1]",
+    "citations": [
+     "mujoco/doc/modeling.rst#CContact"
+    ]
+   },
+   {
+    "id": "q075",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 5.078271999991557,
+    "answer": "The reference pose is a vector of joint positions stored in mjModel.qpos0. [1] Whenever the simulation is reset, the joint configuration\nmjData.qpos is set to mjModel.qpos0. [1]",
+    "citations": [
+     "mujoco/doc/overview.rst#ElemJoint"
+    ]
+   },
+   {
+    "id": "q078",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": 3,
+    "rr": 0.3333333333333333,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 3.859518999888678,
+    "answer": "The amount of spatial transformation that the joint\napplies at runtime equals the current joint value stored in mjData.qpos minus this reference value stored in\nmjModel.qpos0. [1] Local coordinates are used in mjModel to represent the static offsets between a parent and a\nchild body, as well as the static offsets between a body and any geoms, sites, cameras and lights attached to it. [2]",
+    "citations": [
+     "mujoco/doc/XMLreference.rst#body-joint-ref",
+     "mujoco/doc/programming/simulation.rst#siCoordinate"
+    ]
+   },
+   {
+    "id": "q081",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": false,
+    "citation_ok": true,
+    "latency_ms": 3.579978999823652,
+    "answer": "If the quaternion is known, this is the preferred was to specify the frame orientation because it does not involve\nconversions. [1] The positions and orientations of body frames are\ninferred from the geoms belonging to them. [2]",
+    "citations": [
+     "mujoco/doc/modeling.rst#COrientation",
+     "mujoco/doc/overview.rst#Examples"
+    ]
+   },
+   {
+    "id": "q084",
+    "category": "notes",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 6.313328000032925,
+    "answer": "Note that in real robotic systems this integrated-velocity actuator\nis the most common implementation of actuators with velocity semantics, rather than pure feedback on velocity which is\noften quite unstable (both in real life and in simulation). [1] HomeStride-v0 wraps it with a 64-value observation a real robot could measure, a\nspeed and yaw-rate command, ten logged reward terms, a five-stage cu",
+    "citations": [
+     "mujoco/doc/modeling.rst#CActRange",
+     "reports/step4/RESEARCH_NOTE.md#method-in-one-paragraph"
+    ]
+   },
+   {
+    "id": "q087",
+    "category": "notes",
+    "phrasing": "paraphrase",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 6.313745999932507,
+    "answer": "A qualified operator who knows the robot and stays at the controls for the whole session.\n2. [1] A physical emergency stop within the operator's reach, tested before every session.\n5. [1]",
+    "citations": [
+     "HARDWARE_TESTING.md#required-safety-setup"
+    ]
+   },
+   {
+    "id": "q090",
+    "category": "notes",
+    "phrasing": "literal",
+    "rank": 6,
+    "rr": 0.16666666666666666,
+    "answer_ok": true,
+    "citation_ok": false,
+    "latency_ms": 4.166479999867079,
+    "answer": "Eight\nvectorised environments give 1.69x the PPO throughput (2.29x in subprocesses), the ONNX export\nmatches PyTorch to 1.2e-6, and one control step (15 ms) of sensor delay takes stand plus walk\nsuccess from 76% to 16%, almost all of it through the joint encoders. [1] Step four, written up first\nbelow, trains four times longer from vectorised environments, measures throughput, exports the\npolicies",
+    "citations": [
+     "README.md#homeskill-os"
+    ]
+   },
+   {
+    "id": "q093",
+    "category": "notes",
+    "phrasing": "paraphrase",
+    "rank": 4,
+    "rr": 0.25,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 6.9376019998799165,
+    "answer": "Step two replaced the stock task with HomeStride-v0, a command-conditioned version of\nthe same body that sees only signals a real robot can measure, trained through a five-stage\ncurriculum, plus an MCP lab server and a reward-sweep agent. [1] - The policies published so far are trained on the Gymnasium Humanoid-v5 body, which is not a\n  real robot. [2]",
+    "citations": [
+     "README.md#homeskill-os",
+     "HARDWARE_TESTING.md#what-exists-today"
+    ]
+   },
+   {
+    "id": "q096",
+    "category": "notes",
+    "phrasing": "literal",
+    "rank": 3,
+    "rr": 0.3333333333333333,
+    "answer_ok": true,
+    "citation_ok": false,
+    "latency_ms": 5.58372699993015,
+    "answer": "| Rule | Fires when | Reading |\n|---|---|---|\n| parity | ONNX vs PyTorch above 1e-4 | quiet (1.19e-6 worst) |\n| latency | ONNX p99 above 7.5 ms (warning) or 15 ms (critical) | quiet (0.016 ms worst) |\n| throughput | a mode's median below 0.8x the stored reference | quiet |\n| closed_loop | runtime success more than 10 points below the evaluator's | quiet (worst gap 6.7 points, seed 3) |\n| drift | a",
+    "citations": [
+     "README.md#monitoring-the-exported-policies-ml-pipelines-and-monitoring-track",
+     "PROGRESS.md#step-4-long-fix-attempt-throughput-onnx-export-sensor-delay-incident-five-seed-finals"
+    ]
+   },
+   {
+    "id": "q099",
+    "category": "notes",
+    "phrasing": "paraphrase",
+    "rank": 2,
+    "rr": 0.5,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 6.233151999822439,
+    "answer": "The non-foot contact term did nothing at all: with\ntermination at 1.0 m torso height, no knee or hand touches the floor before an episode ends, so\n\"full\" and \"no contact penalty\" produced identical runs, step for step. [1] The policy sees 64 numbers: the command (forward speed, yaw rate), gravity in the torso\nframe, torso angular velocity, a torso linear-velocity estimate (simulator value for now,",
+    "citations": [
+     "README.md#mcp-lab-and-the-sweep-agent-against-a-fixed-grid",
+     "README.md#the-environment-and-what-was-checked-first"
+    ]
+   }
+  ],
+  "bm25": [
+   {
+    "id": "q000",
+    "category": "asset",
+    "phrasing": "literal",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 1.2728100000458653,
+    "answer": "Its range is -0.0873 to 2.8798 rad (-5.0 to 165.0 deg). [1] Its range is -0.0873 to 2.8798 rad (-5.0 to 165.0 deg). [2]",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#left-knee-joint",
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#left-knee-joint"
+    ]
+   },
+   {
+    "id": "q003",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 2.9841619998478564,
+    "answer": "- Update the right hip joint limit of [g1_mjx.xml](g1_mjx.xml) to match the real robot limits [1] In this example model (similar to a \"Dubin's\nCar\"), two actuators act on two wheels via a fixed tendon transmission in order to apply\nsymmetric (roll forward/back) and antisymmetric (turn right/left) torques. [2]",
+    "citations": [
+     "third_party/mujoco_menagerie/unitree_g1/CHANGELOG.md#2025-08-7",
+     "mujoco/doc/modeling.rst#CForceRange"
+    ]
+   },
+   {
+    "id": "q006",
+    "category": "asset",
+    "phrasing": "literal",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 1.5157789998738735,
+    "answer": "Joint waist_yaw_joint (hinge, joint index 13, qpos index 19, dof index 18) rotates body waist_yaw_link relative to pelvis about axis [0.0, 0.0, 1.0]. [1] Joint waist_yaw_joint (hinge, joint index 13, qpos index 19, dof index 18) rotates body waist_yaw_link relative to pelvis about axis [0.0, 0.0, 1.0]. [2]",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#waist-yaw-joint",
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#waist-yaw-joint"
+    ]
+   },
+   {
+    "id": "q009",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 2.177391999794054,
+    "answer": "The distance to the far clipping plane is the model extent multiplied by the value of this attribute. [1] Up = +Y, Down = -Y, Front = +Z, Back = -Z. [2]",
+    "citations": [
+     "mujoco/doc/XMLreference.rst#visual-map-zfar",
+     "mujoco/doc/XMLreference.rst#asset-texture-fileback"
+    ]
+   },
+   {
+    "id": "q012",
+    "category": "asset",
+    "phrasing": "literal",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 1.0422810000818572,
+    "answer": "Its range is -2.9671 to 0.5236 rad (-170.0 to 30.0 deg). [1] Its range is -2.9671 to 0.5236 rad (-170.0 to 30.0 deg). [2]",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#right-hip-roll-joint",
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#right-hip-roll-joint"
+    ]
+   },
+   {
+    "id": "q015",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 1.7295399998147332,
+    "answer": "HomeStride-v0 keeps the Humanoid-v5 body, actuators, 0.015 s control period and the 1.0 m torso\ntermination, and swaps the floor plane for a height field (flat unless a scenario asks for\nbumps). [1] The policy sees 64 numbers: the command (forward speed, yaw rate), gravity in the torso\nframe, torso angular velocity, a torso linear-velocity estimate (simulator value for now, flagged\nfor the sensing",
+    "citations": [
+     "README.md#the-environment-and-what-was-checked-first"
+    ]
+   },
+   {
+    "id": "q018",
+    "category": "asset",
+    "phrasing": "literal",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 1.446196999950189,
+    "answer": "Armature 0.01 kg m^2, friction loss 0.3 Nm. [1] Armature 0.01 kg m^2, friction loss 0.3 Nm. [2]",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#right-shoulder-yaw-joint",
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#right-shoulder-yaw-joint"
+    ]
+   },
+   {
+    "id": "q021",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 2.7811669999664446,
+    "answer": "Because the mjData buffers are preallocated for the\nworst case, it is often significantly faster to recompute derived quantities from the integration\nstate rather than using mj_copyData. [1] > [!IMPORTANT]\n> Requires MuJoCo 2.3.4 or later. [2]",
+    "citations": [
+     "mujoco/doc/programming/simulation.rst#siSimulationState",
+     "third_party/mujoco_menagerie/unitree_g1/README.md#unitree-g1-description-mjcf"
+    ]
+   },
+   {
+    "id": "q024",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 3.047220000098605,
+    "answer": "- Use updated models from Unitree's official [repo](https://github.com/unitreerobotics/unitree_ros/blob/master/robots/g1_description) (sha: c20ca8f1fe5e519474c6c8d10b1ce5c719dd7a65).\n  - Model without hands: [g1_29dof_rev_1_0](https://github.com/unitreerobotics/unitree_ros/blob/master/robots/g1_description/g1_29dof_rev_1_0.xml)\n  - Model with hands: [g1_29dof_with_hand_rev_1_0](https://github.com/",
+    "citations": [
+     "third_party/mujoco_menagerie/unitree_g1/CHANGELOG.md#2024-12-10",
+     "HARDWARE_TESTING.md#submitting-results"
+    ]
+   },
+   {
+    "id": "q027",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 2.416807999907178,
+    "answer": "- Update the right hip joint limit of [g1_mjx.xml](g1_mjx.xml) to match the real robot limits [1] The gantry rig removes\nthe free joint and bolts the torso in the air; the drag rig bolts it 3 cm low so the feet press\non the floor while only hip abduction and rotation move (with hip flexion in the sweep the feet\ntouched the floor only about 30% of the time); the floor rig is the free robot under an",
+    "citations": [
+     "third_party/mujoco_menagerie/unitree_g1/CHANGELOG.md#2025-08-7",
+     "README.md#technical-details"
+    ]
+   },
+   {
+    "id": "q030",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 2.9013779999331746,
+    "answer": "Actuator semantics: position servos: torque = kp * (ctrl - q) - kv * qdot, with kp = 500 and kv set by dampratio = 1 from the reflected inertia; ctrl is a target angle in radians clamped to the joint range (inheritrange = 1); torque is clipped to the actuator forcerange. [1] Actuator semantics: position servos: torque = kp * (ctrl - q) - kv * qdot, with kp = 500 and kv set by dampratio = 1 from th",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#actuators",
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#actuators"
+    ]
+   },
+   {
+    "id": "q033",
+    "category": "asset",
+    "phrasing": "literal",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 1.2667650000821595,
+    "answer": "- imu-torso-angular-velocity: mjSENS_GYRO at site imu_in_torso, 3 values, noise 0.0005, cutoff 34.9 [1] - imu-torso-linear-acceleration: mjSENS_ACCELEROMETER at site imu_in_torso, 3 values, noise 0.01, cutoff 157.0 [1]",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#sensors"
+    ]
+   },
+   {
+    "id": "q036",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 2.5246810000680853,
+    "answer": "Set actuator to motor; return error if any. [1] The horizontal size of the box is 2, the difference between the maximum and minimum elevation is 1, and the depth of the base added below the minimum elevation point is 0.1. [2]",
+    "citations": [
+     "mujoco/doc/APIreference/functions.rst#mjs_setToMotor",
+     "mujoco/doc/XMLreference.rst#asset-hfield-size"
+    ]
+   },
+   {
+    "id": "q039",
+    "category": "asset",
+    "phrasing": "literal",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 2.605635000008988,
+    "answer": "This model is released under a [BSD-3-Clause License](LICENSE). [1] Source: https://github.com/google-deepmind/mujoco_menagerie unitree_g1 @ 79a68d43c43bf2a2b281495be4c0fe7759506db2 (BSD-3-Clause). [2]",
+    "citations": [
+     "third_party/mujoco_menagerie/unitree_g1/README.md#license",
+     "projects/02_motionbridge/G1_MODEL.md#g1-model-sheet"
+    ]
+   },
+   {
+    "id": "q042",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 1.870613999926718,
+    "answer": "The default value of 0 has the special\nmeaning \"every simulation timestep\". [1] In the XML we do not make this separation explicit, except for the default\nattribute values - which are \"enable\" for flags corresponding to standard features, and \"disable\" for flags\ncorresponding to optional features. [2]",
+    "citations": [
+     "mujoco/doc/modeling.rst#sensor-interval",
+     "mujoco/doc/XMLreference.rst#option-flag"
+    ]
+   },
+   {
+    "id": "q045",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": 2,
+    "rr": 0.5,
+    "answer_ok": true,
+    "citation_ok": false,
+    "latency_ms": 1.8032149998816749,
+    "answer": "Note that the actrange attribute is always specified in native units (radians), even though the joint range\ncan be either in degrees (the default) or radians, depending on the compiler/angle attribute. [1] For hinge and ball joints, the\nrange is specified in degrees or radians depending on the angle attribute of compiler. [2]",
+    "citations": [
+     "mujoco/doc/modeling.rst#CActRange",
+     "mujoco/doc/XMLreference.rst#body-joint-range"
+    ]
+   },
+   {
+    "id": "q048",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 2.8722409999772935,
+    "answer": "This added inertia is usually\ndue to a rotor (a.k.a armature) spinning faster than the\njoint itself due to a geared transmission. [1] In the illustration, we compare (left) a 2-dof system with an armature\nbody (purple box), coupled with a gear ratio of 3 to the pendulum using a joint\nequality constraint, and (right) a simple 1-dof pendulum with an equivalent armature. [1]",
+    "citations": [
+     "mujoco/doc/XMLreference.rst#body-joint-armature"
+    ]
+   },
+   {
+    "id": "q051",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 2.8063309998742625,
+    "answer": "Note that position actuators\nusually also require control range clamping to avoid hitting joint limits. [1] As with ball joints (see general/joint above), rotational\nlengths are defined on a circle and servo setpoints are interpreted on it; control limits are not required to prevent\nwrapping. [2]",
+    "citations": [
+     "mujoco/doc/modeling.rst#CForceRange",
+     "mujoco/doc/XMLreference.rst#actuator-general-refsite"
+    ]
+   },
+   {
+    "id": "q054",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": 10,
+    "rr": 0.1,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 3.161812999906033,
+    "answer": "Actuator semantics: position servos: torque = kp * (ctrl - q) - kv * qdot, with kp = 500 and kv set by dampratio = 1 from the reflected inertia; ctrl is a target angle in radians clamped to the joint range (inheritrange = 1); torque is clipped to the actuator forcerange. [1] Actuator semantics: position servos: torque = kp * (ctrl - q) - kv * qdot, with kp = 500 and kv set by dampratio = 1 from th",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#actuators",
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#actuators"
+    ]
+   },
+   {
+    "id": "q057",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 4.088865999847258,
+    "answer": "Angular velocities live in the quaternion tangent space, which is defined locally\nfor a certain orientation, so frame-local angular velocities are the natural parameterization. [1] This element creates a sensor that returns the 3D angular velocity of the spatial frame of the object, in global\ncoordinates. [2]",
+    "citations": [
+     "mujoco/doc/overview.rst#Floating",
+     "mujoco/doc/XMLreference.rst#sensor-frameangvel"
+    ]
+   },
+   {
+    "id": "q060",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": 3,
+    "rr": 0.3333333333333333,
+    "answer_ok": true,
+    "citation_ok": false,
+    "latency_ms": 1.9712850000814797,
+    "answer": "This and the remaining variants of the Jacobian function call mj_jac internally, with the center of the body, geom or\nsite. [1] This function multiplies the constraint Jacobian mjData.efc_J by a vector. [2]",
+    "citations": [
+     "mujoco/doc/APIreference/functions.rst#mj_jacBody",
+     "mujoco/doc/APIreference/functions.rst#mj_mulJacVec"
+    ]
+   },
+   {
+    "id": "q063",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": 2,
+    "rr": 0.5,
+    "answer_ok": true,
+    "citation_ok": false,
+    "latency_ms": 2.548767999996926,
+    "answer": "Subtract quaternions, express as 3D velocity: qb*quat(res) = qa. [1] In the\npresence of quaternions (i.e., when free or ball joints are used), the position vector mjData.qpos has higher\ndimensionality than the velocity vector mjData.qvel and so this is not a simple time-derivative in the sense of\nscalars, but instead takes quaternion algebra into account. [2]",
+    "citations": [
+     "mujoco/doc/APIreference/functions.rst#mju_subQuat",
+     "mujoco/doc/programming/simulation.rst#siPhysicsState"
+    ]
+   },
+   {
+    "id": "q066",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 1.4787479999540665,
+    "answer": "This sensor outputs three numbers, which are the angular velocity of the site in local coordinates. [1] The sensor output is copied from mjData.actuator_force. [2]",
+    "citations": [
+     "mujoco/doc/XMLreference.rst#sensor-gyro",
+     "mujoco/doc/XMLreference.rst#sensor-actuatorfrc-actuator"
+    ]
+   },
+   {
+    "id": "q069",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": 4,
+    "rr": 0.25,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 1.053586000125506,
+    "answer": "If no collision is detected, the fromto sensor returns 6 zeros. [1] For this sensor, cutoff does not lead to any clamping. [1]",
+    "citations": [
+     "mujoco/doc/XMLreference.rst#sensor-fromto-cutoff"
+    ]
+   },
+   {
+    "id": "q072",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": true,
+    "citation_ok": false,
+    "latency_ms": 3.2595739999123907,
+    "answer": "Recall that contacts can have up to 5 friction coefficients: two tangential, one torsional, two rolling. [1] The contact friction coefficients are then computed according to the following rule: if one of the two geoms has\nhigher priority, its friction coefficients are used. [1]",
+    "citations": [
+     "mujoco/doc/modeling.rst#CContact"
+    ]
+   },
+   {
+    "id": "q075",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 2.1101639999869803,
+    "answer": "The reference pose is a vector of joint positions stored in mjModel.qpos0. [1] Whenever the simulation is reset, the joint configuration\nmjData.qpos is set to mjModel.qpos0. [1]",
+    "citations": [
+     "mujoco/doc/overview.rst#ElemJoint"
+    ]
+   },
+   {
+    "id": "q078",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": 3,
+    "rr": 0.3333333333333333,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 1.7241799998828355,
+    "answer": "At runtime the\npositions and orientations of all joints defined in the model are stored in the vector mjData.qpos, in the order in\nwhich they appear in the kinematic tree. [1] The amount of spatial transformation that the joint\napplies at runtime equals the current joint value stored in mjData.qpos minus this reference value stored in\nmjModel.qpos0. [2]",
+    "citations": [
+     "mujoco/doc/XMLreference.rst#body-joint",
+     "mujoco/doc/XMLreference.rst#body-joint-ref"
+    ]
+   },
+   {
+    "id": "q081",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": 5,
+    "rr": 0.2,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 1.7445040000438894,
+    "answer": "Orientation of the inertial frame. [1] Orientation of the geom frame. [2]",
+    "citations": [
+     "mujoco/doc/XMLreference.rst#body-inertial-euler",
+     "mujoco/doc/XMLreference.rst#body-geom-euler"
+    ]
+   },
+   {
+    "id": "q084",
+    "category": "notes",
+    "phrasing": "paraphrase",
+    "rank": 7,
+    "rr": 0.14285714285714285,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 2.4846590001743607,
+    "answer": "Open an issue titled `[hardware] <robot model> <what you tested>` with: robot model and firmware\nversion, the commit hash you ran, your transport code or a link to it, the ticked checklist, the\nstop-condition drill log, the episode logs and a short video. [1] Each flex body has a\nradial slider joint allowing it to move in and out from the center of the box. [2]",
+    "citations": [
+     "HARDWARE_TESTING.md#submitting-results",
+     "mujoco/doc/XMLreference.rst#body-flexcomp-type"
+    ]
+   },
+   {
+    "id": "q087",
+    "category": "notes",
+    "phrasing": "paraphrase",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 3.1450110000150744,
+    "answer": "A physical emergency stop within the operator's reach, tested before every session.\n5. [1] Training note: the 4-core aarch64 VM was reachable for this step, but its 180 s shell limit\nwould have split each 921,600-step run into about twenty polled sessions, so all six runs\ntrained on the same 2-core x86_64 machine as step two (hardware recorded per run). [2]",
+    "citations": [
+     "HARDWARE_TESTING.md#required-safety-setup",
+     "PROGRESS.md#step-3-kl-adaptive-fix-attempt-reality-gap-system-identification-analyst-and-sql"
+    ]
+   },
+   {
+    "id": "q090",
+    "category": "notes",
+    "phrasing": "literal",
+    "rank": 8,
+    "rr": 0.125,
+    "answer_ok": true,
+    "citation_ok": false,
+    "latency_ms": 2.1475480000390235,
+    "answer": "Eight\nvectorised environments give 1.69x the PPO throughput (2.29x in subprocesses), the ONNX export\nmatches PyTorch to 1.2e-6, and one control step (15 ms) of sensor delay takes stand plus walk\nsuccess from 76% to 16%, almost all of it through the joint encoders. [1] The biggest single\nspeedup came from profiling, not vectorisation: generating the uneven-terrain height field took\n0.5 s per reset ",
+    "citations": [
+     "README.md#homeskill-os",
+     "reports/step4/RESEARCH_NOTE.md#throughput"
+    ]
+   },
+   {
+    "id": "q093",
+    "category": "notes",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": true,
+    "citation_ok": false,
+    "latency_ms": 4.233505999991394,
+    "answer": "This package contains a simplified robot description (MJCF) of the [G1 Humanoid\nRobot](https://www.unitree.com/g1/) developed by [Unitree\nRobotics](https://www.unitree.com/). [1] The Humanoid body makes this harsh, because sphere feet give a point contact with no\nsupport polygon, so the robot cannot stand still in the static sense; it has to keep stepping. [2]",
+    "citations": [
+     "third_party/mujoco_menagerie/unitree_g1/README.md#overview",
+     "reports/step4/RESEARCH_NOTE.md#hybrid-dynamics"
+    ]
+   },
+   {
+    "id": "q096",
+    "category": "notes",
+    "phrasing": "literal",
+    "rank": 2,
+    "rr": 0.5,
+    "answer_ok": true,
+    "citation_ok": false,
+    "latency_ms": 3.247835999900417,
+    "answer": "| Rule | Fires when | Reading |\n|---|---|---|\n| parity | ONNX vs PyTorch above 1e-4 | quiet (1.19e-6 worst) |\n| latency | ONNX p99 above 7.5 ms (warning) or 15 ms (critical) | quiet (0.016 ms worst) |\n| throughput | a mode's median below 0.8x the stored reference | quiet |\n| closed_loop | runtime success more than 10 points below the evaluator's | quiet (worst gap 6.7 points, seed 3) |\n| drift | a",
+    "citations": [
+     "README.md#monitoring-the-exported-policies-ml-pipelines-and-monitoring-track",
+     "PROGRESS.md#step-4-long-fix-attempt-throughput-onnx-export-sensor-delay-incident-five-seed-finals"
+    ]
+   },
+   {
+    "id": "q099",
+    "category": "notes",
+    "phrasing": "paraphrase",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": false,
+    "citation_ok": true,
+    "latency_ms": 2.599618999965969,
+    "answer": "HomeStride-v0 keeps the Humanoid-v5 body, actuators, 0.015 s control period and the 1.0 m torso\ntermination, and swaps the floor plane for a height field (flat unless a scenario asks for\nbumps). [1] The policy sees 64 numbers: the command (forward speed, yaw rate), gravity in the torso\nframe, torso angular velocity, a torso linear-velocity estimate (simulator value for now, flagged\nfor the sensing",
+    "citations": [
+     "README.md#the-environment-and-what-was-checked-first"
+    ]
+   }
+  ],
+  "bm25_ident": [
+   {
+    "id": "q000",
+    "category": "asset",
+    "phrasing": "literal",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 2.0147290001659712,
+    "answer": "Its range is -0.0873 to 2.8798 rad (-5.0 to 165.0 deg). [1] Its range is -0.0873 to 2.8798 rad (-5.0 to 165.0 deg). [2]",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#left-knee-joint",
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#left-knee-joint"
+    ]
+   },
+   {
+    "id": "q003",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 2.217289000100209,
+    "answer": "It is driven by actuator right_hip_roll_joint with kp 500 and a torque limit of 139.0 Nm. [1] It is driven by actuator right_hip_roll_joint with kp 500 and a torque limit of 139.0 Nm. [2]",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#right-hip-roll-joint",
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#right-hip-roll-joint"
+    ]
+   },
+   {
+    "id": "q006",
+    "category": "asset",
+    "phrasing": "literal",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 2.0323950000147306,
+    "answer": "Joint waist_yaw_joint (hinge, joint index 13, qpos index 19, dof index 18) rotates body waist_yaw_link relative to pelvis about axis [0.0, 0.0, 1.0]. [1] Joint waist_yaw_joint (hinge, joint index 13, qpos index 19, dof index 18) rotates body waist_yaw_link relative to pelvis about axis [0.0, 0.0, 1.0]. [2]",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#waist-yaw-joint",
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#waist-yaw-joint"
+    ]
+   },
+   {
+    "id": "q009",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": false,
+    "citation_ok": true,
+    "latency_ms": 1.7373989999214245,
+    "answer": "Joint left_wrist_pitch_joint (hinge, joint index 21, qpos index 27, dof index 26) rotates body left_wrist_pitch_link relative to left_wrist_roll_link about axis [0.0, 1.0, 0.0]. [1] It is driven by actuator left_wrist_pitch_joint with kp 500 and a torque limit of 5.0 Nm. [1]",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#left-wrist-pitch-joint"
+    ]
+   },
+   {
+    "id": "q012",
+    "category": "asset",
+    "phrasing": "literal",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 1.8919139999979961,
+    "answer": "Its range is -2.9671 to 0.5236 rad (-170.0 to 30.0 deg). [1] Its range is -2.9671 to 0.5236 rad (-170.0 to 30.0 deg). [2]",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#right-hip-roll-joint",
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#right-hip-roll-joint"
+    ]
+   },
+   {
+    "id": "q015",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": false,
+    "citation_ok": true,
+    "latency_ms": 1.338805999921533,
+    "answer": "Joint waist_pitch_joint (hinge, joint index 15, qpos index 21, dof index 20) rotates body torso_link relative to waist_roll_link about axis [0.0, 1.0, 0.0]. [1] The policy sees 64 numbers: the command (forward speed, yaw rate), gravity in the torso\nframe, torso angular velocity, a torso linear-velocity estimate (simulator value for now, flagged\nfor the sensing step), 17 joint angles relative to th",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#waist-pitch-joint",
+     "README.md#the-environment-and-what-was-checked-first"
+    ]
+   },
+   {
+    "id": "q018",
+    "category": "asset",
+    "phrasing": "literal",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 2.853700000059689,
+    "answer": "Armature 0.01 kg m^2, friction loss 0.3 Nm. [1] Armature 0.01 kg m^2, friction loss 0.3 Nm. [2]",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#right-shoulder-yaw-joint",
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#right-shoulder-yaw-joint"
+    ]
+   },
+   {
+    "id": "q021",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 2.9972129998441233,
+    "answer": "This package contains a simplified robot description (MJCF) of the [G1 Humanoid\nRobot](https://www.unitree.com/g1/) developed by [Unitree\nRobotics](https://www.unitree.com/). [1] The gates it misses carry into MotionBridge, which moves\nto the G1 body with real feet and ankles; the research note\n([reports/step4/RESEARCH_NOTE.md](reports/step4/RESEARCH_NOTE.md)) says what I think the four\nsteps show",
+    "citations": [
+     "third_party/mujoco_menagerie/unitree_g1/README.md#overview",
+     "README.md#five-seed-finals-of-every-gate"
+    ]
+   },
+   {
+    "id": "q024",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 2.846638000164603,
+    "answer": "- Use updated models from Unitree's official [repo](https://github.com/unitreerobotics/unitree_ros/blob/master/robots/g1_description) (sha: c20ca8f1fe5e519474c6c8d10b1ce5c719dd7a65).\n  - Model without hands: [g1_29dof_rev_1_0](https://github.com/unitreerobotics/unitree_ros/blob/master/robots/g1_description/g1_29dof_rev_1_0.xml)\n  - Model with hands: [g1_29dof_with_hand_rev_1_0](https://github.com/",
+    "citations": [
+     "third_party/mujoco_menagerie/unitree_g1/CHANGELOG.md#2024-12-10",
+     "third_party/mujoco_menagerie/unitree_g1/README.md#overview"
+    ]
+   },
+   {
+    "id": "q027",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 1.9603979999374133,
+    "answer": "The Sobol study spans the full held-out range of all eleven parameters at once (a Saltelli design\nof 416 robots per policy, walk 0.5, one fixed start state) and asks how much of the variance in\nupright time each parameter accounts for, including its interactions. [1] - Update the right hip joint limit of [g1_mjx.xml](g1_mjx.xml) to match the real robot limits [2]",
+    "citations": [
+     "README.md#nominal-only-against-randomised-training",
+     "third_party/mujoco_menagerie/unitree_g1/CHANGELOG.md#2025-08-7"
+    ]
+   },
+   {
+    "id": "q030",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 2.356303999931697,
+    "answer": "Actuator semantics: position servos: torque = kp * (ctrl - q) - kv * qdot, with kp = 500 and kv set by dampratio = 1 from the reflected inertia; ctrl is a target angle in radians clamped to the joint range (inheritrange = 1); torque is clipped to the actuator forcerange. [1] Larger values mean that a larger force\nwill be applied for the same displacement between the selected body and the mouse-con",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#actuators",
+     "mujoco/doc/XMLreference.rst#visual-map-stiffness"
+    ]
+   },
+   {
+    "id": "q033",
+    "category": "asset",
+    "phrasing": "literal",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 1.6305119997923612,
+    "answer": "- imu-torso-angular-velocity: mjSENS_GYRO at site imu_in_torso, 3 values, noise 0.0005, cutoff 34.9 [1] - imu-torso-linear-acceleration: mjSENS_ACCELEROMETER at site imu_in_torso, 3 values, noise 0.01, cutoff 157.0 [1]",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#sensors"
+    ]
+   },
+   {
+    "id": "q036",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": 2,
+    "rr": 0.5,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 1.880809000113004,
+    "answer": "Joint left_hand_index_1_joint (hinge, joint index 29, qpos index 35, dof index 34) rotates body left_hand_index_1_link relative to left_hand_index_0_link about axis [0.0, 0.0, 1.0]. [1] Joint left_knee_joint (hinge, joint index 4, qpos index 10, dof index 9) rotates body left_knee_link relative to left_hip_yaw_link about axis [0.0, 1.0, 0.0]. [2]",
+    "citations": [
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#left-hand-index-1-joint",
+     "projects/02_motionbridge/G1_MODEL.md#left-knee-joint"
+    ]
+   },
+   {
+    "id": "q039",
+    "category": "asset",
+    "phrasing": "literal",
+    "rank": 6,
+    "rr": 0.16666666666666666,
+    "answer_ok": true,
+    "citation_ok": false,
+    "latency_ms": 2.911132000008365,
+    "answer": "Source: https://github.com/google-deepmind/mujoco_menagerie unitree_g1 @ 79a68d43c43bf2a2b281495be4c0fe7759506db2 (BSD-3-Clause). [1] Source: https://github.com/google-deepmind/mujoco_menagerie unitree_g1 @ 79a68d43c43bf2a2b281495be4c0fe7759506db2 (BSD-3-Clause). [2]",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#g1-model-sheet",
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#g1-hands-model-sheet"
+    ]
+   },
+   {
+    "id": "q042",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 1.4048630000615958,
+    "answer": "The default value of 0 has the special\nmeaning \"every simulation timestep\". [1] In the reference documentation below the attribute name is shown in boldface, followed by its data type, followed by the\nrequired/optional status including the internal default if any. [2]",
+    "citations": [
+     "mujoco/doc/modeling.rst#sensor-interval",
+     "mujoco/doc/XMLreference.rst#CType"
+    ]
+   },
+   {
+    "id": "q045",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": false,
+    "latency_ms": 1.4403129998754594,
+    "answer": "A related attribute is compiler/angle. [1] Note that the actrange attribute is always specified in native units (radians), even though the joint range\ncan be either in degrees (the default) or radians, depending on the compiler/angle attribute. [2]",
+    "citations": [
+     "mujoco/doc/modeling.rst#CFrame",
+     "mujoco/doc/modeling.rst#CActRange"
+    ]
+   },
+   {
+    "id": "q048",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 2.3872049998772127,
+    "answer": "This added inertia is usually\ndue to a rotor (a.k.a armature) spinning faster than the\njoint itself due to a geared transmission. [1] In the illustration, we compare (left) a 2-dof system with an armature\nbody (purple box), coupled with a gear ratio of 3 to the pendulum using a joint\nequality constraint, and (right) a simple 1-dof pendulum with an equivalent armature. [1]",
+    "citations": [
+     "mujoco/doc/XMLreference.rst#body-joint-armature"
+    ]
+   },
+   {
+    "id": "q051",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 2.166596999813919,
+    "answer": "Note that the length is defined on a circle: after total rotation of more than pi\nit wraps to -pi, and vice-versa. position and\nintvelocity servos on such transmissions interpret their setpoint on the circle, driving\ntowards the nearest representative of the target, so targets can be wound continuously through any number of turns\nand no control limits are required to prevent wrapping. [1] When pos",
+    "citations": [
+     "mujoco/doc/XMLreference.rst#actuator-general-joint",
+     "mujoco/doc/XMLreference.rst#actuator-dcmotor-controller"
+    ]
+   },
+   {
+    "id": "q054",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 2.390611999999237,
+    "answer": "The underlying general attributes are\nset as follows: [1] Actuator semantics: position servos: torque = kp * (ctrl - q) - kv * qdot, with kp = 500 and kv set by dampratio = 1 from the reflected inertia; ctrl is a target angle in radians clamped to the joint range (inheritrange = 1); torque is clipped to the actuator forcerange. [2]",
+    "citations": [
+     "mujoco/doc/XMLreference.rst#actuator-position",
+     "projects/02_motionbridge/G1_MODEL.md#actuators"
+    ]
+   },
+   {
+    "id": "q057",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 3.2593600001291634,
+    "answer": "Angular velocities live in the quaternion tangent space, which is defined locally\nfor a certain orientation, so frame-local angular velocities are the natural parameterization. [1] This element creates a sensor that returns the 3D angular velocity of the spatial frame of the object, in global\ncoordinates. [2]",
+    "citations": [
+     "mujoco/doc/overview.rst#Floating",
+     "mujoco/doc/XMLreference.rst#sensor-frameangvel"
+    ]
+   },
+   {
+    "id": "q060",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": 3,
+    "rr": 0.3333333333333333,
+    "answer_ok": true,
+    "citation_ok": false,
+    "latency_ms": 1.8618450001213205,
+    "answer": "This and the remaining variants of the Jacobian function call mj_jac internally, with the center of the body, geom or\nsite. [1] Beyond these automatically-computed Jacobians, we provide support functions allowing the user to compute additional\nJacobians on demand. [2]",
+    "citations": [
+     "mujoco/doc/APIreference/functions.rst#mj_jacBody",
+     "mujoco/doc/programming/simulation.rst#siJacobian"
+    ]
+   },
+   {
+    "id": "q063",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": 5,
+    "rr": 0.2,
+    "answer_ok": true,
+    "citation_ok": false,
+    "latency_ms": 2.2615310001583566,
+    "answer": "The position data is 7 numbers (3D position followed\nby unit quaternion) while the velocity data is 6 numbers (3D linear velocity followed by 3D angular velocity). [1] In the\npresence of quaternions (i.e., when free or ball joints are used), the position vector mjData.qpos has higher\ndimensionality than the velocity vector mjData.qvel and so this is not a simple time-derivative in the sense of\nsca",
+    "citations": [
+     "mujoco/doc/overview.rst#Floating",
+     "mujoco/doc/programming/simulation.rst#siPhysicsState"
+    ]
+   },
+   {
+    "id": "q066",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 1.119087999995827,
+    "answer": "This sensor outputs three numbers, which are the angular velocity of the site in local coordinates. [1] The sensor output is copied from mjData.actuator_force. [2]",
+    "citations": [
+     "mujoco/doc/XMLreference.rst#sensor-gyro",
+     "mujoco/doc/XMLreference.rst#sensor-actuatorfrc-actuator"
+    ]
+   },
+   {
+    "id": "q069",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": 3,
+    "rr": 0.3333333333333333,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 0.8337019999089534,
+    "answer": "If no collision is detected, the fromto sensor returns 6 zeros. [1] For this sensor, cutoff does not lead to any clamping. [1]",
+    "citations": [
+     "mujoco/doc/XMLreference.rst#sensor-fromto-cutoff"
+    ]
+   },
+   {
+    "id": "q072",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 2.623585000037565,
+    "answer": "If the two geoms have identical parameters\nthere is nothing to do, but what if their parameters are different? [1] Recall that contacts can have up to 5 friction coefficients: two tangential, one torsional, two rolling. [1]",
+    "citations": [
+     "mujoco/doc/modeling.rst#CContact"
+    ]
+   },
+   {
+    "id": "q075",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 1.6931570000906504,
+    "answer": "It contains joint positions, joint velocities, actuator\nactivations, controls, mocap body poses, and the simulation time. [1] The reference pose is a vector of joint positions stored in mjModel.qpos0. [2]",
+    "citations": [
+     "mujoco/doc/overview.rst#ElemFlex",
+     "mujoco/doc/overview.rst#ElemJoint"
+    ]
+   },
+   {
+    "id": "q078",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": 4,
+    "rr": 0.25,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 2.1248420000574697,
+    "answer": "Local coordinates are used in mjModel to represent the static offsets between a parent and a\nchild body, as well as the static offsets between a body and any geoms, sites, cameras and lights attached to it. [1] At runtime the\npositions and orientations of all joints defined in the model are stored in the vector mjData.qpos, in the order in\nwhich they appear in the kinematic tree. [2]",
+    "citations": [
+     "mujoco/doc/programming/simulation.rst#siCoordinate",
+     "mujoco/doc/XMLreference.rst#body-joint"
+    ]
+   },
+   {
+    "id": "q081",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": 7,
+    "rr": 0.14285714285714285,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 1.4060080000035668,
+    "answer": "Orientation of the inertial frame. [1] Orientation of the geom frame. [2]",
+    "citations": [
+     "mujoco/doc/XMLreference.rst#body-inertial-euler",
+     "mujoco/doc/XMLreference.rst#body-geom-euler"
+    ]
+   },
+   {
+    "id": "q084",
+    "category": "notes",
+    "phrasing": "paraphrase",
+    "rank": 2,
+    "rr": 0.5,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 1.9498020001265104,
+    "answer": "Open an issue titled `[hardware] <robot model> <what you tested>` with: robot model and firmware\nversion, the commit hash you ran, your transport code or a link to it, the ticked checklist, the\nstop-condition drill log, the episode logs and a short video. [1] - `robot_learning.envs.backend.HardwareBackend` is the single entry point for a real robot. [2]",
+    "citations": [
+     "HARDWARE_TESTING.md#submitting-results",
+     "HARDWARE_TESTING.md#what-exists-today"
+    ]
+   },
+   {
+    "id": "q087",
+    "category": "notes",
+    "phrasing": "paraphrase",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 2.485064999973474,
+    "answer": "A physical emergency stop within the operator's reach, tested before every session.\n5. [1] Training note: the 4-core aarch64 VM was reachable for this step, but its 180 s shell limit\nwould have split each 921,600-step run into about twenty polled sessions, so all six runs\ntrained on the same 2-core x86_64 machine as step two (hardware recorded per run). [2]",
+    "citations": [
+     "HARDWARE_TESTING.md#required-safety-setup",
+     "PROGRESS.md#step-3-kl-adaptive-fix-attempt-reality-gap-system-identification-analyst-and-sql"
+    ]
+   },
+   {
+    "id": "q090",
+    "category": "notes",
+    "phrasing": "literal",
+    "rank": 3,
+    "rr": 0.3333333333333333,
+    "answer_ok": true,
+    "citation_ok": false,
+    "latency_ms": 1.5930069998830731,
+    "answer": "The biggest single\nspeedup came from profiling, not vectorisation: generating the uneven-terrain height field took\n0.5 s per reset in pure Python, and the JIT backend of the same noise library produces identical\nvalues (max abs difference 0.0) 6.6x faster on rollout and 3.95x faster on whole iterations. [1] Eight\nvectorised environments give 1.69x the PPO throughput (2.29x in subprocesses), the ON",
+    "citations": [
+     "reports/step4/RESEARCH_NOTE.md#throughput",
+     "README.md#homeskill-os"
+    ]
+   },
+   {
+    "id": "q093",
+    "category": "notes",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": true,
+    "citation_ok": false,
+    "latency_ms": 3.3964030001243373,
+    "answer": "The Humanoid body makes this harsh, because sphere feet give a point contact with no\nsupport polygon, so the robot cannot stand still in the static sense; it has to keep stepping. [1] Prior work: Schulman et al., Proximal Policy Optimization Algorithms (arXiv 1707.06347, 2017);\nRudin et al., Learning to Walk in Minutes Using Massively Parallel Deep RL (CoRL 2021);\nRadosavovic et al., Real-world hu",
+    "citations": [
+     "reports/step4/RESEARCH_NOTE.md#hybrid-dynamics",
+     "README.md#technical-details"
+    ]
+   },
+   {
+    "id": "q096",
+    "category": "notes",
+    "phrasing": "literal",
+    "rank": 2,
+    "rr": 0.5,
+    "answer_ok": true,
+    "citation_ok": false,
+    "latency_ms": 2.926627000078952,
+    "answer": "| Rule | Fires when | Reading |\n|---|---|---|\n| parity | ONNX vs PyTorch above 1e-4 | quiet (1.19e-6 worst) |\n| latency | ONNX p99 above 7.5 ms (warning) or 15 ms (critical) | quiet (0.016 ms worst) |\n| throughput | a mode's median below 0.8x the stored reference | quiet |\n| closed_loop | runtime success more than 10 points below the evaluator's | quiet (worst gap 6.7 points, seed 3) |\n| drift | a",
+    "citations": [
+     "README.md#monitoring-the-exported-policies-ml-pipelines-and-monitoring-track",
+     "README.md#onnx-export-and-replay"
+    ]
+   },
+   {
+    "id": "q099",
+    "category": "notes",
+    "phrasing": "paraphrase",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": false,
+    "citation_ok": true,
+    "latency_ms": 2.375954000171987,
+    "answer": "HomeStride-v0 keeps the Humanoid-v5 body, actuators, 0.015 s control period and the 1.0 m torso\ntermination, and swaps the floor plane for a height field (flat unless a scenario asks for\nbumps). [1] The policy sees 64 numbers: the command (forward speed, yaw rate), gravity in the torso\nframe, torso angular velocity, a torso linear-velocity estimate (simulator value for now, flagged\nfor the sensing",
+    "citations": [
+     "README.md#the-environment-and-what-was-checked-first"
+    ]
+   }
+  ],
+  "dense": [
+   {
+    "id": "q000",
+    "category": "asset",
+    "phrasing": "literal",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 1.0327780000807252,
+    "answer": "Its range is -0.0873 to 2.8798 rad (-5.0 to 165.0 deg). [1] Its range is -0.0873 to 2.8798 rad (-5.0 to 165.0 deg). [2]",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#left-knee-joint",
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#left-knee-joint"
+    ]
+   },
+   {
+    "id": "q003",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 0.8522660000380711,
+    "answer": "It is driven by actuator right_hip_roll_joint with kp 500 and a torque limit of 139.0 Nm. [1] It is driven by actuator right_hip_roll_joint with kp 500 and a torque limit of 139.0 Nm. [2]",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#right-hip-roll-joint",
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#right-hip-roll-joint"
+    ]
+   },
+   {
+    "id": "q006",
+    "category": "asset",
+    "phrasing": "literal",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 0.8846660000472184,
+    "answer": "Joint waist_yaw_joint (hinge, joint index 13, qpos index 19, dof index 18) rotates body waist_yaw_link relative to pelvis about axis [0.0, 0.0, 1.0]. [1] Joint waist_yaw_joint (hinge, joint index 13, qpos index 19, dof index 18) rotates body waist_yaw_link relative to pelvis about axis [0.0, 0.0, 1.0]. [2]",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#waist-yaw-joint",
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#waist-yaw-joint"
+    ]
+   },
+   {
+    "id": "q009",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": 3,
+    "rr": 0.3333333333333333,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 0.8271199999398959,
+    "answer": "Speeds are tracked in the heading frame\n(yaw only), so a tilted torso does not count as moving. [1] Joint left_wrist_pitch_joint (hinge, joint index 21, qpos index 27, dof index 26) rotates body left_wrist_pitch_link relative to left_wrist_roll_link about axis [0.0, 1.0, 0.0]. [2]",
+    "citations": [
+     "README.md#technical-details",
+     "projects/02_motionbridge/G1_MODEL.md#left-wrist-pitch-joint"
+    ]
+   },
+   {
+    "id": "q012",
+    "category": "asset",
+    "phrasing": "literal",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 0.8426870001585485,
+    "answer": "Its range is -2.9671 to 0.5236 rad (-170.0 to 30.0 deg). [1] Its range is -2.9671 to 0.5236 rad (-170.0 to 30.0 deg). [2]",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#right-hip-roll-joint",
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#right-hip-roll-joint"
+    ]
+   },
+   {
+    "id": "q015",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": false,
+    "citation_ok": true,
+    "latency_ms": 0.8131409999805328,
+    "answer": "Joint waist_pitch_joint (hinge, joint index 15, qpos index 21, dof index 20) rotates body torso_link relative to waist_roll_link about axis [0.0, 1.0, 0.0]. [1] Joint waist_pitch_joint (hinge, joint index 15, qpos index 21, dof index 20) rotates body torso_link relative to waist_roll_link about axis [0.0, 1.0, 0.0]. [2]",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#waist-pitch-joint",
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#waist-pitch-joint"
+    ]
+   },
+   {
+    "id": "q018",
+    "category": "asset",
+    "phrasing": "literal",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 0.9634749999349879,
+    "answer": "Armature 0.01 kg m^2, friction loss 0.3 Nm. [1] Armature 0.01 kg m^2, friction loss 0.3 Nm. [2]",
+    "citations": [
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#right-shoulder-yaw-joint",
+     "projects/02_motionbridge/G1_MODEL.md#right-shoulder-yaw-joint"
+    ]
+   },
+   {
+    "id": "q021",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 0.9825240001646307,
+    "answer": "Alternatively, one can use mj_step1 and\nmj_step2 which break down the simulation pipeline into computations that are executed before and after the\ncontrols are needed; in this way one can set controls that depend on the results from mj_step1. [1] Keep in mind\nthough that the RK4 solver does not work with mj_step1/2. [1]",
+    "citations": [
+     "mujoco/doc/APIreference/functions.rst#Mainsimulation"
+    ]
+   },
+   {
+    "id": "q024",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 0.8517579999534064,
+    "answer": "Suppose you push your finger into a soft material, pull it back faster than the\nmaterial can recover its shape, and push again. [1] The contact force you experience on the second push depends not only on\nthe rigid-body positions of your finger and the object, but also on the material deformation created during the first\npush. [1]",
+    "citations": [
+     "mujoco/doc/computation/index.rst#soPrimal"
+    ]
+   },
+   {
+    "id": "q027",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 0.842185999999856,
+    "answer": "A qualified operator who knows the robot and stays at the controls for the whole session.\n2. [1] The manufacturer's joint, torque, speed and temperature limits configured in the robot's own\n   firmware, not only in this code.\n4. [1]",
+    "citations": [
+     "HARDWARE_TESTING.md#required-safety-setup"
+    ]
+   },
+   {
+    "id": "q030",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": 10,
+    "rr": 0.1,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 0.9114729998600524,
+    "answer": "The torque is\nclamped on its norm, preserving its direction: the second value bounds the torque magnitude and the first value must\nbe 0. [1] This element creates an orientation servo: a geodesic PD controller on a relative orientation, targeting a ball\njoint or a site with a\nrefsite. [2]",
+    "citations": [
+     "mujoco/doc/XMLreference.rst#actuator-orientation-forcerange",
+     "mujoco/doc/XMLreference.rst#actuator-orientation"
+    ]
+   },
+   {
+    "id": "q033",
+    "category": "asset",
+    "phrasing": "literal",
+    "rank": 2,
+    "rr": 0.5,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 0.8934810000482685,
+    "answer": "- imu-torso-angular-velocity: mjSENS_GYRO at site imu_in_torso, 3 values, noise 0.0005, cutoff 34.9 [1] - imu-torso-linear-acceleration: mjSENS_ACCELEROMETER at site imu_in_torso, 3 values, noise 0.01, cutoff 157.0 [1]",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#sensors"
+    ]
+   },
+   {
+    "id": "q036",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": 3,
+    "rr": 0.3333333333333333,
+    "answer_ok": true,
+    "citation_ok": false,
+    "latency_ms": 0.8680079999976442,
+    "answer": "Joint left_hand_index_1_joint (hinge, joint index 29, qpos index 35, dof index 34) rotates body left_hand_index_1_link relative to left_hand_index_0_link about axis [0.0, 0.0, 1.0]. [1] It is driven by actuator left_hand_index_1_joint with kp 500 and a torque limit of 1.4 Nm. [1]",
+    "citations": [
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#left-hand-index-1-joint"
+    ]
+   },
+   {
+    "id": "q039",
+    "category": "asset",
+    "phrasing": "literal",
+    "rank": 6,
+    "rr": 0.16666666666666666,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 0.8637979999548406,
+    "answer": "This package contains a simplified robot description (MJCF) of the [G1 Humanoid\nRobot](https://www.unitree.com/g1/) developed by [Unitree\nRobotics](https://www.unitree.com/). [1] - Use updated models from Unitree's official [repo](https://github.com/unitreerobotics/unitree_ros/blob/master/robots/g1_description) (sha: c20ca8f1fe5e519474c6c8d10b1ce5c719dd7a65).\n  - Model without hands: [g1_29dof_rev",
+    "citations": [
+     "third_party/mujoco_menagerie/unitree_g1/README.md#overview",
+     "third_party/mujoco_menagerie/unitree_g1/CHANGELOG.md#2024-12-10"
+    ]
+   },
+   {
+    "id": "q042",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 0.890788000106113,
+    "answer": "In the reference documentation below the attribute name is shown in boldface, followed by its data type, followed by the\nrequired/optional status including the internal default if any. [1] It is an optional attribute and has internal default \"degree\". [1]",
+    "citations": [
+     "mujoco/doc/XMLreference.rst#CType"
+    ]
+   },
+   {
+    "id": "q045",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": true,
+    "citation_ok": false,
+    "latency_ms": 0.8208060000924888,
+    "answer": "The underlying general attributes are\nset as follows: [1] For example, the attribute angle is a keyword attribute\nwhose value can be \"radian\" or \"degree\". [2]",
+    "citations": [
+     "mujoco/doc/XMLreference.rst#actuator-position",
+     "mujoco/doc/XMLreference.rst#CType"
+    ]
+   },
+   {
+    "id": "q048",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": 2,
+    "rr": 0.5,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 0.8437100000264763,
+    "answer": "This added inertia is usually\ndue to a rotor (a.k.a armature) spinning faster than the\njoint itself due to a geared transmission. [1] In the illustration, we compare (left) a 2-dof system with an armature\nbody (purple box), coupled with a gear ratio of 3 to the pendulum using a joint\nequality constraint, and (right) a simple 1-dof pendulum with an equivalent armature. [1]",
+    "citations": [
+     "mujoco/doc/XMLreference.rst#body-joint-armature"
+    ]
+   },
+   {
+    "id": "q051",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 0.8479349999106489,
+    "answer": "It contains joint positions, joint velocities, actuator\nactivations, controls, mocap body poses, and the simulation time. [1] Unlike per-axis position servos, the servo acts\njointly on the full orientation: the force is k_p log(q^{-1} q_{target}) - k_v omega, exact for arbitrary axis\ncombinations, with a unique equilibrium at every commanded orientation. [2]",
+    "citations": [
+     "mujoco/doc/overview.rst#ElemFlex",
+     "mujoco/doc/XMLreference.rst#actuator-orientation"
+    ]
+   },
+   {
+    "id": "q054",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 0.9593269999186305,
+    "answer": "If this attribute is \"auto\", and autolimits is set in compiler, actuator force clamping will\nbe enabled if actuatorfrcrange is defined. [1] If this attribute\nis \"auto\", and autolimits is set in compiler, actuator force clamping will be enabled if\nactuatorfrcrange is defined. [2]",
+    "citations": [
+     "mujoco/doc/XMLreference.rst#tendon-spatial-actuatorfrclimited",
+     "mujoco/doc/XMLreference.rst#body-joint-actuatorfrclimited"
+    ]
+   },
+   {
+    "id": "q057",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": 5,
+    "rr": 0.2,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 1.0351019998324773,
+    "answer": "Velocity of the geom's surface as seen by contacts, given as a velocity field sigma(x) with two components:\na constant velocity v (first three numbers) and a rotational field with angular velocity omega (last\nthree numbers) about the geom frame origin p, both expressed in the geom frame: [1] When condim is 4 or larger, the angular velocity omega\nalso drives torsional friction. surfacevel models su",
+    "citations": [
+     "mujoco/doc/XMLreference.rst#body-geom-surfacevel"
+    ]
+   },
+   {
+    "id": "q060",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": 8,
+    "rr": 0.125,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 1.0702990000481805,
+    "answer": "Beyond these automatically-computed Jacobians, we provide support functions allowing the user to compute additional\nJacobians on demand. [1] The main function for doing this is mj_jac. [1]",
+    "citations": [
+     "mujoco/doc/programming/simulation.rst#siJacobian"
+    ]
+   },
+   {
+    "id": "q063",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": 4,
+    "rr": 0.25,
+    "answer_ok": true,
+    "citation_ok": false,
+    "latency_ms": 0.863768000044729,
+    "answer": "It specifies a quaternion that rotates the first body frame. [1] With \"quat\" the control block is a quaternion (4\ncontrols, w-first); the commanded quaternion is normalized by the servo, making the force scale-\nand antipodally-invariant, and the control block resets to the identity quaternion. [2]",
+    "citations": [
+     "mujoco/doc/XMLreference.rst#body-composite-quat",
+     "mujoco/doc/XMLreference.rst#actuator-orientation-input"
+    ]
+   },
+   {
+    "id": "q066",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 0.8266800000455987,
+    "answer": "This sensor outputs three numbers, which are the angular velocity of the site in local coordinates. [1] This sensor outputs three numbers, which are the linear velocity of the site in local coordinates. [2]",
+    "citations": [
+     "mujoco/doc/XMLreference.rst#sensor-gyro",
+     "mujoco/doc/XMLreference.rst#sensor-velocimeter"
+    ]
+   },
+   {
+    "id": "q069",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": 3,
+    "rr": 0.3333333333333333,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 0.8024460000797262,
+    "answer": "If no collision is detected, the fromto sensor returns 6 zeros. [1] For this sensor, cutoff does not lead to any clamping. [1]",
+    "citations": [
+     "mujoco/doc/XMLreference.rst#sensor-fromto-cutoff"
+    ]
+   },
+   {
+    "id": "q072",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": true,
+    "citation_ok": false,
+    "latency_ms": 0.8535350000329345,
+    "answer": "If the two geoms have identical parameters\nthere is nothing to do, but what if their parameters are different? [1] If one of the two geoms has higher priority, its condim is used. [1]",
+    "citations": [
+     "mujoco/doc/modeling.rst#CContact"
+    ]
+   },
+   {
+    "id": "q075",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 0.8923840000534256,
+    "answer": "Can one command-conditioned PPO policy stand, walk and attempt running on a simulated humanoid,\nkeep doing it when physics and sensing change, and does vectorised rollout collection buy that\nfor less wall-clock time? [1] It contains joint positions, joint velocities, actuator\nactivations, controls, mocap body poses, and the simulation time. [2]",
+    "citations": [
+     "reports/step4/RESEARCH_NOTE.md#question",
+     "mujoco/doc/overview.rst#ElemFlex"
+    ]
+   },
+   {
+    "id": "q078",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": 3,
+    "rr": 0.3333333333333333,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 0.8248649999131885,
+    "answer": "The tree structure is\ngiven by mjModel.body_parentid, an integer array of length nbody >= 1. [1] Thus the\nbackbone of a MuJoCo model is one or several kinematic trees formed by nested body definitions; an isolated floating\nbody counts as a tree. [1]",
+    "citations": [
+     "mujoco/doc/overview.rst#Kinematic"
+    ]
+   },
+   {
+    "id": "q081",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": 5,
+    "rr": 0.2,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 0.8593910001764016,
+    "answer": "This element creates a sensor that returns the 3D unit vector corresponding to the X-axis of the spatial frame of the\nobject, in global coordinates. [1] Orientation of the camera frame. [2]",
+    "citations": [
+     "mujoco/doc/XMLreference.rst#sensor-framexaxis",
+     "mujoco/doc/XMLreference.rst#body-camera-euler"
+    ]
+   },
+   {
+    "id": "q084",
+    "category": "notes",
+    "phrasing": "paraphrase",
+    "rank": 2,
+    "rr": 0.5,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 0.8130420001180028,
+    "answer": "Open an issue titled `[hardware] <robot model> <what you tested>` with: robot model and firmware\nversion, the commit hash you ran, your transport code or a link to it, the ticked checklist, the\nstop-condition drill log, the episode logs and a short video. [1] - `robot_learning.envs.backend.HardwareBackend` is the single entry point for a real robot. [2]",
+    "citations": [
+     "HARDWARE_TESTING.md#submitting-results",
+     "HARDWARE_TESTING.md#what-exists-today"
+    ]
+   },
+   {
+    "id": "q087",
+    "category": "notes",
+    "phrasing": "paraphrase",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 0.8877019999999902,
+    "answer": "A physical emergency stop within the operator's reach, tested before every session.\n5. [1] Training note: the 4-core aarch64 VM was reachable for this step, but its 180 s shell limit\nwould have split each 921,600-step run into about twenty polled sessions, so all six runs\ntrained on the same 2-core x86_64 machine as step two (hardware recorded per run). [2]",
+    "citations": [
+     "HARDWARE_TESTING.md#required-safety-setup",
+     "PROGRESS.md#step-3-kl-adaptive-fix-attempt-reality-gap-system-identification-analyst-and-sql"
+    ]
+   },
+   {
+    "id": "q090",
+    "category": "notes",
+    "phrasing": "literal",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 0.8107390001441672,
+    "answer": "The biggest single\nspeedup came from profiling, not vectorisation: generating the uneven-terrain height field took\n0.5 s per reset in pure Python, and the JIT backend of the same noise library produces identical\nvalues (max abs difference 0.0) 6.6x faster on rollout and 3.95x faster on whole iterations. [1] The vectorised runs step eight environments inside the training process (Stable-Baselines3'",
+    "citations": [
+     "reports/step4/RESEARCH_NOTE.md#throughput",
+     "README.md#technical-details"
+    ]
+   },
+   {
+    "id": "q093",
+    "category": "notes",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": true,
+    "citation_ok": false,
+    "latency_ms": 1.0076710000248568,
+    "answer": "The Humanoid body makes this harsh, because sphere feet give a point contact with no\nsupport polygon, so the robot cannot stand still in the static sense; it has to keep stepping. [1] Setting this attribute to\na value greater than 0 can be used as a quick fix for poorly designed models that contain massless moving bodies,\nsuch as the dummy bodies often used in URDF models to attach sensors. [2]",
+    "citations": [
+     "reports/step4/RESEARCH_NOTE.md#hybrid-dynamics",
+     "mujoco/doc/XMLreference.rst#compiler-boundmass"
+    ]
+   },
+   {
+    "id": "q096",
+    "category": "notes",
+    "phrasing": "literal",
+    "rank": 4,
+    "rr": 0.25,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 1.0252319998471648,
+    "answer": "Nullable: vfs, error [1] Nullable: vfs, error [2]",
+    "citations": [
+     "mujoco/doc/APIreference/functions.rst#mj_parse",
+     "mujoco/doc/APIreference/functions.rst#mj_parseXML"
+    ]
+   },
+   {
+    "id": "q099",
+    "category": "notes",
+    "phrasing": "paraphrase",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": false,
+    "citation_ok": true,
+    "latency_ms": 0.8122839999487041,
+    "answer": "HomeStride-v0 keeps the Humanoid-v5 body, actuators, 0.015 s control period and the 1.0 m torso\ntermination, and swaps the floor plane for a height field (flat unless a scenario asks for\nbumps). [1] The policy sees 64 numbers: the command (forward speed, yaw rate), gravity in the torso\nframe, torso angular velocity, a torso linear-velocity estimate (simulator value for now, flagged\nfor the sensing",
+    "citations": [
+     "README.md#the-environment-and-what-was-checked-first"
+    ]
+   }
+  ],
+  "hybrid": [
+   {
+    "id": "q000",
+    "category": "asset",
+    "phrasing": "literal",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 2.936688000090726,
+    "answer": "Its range is -0.0873 to 2.8798 rad (-5.0 to 165.0 deg). [1] Its range is -0.0873 to 2.8798 rad (-5.0 to 165.0 deg). [2]",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#left-knee-joint",
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#left-knee-joint"
+    ]
+   },
+   {
+    "id": "q003",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 3.331445999947391,
+    "answer": "It is driven by actuator right_hip_roll_joint with kp 500 and a torque limit of 139.0 Nm. [1] It is driven by actuator right_hip_roll_joint with kp 500 and a torque limit of 139.0 Nm. [2]",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#right-hip-roll-joint",
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#right-hip-roll-joint"
+    ]
+   },
+   {
+    "id": "q006",
+    "category": "asset",
+    "phrasing": "literal",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 2.992147999975714,
+    "answer": "Joint waist_yaw_joint (hinge, joint index 13, qpos index 19, dof index 18) rotates body waist_yaw_link relative to pelvis about axis [0.0, 0.0, 1.0]. [1] Joint waist_yaw_joint (hinge, joint index 13, qpos index 19, dof index 18) rotates body waist_yaw_link relative to pelvis about axis [0.0, 0.0, 1.0]. [2]",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#waist-yaw-joint",
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#waist-yaw-joint"
+    ]
+   },
+   {
+    "id": "q009",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": false,
+    "citation_ok": true,
+    "latency_ms": 3.236920000063037,
+    "answer": "Joint left_wrist_pitch_joint (hinge, joint index 21, qpos index 27, dof index 26) rotates body left_wrist_pitch_link relative to left_wrist_roll_link about axis [0.0, 1.0, 0.0]. [1] It is driven by actuator left_wrist_pitch_joint with kp 500 and a torque limit of 5.0 Nm. [1]",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#left-wrist-pitch-joint"
+    ]
+   },
+   {
+    "id": "q012",
+    "category": "asset",
+    "phrasing": "literal",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 2.8566980001869524,
+    "answer": "Its range is -2.9671 to 0.5236 rad (-170.0 to 30.0 deg). [1] Its range is -2.9671 to 0.5236 rad (-170.0 to 30.0 deg). [2]",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#right-hip-roll-joint",
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#right-hip-roll-joint"
+    ]
+   },
+   {
+    "id": "q015",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": false,
+    "citation_ok": true,
+    "latency_ms": 2.2732190000169794,
+    "answer": "Joint waist_pitch_joint (hinge, joint index 15, qpos index 21, dof index 20) rotates body torso_link relative to waist_roll_link about axis [0.0, 1.0, 0.0]. [1] Joint waist_pitch_joint (hinge, joint index 15, qpos index 21, dof index 20) rotates body torso_link relative to waist_roll_link about axis [0.0, 1.0, 0.0]. [2]",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#waist-pitch-joint",
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#waist-pitch-joint"
+    ]
+   },
+   {
+    "id": "q018",
+    "category": "asset",
+    "phrasing": "literal",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 4.07276699979775,
+    "answer": "Armature 0.01 kg m^2, friction loss 0.3 Nm. [1] Armature 0.01 kg m^2, friction loss 0.3 Nm. [2]",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#right-shoulder-yaw-joint",
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#right-shoulder-yaw-joint"
+    ]
+   },
+   {
+    "id": "q021",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 4.691450000109398,
+    "answer": "Alternatively, one can use mj_step1 and\nmj_step2 which break down the simulation pipeline into computations that are executed before and after the\ncontrols are needed; in this way one can set controls that depend on the results from mj_step1. [1] Keep in mind\nthough that the RK4 solver does not work with mj_step1/2. [1]",
+    "citations": [
+     "mujoco/doc/APIreference/functions.rst#Mainsimulation"
+    ]
+   },
+   {
+    "id": "q024",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 3.3293670001057762,
+    "answer": "Suppose you push your finger into a soft material, pull it back faster than the\nmaterial can recover its shape, and push again. [1] The contact force you experience on the second push depends not only on\nthe rigid-body positions of your finger and the object, but also on the material deformation created during the first\npush. [1]",
+    "citations": [
+     "mujoco/doc/computation/index.rst#soPrimal"
+    ]
+   },
+   {
+    "id": "q027",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 2.9375169999639184,
+    "answer": "A qualified operator who knows the robot and stays at the controls for the whole session.\n2. [1] The Humanoid body makes this harsh, because sphere feet give a point contact with no\nsupport polygon, so the robot cannot stand still in the static sense; it has to keep stepping. [2]",
+    "citations": [
+     "HARDWARE_TESTING.md#required-safety-setup",
+     "reports/step4/RESEARCH_NOTE.md#hybrid-dynamics"
+    ]
+   },
+   {
+    "id": "q030",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": 2,
+    "rr": 0.5,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 3.466309999794248,
+    "answer": "Actuator semantics: position servos: torque = kp * (ctrl - q) - kv * qdot, with kp = 500 and kv set by dampratio = 1 from the reflected inertia; ctrl is a target angle in radians clamped to the joint range (inheritrange = 1); torque is clipped to the actuator forcerange. [1] Actuator semantics: position servos: torque = kp * (ctrl - q) - kv * qdot, with kp = 500 and kv set by dampratio = 1 from th",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#actuators",
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#actuators"
+    ]
+   },
+   {
+    "id": "q033",
+    "category": "asset",
+    "phrasing": "literal",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 2.565061000041169,
+    "answer": "- imu-torso-angular-velocity: mjSENS_GYRO at site imu_in_torso, 3 values, noise 0.0005, cutoff 34.9 [1] - imu-torso-linear-acceleration: mjSENS_ACCELEROMETER at site imu_in_torso, 3 values, noise 0.01, cutoff 157.0 [1]",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#sensors"
+    ]
+   },
+   {
+    "id": "q036",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": 2,
+    "rr": 0.5,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 2.8469379999478406,
+    "answer": "Joint left_hand_index_1_joint (hinge, joint index 29, qpos index 35, dof index 34) rotates body left_hand_index_1_link relative to left_hand_index_0_link about axis [0.0, 0.0, 1.0]. [1] Joint left_elbow_joint (hinge, joint index 19, qpos index 25, dof index 24) rotates body left_elbow_link relative to left_shoulder_yaw_link about axis [0.0, 1.0, 0.0]. [2]",
+    "citations": [
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#left-hand-index-1-joint",
+     "projects/02_motionbridge/G1_MODEL.md#left-elbow-joint"
+    ]
+   },
+   {
+    "id": "q039",
+    "category": "asset",
+    "phrasing": "literal",
+    "rank": 6,
+    "rr": 0.16666666666666666,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 3.794132000166428,
+    "answer": "This package contains a simplified robot description (MJCF) of the [G1 Humanoid\nRobot](https://www.unitree.com/g1/) developed by [Unitree\nRobotics](https://www.unitree.com/). [1] - Use updated models from Unitree's official [repo](https://github.com/unitreerobotics/unitree_ros/blob/master/robots/g1_description) (sha: c20ca8f1fe5e519474c6c8d10b1ce5c719dd7a65).\n  - Model without hands: [g1_29dof_rev",
+    "citations": [
+     "third_party/mujoco_menagerie/unitree_g1/README.md#overview",
+     "third_party/mujoco_menagerie/unitree_g1/CHANGELOG.md#2024-12-10"
+    ]
+   },
+   {
+    "id": "q042",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 2.476784000009502,
+    "answer": "In the reference documentation below the attribute name is shown in boldface, followed by its data type, followed by the\nrequired/optional status including the internal default if any. [1] It is an optional attribute and has internal default \"degree\". [1]",
+    "citations": [
+     "mujoco/doc/XMLreference.rst#CType"
+    ]
+   },
+   {
+    "id": "q045",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": 7,
+    "rr": 0.14285714285714285,
+    "answer_ok": true,
+    "citation_ok": false,
+    "latency_ms": 2.3970569998255087,
+    "answer": "Note that the actrange attribute is always specified in native units (radians), even though the joint range\ncan be either in degrees (the default) or radians, depending on the compiler/angle attribute. [1] The last number is the angle of rotation, in degrees\nor radians as specified by the angle attribute of compiler. [2]",
+    "citations": [
+     "mujoco/doc/modeling.rst#CActRange",
+     "mujoco/doc/modeling.rst#COrientation"
+    ]
+   },
+   {
+    "id": "q048",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 3.9414839998244133,
+    "answer": "This added inertia is usually\ndue to a rotor (a.k.a armature) spinning faster than the\njoint itself due to a geared transmission. [1] In the illustration, we compare (left) a 2-dof system with an armature\nbody (purple box), coupled with a gear ratio of 3 to the pendulum using a joint\nequality constraint, and (right) a simple 1-dof pendulum with an equivalent armature. [1]",
+    "citations": [
+     "mujoco/doc/XMLreference.rst#body-joint-armature"
+    ]
+   },
+   {
+    "id": "q051",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 3.410537000036129,
+    "answer": "Unlike per-axis position servos, the servo acts\njointly on the full orientation: the force is k_p log(q^{-1} q_{target}) - k_v omega, exact for arbitrary axis\ncombinations, with a unique equilibrium at every commanded orientation. [1] Note that the length is defined on a circle: after total rotation of more than pi\nit wraps to -pi, and vice-versa. position and\nintvelocity servos on such transmissi",
+    "citations": [
+     "mujoco/doc/XMLreference.rst#actuator-orientation",
+     "mujoco/doc/XMLreference.rst#actuator-general-joint"
+    ]
+   },
+   {
+    "id": "q054",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 3.614245999870036,
+    "answer": "The underlying general attributes are\nset as follows: [1] Shortcuts create general actuators implicitly, set their attributes to suitable values, and expose a subset of attributes with possibly different names. [2]",
+    "citations": [
+     "mujoco/doc/XMLreference.rst#actuator-position",
+     "mujoco/doc/modeling.rst#CActShortcuts"
+    ]
+   },
+   {
+    "id": "q057",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 5.160462000048938,
+    "answer": "Angular velocities live in the quaternion tangent space, which is defined locally\nfor a certain orientation, so frame-local angular velocities are the natural parameterization. [1] This element creates a sensor that returns the 3D angular velocity of the spatial frame of the object, in global\ncoordinates. [2]",
+    "citations": [
+     "mujoco/doc/overview.rst#Floating",
+     "mujoco/doc/XMLreference.rst#sensor-frameangvel"
+    ]
+   },
+   {
+    "id": "q060",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": 5,
+    "rr": 0.2,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 2.4721479999243456,
+    "answer": "Beyond these automatically-computed Jacobians, we provide support functions allowing the user to compute additional\nJacobians on demand. [1] This function computes an end-effector kinematic Jacobian, describing the local linear relationship between the\ndegrees-of-freedom and a given point. [2]",
+    "citations": [
+     "mujoco/doc/programming/simulation.rst#siJacobian",
+     "mujoco/doc/APIreference/functions.rst#mj_jac"
+    ]
+   },
+   {
+    "id": "q063",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": 2,
+    "rr": 0.5,
+    "answer_ok": true,
+    "citation_ok": false,
+    "latency_ms": 3.2464799999161187,
+    "answer": "The position data is 7 numbers (3D position followed\nby unit quaternion) while the velocity data is 6 numbers (3D linear velocity followed by 3D angular velocity). [1] In the\npresence of quaternions (i.e., when free or ball joints are used), the position vector mjData.qpos has higher\ndimensionality than the velocity vector mjData.qvel and so this is not a simple time-derivative in the sense of\nsca",
+    "citations": [
+     "mujoco/doc/overview.rst#Floating",
+     "mujoco/doc/programming/simulation.rst#siPhysicsState"
+    ]
+   },
+   {
+    "id": "q066",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 2.1173220000036963,
+    "answer": "This sensor outputs three numbers, which are the angular velocity of the site in local coordinates. [1] The output is a 3D vector. [2]",
+    "citations": [
+     "mujoco/doc/XMLreference.rst#sensor-gyro",
+     "mujoco/doc/XMLreference.rst#sensor-magnetometer"
+    ]
+   },
+   {
+    "id": "q069",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": 3,
+    "rr": 0.3333333333333333,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 1.8961270000090735,
+    "answer": "If no collision is detected, the fromto sensor returns 6 zeros. [1] For this sensor, cutoff does not lead to any clamping. [1]",
+    "citations": [
+     "mujoco/doc/XMLreference.rst#sensor-fromto-cutoff"
+    ]
+   },
+   {
+    "id": "q072",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": true,
+    "citation_ok": false,
+    "latency_ms": 3.8704329999745823,
+    "answer": "If the two geoms have identical parameters\nthere is nothing to do, but what if their parameters are different? [1] If one of the two geoms has higher priority, its condim is used. [1]",
+    "citations": [
+     "mujoco/doc/modeling.rst#CContact"
+    ]
+   },
+   {
+    "id": "q075",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 2.7745760000925657,
+    "answer": "It contains joint positions, joint velocities, actuator\nactivations, controls, mocap body poses, and the simulation time. [1] Can one command-conditioned PPO policy stand, walk and attempt running on a simulated humanoid,\nkeep doing it when physics and sensing change, and does vectorised rollout collection buy that\nfor less wall-clock time? [2]",
+    "citations": [
+     "mujoco/doc/overview.rst#ElemFlex",
+     "reports/step4/RESEARCH_NOTE.md#question"
+    ]
+   },
+   {
+    "id": "q078",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": 2,
+    "rr": 0.5,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 3.073978999964311,
+    "answer": "Local coordinates are used in mjModel to represent the static offsets between a parent and a\nchild body, as well as the static offsets between a body and any geoms, sites, cameras and lights attached to it. [1] So mjModel.body_pos,\nmjModel.body_quat and all other spatial quantities in mjModel are expressed in local coordinates. [1]",
+    "citations": [
+     "mujoco/doc/programming/simulation.rst#siCoordinate"
+    ]
+   },
+   {
+    "id": "q081",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": 5,
+    "rr": 0.2,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 2.4199280001084844,
+    "answer": "Orientation of the camera frame. [1] Orientation of the inertial frame. [2]",
+    "citations": [
+     "mujoco/doc/XMLreference.rst#body-camera-euler",
+     "mujoco/doc/XMLreference.rst#body-inertial-euler"
+    ]
+   },
+   {
+    "id": "q084",
+    "category": "notes",
+    "phrasing": "paraphrase",
+    "rank": 2,
+    "rr": 0.5,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 2.8723449997869466,
+    "answer": "Open an issue titled `[hardware] <robot model> <what you tested>` with: robot model and firmware\nversion, the commit hash you ran, your transport code or a link to it, the ticked checklist, the\nstop-condition drill log, the episode logs and a short video. [1] - `robot_learning.envs.backend.HardwareBackend` is the single entry point for a real robot. [2]",
+    "citations": [
+     "HARDWARE_TESTING.md#submitting-results",
+     "HARDWARE_TESTING.md#what-exists-today"
+    ]
+   },
+   {
+    "id": "q087",
+    "category": "notes",
+    "phrasing": "paraphrase",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 4.285436000145637,
+    "answer": "A physical emergency stop within the operator's reach, tested before every session.\n5. [1] Training note: the 4-core aarch64 VM was reachable for this step, but its 180 s shell limit\nwould have split each 921,600-step run into about twenty polled sessions, so all six runs\ntrained on the same 2-core x86_64 machine as step two (hardware recorded per run). [2]",
+    "citations": [
+     "HARDWARE_TESTING.md#required-safety-setup",
+     "PROGRESS.md#step-3-kl-adaptive-fix-attempt-reality-gap-system-identification-analyst-and-sql"
+    ]
+   },
+   {
+    "id": "q090",
+    "category": "notes",
+    "phrasing": "literal",
+    "rank": 7,
+    "rr": 0.14285714285714285,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 2.5174669999614707,
+    "answer": "The biggest single\nspeedup came from profiling, not vectorisation: generating the uneven-terrain height field took\n0.5 s per reset in pure Python, and the JIT backend of the same noise library produces identical\nvalues (max abs difference 0.0) 6.6x faster on rollout and 3.95x faster on whole iterations. [1] The vectorised runs step eight environments inside the training process (Stable-Baselines3'",
+    "citations": [
+     "reports/step4/RESEARCH_NOTE.md#throughput",
+     "README.md#technical-details"
+    ]
+   },
+   {
+    "id": "q093",
+    "category": "notes",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": true,
+    "citation_ok": false,
+    "latency_ms": 4.705470999851968,
+    "answer": "The Humanoid body makes this harsh, because sphere feet give a point contact with no\nsupport polygon, so the robot cannot stand still in the static sense; it has to keep stepping. [1] - The policies published so far are trained on the Gymnasium Humanoid-v5 body, which is not a\n  real robot. [2]",
+    "citations": [
+     "reports/step4/RESEARCH_NOTE.md#hybrid-dynamics",
+     "HARDWARE_TESTING.md#what-exists-today"
+    ]
+   },
+   {
+    "id": "q096",
+    "category": "notes",
+    "phrasing": "literal",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 4.111556999987442,
+    "answer": "Parity is checked on observations from closed-loop held-out episodes (up to 5,001\nper seed): the worst maximum absolute action difference over the five final seeds is 1.19e-6\nagainst the 1e-4 gate. [1] | Rule | Fires when | Reading |\n|---|---|---|\n| parity | ONNX vs PyTorch above 1e-4 | quiet (1.19e-6 worst) |\n| latency | ONNX p99 above 7.5 ms (warning) or 15 ms (critical) | quiet (0.016 ms worst)",
+    "citations": [
+     "README.md#onnx-export-and-replay",
+     "README.md#monitoring-the-exported-policies-ml-pipelines-and-monitoring-track"
+    ]
+   },
+   {
+    "id": "q099",
+    "category": "notes",
+    "phrasing": "paraphrase",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": false,
+    "citation_ok": true,
+    "latency_ms": 3.0902490000244143,
+    "answer": "HomeStride-v0 keeps the Humanoid-v5 body, actuators, 0.015 s control period and the 1.0 m torso\ntermination, and swaps the floor plane for a height field (flat unless a scenario asks for\nbumps). [1] The policy sees 64 numbers: the command (forward speed, yaw rate), gravity in the torso\nframe, torso angular velocity, a torso linear-velocity estimate (simulator value for now, flagged\nfor the sensing",
+    "citations": [
+     "README.md#the-environment-and-what-was-checked-first"
+    ]
+   }
+  ],
+  "assistant": [
+   {
+    "id": "q000",
+    "category": "asset",
+    "phrasing": "literal",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 5.288161999942531,
+    "answer": "Its range is -0.0873 to 2.8798 rad (-5.0 to 165.0 deg). [1] Its range is -0.0873 to 2.8798 rad (-5.0 to 165.0 deg). [2]",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#left-knee-joint",
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#left-knee-joint"
+    ]
+   },
+   {
+    "id": "q003",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 5.048000999977376,
+    "answer": "It is driven by actuator right_hip_roll_joint with kp 500 and a torque limit of 139.0 Nm. [1] It is driven by actuator right_hip_roll_joint with kp 500 and a torque limit of 139.0 Nm. [2]",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#right-hip-roll-joint",
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#right-hip-roll-joint"
+    ]
+   },
+   {
+    "id": "q006",
+    "category": "asset",
+    "phrasing": "literal",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 4.246112999908291,
+    "answer": "Joint waist_yaw_joint (hinge, joint index 13, qpos index 19, dof index 18) rotates body waist_yaw_link relative to pelvis about axis [0.0, 0.0, 1.0]. [1] Joint waist_yaw_joint (hinge, joint index 13, qpos index 19, dof index 18) rotates body waist_yaw_link relative to pelvis about axis [0.0, 0.0, 1.0]. [2]",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#waist-yaw-joint",
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#waist-yaw-joint"
+    ]
+   },
+   {
+    "id": "q009",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 6.311332999985098,
+    "answer": "Its range is -1.6144 to 1.6144 rad (-92.5 to 92.5 deg). [1] Its range is -1.6144 to 1.6144 rad (-92.5 to 92.5 deg). [2]",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#left-wrist-pitch-joint",
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#left-wrist-pitch-joint"
+    ]
+   },
+   {
+    "id": "q012",
+    "category": "asset",
+    "phrasing": "literal",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 4.913348999934897,
+    "answer": "Its range is -2.9671 to 0.5236 rad (-170.0 to 30.0 deg). [1] Its range is -2.9671 to 0.5236 rad (-170.0 to 30.0 deg). [2]",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#right-hip-roll-joint",
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#right-hip-roll-joint"
+    ]
+   },
+   {
+    "id": "q015",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 6.354017999910866,
+    "answer": "Its range is -0.5200 to 0.5200 rad (-29.8 to 29.8 deg). [1] Its range is -0.5200 to 0.5200 rad (-29.8 to 29.8 deg). [2]",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#waist-pitch-joint",
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#waist-pitch-joint"
+    ]
+   },
+   {
+    "id": "q018",
+    "category": "asset",
+    "phrasing": "literal",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 6.328560000156358,
+    "answer": "Armature 0.01 kg m^2, friction loss 0.3 Nm. [1] Armature 0.01 kg m^2, friction loss 0.3 Nm. [2]",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#right-shoulder-yaw-joint",
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#right-shoulder-yaw-joint"
+    ]
+   },
+   {
+    "id": "q021",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 5.5810310000197205,
+    "answer": "The default value of 0 has the special\nmeaning \"every simulation timestep\". [1] For example, if the simulation timestep is 1.0, and period is 2.5, the sensor will be computed at times\n0.0, 3.0, 5.0, 8.0, 10.0, 13.0, ... with the actual interval alternating between 2 and 3 timesteps. period\ncannot be negative. [1]",
+    "citations": [
+     "mujoco/doc/modeling.rst#sensor-interval"
+    ]
+   },
+   {
+    "id": "q024",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 4.047992000096201,
+    "answer": "Armature 0.01 kg m^2, friction loss 0.3 Nm. [1] Armature 0.01 kg m^2, friction loss 0.3 Nm. [2]",
+    "citations": [
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#left-hand-thumb-2-joint",
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#left-hand-thumb-1-joint"
+    ]
+   },
+   {
+    "id": "q027",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 3.656832000160648,
+    "answer": "- imu_in_pelvis: on body pelvis at [0.04525, 0.0, -0.08339] (m, body frame); [0.0452, 0.0, 0.7066] in the world at the stand keyframe [1] - left_foot: on body left_ankle_roll_link at [0.0, 0.0, 0.0] (m, body frame); [-0.0, 0.1185, 0.0331] in the world at the stand keyframe [1]",
+    "citations": [
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#sites"
+    ]
+   },
+   {
+    "id": "q030",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 4.768689999991693,
+    "answer": "Actuator semantics: position servos: torque = kp * (ctrl - q) - kv * qdot, with kp = 500 and kv set by dampratio = 1 from the reflected inertia; ctrl is a target angle in radians clamped to the joint range (inheritrange = 1); torque is clipped to the actuator forcerange. [1] Actuator semantics: position servos: torque = kp * (ctrl - q) - kv * qdot, with kp = 500 and kv set by dampratio = 1 from th",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#actuators",
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#actuators"
+    ]
+   },
+   {
+    "id": "q033",
+    "category": "asset",
+    "phrasing": "literal",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 3.748192999864841,
+    "answer": "- imu-torso-angular-velocity: mjSENS_GYRO at site imu_in_torso, 3 values, noise 0.0005, cutoff 34.9 [1] - imu-torso-linear-acceleration: mjSENS_ACCELEROMETER at site imu_in_torso, 3 values, noise 0.01, cutoff 157.0 [1]",
+    "citations": [
+     "projects/02_motionbridge/G1_MODEL.md#sensors"
+    ]
+   },
+   {
+    "id": "q036",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": 2,
+    "rr": 0.5,
+    "answer_ok": true,
+    "citation_ok": false,
+    "latency_ms": 7.67901700010043,
+    "answer": "It is driven by actuator left_hand_index_1_joint with kp 500 and a torque limit of 1.4 Nm. [1] It is driven by actuator left_hand_index_0_joint with kp 500 and a torque limit of 1.4 Nm. [2]",
+    "citations": [
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#left-hand-index-1-joint",
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#left-hand-index-0-joint"
+    ]
+   },
+   {
+    "id": "q039",
+    "category": "asset",
+    "phrasing": "literal",
+    "rank": 8,
+    "rr": 0.125,
+    "answer_ok": true,
+    "citation_ok": false,
+    "latency_ms": 5.1789130000088335,
+    "answer": "This package contains a simplified robot description (MJCF) of the [G1 Humanoid\nRobot](https://www.unitree.com/g1/) developed by [Unitree\nRobotics](https://www.unitree.com/). [1] Source: https://github.com/google-deepmind/mujoco_menagerie unitree_g1 @ 79a68d43c43bf2a2b281495be4c0fe7759506db2 (BSD-3-Clause). [2]",
+    "citations": [
+     "third_party/mujoco_menagerie/unitree_g1/README.md#overview",
+     "projects/02_motionbridge/G1_MODEL.md#g1-model-sheet"
+    ]
+   },
+   {
+    "id": "q042",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": 8,
+    "rr": 0.125,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 3.0152100000577775,
+    "answer": "The latter\nis not the default because models that can go unstable usually have small timesteps, while the simulation here is\nartificially damped and very stable. [1] The default value of 0 has the special\nmeaning \"every simulation timestep\". [2]",
+    "citations": [
+     "mujoco/doc/XMLreference.rst#compiler-lengthrange-timestep",
+     "mujoco/doc/modeling.rst#sensor-interval"
+    ]
+   },
+   {
+    "id": "q045",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": false,
+    "latency_ms": 3.0089909998878284,
+    "answer": "Note that the actrange attribute is always specified in native units (radians), even though the joint range\ncan be either in degrees (the default) or radians, depending on the compiler/angle attribute. [1] The last number is the angle of rotation, in degrees\nor radians as specified by the angle attribute of compiler. [2]",
+    "citations": [
+     "mujoco/doc/modeling.rst#CActRange",
+     "mujoco/doc/modeling.rst#COrientation"
+    ]
+   },
+   {
+    "id": "q048",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": 10,
+    "rr": 0.1,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 4.824766999945496,
+    "answer": "In this example model ,\ntwo actuators, a motor and a damper, act on a single joint. [1] In order for the computed torques to be realisable by individual, torque-limited joint motors, they need to be\nclamped at the joints. [1]",
+    "citations": [
+     "mujoco/doc/modeling.rst#CForceRange"
+    ]
+   },
+   {
+    "id": "q051",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 3.5748649997913162,
+    "answer": "Unlike per-axis position servos, the servo acts\njointly on the full orientation: the force is k_p log(q^{-1} q_{target}) - k_v omega, exact for arbitrary axis\ncombinations, with a unique equilibrium at every commanded orientation. [1] Note that the length is defined on a circle: after total rotation of more than pi\nit wraps to -pi, and vice-versa. position and\nintvelocity servos on such transmissi",
+    "citations": [
+     "mujoco/doc/XMLreference.rst#actuator-orientation",
+     "mujoco/doc/XMLreference.rst#actuator-general-joint"
+    ]
+   },
+   {
+    "id": "q054",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": 2,
+    "rr": 0.5,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 4.2137259999890375,
+    "answer": "The underlying general attributes are\nset as follows: [1] The underlying\ngeneral attributes are set as follows: [2]",
+    "citations": [
+     "mujoco/doc/XMLreference.rst#actuator-position",
+     "mujoco/doc/XMLreference.rst#actuator-intvelocity"
+    ]
+   },
+   {
+    "id": "q057",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": 3,
+    "rr": 0.3333333333333333,
+    "answer_ok": true,
+    "citation_ok": false,
+    "latency_ms": 6.3985220001541165,
+    "answer": "This function will also put translation in front of rotation, which is our convention for local and global coordinates. [1] This element creates a sensor that returns the 3D angular velocity of the spatial frame of the object, in global\ncoordinates. [2]",
+    "citations": [
+     "mujoco/doc/programming/simulation.rst#siCoordinate",
+     "mujoco/doc/XMLreference.rst#sensor-frameangvel"
+    ]
+   },
+   {
+    "id": "q060",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 2.585387999943123,
+    "answer": "Compute site end-effector Jacobian. [1] Beyond these automatically-computed Jacobians, we provide support functions allowing the user to compute additional\nJacobians on demand. [2]",
+    "citations": [
+     "mujoco/doc/APIreference/functions.rst#mj_jacSite",
+     "mujoco/doc/programming/simulation.rst#siJacobian"
+    ]
+   },
+   {
+    "id": "q063",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": false,
+    "latency_ms": 3.912763000016639,
+    "answer": "The position data is 7 numbers (3D position followed\nby unit quaternion) while the velocity data is 6 numbers (3D linear velocity followed by 3D angular velocity). [1] In the\npresence of quaternions (i.e., when free or ball joints are used), the position vector mjData.qpos has higher\ndimensionality than the velocity vector mjData.qvel and so this is not a simple time-derivative in the sense of\nsca",
+    "citations": [
+     "mujoco/doc/overview.rst#Floating",
+     "mujoco/doc/programming/simulation.rst#siPhysicsState"
+    ]
+   },
+   {
+    "id": "q066",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 2.465516000029311,
+    "answer": "This sensor outputs three numbers, which are the angular velocity of the site in local coordinates. [1] The output is a 3D vector. [2]",
+    "citations": [
+     "mujoco/doc/XMLreference.rst#sensor-gyro",
+     "mujoco/doc/XMLreference.rst#sensor-magnetometer"
+    ]
+   },
+   {
+    "id": "q069",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": false,
+    "citation_ok": true,
+    "latency_ms": 2.066988000024139,
+    "answer": "Note that cutoff has a different meaning for\ncollision sensors. [1] If no collision is detected, the fromto sensor returns 6 zeros. [2]",
+    "citations": [
+     "mujoco/doc/modeling.rst#sensor-cutoff",
+     "mujoco/doc/XMLreference.rst#sensor-fromto-cutoff"
+    ]
+   },
+   {
+    "id": "q072",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": true,
+    "citation_ok": false,
+    "latency_ms": 4.902262000086921,
+    "answer": "Recall that contacts can have up to 5 friction coefficients: two tangential, one torsional, two rolling. [1] The contact friction coefficients are then computed according to the following rule: if one of the two geoms has\nhigher priority, its friction coefficients are used. [1]",
+    "citations": [
+     "mujoco/doc/modeling.rst#CContact"
+    ]
+   },
+   {
+    "id": "q075",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": 3,
+    "rr": 0.3333333333333333,
+    "answer_ok": true,
+    "citation_ok": false,
+    "latency_ms": 3.668930999992881,
+    "answer": "The stand keyframe puts the pelvis at 0.79 m with an identity orientation and every hinge joint at 0 rad except {\"left_shoulder_pitch_joint\": 0.2, \"left_shoulder_roll_joint\": 0.2, \"left_elbow_joint\": 1.28, \"left_hand_thumb_1_joint\": 1.05, \"right_shoulder_pitch_joint\": 0.2, \"right_shoulder_roll_joint\": -0.2, \"right_elbow_joint\": 1.28, \"right_hand_thumb_1_joint\": -1.05}. [1] Keyframes can be used to",
+    "citations": [
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#stand-keyframe",
+     "mujoco/doc/XMLreference.rst#keyframe"
+    ]
+   },
+   {
+    "id": "q078",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 3.3469249999598105,
+    "answer": "The tree structure is\ngiven by mjModel.body_parentid, an integer array of length nbody >= 1. [1] Local coordinates are used in mjModel to represent the static offsets between a parent and a\nchild body, as well as the static offsets between a body and any geoms, sites, cameras and lights attached to it. [2]",
+    "citations": [
+     "mujoco/doc/overview.rst#Kinematic",
+     "mujoco/doc/programming/simulation.rst#siCoordinate"
+    ]
+   },
+   {
+    "id": "q081",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": false,
+    "citation_ok": true,
+    "latency_ms": 3.2546049999382376,
+    "answer": "Specifying 3D positions is\nstraightforward, but specifying 3D orientations can be challenging. [1] Orientation of the camera frame. [2]",
+    "citations": [
+     "mujoco/doc/modeling.rst#COrientation",
+     "mujoco/doc/XMLreference.rst#body-camera-euler"
+    ]
+   },
+   {
+    "id": "q084",
+    "category": "notes",
+    "phrasing": "paraphrase",
+    "rank": 2,
+    "rr": 0.5,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 3.265733000034743,
+    "answer": "Open an issue titled `[hardware] <robot model> <what you tested>` with: robot model and firmware\nversion, the commit hash you ran, your transport code or a link to it, the ticked checklist, the\nstop-condition drill log, the episode logs and a short video. [1] - `robot_learning.envs.backend.HardwareBackend` is the single entry point for a real robot. [2]",
+    "citations": [
+     "HARDWARE_TESTING.md#submitting-results",
+     "HARDWARE_TESTING.md#what-exists-today"
+    ]
+   },
+   {
+    "id": "q087",
+    "category": "notes",
+    "phrasing": "paraphrase",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 4.0574340000603115,
+    "answer": "A physical emergency stop within the operator's reach, tested before every session.\n5. [1] Training note: the 4-core aarch64 VM was reachable for this step, but its 180 s shell limit\nwould have split each 921,600-step run into about twenty polled sessions, so all six runs\ntrained on the same 2-core x86_64 machine as step two (hardware recorded per run). [2]",
+    "citations": [
+     "HARDWARE_TESTING.md#required-safety-setup",
+     "PROGRESS.md#step-3-kl-adaptive-fix-attempt-reality-gap-system-identification-analyst-and-sql"
+    ]
+   },
+   {
+    "id": "q090",
+    "category": "notes",
+    "phrasing": "literal",
+    "rank": 7,
+    "rr": 0.14285714285714285,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 2.88611599989963,
+    "answer": "The biggest single\nspeedup came from profiling, not vectorisation: generating the uneven-terrain height field took\n0.5 s per reset in pure Python, and the JIT backend of the same noise library produces identical\nvalues (max abs difference 0.0) 6.6x faster on rollout and 3.95x faster on whole iterations. [1] The vectorised runs step eight environments inside the training process (Stable-Baselines3'",
+    "citations": [
+     "reports/step4/RESEARCH_NOTE.md#throughput",
+     "README.md#technical-details"
+    ]
+   },
+   {
+    "id": "q093",
+    "category": "notes",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 6.020095999929254,
+    "answer": "- imu_in_pelvis: on body pelvis at [0.04525, 0.0, -0.08339] (m, body frame); [0.0452, 0.0, 0.7066] in the world at the stand keyframe [1] - left_foot: on body left_ankle_roll_link at [0.0, 0.0, 0.0] (m, body frame); [-0.0, 0.1185, 0.0331] in the world at the stand keyframe [1]",
+    "citations": [
+     "projects/02_motionbridge/G1_HANDS_MODEL.md#sites"
+    ]
+   },
+   {
+    "id": "q096",
+    "category": "notes",
+    "phrasing": "literal",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": true,
+    "citation_ok": true,
+    "latency_ms": 3.201614000090558,
+    "answer": "Parity is checked on observations from closed-loop held-out episodes (up to 5,001\nper seed): the worst maximum absolute action difference over the five final seeds is 1.19e-6\nagainst the 1e-4 gate. [1] | Rule | Fires when | Reading |\n|---|---|---|\n| parity | ONNX vs PyTorch above 1e-4 | quiet (1.19e-6 worst) |\n| latency | ONNX p99 above 7.5 ms (warning) or 15 ms (critical) | quiet (0.016 ms worst)",
+    "citations": [
+     "README.md#onnx-export-and-replay",
+     "README.md#monitoring-the-exported-policies-ml-pipelines-and-monitoring-track"
+    ]
+   },
+   {
+    "id": "q099",
+    "category": "notes",
+    "phrasing": "paraphrase",
+    "rank": 1,
+    "rr": 1.0,
+    "answer_ok": false,
+    "citation_ok": true,
+    "latency_ms": 3.3731230000739743,
+    "answer": "HomeStride-v0 keeps the Humanoid-v5 body, actuators, 0.015 s control period and the 1.0 m torso\ntermination, and swaps the floor plane for a height field (flat unless a scenario asks for\nbumps). [1] The policy sees 64 numbers: the command (forward speed, yaw rate), gravity in the torso\nframe, torso angular velocity, a torso linear-velocity estimate (simulator value for now, flagged\nfor the sensing",
+    "citations": [
+     "README.md#the-environment-and-what-was-checked-first"
+    ]
+   }
+  ],
+  "structured_lookup": [
+   {
+    "id": "q000",
+    "category": "asset",
+    "phrasing": "literal",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": true,
+    "citation_ok": false,
+    "latency_ms": 0.0,
+    "answer": "left_knee_joint: lower -0.0873, upper 2.8798",
+    "citations": [
+     "g1#left_knee_joint"
+    ]
+   },
+   {
+    "id": "q003",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 0.0,
+    "answer": "no structured match",
+    "citations": []
+   },
+   {
+    "id": "q006",
+    "category": "asset",
+    "phrasing": "literal",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 0.0,
+    "answer": "waist_yaw_joint: qpos_adr 19",
+    "citations": [
+     "g1#waist_yaw_joint"
+    ]
+   },
+   {
+    "id": "q009",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 0.0,
+    "answer": "no structured match",
+    "citations": []
+   },
+   {
+    "id": "q012",
+    "category": "asset",
+    "phrasing": "literal",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": true,
+    "citation_ok": false,
+    "latency_ms": 0.0,
+    "answer": "right_hip_roll_joint: lower -2.9671, upper 0.5236",
+    "citations": [
+     "g1#right_hip_roll_joint"
+    ]
+   },
+   {
+    "id": "q015",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 0.0,
+    "answer": "no structured match",
+    "citations": []
+   },
+   {
+    "id": "q018",
+    "category": "asset",
+    "phrasing": "literal",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": true,
+    "citation_ok": false,
+    "latency_ms": 0.0,
+    "answer": "right_shoulder_yaw_joint: armature 0.0100",
+    "citations": [
+     "g1#right_shoulder_yaw_joint"
+    ]
+   },
+   {
+    "id": "q021",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 0.0,
+    "answer": "no structured match",
+    "citations": []
+   },
+   {
+    "id": "q024",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 0.0,
+    "answer": "no structured match",
+    "citations": []
+   },
+   {
+    "id": "q027",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 0.0,
+    "answer": "no structured match",
+    "citations": []
+   },
+   {
+    "id": "q030",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 0.0,
+    "answer": "no structured match",
+    "citations": []
+   },
+   {
+    "id": "q033",
+    "category": "asset",
+    "phrasing": "literal",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 0.0,
+    "answer": "no structured match",
+    "citations": []
+   },
+   {
+    "id": "q036",
+    "category": "asset",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 0.0,
+    "answer": "no structured match",
+    "citations": []
+   },
+   {
+    "id": "q039",
+    "category": "asset",
+    "phrasing": "literal",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 0.0,
+    "answer": "no structured match",
+    "citations": []
+   },
+   {
+    "id": "q042",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": true,
+    "citation_ok": false,
+    "latency_ms": 0.0,
+    "answer": "timestep 0.002 s, integrator mjINT_IMPLICITFAST",
+    "citations": [
+     "sheet#timing"
+    ]
+   },
+   {
+    "id": "q045",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 0.0,
+    "answer": "no structured match",
+    "citations": []
+   },
+   {
+    "id": "q048",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 0.0,
+    "answer": "no structured match",
+    "citations": []
+   },
+   {
+    "id": "q051",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 0.0,
+    "answer": "no structured match",
+    "citations": []
+   },
+   {
+    "id": "q054",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 0.0,
+    "answer": "no structured match",
+    "citations": []
+   },
+   {
+    "id": "q057",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 0.0,
+    "answer": "no structured match",
+    "citations": []
+   },
+   {
+    "id": "q060",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 0.0,
+    "answer": "no structured match",
+    "citations": []
+   },
+   {
+    "id": "q063",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 0.0,
+    "answer": "no structured match",
+    "citations": []
+   },
+   {
+    "id": "q066",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 0.0,
+    "answer": "no structured match",
+    "citations": []
+   },
+   {
+    "id": "q069",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 0.0,
+    "answer": "no structured match",
+    "citations": []
+   },
+   {
+    "id": "q072",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 0.0,
+    "answer": "no structured match",
+    "citations": []
+   },
+   {
+    "id": "q075",
+    "category": "docs",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 0.0,
+    "answer": "no structured match",
+    "citations": []
+   },
+   {
+    "id": "q078",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 0.0,
+    "answer": "no structured match",
+    "citations": []
+   },
+   {
+    "id": "q081",
+    "category": "docs",
+    "phrasing": "literal",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 0.0,
+    "answer": "no structured match",
+    "citations": []
+   },
+   {
+    "id": "q084",
+    "category": "notes",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 0.0,
+    "answer": "no structured match",
+    "citations": []
+   },
+   {
+    "id": "q087",
+    "category": "notes",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 0.0,
+    "answer": "no structured match",
+    "citations": []
+   },
+   {
+    "id": "q090",
+    "category": "notes",
+    "phrasing": "literal",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 0.0,
+    "answer": "no structured match",
+    "citations": []
+   },
+   {
+    "id": "q093",
+    "category": "notes",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 0.0,
+    "answer": "no structured match",
+    "citations": []
+   },
+   {
+    "id": "q096",
+    "category": "notes",
+    "phrasing": "literal",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 0.0,
+    "answer": "no structured match",
+    "citations": []
+   },
+   {
+    "id": "q099",
+    "category": "notes",
+    "phrasing": "paraphrase",
+    "rank": null,
+    "rr": 0.0,
+    "answer_ok": false,
+    "citation_ok": false,
+    "latency_ms": 0.0,
+    "answer": "no structured match",
+    "citations": []
+   }
+  ]
+ },
+ "corpus_sha256": "330bdeec6ce03e6e774e5ded0c9dcceaf50f178ec211dd5c3a7f0509081206e0",
+ "questions_sha256": "fd3b4316faee50dec9b78779fa3661876731cc97f364d7d5e9423c6dfa93e01f"
+}
