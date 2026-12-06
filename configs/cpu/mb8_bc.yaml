@@ -1,0 +1,4 @@
+# behaviour cloning from the expert's arm targets on successful recorded runs (no env steps)
+name: mb8_bc
+algo: bc
+epochs: 30

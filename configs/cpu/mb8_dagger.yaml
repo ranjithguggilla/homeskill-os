@@ -1,0 +1,7 @@
+# DAgger: BC start, then 8 iterations of learner rollouts labelled by the expert
+name: mb8_dagger
+algo: dagger
+budget_steps: 200000
+iterations: 8
+epochs: 30
+assist_cap: 0.25

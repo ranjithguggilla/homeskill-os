@@ -1,0 +1,16 @@
+# BC initialisation, then PPO at the same budget; smaller action noise and three critic-only
+# updates so the untrained value function does not wreck the cloned actor in the first update
+name: mb8_bc_ppo
+algo: ppo
+init_from: mb8_bc
+budget_steps: 200000
+assist_cap: 0.25
+tracking: null
+log_std: -1.5
+lr: 0.0003
+rollout: 4096
+epochs: 5
+minibatch: 512
+target_kl: 0.02
+critic_warmup_updates: 3
+ckpt_every: 50000

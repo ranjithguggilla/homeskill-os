@@ -1,0 +1,13 @@
+# PPO with a reference-motion tracking reward (the expert arm trajectory of the same scenario)
+name: mb8_ppo_track
+algo: ppo
+budget_steps: 200000
+assist_cap: 0.25
+tracking: expert
+log_std: -0.5
+lr: 0.0003
+rollout: 4096
+epochs: 5
+minibatch: 512
+target_kl: 0.02
+ckpt_every: 50000

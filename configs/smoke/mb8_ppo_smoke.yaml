@@ -1,0 +1,10 @@
+# CI-sized PPO on HomeCarry (two pool scenarios)
+name: mb8_ppo_smoke
+algo: ppo
+budget_steps: 2048
+assist_cap: 0.25
+tracking: expert
+rollout: 1024
+epochs: 1
+minibatch: 256
+ckpt_every: 1024

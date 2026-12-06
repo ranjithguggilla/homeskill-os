@@ -1,0 +1,13 @@
+# PPO without demonstrations: learned arms over the frozen low level, assist cap 0.25
+name: mb8_ppo
+algo: ppo
+budget_steps: 200000
+assist_cap: 0.25
+tracking: null
+log_std: -0.5
+lr: 0.0003
+rollout: 4096
+epochs: 5
+minibatch: 512
+target_kl: 0.02
+ckpt_every: 50000

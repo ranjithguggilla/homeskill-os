@@ -1,0 +1,18 @@
+# fine-tuned low level: BC init, PPO also adds a residual of up to 0.1 rad to every leg target,
+# and the pelvis assist cap is annealed from 0.25 to 0 over the second half of the budget
+name: mb8_bc_ppo_legs
+algo: ppo
+init_from: mb8_bc
+budget_steps: 200000
+assist_cap: 0.25
+cap_schedule: [0.25, 0.0, 0.5]
+leg_residual: 0.1
+tracking: null
+log_std: -1.5
+lr: 0.0003
+rollout: 4096
+epochs: 5
+minibatch: 512
+target_kl: 0.02
+critic_warmup_updates: 3
+ckpt_every: 50000

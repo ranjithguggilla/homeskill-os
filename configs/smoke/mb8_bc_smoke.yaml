@@ -1,0 +1,4 @@
+# CI-sized behaviour cloning
+name: mb8_bc_smoke
+algo: bc
+epochs: 2

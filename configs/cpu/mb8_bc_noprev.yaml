@@ -1,0 +1,7 @@
+# BC ablation: the previous-action block of the observation is zeroed in training and at run
+# time, to test whether BC copies its own last action (the copycat problem) instead of
+# reacting to the scene
+name: mb8_bc_noprev
+algo: bc
+epochs: 30
+mask_prev_action: true

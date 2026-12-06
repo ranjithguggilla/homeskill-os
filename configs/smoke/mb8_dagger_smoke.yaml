@@ -1,0 +1,8 @@
+# CI-sized DAgger
+name: mb8_dagger_smoke
+algo: dagger
+budget_steps: 1024
+iterations: 2
+epochs: 2
+refit_epochs: 1
+assist_cap: 0.25
