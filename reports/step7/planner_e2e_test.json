@@ -1,0 +1,66 @@
+{
+  "split": "test",
+  "assist_cap": 0.25,
+  "parsers": {
+    "rules": {
+      "completed": 36,
+      "execute_requests": 44,
+      "completion_rate": 0.8181818181818182,
+      "completion_ci95": [
+        0.7045454545454546,
+        0.9318181818181818
+      ],
+      "episodes_run": 52
+    },
+    "json": {
+      "completed": 0,
+      "execute_requests": 44,
+      "completion_rate": 0.0,
+      "completion_ci95": [
+        0.0,
+        0.0
+      ],
+      "episodes_run": 1
+    },
+    "choice_raw": {
+      "completed": 0,
+      "execute_requests": 44,
+      "completion_rate": 0.0,
+      "completion_ci95": [
+        0.0,
+        0.0
+      ],
+      "episodes_run": 80
+    },
+    "choice": {
+      "completed": 1,
+      "execute_requests": 44,
+      "completion_rate": 0.022727272727272728,
+      "completion_ci95": [
+        0.0,
+        0.06818181818181818
+      ],
+      "episodes_run": 45
+    },
+    "hybrid": {
+      "completed": 36,
+      "execute_requests": 44,
+      "completion_rate": 0.8181818181818182,
+      "completion_ci95": [
+        0.7045454545454546,
+        0.9318181818181818
+      ],
+      "episodes_run": 60
+    },
+    "gold": {
+      "completed": 39,
+      "execute_requests": 44,
+      "completion_rate": 0.8863636363636364,
+      "completion_ci95": [
+        0.7727272727272727,
+        0.9772727272727273
+      ],
+      "episodes_run": 44
+    }
+  }
+}

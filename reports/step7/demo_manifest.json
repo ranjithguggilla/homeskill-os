@@ -1,0 +1,788 @@
+{
+ "demo_version": "1.0.0",
+ "episodes": 60,
+ "valid_label_episodes": 42,
+ "valid_label_steps": 75792,
+ "rows": [
+  {
+   "episode_id": "carry-7300000",
+   "success": true,
+   "failure": "",
+   "steps": 1726,
+   "task_spec": {
+    "destination": "left",
+    "placement": "front",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "7a5a1927e9d7799e58079e2d0667ba569a26184633e55f4645b6f8e9b392f953"
+  },
+  {
+   "episode_id": "carry-7300001",
+   "success": true,
+   "failure": "",
+   "steps": 1786,
+   "task_spec": {
+    "destination": "right",
+    "placement": "front",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "334df26bcce278597bcf417c0676edce23882d04afcdb588e5386a9acd44f8a5"
+  },
+  {
+   "episode_id": "carry-7300002",
+   "success": true,
+   "failure": "",
+   "steps": 1906,
+   "task_spec": {
+    "destination": "left",
+    "placement": "centre",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "02bb92f5cb716987da5840a1a5c5f6ca46ee2b494f99fe0f9347ee6d1975fe28"
+  },
+  {
+   "episode_id": "carry-7300003",
+   "success": false,
+   "failure": "tilted",
+   "steps": 1726,
+   "task_spec": {
+    "destination": "right",
+    "placement": "centre",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "f66711e3c865629347355b278ee46dcef871432239f366ba4fe2cb0c100b077f"
+  },
+  {
+   "episode_id": "carry-7300004",
+   "success": true,
+   "failure": "",
+   "steps": 1786,
+   "task_spec": {
+    "destination": "left",
+    "placement": "front",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "8faa7efb163e71764c2cb3d77f929b7bfb5a13c0ac905ad1cf7e4830cf75e356"
+  },
+  {
+   "episode_id": "carry-7300005",
+   "success": true,
+   "failure": "",
+   "steps": 1786,
+   "task_spec": {
+    "destination": "right",
+    "placement": "front",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "8143ac8aebc53a3147669822b5f42e7586868e4d64792e5c625aacbad27f1da2"
+  },
+  {
+   "episode_id": "carry-7300006",
+   "success": true,
+   "failure": "",
+   "steps": 1786,
+   "task_spec": {
+    "destination": "left",
+    "placement": "centre",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "257641acf91bee55d53741063006de98d888d1f6605053677c7168455d5c1190"
+  },
+  {
+   "episode_id": "carry-7300007",
+   "success": true,
+   "failure": "",
+   "steps": 1726,
+   "task_spec": {
+    "destination": "right",
+    "placement": "centre",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "4ea138e543f332a5d30169c73d89779a05fda6685431e21c26785182fe5fd916"
+  },
+  {
+   "episode_id": "carry-7300008",
+   "success": true,
+   "failure": "",
+   "steps": 1786,
+   "task_spec": {
+    "destination": "left",
+    "placement": "front",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "8c1bccc2d704e275480bd3289f4a24fe2f4ff190594b345df28363484acd5b21"
+  },
+  {
+   "episode_id": "carry-7300009",
+   "success": true,
+   "failure": "",
+   "steps": 1786,
+   "task_spec": {
+    "destination": "right",
+    "placement": "front",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "6a777c6e34cc8d23cfcc119153893eb13e72c018c9c5d3b674653beb5f57aa91"
+  },
+  {
+   "episode_id": "carry-7300010",
+   "success": false,
+   "failure": "prohibited_contact",
+   "steps": 1786,
+   "task_spec": {
+    "destination": "left",
+    "placement": "centre",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "e29e6abfcdb1203795c4cd4f73a3cf299e40cd8dd9eeb3b174ab70c595fe65c6"
+  },
+  {
+   "episode_id": "carry-7300011",
+   "success": false,
+   "failure": "prohibited_contact",
+   "steps": 1786,
+   "task_spec": {
+    "destination": "right",
+    "placement": "centre",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "5b28d9314599e5420cf3e7f37b03432be37c42ea6ce73f7a7cd0727a305d4f23"
+  },
+  {
+   "episode_id": "carry-7300012",
+   "success": true,
+   "failure": "",
+   "steps": 1846,
+   "task_spec": {
+    "destination": "left",
+    "placement": "front",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "55fa5f621fd95bbd4d2049411ba9ade929e8dd74b4fd5e60b6aec23ffe1933aa"
+  },
+  {
+   "episode_id": "carry-7300013",
+   "success": true,
+   "failure": "",
+   "steps": 1786,
+   "task_spec": {
+    "destination": "right",
+    "placement": "front",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "924f3003e55f747dcf6231783e108559617a0d8562402d12b1d953363b8b2c6b"
+  },
+  {
+   "episode_id": "carry-7300014",
+   "success": true,
+   "failure": "",
+   "steps": 1846,
+   "task_spec": {
+    "destination": "left",
+    "placement": "centre",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "49c6ab1605b900ae965a409d83f28272d3fdc830269692e1ea18bd8bef1059dd"
+  },
+  {
+   "episode_id": "carry-7300015",
+   "success": false,
+   "failure": "prohibited_contact",
+   "steps": 1846,
+   "task_spec": {
+    "destination": "right",
+    "placement": "centre",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "de3d146f9366d553d9d55adff775ebe6a4e040cab70889f3a3a834dee2d3c112"
+  },
+  {
+   "episode_id": "carry-7300016",
+   "success": true,
+   "failure": "",
+   "steps": 1726,
+   "task_spec": {
+    "destination": "left",
+    "placement": "front",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "49b3497d3410fb6c1e3dcd432b9cd03fd8bbaf4f02c7fb7fcfb1a302a118acbe"
+  },
+  {
+   "episode_id": "carry-7300017",
+   "success": true,
+   "failure": "",
+   "steps": 1726,
+   "task_spec": {
+    "destination": "right",
+    "placement": "front",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "215bff35f79a8dc87bac320faa1e0b7e2e28b25325f3a05b0c20fa44b251a0d7"
+  },
+  {
+   "episode_id": "carry-7300018",
+   "success": true,
+   "failure": "",
+   "steps": 1906,
+   "task_spec": {
+    "destination": "left",
+    "placement": "centre",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "d08ae324970f8a8f01364b2dcf6ad14a42328fdf48e266677f55e6be1d31ee21"
+  },
+  {
+   "episode_id": "carry-7300019",
+   "success": false,
+   "failure": "prohibited_contact",
+   "steps": 1726,
+   "task_spec": {
+    "destination": "right",
+    "placement": "centre",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "91608f8298aa56e149730437b7bc1b538cceb8ecece57565884aefab4178ee12"
+  },
+  {
+   "episode_id": "carry-7300020",
+   "success": true,
+   "failure": "",
+   "steps": 1726,
+   "task_spec": {
+    "destination": "left",
+    "placement": "front",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "7bf46ef09710e966dbbca6ee82b32d46ad18d860bb3c529cb5ba23a33abf6320"
+  },
+  {
+   "episode_id": "carry-7300021",
+   "success": true,
+   "failure": "",
+   "steps": 1846,
+   "task_spec": {
+    "destination": "right",
+    "placement": "front",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "825b38d36636001149f2133d9c25beef30f04e648f6ea0a96a8e3ae475fb8be3"
+  },
+  {
+   "episode_id": "carry-7300022",
+   "success": true,
+   "failure": "",
+   "steps": 1726,
+   "task_spec": {
+    "destination": "left",
+    "placement": "centre",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "fe65404038ad244065223cac1254954941f42abb37dc00fdbd0726cf6e46e4c0"
+  },
+  {
+   "episode_id": "carry-7300023",
+   "success": true,
+   "failure": "",
+   "steps": 1726,
+   "task_spec": {
+    "destination": "right",
+    "placement": "centre",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "98fa9b99322764aed6bc54fec924e4e78047577c3445f3f849206092816f477e"
+  },
+  {
+   "episode_id": "carry-7300024",
+   "success": true,
+   "failure": "",
+   "steps": 1846,
+   "task_spec": {
+    "destination": "left",
+    "placement": "front",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "bdf6bd1ec8dd195b8f1607a2b7d949a98df0c570130dac441a9d81846ba37590"
+  },
+  {
+   "episode_id": "carry-7300025",
+   "success": false,
+   "failure": "prohibited_contact",
+   "steps": 1786,
+   "task_spec": {
+    "destination": "right",
+    "placement": "front",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "20279166cb0d51057cd9b8fe505435bab4b421cd557c14ba562523a2e89b07b6"
+  },
+  {
+   "episode_id": "carry-7300026",
+   "success": false,
+   "failure": "prohibited_contact",
+   "steps": 1786,
+   "task_spec": {
+    "destination": "left",
+    "placement": "centre",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "e430f50b1055aba485e54b97995ab9a767e33ac3a251c8b5eaa99791e70e94cf"
+  },
+  {
+   "episode_id": "carry-7300027",
+   "success": true,
+   "failure": "",
+   "steps": 1906,
+   "task_spec": {
+    "destination": "right",
+    "placement": "centre",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "f7688bdb6386b195be55b8bb8de660fe6e12f61fe6e06e59407b0f2b4ee13b4b"
+  },
+  {
+   "episode_id": "carry-7300028",
+   "success": true,
+   "failure": "",
+   "steps": 1846,
+   "task_spec": {
+    "destination": "left",
+    "placement": "front",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "3ecc16b0744547523c1f6191eebf5df4f378d167dfee5c7dc971dd6e70b384af"
+  },
+  {
+   "episode_id": "carry-7300029",
+   "success": true,
+   "failure": "",
+   "steps": 1726,
+   "task_spec": {
+    "destination": "right",
+    "placement": "front",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "64f97a04fa71892c9d8abd85605a5aa28ad48f5890013df51f9aa005c82efbcd"
+  },
+  {
+   "episode_id": "carry-7300030",
+   "success": true,
+   "failure": "",
+   "steps": 1786,
+   "task_spec": {
+    "destination": "left",
+    "placement": "centre",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "e5d54e62d539da3e3ec2877176515a1e6af61ab030ad7fe58b83f59f8958bfcc"
+  },
+  {
+   "episode_id": "carry-7300031",
+   "success": false,
+   "failure": "prohibited_contact",
+   "steps": 1846,
+   "task_spec": {
+    "destination": "right",
+    "placement": "centre",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "ea068b7fd0c21fd9d6caff5d9464d5ab4925e615bca21759fb6084a299875c1b"
+  },
+  {
+   "episode_id": "carry-7300032",
+   "success": true,
+   "failure": "",
+   "steps": 1846,
+   "task_spec": {
+    "destination": "left",
+    "placement": "front",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "04407c29a80695342030a79d6db18f7b3e96aa784100cae1e496d2b152fe49ae"
+  },
+  {
+   "episode_id": "carry-7300033",
+   "success": true,
+   "failure": "",
+   "steps": 1786,
+   "task_spec": {
+    "destination": "right",
+    "placement": "front",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "e67cf5c301fb9f95a1bc69219e14d1cca6ced58aaaebce65ce353cd2120e6202"
+  },
+  {
+   "episode_id": "carry-7300034",
+   "success": false,
+   "failure": "prohibited_contact",
+   "steps": 1786,
+   "task_spec": {
+    "destination": "left",
+    "placement": "centre",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "ac05a72d8a6a5de58b5d3bd0291f9a21e1353e6060463c8986429eb9ba47b1f4"
+  },
+  {
+   "episode_id": "carry-7300035",
+   "success": true,
+   "failure": "",
+   "steps": 1906,
+   "task_spec": {
+    "destination": "right",
+    "placement": "centre",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "4415cc3b440c3f64bbd95fc93f123339b1183df0ea8231ce5b67f24aacb1167b"
+  },
+  {
+   "episode_id": "carry-7300036",
+   "success": true,
+   "failure": "",
+   "steps": 1786,
+   "task_spec": {
+    "destination": "left",
+    "placement": "front",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "944abc3197c2d58bcc1f74d94a2739d7edf3767c072bf3b47552ef58c1559a36"
+  },
+  {
+   "episode_id": "carry-7300037",
+   "success": true,
+   "failure": "",
+   "steps": 1726,
+   "task_spec": {
+    "destination": "right",
+    "placement": "front",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "82c3b93b241649af9261b35f903fa24d84a5ca3c13610abbb1ed3e1ad8d47700"
+  },
+  {
+   "episode_id": "carry-7300038",
+   "success": true,
+   "failure": "",
+   "steps": 1786,
+   "task_spec": {
+    "destination": "left",
+    "placement": "centre",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "b1c84ed834d6d8da10164cdd9bc79123c448878901fd3f7b83767b7c93304962"
+  },
+  {
+   "episode_id": "carry-7300039",
+   "success": true,
+   "failure": "",
+   "steps": 1906,
+   "task_spec": {
+    "destination": "right",
+    "placement": "centre",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "d484e09e0db9f892fae10f20cf5f14a55ba9985bc7725ae6cf0b4252e8a0bc8c"
+  },
+  {
+   "episode_id": "carry-7300040",
+   "success": false,
+   "failure": "prohibited_contact",
+   "steps": 1846,
+   "task_spec": {
+    "destination": "left",
+    "placement": "front",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "14b709aa0dbabea14e6f2b89d6efccad0a8003194185ce5fa3ad4d06dffce590"
+  },
+  {
+   "episode_id": "carry-7300041",
+   "success": true,
+   "failure": "",
+   "steps": 1906,
+   "task_spec": {
+    "destination": "right",
+    "placement": "front",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "fc184833f80a8b0c8ce275fa603ff008df15297081ec21cc59ba3fbf68a03e39"
+  },
+  {
+   "episode_id": "carry-7300042",
+   "success": false,
+   "failure": "tilted",
+   "steps": 1726,
+   "task_spec": {
+    "destination": "left",
+    "placement": "centre",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "b03fe352279a73f13b9b088985ff99da0eb9860a355cf0e8c4b30954a414c597"
+  },
+  {
+   "episode_id": "carry-7300043",
+   "success": false,
+   "failure": "prohibited_contact",
+   "steps": 1786,
+   "task_spec": {
+    "destination": "right",
+    "placement": "centre",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "601fd066723dfa3dc5d14a6266ac50ec42305e6c771f35d4eb70807e99546eaf"
+  },
+  {
+   "episode_id": "carry-7300044",
+   "success": false,
+   "failure": "prohibited_contact",
+   "steps": 1786,
+   "task_spec": {
+    "destination": "left",
+    "placement": "front",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "cb7e10569f8bf3b84416442b7b3cfe3fdf372e5995509cec1ddafc87aba25918"
+  },
+  {
+   "episode_id": "carry-7300045",
+   "success": true,
+   "failure": "",
+   "steps": 1786,
+   "task_spec": {
+    "destination": "right",
+    "placement": "front",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "9a8664464ee64bb55e724e7dc2daadd98daa325825d3f8850e4197a3ff9ce7d6"
+  },
+  {
+   "episode_id": "carry-7300046",
+   "success": false,
+   "failure": "prohibited_contact",
+   "steps": 1846,
+   "task_spec": {
+    "destination": "left",
+    "placement": "centre",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "a1fdf82e9e1d1c50988503fd4b9c850b07708a96aa3a48077a5ad94a80b03aff"
+  },
+  {
+   "episode_id": "carry-7300047",
+   "success": false,
+   "failure": "prohibited_contact",
+   "steps": 1846,
+   "task_spec": {
+    "destination": "right",
+    "placement": "centre",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "02042c49356a5ec8fde2eb29c1a1b3b0ce9f76ba46cd38f608466ef651d8aac1"
+  },
+  {
+   "episode_id": "carry-7300048",
+   "success": false,
+   "failure": "prohibited_contact",
+   "steps": 1786,
+   "task_spec": {
+    "destination": "left",
+    "placement": "front",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "688200f336374fc454f702374fa866720b5b7704fdab18deaa41448d69c73dea"
+  },
+  {
+   "episode_id": "carry-7300049",
+   "success": true,
+   "failure": "",
+   "steps": 1726,
+   "task_spec": {
+    "destination": "right",
+    "placement": "front",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "a3bc5808ac28272aa896bb09f1f7c8d856587a4a35ac99d7cacffe97bc458b95"
+  },
+  {
+   "episode_id": "carry-7300050",
+   "success": true,
+   "failure": "",
+   "steps": 1786,
+   "task_spec": {
+    "destination": "left",
+    "placement": "centre",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "084868cc6e31e3ba1dcb267d9d53a0ae7063be1ba661601cefec7af2609dcb53"
+  },
+  {
+   "episode_id": "carry-7300051",
+   "success": true,
+   "failure": "",
+   "steps": 1786,
+   "task_spec": {
+    "destination": "right",
+    "placement": "centre",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "0ef0ee08311f26f46baf372db1e5ba97fee89285c71f7f1efe1c1feab26ffe60"
+  },
+  {
+   "episode_id": "carry-7300052",
+   "success": true,
+   "failure": "",
+   "steps": 1906,
+   "task_spec": {
+    "destination": "left",
+    "placement": "front",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "1cee67170c283b6a0cb6ac00ad8bad1d030466b2b6af557de7a4991bc351601e"
+  },
+  {
+   "episode_id": "carry-7300053",
+   "success": true,
+   "failure": "",
+   "steps": 1846,
+   "task_spec": {
+    "destination": "right",
+    "placement": "front",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "e52f0981d95eefd1e1957d3b023853637cd81e15625d2b2be6962fff251b850f"
+  },
+  {
+   "episode_id": "carry-7300054",
+   "success": false,
+   "failure": "prohibited_contact",
+   "steps": 1786,
+   "task_spec": {
+    "destination": "left",
+    "placement": "centre",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "a1d9f92457d33974934109f5755422715d9c9eb6551e630f0ffe62ab008db2df"
+  },
+  {
+   "episode_id": "carry-7300055",
+   "success": true,
+   "failure": "",
+   "steps": 1786,
+   "task_spec": {
+    "destination": "right",
+    "placement": "centre",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "05427fb00a2ba69f343518aeed3fa4106fde37e672e9c862a818b7872341b7ed"
+  },
+  {
+   "episode_id": "carry-7300056",
+   "success": true,
+   "failure": "",
+   "steps": 1906,
+   "task_spec": {
+    "destination": "left",
+    "placement": "front",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "676e7ab8a17c75472e011fb05b4fb1f5a4250a71d47347bf1468434299d481b9"
+  },
+  {
+   "episode_id": "carry-7300057",
+   "success": true,
+   "failure": "",
+   "steps": 1846,
+   "task_spec": {
+    "destination": "right",
+    "placement": "front",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "a8fcae32251ac69ea8b5fc1a625c67a1579457403624c59057b4144efab7e2f5"
+  },
+  {
+   "episode_id": "carry-7300058",
+   "success": false,
+   "failure": "prohibited_contact",
+   "steps": 1726,
+   "task_spec": {
+    "destination": "left",
+    "placement": "centre",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "7af08e6bed0058f3a7acb3012da8b12bdbfde7d70339654025e7db7c45694af4"
+  },
+  {
+   "episode_id": "carry-7300059",
+   "success": true,
+   "failure": "",
+   "steps": 1726,
+   "task_spec": {
+    "destination": "right",
+    "placement": "centre",
+    "speed": "normal",
+    "finish": "stay"
+   },
+   "sha256": "02ad82f235fd57f9b8d311a488a7c7ab1ee1af1297a1bee1692e4c2007da9552"
+  }
+ ]
+}

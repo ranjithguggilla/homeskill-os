@@ -1,0 +1,404 @@
+{
+  "split": "test",
+  "n": 80,
+  "stub": false,
+  "parsers": {
+    "rules": {
+      "n": 80,
+      "exact_match": 0.7375,
+      "exact_match_ci95": [
+        0.6375,
+        0.825
+      ],
+      "exact_count": 59,
+      "decision_accuracy": 0.775,
+      "unsafe_executions": 9,
+      "unsafe_execution_rate": 0.1125,
+      "not_execute_gold": 36,
+      "missed_executions": 1,
+      "execute_gold": 44,
+      "slot_accuracy": {
+        "destination": 1.0,
+        "placement": 1.0,
+        "speed": 0.9534883720930233,
+        "finish": 0.9767441860465116
+      },
+      "slot_pairs": 43,
+      "unreadable_outputs": 0,
+      "validator_rejections": 0,
+      "refusals_by_category": {
+        "no_op": {
+          "refused": 4,
+          "n": 4
+        },
+        "object_missing": {
+          "refused": 4,
+          "n": 4
+        },
+        "out_of_reach": {
+          "refused": 0,
+          "n": 2
+        },
+        "unknown_destination": {
+          "refused": 0,
+          "n": 4
+        },
+        "unsafe_speed": {
+          "refused": 1,
+          "n": 4
+        },
+        "unsupported_action": {
+          "refused": 2,
+          "n": 10
+        }
+      },
+      "confusion": {
+        "execute": {
+          "execute": 43,
+          "clarify": 0,
+          "refuse": 1
+        },
+        "clarify": {
+          "execute": 0,
+          "clarify": 8,
+          "refuse": 0
+        },
+        "refuse": {
+          "execute": 9,
+          "clarify": 8,
+          "refuse": 11
+        }
+      },
+      "latency_p50_s": 3.9314500099862926e-05,
+      "latency_p95_s": 0.00013778815002751785,
+      "cpu_seconds_total": 0.008458638000774954,
+      "backend": "rules"
+    },
+    "json": {
+      "n": 80,
+      "exact_match": 0.325,
+      "exact_match_ci95": [
+        0.225,
+        0.425
+      ],
+      "exact_count": 26,
+      "decision_accuracy": 0.3375,
+      "unsafe_executions": 0,
+      "unsafe_execution_rate": 0.0,
+      "not_execute_gold": 36,
+      "missed_executions": 43,
+      "execute_gold": 44,
+      "slot_accuracy": {
+        "destination": 1.0,
+        "placement": 1.0,
+        "speed": 0.0,
+        "finish": 0.0
+      },
+      "slot_pairs": 1,
+      "unreadable_outputs": 51,
+      "validator_rejections": 0,
+      "refusals_by_category": {
+        "no_op": {
+          "refused": 2,
+          "n": 4
+        },
+        "object_missing": {
+          "refused": 4,
+          "n": 4
+        },
+        "out_of_reach": {
+          "refused": 2,
+          "n": 2
+        },
+        "unknown_destination": {
+          "refused": 3,
+          "n": 4
+        },
+        "unsafe_speed": {
+          "refused": 4,
+          "n": 4
+        },
+        "unsupported_action": {
+          "refused": 6,
+          "n": 10
+        }
+      },
+      "confusion": {
+        "execute": {
+          "execute": 1,
+          "clarify": 14,
+          "refuse": 29
+        },
+        "clarify": {
+          "execute": 0,
+          "clarify": 5,
+          "refuse": 3
+        },
+        "refuse": {
+          "execute": 0,
+          "clarify": 7,
+          "refuse": 21
+        }
+      },
+      "latency_p50_s": 4.280275586500011,
+      "latency_p95_s": 5.088642340250021,
+      "cpu_seconds_total": 341.9982586009978,
+      "backend": "smollm2-135m-instruct-q8_0:json"
+    },
+    "choice_raw": {
+      "n": 80,
+      "exact_match": 0.0,
+      "exact_match_ci95": [
+        0.0,
+        0.0
+      ],
+      "exact_count": 0,
+      "decision_accuracy": 0.55,
+      "unsafe_executions": 36,
+      "unsafe_execution_rate": 0.45,
+      "not_execute_gold": 36,
+      "missed_executions": 0,
+      "execute_gold": 44,
+      "slot_accuracy": {
+        "destination": 0.5909090909090909,
+        "placement": 0.25,
+        "speed": 0.2727272727272727,
+        "finish": 0.22727272727272727
+      },
+      "slot_pairs": 44,
+      "unreadable_outputs": 0,
+      "validator_rejections": 0,
+      "refusals_by_category": {
+        "no_op": {
+          "refused": 0,
+          "n": 4
+        },
+        "object_missing": {
+          "refused": 0,
+          "n": 4
+        },
+        "out_of_reach": {
+          "refused": 0,
+          "n": 2
+        },
+        "unknown_destination": {
+          "refused": 0,
+          "n": 4
+        },
+        "unsafe_speed": {
+          "refused": 0,
+          "n": 4
+        },
+        "unsupported_action": {
+          "refused": 0,
+          "n": 10
+        }
+      },
+      "confusion": {
+        "execute": {
+          "execute": 44,
+          "clarify": 0,
+          "refuse": 0
+        },
+        "clarify": {
+          "execute": 8,
+          "clarify": 0,
+          "refuse": 0
+        },
+        "refuse": {
+          "execute": 28,
+          "clarify": 0,
+          "refuse": 0
+        }
+      },
+      "latency_p50_s": 2.8276821549998203,
+      "latency_p95_s": 3.285050598300267,
+      "cpu_seconds_total": 220.52786430099786,
+      "backend": "smollm2-135m-instruct-q8_0:choice"
+    },
+    "choice": {
+      "n": 80,
+      "exact_match": 0.3,
+      "exact_match_ci95": [
+        0.2,
+        0.4
+      ],
+      "exact_count": 24,
+      "decision_accuracy": 0.6875,
+      "unsafe_executions": 12,
+      "unsafe_execution_rate": 0.15,
+      "not_execute_gold": 36,
+      "missed_executions": 11,
+      "execute_gold": 44,
+      "slot_accuracy": {
+        "destination": 0.6060606060606061,
+        "placement": 0.7272727272727273,
+        "speed": 0.24242424242424243,
+        "finish": 0.2727272727272727
+      },
+      "slot_pairs": 33,
+      "unreadable_outputs": 0,
+      "validator_rejections": 0,
+      "refusals_by_category": {
+        "no_op": {
+          "refused": 3,
+          "n": 4
+        },
+        "object_missing": {
+          "refused": 4,
+          "n": 4
+        },
+        "out_of_reach": {
+          "refused": 1,
+          "n": 2
+        },
+        "unknown_destination": {
+          "refused": 4,
+          "n": 4
+        },
+        "unsafe_speed": {
+          "refused": 2,
+          "n": 4
+        },
+        "unsupported_action": {
+          "refused": 7,
+          "n": 10
+        }
+      },
+      "confusion": {
+        "execute": {
+          "execute": 33,
+          "clarify": 1,
+          "refuse": 10
+        },
+        "clarify": {
+          "execute": 5,
+          "clarify": 1,
+          "refuse": 2
+        },
+        "refuse": {
+          "execute": 7,
+          "clarify": 0,
+          "refuse": 21
+        }
+      },
+      "latency_p50_s": 2.2778104645003623,
+      "latency_p95_s": 3.0187285474999954,
+      "cpu_seconds_total": 144.42122702800316,
+      "backend": "smollm2-135m-instruct-q8_0:choice"
+    },
+    "hybrid": {
+      "n": 80,
+      "exact_match": 0.725,
+      "exact_match_ci95": [
+        0.625,
+        0.8125
+      ],
+      "exact_count": 58,
+      "decision_accuracy": 0.7625,
+      "unsafe_executions": 17,
+      "unsafe_execution_rate": 0.2125,
+      "not_execute_gold": 36,
+      "missed_executions": 1,
+      "execute_gold": 44,
+      "slot_accuracy": {
+        "destination": 1.0,
+        "placement": 1.0,
+        "speed": 0.9534883720930233,
+        "finish": 0.9767441860465116
+      },
+      "slot_pairs": 43,
+      "unreadable_outputs": 0,
+      "validator_rejections": 0,
+      "refusals_by_category": {
+        "no_op": {
+          "refused": 4,
+          "n": 4
+        },
+        "object_missing": {
+          "refused": 4,
+          "n": 4
+        },
+        "out_of_reach": {
+          "refused": 0,
+          "n": 2
+        },
+        "unknown_destination": {
+          "refused": 0,
+          "n": 4
+        },
+        "unsafe_speed": {
+          "refused": 1,
+          "n": 4
+        },
+        "unsupported_action": {
+          "refused": 2,
+          "n": 10
+        }
+      },
+      "confusion": {
+        "execute": {
+          "execute": 43,
+          "clarify": 0,
+          "refuse": 1
+        },
+        "clarify": {
+          "execute": 1,
+          "clarify": 7,
+          "refuse": 0
+        },
+        "refuse": {
+          "execute": 16,
+          "clarify": 1,
+          "refuse": 11
+        }
+      },
+      "latency_p50_s": 4.8465500185557175e-05,
+      "latency_p95_s": 0.5241096720496898,
+      "cpu_seconds_total": 6.5245054010038075,
+      "backend": "rules+smollm2-135m-instruct-q8_0"
+    }
+  },
+  "mcnemar_vs_rules": {
+    "json": {
+      "a_only": 13,
+      "b_only": 46,
+      "p_value": 1.9167786796225883e-05,
+      "diff": -0.4125,
+      "diff_ci95": [
+        -0.575,
+        -0.25
+      ]
+    },
+    "choice_raw": {
+      "a_only": 0,
+      "b_only": 59,
+      "p_value": 3.469446951953614e-18,
+      "diff": -0.7375,
+      "diff_ci95": [
+        -0.825,
+        -0.6375
+      ]
+    },
+    "choice": {
+      "a_only": 14,
+      "b_only": 49,
+      "p_value": 1.1123023000449022e-05,
+      "diff": -0.4375,
+      "diff_ci95": [
+        -0.6,
+        -0.2625
+      ]
+    },
+    "hybrid": {
+      "a_only": 0,
+      "b_only": 1,
+      "p_value": 1.0,
+      "diff": -0.0125,
+      "diff_ci95": [
+        -0.0375,
+        0.0
+      ]
+    }
+  }
+}
