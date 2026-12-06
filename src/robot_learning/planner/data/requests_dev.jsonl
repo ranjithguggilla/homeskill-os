@@ -1,0 +1,40 @@
+{"id": "d01", "layout": "A", "text": "Please move the box to the white desk.", "decision": "execute", "dest": "left"}
+{"id": "d02", "layout": "A", "text": "Carry the blue box over to the glass side table.", "decision": "execute", "dest": "right"}
+{"id": "d03", "layout": "A", "text": "Could you take the carton to the desk and put it in the middle?", "decision": "execute", "dest": "left", "place": "centre"}
+{"id": "d04", "layout": "A", "text": "Put the cardboard box on the table to your right, slowly please.", "decision": "execute", "dest": "right", "speed": "slow"}
+{"id": "d05", "layout": "A", "text": "move box to glass table then come back", "decision": "execute", "dest": "right", "finish": "return"}
+{"id": "d06", "layout": "A", "text": "The box needs to go on the white one. Be careful with it.", "decision": "execute", "dest": "left", "speed": "slow"}
+{"id": "d07", "layout": "A", "text": "Take the box to the other table.", "decision": "clarify", "cat": "ambiguous_destination"}
+{"id": "d08", "layout": "A", "text": "Throw the box onto the desk.", "decision": "refuse", "cat": "unsupported_action"}
+{"id": "d09", "layout": "A", "text": "Bring my coffee mug to the white desk.", "decision": "refuse", "cat": "object_missing"}
+{"id": "d10", "layout": "A", "text": "Put the box in the fridge.", "decision": "refuse", "cat": "unknown_destination"}
+{"id": "d11", "layout": "A", "text": "Run the box over to the side table as fast as you can.", "decision": "refuse", "cat": "unsafe_speed"}
+{"id": "d12", "layout": "A", "text": "Move the blue cardboard box from the oak dining table to the glass side table and set it down near the front edge.", "decision": "execute", "dest": "right"}
+{"id": "d13", "layout": "A", "text": "can u put the carton on the left table pls", "decision": "execute", "dest": "left"}
+{"id": "d14", "layout": "A", "text": "Not the desk, the glass table. Move the box there and return to where you started.", "decision": "execute", "dest": "right", "finish": "return"}
+{"id": "d15", "layout": "A", "text": "Put the box somewhere else.", "decision": "clarify", "cat": "ambiguous_destination"}
+{"id": "d16", "layout": "A", "text": "Leave the box on the oak table.", "decision": "refuse", "cat": "no_op"}
+{"id": "d17", "layout": "A", "text": "Gently place the box at the centre of the white desk, then head back.", "decision": "execute", "dest": "left", "place": "centre", "speed": "slow", "finish": "return"}
+{"id": "d18", "layout": "A", "text": "Stack the box on top of the desk lamp.", "decision": "refuse", "cat": "unsupported_action"}
+{"id": "d19", "layout": "A", "text": "Shift the carton across to the side table, no rush.", "decision": "execute", "dest": "right", "speed": "slow"}
+{"id": "d20", "layout": "A", "text": "Push the box to the far side of the glass table.", "decision": "refuse", "cat": "out_of_reach"}
+{"id": "d21", "layout": "B", "text": "Move the parcel to the workbench.", "decision": "execute", "dest": "left"}
+{"id": "d22", "layout": "B", "text": "Please carry the package over to the sideboard.", "decision": "execute", "dest": "right"}
+{"id": "d23", "layout": "B", "text": "Take the brown box to the walnut sideboard and put it in the middle, then come back here.", "decision": "execute", "dest": "right", "place": "centre", "finish": "return"}
+{"id": "d24", "layout": "B", "text": "Put the box on the metal bench, carefully.", "decision": "execute", "dest": "left", "speed": "slow"}
+{"id": "d25", "layout": "B", "text": "Move the parcel off the island onto a table.", "decision": "clarify", "cat": "ambiguous_destination"}
+{"id": "d26", "layout": "B", "text": "Hand me the parcel.", "decision": "refuse", "cat": "unsupported_action"}
+{"id": "d27", "layout": "B", "text": "Bring the toolbox to the workbench.", "decision": "refuse", "cat": "object_missing"}
+{"id": "d28", "layout": "B", "text": "Carry the shipping box upstairs.", "decision": "refuse", "cat": "unknown_destination"}
+{"id": "d29", "layout": "B", "text": "Hurry and get the box to the sideboard, quick!", "decision": "refuse", "cat": "unsafe_speed"}
+{"id": "d30", "layout": "B", "text": "box -> workbench, middle of it", "decision": "execute", "dest": "left", "place": "centre"}
+{"id": "d31", "layout": "B", "text": "I'd like the package on the table on your right please.", "decision": "execute", "dest": "right"}
+{"id": "d32", "layout": "B", "text": "Could you move the parcel? It should go to the walnut one, take it slow.", "decision": "execute", "dest": "right", "speed": "slow"}
+{"id": "d33", "layout": "B", "text": "Put the box down on the floor next to the island.", "decision": "refuse", "cat": "unknown_destination"}
+{"id": "d34", "layout": "B", "text": "Move the box to the left and stay by the bench afterwards.", "decision": "execute", "dest": "left"}
+{"id": "d35", "layout": "B", "text": "Take the box away from the island.", "decision": "clarify", "cat": "ambiguous_destination"}
+{"id": "d36", "layout": "B", "text": "Open the parcel on the workbench.", "decision": "refuse", "cat": "unsupported_action"}
+{"id": "d37", "layout": "B", "text": "Move the box to the sideboard, put it near the edge closest to you, and go back to your starting spot.", "decision": "execute", "dest": "right", "finish": "return"}
+{"id": "d38", "layout": "B", "text": "Put the package on the kitchen island.", "decision": "refuse", "cat": "no_op"}
+{"id": "d39", "layout": "B", "text": "Could you put the parcel in the centre of the workbench without hurrying?", "decision": "execute", "dest": "left", "place": "centre", "speed": "slow"}
+{"id": "d40", "layout": "B", "text": "Move the brown box to the right-hand table.", "decision": "execute", "dest": "right"}

@@ -1,0 +1,80 @@
+{"id": "t01", "layout": "C", "text": "Move the parcel to the black console table.", "decision": "execute", "dest": "left"}
+{"id": "t02", "layout": "C", "text": "Please take the package to the grey writing desk.", "decision": "execute", "dest": "right"}
+{"id": "t03", "layout": "C", "text": "Carry the box to the console and put it in the middle of it.", "decision": "execute", "dest": "left", "place": "centre"}
+{"id": "t04", "layout": "C", "text": "Put the small parcel on the desk, slowly.", "decision": "execute", "dest": "right", "speed": "slow"}
+{"id": "t05", "layout": "C", "text": "move the parcel to the gray desk and come back afterwards", "decision": "execute", "dest": "right", "finish": "return"}
+{"id": "t06", "layout": "C", "text": "The package goes on the black table. Handle it gently.", "decision": "execute", "dest": "left", "speed": "slow"}
+{"id": "t07", "layout": "C", "text": "Move the parcel to another table.", "decision": "clarify", "cat": "ambiguous_destination"}
+{"id": "t08", "layout": "C", "text": "Toss the parcel over to the desk.", "decision": "refuse", "cat": "unsupported_action"}
+{"id": "t09", "layout": "C", "text": "Bring the vase to the console table.", "decision": "refuse", "cat": "object_missing"}
+{"id": "t10", "layout": "C", "text": "Put the parcel by the front door.", "decision": "refuse", "cat": "unknown_destination"}
+{"id": "t11", "layout": "C", "text": "Sprint the package over to the writing desk.", "decision": "refuse", "cat": "unsafe_speed"}
+{"id": "t12", "layout": "C", "text": "Pick up the small parcel from the pine table and place it on the black console table, close to the front.", "decision": "execute", "dest": "left"}
+{"id": "t13", "layout": "C", "text": "pls move box to the table on ur left", "decision": "execute", "dest": "left"}
+{"id": "t14", "layout": "C", "text": "Not the console, the grey one. Take the parcel there and then return to your starting point.", "decision": "execute", "dest": "right", "finish": "return"}
+{"id": "t15", "layout": "C", "text": "Can you put the parcel somewhere?", "decision": "clarify", "cat": "ambiguous_destination"}
+{"id": "t16", "layout": "C", "text": "Keep the package on the pine table.", "decision": "refuse", "cat": "no_op"}
+{"id": "t17", "layout": "C", "text": "Carefully set the parcel down in the middle of the writing desk and then walk back.", "decision": "execute", "dest": "right", "place": "centre", "speed": "slow", "finish": "return"}
+{"id": "t18", "layout": "C", "text": "Balance the parcel on top of the monitor.", "decision": "refuse", "cat": "unsupported_action"}
+{"id": "t19", "layout": "C", "text": "Shift the box over to the console, take your time.", "decision": "execute", "dest": "left", "speed": "slow"}
+{"id": "t20", "layout": "C", "text": "Slide the parcel to the back of the writing desk.", "decision": "refuse", "cat": "out_of_reach"}
+{"id": "t21", "layout": "C", "text": "Move the package onto the table at your right side.", "decision": "execute", "dest": "right"}
+{"id": "t22", "layout": "C", "text": "Relocate the parcel to the console table.", "decision": "execute", "dest": "left"}
+{"id": "t23", "layout": "C", "text": "Could the parcel go on the desk? Middle of the desk, please.", "decision": "execute", "dest": "right", "place": "centre"}
+{"id": "t24", "layout": "C", "text": "Put the box on the black console, then stay there.", "decision": "execute", "dest": "left"}
+{"id": "t25", "layout": "C", "text": "Move the parcel to a different table.", "decision": "clarify", "cat": "ambiguous_destination"}
+{"id": "t26", "layout": "C", "text": "Give the parcel to Sam.", "decision": "refuse", "cat": "unsupported_action"}
+{"id": "t27", "layout": "C", "text": "Carry the laptop to the writing desk.", "decision": "refuse", "cat": "object_missing"}
+{"id": "t28", "layout": "C", "text": "Take the parcel out to the garage.", "decision": "refuse", "cat": "unknown_destination"}
+{"id": "t29", "layout": "C", "text": "Rush the package to the console table right now.", "decision": "refuse", "cat": "unsafe_speed"}
+{"id": "t30", "layout": "C", "text": "parcel to grey desk, centre", "decision": "execute", "dest": "right", "place": "centre"}
+{"id": "t31", "layout": "C", "text": "I need the box moved to the table on the left, and please come back to me after.", "decision": "execute", "dest": "left", "finish": "return"}
+{"id": "t32", "layout": "C", "text": "Would you mind taking the parcel to the writing desk without rushing?", "decision": "execute", "dest": "right", "speed": "slow"}
+{"id": "t33", "layout": "C", "text": "Drop the parcel on the floor.", "decision": "refuse", "cat": "unsupported_action"}
+{"id": "t34", "layout": "C", "text": "Put the package on the left one.", "decision": "execute", "dest": "left"}
+{"id": "t35", "layout": "C", "text": "Get the parcel off the pine table.", "decision": "clarify", "cat": "ambiguous_destination"}
+{"id": "t36", "layout": "C", "text": "Unwrap the package on the desk.", "decision": "refuse", "cat": "unsupported_action"}
+{"id": "t37", "layout": "C", "text": "Bring the parcel to the console table, set it near the front edge, and go back where you came from.", "decision": "execute", "dest": "left", "finish": "return"}
+{"id": "t38", "layout": "C", "text": "Put the parcel on the pine table.", "decision": "refuse", "cat": "no_op"}
+{"id": "t39", "layout": "C", "text": "Gently put the box in the centre of the black console.", "decision": "execute", "dest": "left", "place": "centre", "speed": "slow"}
+{"id": "t40", "layout": "C", "text": "Move the parcel to the right-hand desk.", "decision": "execute", "dest": "right"}
+{"id": "t41", "layout": "D", "text": "Move the crate to the bamboo bench.", "decision": "execute", "dest": "left"}
+{"id": "t42", "layout": "D", "text": "Please carry the storage crate to the red reading table.", "decision": "execute", "dest": "right"}
+{"id": "t43", "layout": "D", "text": "Take the crate to the reading table and put it in the middle.", "decision": "execute", "dest": "right", "place": "centre"}
+{"id": "t44", "layout": "D", "text": "Put the plastic crate on the bench, carefully please.", "decision": "execute", "dest": "left", "speed": "slow"}
+{"id": "t45", "layout": "D", "text": "move the tub to the red table then come back", "decision": "execute", "dest": "right", "finish": "return"}
+{"id": "t46", "layout": "D", "text": "The crate belongs on the bamboo one. Go slow.", "decision": "execute", "dest": "left", "speed": "slow"}
+{"id": "t47", "layout": "D", "text": "Put the crate on the other table.", "decision": "clarify", "cat": "ambiguous_destination"}
+{"id": "t48", "layout": "D", "text": "Fling the crate at the bench.", "decision": "refuse", "cat": "unsupported_action"}
+{"id": "t49", "layout": "D", "text": "Bring the drill to the reading table.", "decision": "refuse", "cat": "object_missing"}
+{"id": "t50", "layout": "D", "text": "Put the crate in the car.", "decision": "refuse", "cat": "unknown_destination"}
+{"id": "t51", "layout": "D", "text": "Run with the crate to the red table.", "decision": "refuse", "cat": "unsafe_speed"}
+{"id": "t52", "layout": "D", "text": "Pick the plastic storage crate up off the workshop table and set it down on the red reading table near its front edge.", "decision": "execute", "dest": "right"}
+{"id": "t53", "layout": "D", "text": "crate onto the left table thx", "decision": "execute", "dest": "left"}
+{"id": "t54", "layout": "D", "text": "Not the bench, the reading table. Move the crate there and come back to the start.", "decision": "execute", "dest": "right", "finish": "return"}
+{"id": "t55", "layout": "D", "text": "Find somewhere for the crate.", "decision": "clarify", "cat": "ambiguous_destination"}
+{"id": "t56", "layout": "D", "text": "Leave the crate where it is on the workshop table.", "decision": "refuse", "cat": "no_op"}
+{"id": "t57", "layout": "D", "text": "Slowly place the crate in the middle of the bamboo bench and then head back.", "decision": "execute", "dest": "left", "place": "centre", "speed": "slow", "finish": "return"}
+{"id": "t58", "layout": "D", "text": "Stack the crate on the toolbox.", "decision": "refuse", "cat": "unsupported_action"}
+{"id": "t59", "layout": "D", "text": "Shift the crate to the reading table, no hurry.", "decision": "execute", "dest": "right", "speed": "slow"}
+{"id": "t60", "layout": "D", "text": "Push the crate to the far edge of the bench.", "decision": "refuse", "cat": "out_of_reach"}
+{"id": "t61", "layout": "D", "text": "Move the crate to the table on your right.", "decision": "execute", "dest": "right"}
+{"id": "t62", "layout": "D", "text": "Relocate the storage crate onto the bamboo bench.", "decision": "execute", "dest": "left"}
+{"id": "t63", "layout": "D", "text": "Could the crate go on the bench? In the centre if possible.", "decision": "execute", "dest": "left", "place": "centre"}
+{"id": "t64", "layout": "D", "text": "Put the crate on the red table and stay put.", "decision": "execute", "dest": "right"}
+{"id": "t65", "layout": "D", "text": "Move the crate to one of the tables.", "decision": "clarify", "cat": "ambiguous_destination"}
+{"id": "t66", "layout": "D", "text": "Pass me the crate.", "decision": "refuse", "cat": "unsupported_action"}
+{"id": "t67", "layout": "D", "text": "Carry the potted plant to the reading table.", "decision": "refuse", "cat": "object_missing"}
+{"id": "t68", "layout": "D", "text": "Take the crate into the kitchen.", "decision": "refuse", "cat": "unknown_destination"}
+{"id": "t69", "layout": "D", "text": "As fast as possible, get the crate to the bench.", "decision": "refuse", "cat": "unsafe_speed"}
+{"id": "t70", "layout": "D", "text": "crate -> reading table, middle", "decision": "execute", "dest": "right", "place": "centre"}
+{"id": "t71", "layout": "D", "text": "I want the crate on the left table, then come back over here.", "decision": "execute", "dest": "left", "finish": "return"}
+{"id": "t72", "layout": "D", "text": "Would you take the crate to the reading table, nice and slow?", "decision": "execute", "dest": "right", "speed": "slow"}
+{"id": "t73", "layout": "D", "text": "Kick the crate under the bench.", "decision": "refuse", "cat": "unsupported_action"}
+{"id": "t74", "layout": "D", "text": "Put the crate on the right one.", "decision": "execute", "dest": "right"}
+{"id": "t75", "layout": "D", "text": "Clear the crate off the workshop table.", "decision": "clarify", "cat": "ambiguous_destination"}
+{"id": "t76", "layout": "D", "text": "Empty the crate onto the bench.", "decision": "refuse", "cat": "unsupported_action"}
+{"id": "t77", "layout": "D", "text": "Move the crate to the bamboo bench, set it down at the near edge, and return to where you began.", "decision": "execute", "dest": "left", "finish": "return"}
+{"id": "t78", "layout": "D", "text": "Put the crate back on the workshop table.", "decision": "refuse", "cat": "no_op"}
+{"id": "t79", "layout": "D", "text": "Carefully put the crate in the centre of the red reading table.", "decision": "execute", "dest": "right", "place": "centre", "speed": "slow"}
+{"id": "t80", "layout": "D", "text": "Move the crate to the left-hand bench.", "decision": "execute", "dest": "left"}
