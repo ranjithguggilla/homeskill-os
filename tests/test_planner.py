@@ -12,6 +12,7 @@ from robot_learning.planner.lm import (
     ChoiceParser,
     HybridParser,
     JsonParser,
+    SmolBackend,
     StubBackend,
     _side_from_name,
 )
@@ -79,6 +80,22 @@ def test_stub_backends_answer_like_the_rules_and_say_so():
     for cls in (JsonParser, ChoiceParser, HybridParser):
         p = cls(StubBackend()).parse("Move the parcel to the console table", layout)
         assert p.backend == "stub" and p.decision == "execute" and p.spec.destination == "left"
+
+
+def test_smol_backend_supplies_chat_template():
+    class FakeTokenizer:
+        def apply_chat_template(self, messages, **kwargs):
+            self.kwargs = kwargs
+            return "token_ids"
+
+    backend = SmolBackend.__new__(SmolBackend)
+    backend.tok = FakeTokenizer()
+    messages = [{"role": "user", "content": "Move the box to the desk."}]
+
+    assert backend._ids(messages) == "token_ids"
+    template = backend.tok.kwargs["chat_template"]
+    assert "<|im_start|>" in template and "<|im_end|>" in template
+    assert backend.tok.kwargs["add_generation_prompt"] is True
 
 
 def test_json_reader_is_strict():
