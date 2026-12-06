@@ -1,0 +1,3314 @@
+{
+  "split": "train",
+  "summary": {
+    "hand1cm": {
+      "clips": 17,
+      "retargetable": 17,
+      "rejection_rate": 0.0,
+      "rejected_frame_fraction": 0.009561490273656445,
+      "wrist_median_m": 0.0017519764668890486,
+      "wrist_p95_m": 0.005752356346919989,
+      "foot_drift_median_m": 0.0006561570170161606,
+      "foot_drift_p95_m": 0.008604770396040682,
+      "stance_phases": 99,
+      "penetration_frames": 29,
+      "penetration_max_m": 0.04154653900764155,
+      "limit_violation_max_rad": 0.0,
+      "feasible_fraction": 0.7507418397626113,
+      "torque_ok_fraction": 0.9736234751071546,
+      "support_ok_fraction": 0.751730959446093,
+      "seconds_per_frame": 0.009772340188592346
+    },
+    "hand2cm": {
+      "clips": 17,
+      "retargetable": 17,
+      "rejection_rate": 0.0,
+      "rejected_frame_fraction": 0.008242664029014177,
+      "wrist_median_m": 0.0017577671823639678,
+      "wrist_p95_m": 0.0057742475890124895,
+      "foot_drift_median_m": 0.0006562540875412114,
+      "foot_drift_p95_m": 0.008612767424359902,
+      "stance_phases": 99,
+      "penetration_frames": 25,
+      "penetration_max_m": 0.03635508189096611,
+      "limit_violation_max_rad": 0.0,
+      "feasible_fraction": 0.751730959446093,
+      "torque_ok_fraction": 0.9736234751071546,
+      "support_ok_fraction": 0.7527200791295747,
+      "seconds_per_frame": 0.009829730170458021
+    },
+    "hand3cm": {
+      "clips": 17,
+      "retargetable": 17,
+      "rejection_rate": 0.0,
+      "rejected_frame_fraction": 0.007583250906693043,
+      "wrist_median_m": 0.0017696938159083484,
+      "wrist_p95_m": 0.0058048784685638954,
+      "foot_drift_median_m": 0.0006566959776700781,
+      "foot_drift_p95_m": 0.00860877716238492,
+      "stance_phases": 99,
+      "penetration_frames": 23,
+      "penetration_max_m": 0.030828188280699505,
+      "limit_violation_max_rad": 0.0,
+      "feasible_fraction": 0.7500824266402901,
+      "torque_ok_fraction": 0.9736234751071546,
+      "support_ok_fraction": 0.7514012528849324,
+      "seconds_per_frame": 0.009770591320144491
+    },
+    "hand5cm": {
+      "clips": 17,
+      "retargetable": 17,
+      "rejection_rate": 0.0,
+      "rejected_frame_fraction": 0.004945598417408506,
+      "wrist_median_m": 0.00182423625963467,
+      "wrist_p95_m": 0.005914114572714106,
+      "foot_drift_median_m": 0.0006532532926133684,
+      "foot_drift_p95_m": 0.008545059266030726,
+      "stance_phases": 99,
+      "penetration_frames": 15,
+      "penetration_max_m": 0.027980520605752915,
+      "limit_violation_max_rad": 0.0,
+      "feasible_fraction": 0.7418397626112759,
+      "torque_ok_fraction": 0.973293768545994,
+      "support_ok_fraction": 0.7434882954170788,
+      "seconds_per_frame": 0.010053519871414809
+    },
+    "human_source": {
+      "foot_drift_median_m": 0.026237880774501725,
+      "stance_phases": 99
+    }
+  },
+  "paired": {},
+  "clips": [
+    {
+      "clip": "cmu-02_01",
+      "subject": "cmu02",
+      "frames": 86,
+      "scales": {
+        "leg": 0.7445129658383693,
+        "arm": 0.6079545300108957,
+        "trunk": 1.0300712754765
+      },
+      "hand1cm": {
+        "seconds": 1.085169668999697,
+        "geometric": {
+          "frames": 86,
+          "errors_median_m": {
+            "left_wrist": 0.001649849025861158,
+            "right_wrist": 0.004152915710167553,
+            "left_ankle": 0.015028267194099457,
+            "right_ankle": 0.005399189939748676,
+            "head": 0.018884856763161435,
+            "left_elbow": 0.026400770344232695,
+            "right_elbow": 0.021620658329024545
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.0036776320235825375,
+            "right_wrist": 0.006815394282947217,
+            "left_ankle": 0.039706136893867865,
+            "right_ankle": 0.03906244112613694,
+            "head": 0.04208333380613935,
+            "left_elbow": 0.06437736525874706,
+            "right_elbow": 0.03346771338088818
+          },
+          "stance_phases": 5,
+          "stance_slide_speed_m_s": 0.00186662090575347,
+          "penetration_max_m": 0.0,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 86,
+          "torque_ok_fraction": 0.9302325581395349,
+          "support_ok_fraction": 0.47674418604651164,
+          "no_contact_fraction": 0.03488372093023256,
+          "feasible_fraction": 0.46511627906976744,
+          "torque_ratio_p95": 1.2370047004487856,
+          "torque_ratio_max": 2.3007904425724446,
+          "joint_speed_p99_rad_s": 11.19523302881932,
+          "joint_speed_max_rad_s": 26.05454996205344
+        },
+        "wrist_median_m": 0.0022401969579737887,
+        "wrist_p95_m": 0.0064895295127001375,
+        "foot_drift_mean_m": 0.0002664576763691472
+      },
+      "hand2cm": {
+        "seconds": 1.1007254480000483,
+        "geometric": {
+          "frames": 86,
+          "errors_median_m": {
+            "left_wrist": 0.001709695376646322,
+            "right_wrist": 0.00424567187792369,
+            "left_ankle": 0.01502830883479151,
+            "right_ankle": 0.0054138132557708775,
+            "head": 0.018335924640254374,
+            "left_elbow": 0.026556047250271754,
+            "right_elbow": 0.021737401912565443
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.0036862492779217433,
+            "right_wrist": 0.006855468398752352,
+            "left_ankle": 0.03970723740339266,
+            "right_ankle": 0.03906297597033897,
+            "head": 0.04210929174371201,
+            "left_elbow": 0.06439367254106915,
+            "right_elbow": 0.034180237701222096
+          },
+          "stance_phases": 5,
+          "stance_slide_speed_m_s": 0.001878623135354726,
+          "penetration_max_m": 0.02280240510752623,
+          "penetration_frames": 1,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 1,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 86,
+          "torque_ok_fraction": 0.9302325581395349,
+          "support_ok_fraction": 0.4418604651162791,
+          "no_contact_fraction": 0.03488372093023256,
+          "feasible_fraction": 0.43023255813953487,
+          "torque_ratio_p95": 1.2361274037807894,
+          "torque_ratio_max": 2.300879958642963,
+          "joint_speed_p99_rad_s": 11.19480295066208,
+          "joint_speed_max_rad_s": 26.05477387157255
+        },
+        "wrist_median_m": 0.0024077820402570622,
+        "wrist_p95_m": 0.006349205857377712,
+        "foot_drift_mean_m": 0.00026716062804372094
+      },
+      "hand3cm": {
+        "seconds": 1.2563916989993231,
+        "geometric": {
+          "frames": 86,
+          "errors_median_m": {
+            "left_wrist": 0.001664737100608902,
+            "right_wrist": 0.004218424590221381,
+            "left_ankle": 0.015027556587602282,
+            "right_ankle": 0.005409961091170597,
+            "head": 0.018381296580365487,
+            "left_elbow": 0.02226913039842891,
+            "right_elbow": 0.02172038274915771
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.009496095422967414,
+            "right_wrist": 0.006506396731675988,
+            "left_ankle": 0.03967289812397963,
+            "right_ankle": 0.03906375494850321,
+            "head": 0.03853161711539945,
+            "left_elbow": 0.05939045375621245,
+            "right_elbow": 0.03494674291266425
+          },
+          "stance_phases": 5,
+          "stance_slide_speed_m_s": 0.0019013133680804764,
+          "penetration_max_m": 0.005759247573997338,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 86,
+          "torque_ok_fraction": 0.9302325581395349,
+          "support_ok_fraction": 0.43023255813953487,
+          "no_contact_fraction": 0.03488372093023256,
+          "feasible_fraction": 0.4186046511627907,
+          "torque_ratio_p95": 1.2345764497989598,
+          "torque_ratio_max": 2.301476175696983,
+          "joint_speed_p99_rad_s": 11.189539145981179,
+          "joint_speed_max_rad_s": 26.06296627247738
+        },
+        "wrist_median_m": 0.00252274017190012,
+        "wrist_p95_m": 0.00724327605090138,
+        "foot_drift_mean_m": 0.0002759020297491752
+      },
+      "hand5cm": {
+        "seconds": 1.3586602420000418,
+        "geometric": {
+          "frames": 86,
+          "errors_median_m": {
+            "left_wrist": 0.0016928099395527429,
+            "right_wrist": 0.00423660479089649,
+            "left_ankle": 0.015027548504232727,
+            "right_ankle": 0.005411127429613997,
+            "head": 0.018479251122838228,
+            "left_elbow": 0.02338300901808564,
+            "right_elbow": 0.02163861634239585
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.009576644689592035,
+            "right_wrist": 0.007044299403831171,
+            "left_ankle": 0.039667174616428706,
+            "right_ankle": 0.0390610611493832,
+            "head": 0.03852442934767246,
+            "left_elbow": 0.05951320524998073,
+            "right_elbow": 0.0361524661597001
+          },
+          "stance_phases": 5,
+          "stance_slide_speed_m_s": 0.0018985558550098814,
+          "penetration_max_m": 0.0,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 86,
+          "torque_ok_fraction": 0.9302325581395349,
+          "support_ok_fraction": 0.43023255813953487,
+          "no_contact_fraction": 0.03488372093023256,
+          "feasible_fraction": 0.4186046511627907,
+          "torque_ratio_p95": 1.2324275087404892,
+          "torque_ratio_max": 2.3017957970308953,
+          "joint_speed_p99_rad_s": 11.189684346944368,
+          "joint_speed_max_rad_s": 26.063034591331203
+        },
+        "wrist_median_m": 0.002517955758544654,
+        "wrist_p95_m": 0.0072697597086946435,
+        "foot_drift_mean_m": 0.00027548306909868454
+      }
+    },
+    {
+      "clip": "cmu-02_02",
+      "subject": "cmu02",
+      "frames": 75,
+      "scales": {
+        "leg": 0.7445129658383693,
+        "arm": 0.6079545300108958,
+        "trunk": 1.0317203399198616
+      },
+      "hand1cm": {
+        "seconds": 1.2947233180002513,
+        "geometric": {
+          "frames": 75,
+          "errors_median_m": {
+            "left_wrist": 0.0014452730225390203,
+            "right_wrist": 0.0031356652518746493,
+            "left_ankle": 0.006493678904429823,
+            "right_ankle": 0.02723403657382351,
+            "head": 0.01906821711419455,
+            "left_elbow": 0.0196874674417169,
+            "right_elbow": 0.02630639621133776
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.004330189453631777,
+            "right_wrist": 0.00623386619797489,
+            "left_ankle": 0.03909366806040954,
+            "right_ankle": 0.1892417252819492,
+            "head": 0.04358173587828469,
+            "left_elbow": 0.060164625154070846,
+            "right_elbow": 0.04236070423005516
+          },
+          "stance_phases": 6,
+          "stance_slide_speed_m_s": 0.20602300631562537,
+          "penetration_max_m": 0.03347590116082679,
+          "penetration_frames": 4,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 4,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 75,
+          "torque_ok_fraction": 0.8133333333333334,
+          "support_ok_fraction": 0.21333333333333335,
+          "no_contact_fraction": 0.10666666666666667,
+          "feasible_fraction": 0.21333333333333335,
+          "torque_ratio_p95": 2.2953382804370066,
+          "torque_ratio_max": 4.031720638924026,
+          "joint_speed_p99_rad_s": 15.160977763766214,
+          "joint_speed_max_rad_s": 39.471108842396184
+        },
+        "wrist_median_m": 0.0019687791280186264,
+        "wrist_p95_m": 0.005784478454167526,
+        "foot_drift_mean_m": 0.030303125137519385
+      },
+      "hand2cm": {
+        "seconds": 1.35830941399945,
+        "geometric": {
+          "frames": 75,
+          "errors_median_m": {
+            "left_wrist": 0.001521867542735192,
+            "right_wrist": 0.0031254873055210804,
+            "left_ankle": 0.006493612811928464,
+            "right_ankle": 0.027233630289656016,
+            "head": 0.019068212171888824,
+            "left_elbow": 0.020725655737770122,
+            "right_elbow": 0.02648246457855215
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.005010181282566334,
+            "right_wrist": 0.006190944318506366,
+            "left_ankle": 0.039087115560302026,
+            "right_ankle": 0.1898631207633607,
+            "head": 0.043581450291618085,
+            "left_elbow": 0.060159474590963144,
+            "right_elbow": 0.04239142948568507
+          },
+          "stance_phases": 6,
+          "stance_slide_speed_m_s": 0.2059820669130966,
+          "penetration_max_m": 0.023304397498456107,
+          "penetration_frames": 2,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 2,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 75,
+          "torque_ok_fraction": 0.8133333333333334,
+          "support_ok_fraction": 0.21333333333333335,
+          "no_contact_fraction": 0.10666666666666667,
+          "feasible_fraction": 0.21333333333333335,
+          "torque_ratio_p95": 2.295260634892043,
+          "torque_ratio_max": 4.009151188739178,
+          "joint_speed_p99_rad_s": 15.16113199877263,
+          "joint_speed_max_rad_s": 39.47094018868248
+        },
+        "wrist_median_m": 0.0020364793700671695,
+        "wrist_p95_m": 0.005849627514709164,
+        "foot_drift_mean_m": 0.030298259029914867
+      },
+      "hand3cm": {
+        "seconds": 1.3062267699997392,
+        "geometric": {
+          "frames": 75,
+          "errors_median_m": {
+            "left_wrist": 0.001698336498705461,
+            "right_wrist": 0.003215459139879648,
+            "left_ankle": 0.0064937581941286095,
+            "right_ankle": 0.02850212568261417,
+            "head": 0.019670692585098404,
+            "left_elbow": 0.022106065343271114,
+            "right_elbow": 0.02643109319219782
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.005403876329286734,
+            "right_wrist": 0.006930802632622344,
+            "left_ankle": 0.03909756346174817,
+            "right_ankle": 0.19161035361219775,
+            "head": 0.04361797488407278,
+            "left_elbow": 0.0601314475964536,
+            "right_elbow": 0.04342698163696089
+          },
+          "stance_phases": 6,
+          "stance_slide_speed_m_s": 0.20657980721464558,
+          "penetration_max_m": 0.013709264395055758,
+          "penetration_frames": 2,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 2,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 75,
+          "torque_ok_fraction": 0.8133333333333334,
+          "support_ok_fraction": 0.21333333333333335,
+          "no_contact_fraction": 0.10666666666666667,
+          "feasible_fraction": 0.21333333333333335,
+          "torque_ratio_p95": 2.2952063319318876,
+          "torque_ratio_max": 3.9902659177464894,
+          "joint_speed_p99_rad_s": 15.166356664000116,
+          "joint_speed_max_rad_s": 39.47074049821212
+        },
+        "wrist_median_m": 0.0022179936457855103,
+        "wrist_p95_m": 0.006504988227230321,
+        "foot_drift_mean_m": 0.030466437612022054
+      },
+      "hand5cm": {
+        "seconds": 1.3578851359998225,
+        "geometric": {
+          "frames": 75,
+          "errors_median_m": {
+            "left_wrist": 0.0019246140006683218,
+            "right_wrist": 0.0032891405196632927,
+            "left_ankle": 0.006495271119501647,
+            "right_ankle": 0.0282777283519684,
+            "head": 0.019459852274293386,
+            "left_elbow": 0.025192223885184422,
+            "right_elbow": 0.026306361141662616
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.005913915754740387,
+            "right_wrist": 0.0068840007418397,
+            "left_ankle": 0.03909644210407634,
+            "right_ankle": 0.20705471754080607,
+            "head": 0.043886866297451546,
+            "left_elbow": 0.05994679676883976,
+            "right_elbow": 0.04899415383772116
+          },
+          "stance_phases": 6,
+          "stance_slide_speed_m_s": 0.21051325146770286,
+          "penetration_max_m": 0.0,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 75,
+          "torque_ok_fraction": 0.8,
+          "support_ok_fraction": 0.21333333333333335,
+          "no_contact_fraction": 0.10666666666666667,
+          "feasible_fraction": 0.2,
+          "torque_ratio_p95": 2.294841433381215,
+          "torque_ratio_max": 3.9656893256221832,
+          "joint_speed_p99_rad_s": 15.178524877158175,
+          "joint_speed_max_rad_s": 39.46328001453123
+        },
+        "wrist_median_m": 0.00227977232585321,
+        "wrist_p95_m": 0.006330178900433378,
+        "foot_drift_mean_m": 0.030904520747677407
+      }
+    },
+    {
+      "clip": "cmu-02_06",
+      "subject": "cmu02",
+      "frames": 559,
+      "scales": {
+        "leg": 0.7445129658383693,
+        "arm": 0.6079545300108957,
+        "trunk": 1.0357284953669708
+      },
+      "hand1cm": {
+        "seconds": 4.554759024999839,
+        "geometric": {
+          "frames": 559,
+          "errors_median_m": {
+            "left_wrist": 0.0020098871475498353,
+            "right_wrist": 0.0020693883177461763,
+            "left_ankle": 0.023373480956530242,
+            "right_ankle": 0.023811314819794895,
+            "head": 0.019625567123566917,
+            "left_elbow": 0.018923745085023504,
+            "right_elbow": 0.03624790615382391
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.007734420932582965,
+            "right_wrist": 0.010543685634586296,
+            "left_ankle": 0.036822196712083144,
+            "right_ankle": 0.05520569007188639,
+            "head": 0.039512025512249645,
+            "left_elbow": 0.02992213257769071,
+            "right_elbow": 0.06484939430059769
+          },
+          "stance_phases": 3,
+          "stance_slide_speed_m_s": 0.0170730679443886,
+          "penetration_max_m": 0.028250163274128784,
+          "penetration_frames": 15,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 15,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 559,
+          "torque_ok_fraction": 1.0,
+          "support_ok_fraction": 0.9964221824686941,
+          "no_contact_fraction": 0.0,
+          "feasible_fraction": 0.9964221824686941,
+          "torque_ratio_p95": 0.6226309282151875,
+          "torque_ratio_max": 0.7115664840625393,
+          "joint_speed_p99_rad_s": 3.080491894476574,
+          "joint_speed_max_rad_s": 6.812322563874288
+        },
+        "wrist_median_m": 0.0020348591637520726,
+        "wrist_p95_m": 0.00954385917509856,
+        "foot_drift_mean_m": 0.04037541989669797
+      },
+      "hand2cm": {
+        "seconds": 4.6614170520006155,
+        "geometric": {
+          "frames": 559,
+          "errors_median_m": {
+            "left_wrist": 0.0019969667284942504,
+            "right_wrist": 0.002069472248584836,
+            "left_ankle": 0.023373483248038153,
+            "right_ankle": 0.023811295918407218,
+            "head": 0.019625878040343422,
+            "left_elbow": 0.01906813714941051,
+            "right_elbow": 0.036250961160267256
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.007737520447402325,
+            "right_wrist": 0.010549285591713626,
+            "left_ankle": 0.03682218563521361,
+            "right_ankle": 0.05521423646973379,
+            "head": 0.03953930838828946,
+            "left_elbow": 0.030513915787034697,
+            "right_elbow": 0.06485259447855839
+          },
+          "stance_phases": 3,
+          "stance_slide_speed_m_s": 0.017088751679873414,
+          "penetration_max_m": 0.02825035702601275,
+          "penetration_frames": 15,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 15,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 559,
+          "torque_ok_fraction": 1.0,
+          "support_ok_fraction": 0.9964221824686941,
+          "no_contact_fraction": 0.0,
+          "feasible_fraction": 0.9964221824686941,
+          "torque_ratio_p95": 0.6209100967055011,
+          "torque_ratio_max": 0.711105495445713,
+          "joint_speed_p99_rad_s": 3.0858123826234953,
+          "joint_speed_max_rad_s": 6.810332997137916
+        },
+        "wrist_median_m": 0.002034412528755386,
+        "wrist_p95_m": 0.009544771813935189,
+        "foot_drift_mean_m": 0.040384063170245336
+      },
+      "hand3cm": {
+        "seconds": 4.4989925729996685,
+        "geometric": {
+          "frames": 559,
+          "errors_median_m": {
+            "left_wrist": 0.0019895200237706402,
+            "right_wrist": 0.0020577617120658754,
+            "left_ankle": 0.02337350432651946,
+            "right_ankle": 0.023811221668331838,
+            "head": 0.019623759727722595,
+            "left_elbow": 0.019245745065600176,
+            "right_elbow": 0.03625682235523837
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.007789611993517092,
+            "right_wrist": 0.010553699223981803,
+            "left_ankle": 0.036822174616495444,
+            "right_ankle": 0.05505063438326269,
+            "head": 0.03953934298471844,
+            "left_elbow": 0.03189650664298985,
+            "right_elbow": 0.06499214575758594
+          },
+          "stance_phases": 3,
+          "stance_slide_speed_m_s": 0.017120415835688733,
+          "penetration_max_m": 0.028251842226762275,
+          "penetration_frames": 15,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 15,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 559,
+          "torque_ok_fraction": 1.0,
+          "support_ok_fraction": 0.9964221824686941,
+          "no_contact_fraction": 0.0,
+          "feasible_fraction": 0.9964221824686941,
+          "torque_ratio_p95": 0.6199010665557234,
+          "torque_ratio_max": 0.7056896247398945,
+          "joint_speed_p99_rad_s": 3.107399834354862,
+          "joint_speed_max_rad_s": 6.803496111390166
+        },
+        "wrist_median_m": 0.0020285402090326043,
+        "wrist_p95_m": 0.009541618064473364,
+        "foot_drift_mean_m": 0.04035804052979706
+      },
+      "hand5cm": {
+        "seconds": 4.527353988000868,
+        "geometric": {
+          "frames": 559,
+          "errors_median_m": {
+            "left_wrist": 0.0022277024422444427,
+            "right_wrist": 0.0021136629125712834,
+            "left_ankle": 0.023373578903989688,
+            "right_ankle": 0.023810902429780654,
+            "head": 0.01973584258074738,
+            "left_elbow": 0.02082306079522077,
+            "right_elbow": 0.03591566463782353
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.008985300907042556,
+            "right_wrist": 0.010498615636268862,
+            "left_ankle": 0.036824257660726625,
+            "right_ankle": 0.05454446908929994,
+            "head": 0.039485075108179994,
+            "left_elbow": 0.043543903533892536,
+            "right_elbow": 0.0660702802804681
+          },
+          "stance_phases": 3,
+          "stance_slide_speed_m_s": 0.0172283735677826,
+          "penetration_max_m": 0.027980520605752915,
+          "penetration_frames": 15,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 15,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 559,
+          "torque_ok_fraction": 1.0,
+          "support_ok_fraction": 1.0,
+          "no_contact_fraction": 0.0,
+          "feasible_fraction": 1.0,
+          "torque_ratio_p95": 0.6177554183339476,
+          "torque_ratio_max": 0.7421169999923001,
+          "joint_speed_p99_rad_s": 3.158676185064492,
+          "joint_speed_max_rad_s": 6.772818456315718
+        },
+        "wrist_median_m": 0.0021472727995068795,
+        "wrist_p95_m": 0.009775569221482603,
+        "foot_drift_mean_m": 0.04064223591475657
+      }
+    },
+    {
+      "clip": "cmu-07_01",
+      "subject": "cmu07",
+      "frames": 79,
+      "scales": {
+        "leg": 0.7723429037434768,
+        "arm": 0.5972679395411529,
+        "trunk": 0.9547569386472697
+      },
+      "hand1cm": {
+        "seconds": 1.4025751259996468,
+        "geometric": {
+          "frames": 79,
+          "errors_median_m": {
+            "left_wrist": 0.0009512484882625,
+            "right_wrist": 0.003837683727976564,
+            "left_ankle": 0.005216037168923379,
+            "right_ankle": 0.020469789097837903,
+            "head": 0.03583327395866547,
+            "left_elbow": 0.018491931921272547,
+            "right_elbow": 0.019798490535142974
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.0017234881176605597,
+            "right_wrist": 0.0061049968673448215,
+            "left_ankle": 0.03756957478391951,
+            "right_ankle": 0.19171148271146404,
+            "head": 0.0443172263607983,
+            "left_elbow": 0.03675878243642316,
+            "right_elbow": 0.04995924420605725
+          },
+          "stance_phases": 5,
+          "stance_slide_speed_m_s": 0.10223054450610353,
+          "penetration_max_m": 0.04154653900764155,
+          "penetration_frames": 4,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 4,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 79,
+          "torque_ok_fraction": 0.9113924050632911,
+          "support_ok_fraction": 0.4050632911392405,
+          "no_contact_fraction": 0.12658227848101267,
+          "feasible_fraction": 0.4050632911392405,
+          "torque_ratio_p95": 1.4568680548702608,
+          "torque_ratio_max": 2.984831223788682,
+          "joint_speed_p99_rad_s": 12.740846252349662,
+          "joint_speed_max_rad_s": 37.275100112270955
+        },
+        "wrist_median_m": 0.0016582839484853861,
+        "wrist_p95_m": 0.005433705184173762,
+        "foot_drift_mean_m": 0.029735177335728658
+      },
+      "hand2cm": {
+        "seconds": 1.4050985539997782,
+        "geometric": {
+          "frames": 79,
+          "errors_median_m": {
+            "left_wrist": 0.0009981183269101165,
+            "right_wrist": 0.0038428668112840286,
+            "left_ankle": 0.0052158905078070715,
+            "right_ankle": 0.020469986071672098,
+            "head": 0.035803670905196684,
+            "left_elbow": 0.0184740901931822,
+            "right_elbow": 0.02067577441809919
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.0019262116776463613,
+            "right_wrist": 0.006106557231112961,
+            "left_ankle": 0.0375621871902884,
+            "right_ankle": 0.19182036998608978,
+            "head": 0.044356857047622184,
+            "left_elbow": 0.03714754552259254,
+            "right_elbow": 0.04998025086351422
+          },
+          "stance_phases": 5,
+          "stance_slide_speed_m_s": 0.10258251037738571,
+          "penetration_max_m": 0.03115812527787435,
+          "penetration_frames": 4,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 4,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 79,
+          "torque_ok_fraction": 0.9113924050632911,
+          "support_ok_fraction": 0.4050632911392405,
+          "no_contact_fraction": 0.12658227848101267,
+          "feasible_fraction": 0.4050632911392405,
+          "torque_ratio_p95": 1.4571001758777564,
+          "torque_ratio_max": 2.984693633153799,
+          "joint_speed_p99_rad_s": 12.740259041564872,
+          "joint_speed_max_rad_s": 37.27456754295681
+        },
+        "wrist_median_m": 0.0017685298810317536,
+        "wrist_p95_m": 0.005438496024245518,
+        "foot_drift_mean_m": 0.029695690213990128
+      },
+      "hand3cm": {
+        "seconds": 1.364122650000354,
+        "geometric": {
+          "frames": 79,
+          "errors_median_m": {
+            "left_wrist": 0.001015685058576374,
+            "right_wrist": 0.003543063869478569,
+            "left_ankle": 0.005215682499445007,
+            "right_ankle": 0.020470323578506977,
+            "head": 0.0359112799661549,
+            "left_elbow": 0.01786457158417917,
+            "right_elbow": 0.019712497700144747
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.002123809304694885,
+            "right_wrist": 0.006103727441231,
+            "left_ankle": 0.037571898485764525,
+            "right_ankle": 0.1921227558739029,
+            "head": 0.044399510155926816,
+            "left_elbow": 0.03667875370293234,
+            "right_elbow": 0.04974014490211076
+          },
+          "stance_phases": 5,
+          "stance_slide_speed_m_s": 0.10613614307204856,
+          "penetration_max_m": 0.023950110818561417,
+          "penetration_frames": 3,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 3,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 79,
+          "torque_ok_fraction": 0.9113924050632911,
+          "support_ok_fraction": 0.3924050632911392,
+          "no_contact_fraction": 0.12658227848101267,
+          "feasible_fraction": 0.3924050632911392,
+          "torque_ratio_p95": 1.4571858677351777,
+          "torque_ratio_max": 2.9799970215606923,
+          "joint_speed_p99_rad_s": 12.740483137394305,
+          "joint_speed_max_rad_s": 37.27425434046493
+        },
+        "wrist_median_m": 0.0018543681054718052,
+        "wrist_p95_m": 0.005470530005169174,
+        "foot_drift_mean_m": 0.029614075587893383
+      },
+      "hand5cm": {
+        "seconds": 1.39875819900044,
+        "geometric": {
+          "frames": 79,
+          "errors_median_m": {
+            "left_wrist": 0.0010691657447599121,
+            "right_wrist": 0.0033683099628556722,
+            "left_ankle": 0.005215150275657813,
+            "right_ankle": 0.02046987136339151,
+            "head": 0.03612482031869902,
+            "left_elbow": 0.019651215141768198,
+            "right_elbow": 0.02012431588086954
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.0029414153943782234,
+            "right_wrist": 0.0062362837196638325,
+            "left_ankle": 0.03758834149701344,
+            "right_ankle": 0.18744747066258785,
+            "head": 0.04446968768079352,
+            "left_elbow": 0.03510475443732578,
+            "right_elbow": 0.04798640967242053
+          },
+          "stance_phases": 5,
+          "stance_slide_speed_m_s": 0.10290929213689716,
+          "penetration_max_m": 0.0,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 79,
+          "torque_ok_fraction": 0.9113924050632911,
+          "support_ok_fraction": 0.379746835443038,
+          "no_contact_fraction": 0.12658227848101267,
+          "feasible_fraction": 0.379746835443038,
+          "torque_ratio_p95": 1.4570476029906763,
+          "torque_ratio_max": 2.9699881775946952,
+          "joint_speed_p99_rad_s": 12.738920943029758,
+          "joint_speed_max_rad_s": 37.27411578401601
+        },
+        "wrist_median_m": 0.0021375587937471022,
+        "wrist_p95_m": 0.005591217580112195,
+        "foot_drift_mean_m": 0.02996317425101161
+      }
+    },
+    {
+      "clip": "cmu-07_02",
+      "subject": "cmu07",
+      "frames": 82,
+      "scales": {
+        "leg": 0.7723429037434768,
+        "arm": 0.5972679395411529,
+        "trunk": 0.9549712793624165
+      },
+      "hand1cm": {
+        "seconds": 1.3048467919998075,
+        "geometric": {
+          "frames": 82,
+          "errors_median_m": {
+            "left_wrist": 0.0006002868823577086,
+            "right_wrist": 0.004048398664893323,
+            "left_ankle": 0.005836238251165377,
+            "right_ankle": 0.005987666461678535,
+            "head": 0.03749234505165698,
+            "left_elbow": 0.01620399492943568,
+            "right_elbow": 0.016358439673320867
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.0017635079056608244,
+            "right_wrist": 0.005885893937956786,
+            "left_ankle": 0.03743561818565945,
+            "right_ankle": 0.04048223927034656,
+            "head": 0.04789853742968526,
+            "left_elbow": 0.03801950785501985,
+            "right_elbow": 0.04173919026118338
+          },
+          "stance_phases": 6,
+          "stance_slide_speed_m_s": 0.002533061519810062,
+          "penetration_max_m": 0.0,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 82,
+          "torque_ok_fraction": 0.9390243902439024,
+          "support_ok_fraction": 0.4024390243902439,
+          "no_contact_fraction": 0.10975609756097561,
+          "feasible_fraction": 0.4024390243902439,
+          "torque_ratio_p95": 1.8790587433566517,
+          "torque_ratio_max": 3.9190220808262355,
+          "joint_speed_p99_rad_s": 9.099480339827993,
+          "joint_speed_max_rad_s": 39.10512413936409
+        },
+        "wrist_median_m": 0.002284383390838328,
+        "wrist_p95_m": 0.005436925749935458,
+        "foot_drift_mean_m": 0.000363112436447936
+      },
+      "hand2cm": {
+        "seconds": 1.252574256999651,
+        "geometric": {
+          "frames": 82,
+          "errors_median_m": {
+            "left_wrist": 0.0005766836357239529,
+            "right_wrist": 0.004110214748839797,
+            "left_ankle": 0.0058352873742018,
+            "right_ankle": 0.005995935393479101,
+            "head": 0.03756358751824468,
+            "left_elbow": 0.016143228324764267,
+            "right_elbow": 0.016525919557178432
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.0017624059942000637,
+            "right_wrist": 0.005886598444709207,
+            "left_ankle": 0.03743788404461282,
+            "right_ankle": 0.04047714510950333,
+            "head": 0.04783232258928867,
+            "left_elbow": 0.038493183178703184,
+            "right_elbow": 0.0421794465707021
+          },
+          "stance_phases": 6,
+          "stance_slide_speed_m_s": 0.002568810301528019,
+          "penetration_max_m": 0.03635508189096611,
+          "penetration_frames": 3,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 3,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 82,
+          "torque_ok_fraction": 0.9390243902439024,
+          "support_ok_fraction": 0.4024390243902439,
+          "no_contact_fraction": 0.10975609756097561,
+          "feasible_fraction": 0.4024390243902439,
+          "torque_ratio_p95": 1.8790135687760627,
+          "torque_ratio_max": 3.918850706242513,
+          "joint_speed_p99_rad_s": 9.161879543843364,
+          "joint_speed_max_rad_s": 39.10575577394463
+        },
+        "wrist_median_m": 0.002361709743186962,
+        "wrist_p95_m": 0.005456200673477322,
+        "foot_drift_mean_m": 0.0003648420440783412
+      },
+      "hand3cm": {
+        "seconds": 1.2637308169996686,
+        "geometric": {
+          "frames": 82,
+          "errors_median_m": {
+            "left_wrist": 0.0005928444967700805,
+            "right_wrist": 0.0041207863789691395,
+            "left_ankle": 0.005835438994950603,
+            "right_ankle": 0.005993287873175237,
+            "head": 0.037576461621744384,
+            "left_elbow": 0.016117344407424287,
+            "right_elbow": 0.01650432854586691
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.0019086087642604796,
+            "right_wrist": 0.005767122420137441,
+            "left_ankle": 0.03743673733877622,
+            "right_ankle": 0.040479396545766606,
+            "head": 0.04785720301075068,
+            "left_elbow": 0.03859570993657686,
+            "right_elbow": 0.042365016702575975
+          },
+          "stance_phases": 6,
+          "stance_slide_speed_m_s": 0.002557252083468698,
+          "penetration_max_m": 0.030828188280699505,
+          "penetration_frames": 3,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 3,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 82,
+          "torque_ok_fraction": 0.9390243902439024,
+          "support_ok_fraction": 0.35365853658536583,
+          "no_contact_fraction": 0.10975609756097561,
+          "feasible_fraction": 0.35365853658536583,
+          "torque_ratio_p95": 1.8789677756505363,
+          "torque_ratio_max": 3.9188758047781147,
+          "joint_speed_p99_rad_s": 9.190822223351132,
+          "joint_speed_max_rad_s": 39.10571268978888
+        },
+        "wrist_median_m": 0.002371795385687249,
+        "wrist_p95_m": 0.005440055179246735,
+        "foot_drift_mean_m": 0.0003647660872913777
+      },
+      "hand5cm": {
+        "seconds": 1.2943957389998104,
+        "geometric": {
+          "frames": 82,
+          "errors_median_m": {
+            "left_wrist": 0.0008772342598694115,
+            "right_wrist": 0.003846803158566955,
+            "left_ankle": 0.005818440761636812,
+            "right_ankle": 0.0060769551888963155,
+            "head": 0.037611941222327555,
+            "left_elbow": 0.0176873212099488,
+            "right_elbow": 0.01702809546872347
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.0029101162590548717,
+            "right_wrist": 0.0055882813622073115,
+            "left_ankle": 0.03742271815758364,
+            "right_ankle": 0.040474550257862944,
+            "head": 0.04775820367726912,
+            "left_elbow": 0.03927958169018532,
+            "right_elbow": 0.043708729923781005
+          },
+          "stance_phases": 6,
+          "stance_slide_speed_m_s": 0.0025332963178978283,
+          "penetration_max_m": 0.0,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 82,
+          "torque_ok_fraction": 0.9390243902439024,
+          "support_ok_fraction": 0.3780487804878049,
+          "no_contact_fraction": 0.10975609756097561,
+          "feasible_fraction": 0.3780487804878049,
+          "torque_ratio_p95": 1.8788806134537148,
+          "torque_ratio_max": 3.9176123242566048,
+          "joint_speed_p99_rad_s": 9.005780368463096,
+          "joint_speed_max_rad_s": 39.108783046705604
+        },
+        "wrist_median_m": 0.002920388183094212,
+        "wrist_p95_m": 0.005168476577261535,
+        "foot_drift_mean_m": 0.00036709003568317325
+      }
+    },
+    {
+      "clip": "cmu-07_03",
+      "subject": "cmu07",
+      "frames": 104,
+      "scales": {
+        "leg": 0.7723429037434768,
+        "arm": 0.5972679395411529,
+        "trunk": 0.9559371929165882
+      },
+      "hand1cm": {
+        "seconds": 1.252532546999646,
+        "geometric": {
+          "frames": 104,
+          "errors_median_m": {
+            "left_wrist": 0.0005726102479758303,
+            "right_wrist": 0.003904593168999561,
+            "left_ankle": 0.005154624589999766,
+            "right_ankle": 0.005462357051245384,
+            "head": 0.03524418446931125,
+            "left_elbow": 0.015041308407640938,
+            "right_elbow": 0.022808915332037813
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.001634909100721166,
+            "right_wrist": 0.005134519259124207,
+            "left_ankle": 0.039400490675053766,
+            "right_ankle": 0.04097807860871724,
+            "head": 0.04132193905620852,
+            "left_elbow": 0.02634955387114772,
+            "right_elbow": 0.0378806911070163
+          },
+          "stance_phases": 6,
+          "stance_slide_speed_m_s": 0.004039399517869368,
+          "penetration_max_m": 0.0,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 104,
+          "torque_ok_fraction": 1.0,
+          "support_ok_fraction": 0.5096153846153846,
+          "no_contact_fraction": 0.04807692307692308,
+          "feasible_fraction": 0.5096153846153846,
+          "torque_ratio_p95": 0.42805151568958394,
+          "torque_ratio_max": 0.5431942752110442,
+          "joint_speed_p99_rad_s": 6.060606009455843,
+          "joint_speed_max_rad_s": 14.216900395633044
+        },
+        "wrist_median_m": 0.002231773995367978,
+        "wrist_p95_m": 0.004836512297696006,
+        "foot_drift_mean_m": 0.0008903954549601883
+      },
+      "hand2cm": {
+        "seconds": 1.4460775170000488,
+        "geometric": {
+          "frames": 104,
+          "errors_median_m": {
+            "left_wrist": 0.0005697915533963918,
+            "right_wrist": 0.003869270907293605,
+            "left_ankle": 0.005115260134702611,
+            "right_ankle": 0.005465658562670018,
+            "head": 0.035154855875683705,
+            "left_elbow": 0.014992240031199472,
+            "right_elbow": 0.023111664811455962
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.0016371393489842967,
+            "right_wrist": 0.005122687088303107,
+            "left_ankle": 0.03940132969005461,
+            "right_ankle": 0.040978548596364434,
+            "head": 0.04128435481077738,
+            "left_elbow": 0.027485171903423432,
+            "right_elbow": 0.03774566224624589
+          },
+          "stance_phases": 6,
+          "stance_slide_speed_m_s": 0.004041906865867266,
+          "penetration_max_m": 0.0,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 104,
+          "torque_ok_fraction": 1.0,
+          "support_ok_fraction": 0.5288461538461539,
+          "no_contact_fraction": 0.04807692307692308,
+          "feasible_fraction": 0.5288461538461539,
+          "torque_ratio_p95": 0.42620147758354987,
+          "torque_ratio_max": 0.543162663768851,
+          "joint_speed_p99_rad_s": 6.060612204700063,
+          "joint_speed_max_rad_s": 14.217279077572709
+        },
+        "wrist_median_m": 0.0022445994414847866,
+        "wrist_p95_m": 0.004843163660106219,
+        "foot_drift_mean_m": 0.0008899458223704713
+      },
+      "hand3cm": {
+        "seconds": 1.398615654000423,
+        "geometric": {
+          "frames": 104,
+          "errors_median_m": {
+            "left_wrist": 0.0005966702897379297,
+            "right_wrist": 0.0038761850745611054,
+            "left_ankle": 0.005089785719569634,
+            "right_ankle": 0.005460193711784423,
+            "head": 0.03517440950567511,
+            "left_elbow": 0.014950476195646649,
+            "right_elbow": 0.02310925700550747
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.0018165224048132115,
+            "right_wrist": 0.005005746313984504,
+            "left_ankle": 0.03940107565842276,
+            "right_ankle": 0.04097897663797382,
+            "head": 0.04123847080124241,
+            "left_elbow": 0.02804876555483785,
+            "right_elbow": 0.03767662947268476
+          },
+          "stance_phases": 6,
+          "stance_slide_speed_m_s": 0.004048606248219633,
+          "penetration_max_m": 0.006738720681047396,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 104,
+          "torque_ok_fraction": 1.0,
+          "support_ok_fraction": 0.5576923076923077,
+          "no_contact_fraction": 0.04807692307692308,
+          "feasible_fraction": 0.5576923076923077,
+          "torque_ratio_p95": 0.42947665836566445,
+          "torque_ratio_max": 0.5473025844886146,
+          "joint_speed_p99_rad_s": 6.060586412984968,
+          "joint_speed_max_rad_s": 14.13342660726851
+        },
+        "wrist_median_m": 0.0022527422379984407,
+        "wrist_p95_m": 0.004848984707698227,
+        "foot_drift_mean_m": 0.0008896239514098518
+      },
+      "hand5cm": {
+        "seconds": 1.267715644999953,
+        "geometric": {
+          "frames": 104,
+          "errors_median_m": {
+            "left_wrist": 0.0008144358634260872,
+            "right_wrist": 0.0038631103211892834,
+            "left_ankle": 0.0050791296767835215,
+            "right_ankle": 0.005464194680374567,
+            "head": 0.03531984848793565,
+            "left_elbow": 0.017134003081692478,
+            "right_elbow": 0.024960784611966956
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.0026463006272097866,
+            "right_wrist": 0.005118643129243574,
+            "left_ankle": 0.03939428542155104,
+            "right_ankle": 0.040979691302999284,
+            "head": 0.041386037934437195,
+            "left_elbow": 0.028710954826717067,
+            "right_elbow": 0.03696753393373332
+          },
+          "stance_phases": 6,
+          "stance_slide_speed_m_s": 0.004060944369389694,
+          "penetration_max_m": 0.0,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 104,
+          "torque_ok_fraction": 1.0,
+          "support_ok_fraction": 0.47115384615384615,
+          "no_contact_fraction": 0.04807692307692308,
+          "feasible_fraction": 0.47115384615384615,
+          "torque_ratio_p95": 0.4345976407197092,
+          "torque_ratio_max": 0.5516365069605897,
+          "joint_speed_p99_rad_s": 6.119695518983066,
+          "joint_speed_max_rad_s": 14.001413096392033
+        },
+        "wrist_median_m": 0.002519576147342538,
+        "wrist_p95_m": 0.00484636217866154,
+        "foot_drift_mean_m": 0.0008910860299689815
+      }
+    },
+    {
+      "clip": "cmu-07_04",
+      "subject": "cmu07",
+      "frames": 112,
+      "scales": {
+        "leg": 0.7723429037434768,
+        "arm": 0.5972679395411529,
+        "trunk": 0.9556898514612964
+      },
+      "hand1cm": {
+        "seconds": 1.3670561380004074,
+        "geometric": {
+          "frames": 112,
+          "errors_median_m": {
+            "left_wrist": 0.0004522411878474232,
+            "right_wrist": 0.003383749407800089,
+            "left_ankle": 0.005708453469251279,
+            "right_ankle": 0.007993985360643666,
+            "head": 0.03475699731014306,
+            "left_elbow": 0.015120709036999542,
+            "right_elbow": 0.01794260992995291
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.0014837658068305158,
+            "right_wrist": 0.0052511211914640565,
+            "left_ankle": 0.04013233068318683,
+            "right_ankle": 0.03988884260140735,
+            "head": 0.03937143339305337,
+            "left_elbow": 0.02270942975952691,
+            "right_elbow": 0.0349698280475591
+          },
+          "stance_phases": 6,
+          "stance_slide_speed_m_s": 0.003296790378539554,
+          "penetration_max_m": 0.036402076733834464,
+          "penetration_frames": 4,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 4,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 112,
+          "torque_ok_fraction": 1.0,
+          "support_ok_fraction": 0.5178571428571429,
+          "no_contact_fraction": 0.03571428571428571,
+          "feasible_fraction": 0.5178571428571429,
+          "torque_ratio_p95": 0.3373033952331454,
+          "torque_ratio_max": 0.5334427786460159,
+          "joint_speed_p99_rad_s": 5.677084109347722,
+          "joint_speed_max_rad_s": 14.041647334411163
+        },
+        "wrist_median_m": 0.001924883401485529,
+        "wrist_p95_m": 0.004697330825740383,
+        "foot_drift_mean_m": 0.0007382931787326976
+      },
+      "hand2cm": {
+        "seconds": 1.4360449810001228,
+        "geometric": {
+          "frames": 112,
+          "errors_median_m": {
+            "left_wrist": 0.00046950629804937355,
+            "right_wrist": 0.003320418774929019,
+            "left_ankle": 0.005685912112304662,
+            "right_ankle": 0.007993985359593208,
+            "head": 0.03465262764344601,
+            "left_elbow": 0.01501073219890683,
+            "right_elbow": 0.01864591924849765
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.0013306109016582351,
+            "right_wrist": 0.005173678123690233,
+            "left_ankle": 0.04013162851385048,
+            "right_ankle": 0.039889905220947874,
+            "head": 0.03937143411996272,
+            "left_elbow": 0.022809178483569836,
+            "right_elbow": 0.03497657098039522
+          },
+          "stance_phases": 6,
+          "stance_slide_speed_m_s": 0.0032667939204506307,
+          "penetration_max_m": 0.0,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 112,
+          "torque_ok_fraction": 1.0,
+          "support_ok_fraction": 0.5178571428571429,
+          "no_contact_fraction": 0.03571428571428571,
+          "feasible_fraction": 0.5178571428571429,
+          "torque_ratio_p95": 0.3377563595215986,
+          "torque_ratio_max": 0.5426147955073811,
+          "joint_speed_p99_rad_s": 5.660705584956924,
+          "joint_speed_max_rad_s": 13.976600413622862
+        },
+        "wrist_median_m": 0.0019302234275581833,
+        "wrist_p95_m": 0.004704727960347195,
+        "foot_drift_mean_m": 0.000738497939596964
+      },
+      "hand3cm": {
+        "seconds": 1.3866009260000283,
+        "geometric": {
+          "frames": 112,
+          "errors_median_m": {
+            "left_wrist": 0.0005395423702730794,
+            "right_wrist": 0.0033505698482549917,
+            "left_ankle": 0.005678650354737838,
+            "right_ankle": 0.007994060345985168,
+            "head": 0.03463863307921983,
+            "left_elbow": 0.015597525652806933,
+            "right_elbow": 0.0200569081161657
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.001926730361013788,
+            "right_wrist": 0.005062031745762617,
+            "left_ankle": 0.04013212986604776,
+            "right_ankle": 0.03988135937788234,
+            "head": 0.03990261684077307,
+            "left_elbow": 0.022802925350995158,
+            "right_elbow": 0.03536386544638895
+          },
+          "stance_phases": 6,
+          "stance_slide_speed_m_s": 0.003293969249422486,
+          "penetration_max_m": 0.0,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 112,
+          "torque_ok_fraction": 1.0,
+          "support_ok_fraction": 0.5267857142857143,
+          "no_contact_fraction": 0.03571428571428571,
+          "feasible_fraction": 0.5267857142857143,
+          "torque_ratio_p95": 0.33785867510797946,
+          "torque_ratio_max": 0.5329988280194736,
+          "joint_speed_p99_rad_s": 5.6018227591564145,
+          "joint_speed_max_rad_s": 13.992335825655637
+        },
+        "wrist_median_m": 0.0020068941799838797,
+        "wrist_p95_m": 0.004613134769631881,
+        "foot_drift_mean_m": 0.0007453031644859297
+      },
+      "hand5cm": {
+        "seconds": 1.3600862799994502,
+        "geometric": {
+          "frames": 112,
+          "errors_median_m": {
+            "left_wrist": 0.0004952007292450884,
+            "right_wrist": 0.003211082997924954,
+            "left_ankle": 0.0056848177749759445,
+            "right_ankle": 0.007993807466669006,
+            "head": 0.034640499450953655,
+            "left_elbow": 0.0147542534326488,
+            "right_elbow": 0.019525294820956385
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.001864958582471495,
+            "right_wrist": 0.004879790230350518,
+            "left_ankle": 0.04013368304392372,
+            "right_ankle": 0.03989735321265177,
+            "head": 0.03965095673627099,
+            "left_elbow": 0.023083227181321244,
+            "right_elbow": 0.03611657044213082
+          },
+          "stance_phases": 6,
+          "stance_slide_speed_m_s": 0.003290892765650187,
+          "penetration_max_m": 0.0,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 112,
+          "torque_ok_fraction": 1.0,
+          "support_ok_fraction": 0.5357142857142857,
+          "no_contact_fraction": 0.03571428571428571,
+          "feasible_fraction": 0.5357142857142857,
+          "torque_ratio_p95": 0.339061647719537,
+          "torque_ratio_max": 0.536324909539839,
+          "joint_speed_p99_rad_s": 5.623399438114438,
+          "joint_speed_max_rad_s": 14.046801738658955
+        },
+        "wrist_median_m": 0.002144452214465108,
+        "wrist_p95_m": 0.004475182971916716,
+        "foot_drift_mean_m": 0.0007443822755120233
+      }
+    },
+    {
+      "clip": "cmu-07_05",
+      "subject": "cmu07",
+      "frames": 129,
+      "scales": {
+        "leg": 0.7723429037434768,
+        "arm": 0.5972679395411528,
+        "trunk": 0.9553635618331027
+      },
+      "hand1cm": {
+        "seconds": 1.879201665000437,
+        "geometric": {
+          "frames": 129,
+          "errors_median_m": {
+            "left_wrist": 0.0005326088813503554,
+            "right_wrist": 0.0030108309878439272,
+            "left_ankle": 0.0066063303024254194,
+            "right_ankle": 0.009931774338337742,
+            "head": 0.03479124967382271,
+            "left_elbow": 0.016727895742772825,
+            "right_elbow": 0.018639441259574164
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.0015610543611372918,
+            "right_wrist": 0.004665644925580729,
+            "left_ankle": 0.04023541384984693,
+            "right_ankle": 0.08154039468128277,
+            "head": 0.042863564450822685,
+            "left_elbow": 0.024734035269779395,
+            "right_elbow": 0.027750649231254625
+          },
+          "stance_phases": 6,
+          "stance_slide_speed_m_s": 0.002909284160864574,
+          "penetration_max_m": 0.010786383621643213,
+          "penetration_frames": 2,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 2,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 129,
+          "torque_ok_fraction": 0.9534883720930233,
+          "support_ok_fraction": 0.4496124031007752,
+          "no_contact_fraction": 0.10077519379844961,
+          "feasible_fraction": 0.4418604651162791,
+          "torque_ratio_p95": 0.6761975154472146,
+          "torque_ratio_max": 2.90131802131295,
+          "joint_speed_p99_rad_s": 6.601620868242645,
+          "joint_speed_max_rad_s": 43.46277487353039
+        },
+        "wrist_median_m": 0.0011850424874432974,
+        "wrist_p95_m": 0.004427223828659588,
+        "foot_drift_mean_m": 0.0006348863609815693
+      },
+      "hand2cm": {
+        "seconds": 2.0342208009997194,
+        "geometric": {
+          "frames": 129,
+          "errors_median_m": {
+            "left_wrist": 0.0005304466083401184,
+            "right_wrist": 0.003059188500076491,
+            "left_ankle": 0.006624816965400922,
+            "right_ankle": 0.009938739127779794,
+            "head": 0.034825274456840284,
+            "left_elbow": 0.016391345762499055,
+            "right_elbow": 0.01904672948164925
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.0017445925300438698,
+            "right_wrist": 0.004645383404669847,
+            "left_ankle": 0.0402304737105812,
+            "right_ankle": 0.08172473073583962,
+            "head": 0.042951801162008404,
+            "left_elbow": 0.024635023963889127,
+            "right_elbow": 0.028105262804307446
+          },
+          "stance_phases": 6,
+          "stance_slide_speed_m_s": 0.002904288645202381,
+          "penetration_max_m": 0.002820660636236698,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 129,
+          "torque_ok_fraction": 0.9534883720930233,
+          "support_ok_fraction": 0.4418604651162791,
+          "no_contact_fraction": 0.10077519379844961,
+          "feasible_fraction": 0.43410852713178294,
+          "torque_ratio_p95": 0.6762265368176292,
+          "torque_ratio_max": 2.902844375624414,
+          "joint_speed_p99_rad_s": 6.604345176105377,
+          "joint_speed_max_rad_s": 43.49027235269838
+        },
+        "wrist_median_m": 0.001119116912777484,
+        "wrist_p95_m": 0.004365318184915649,
+        "foot_drift_mean_m": 0.0006349739898120006
+      },
+      "hand3cm": {
+        "seconds": 1.852212292999866,
+        "geometric": {
+          "frames": 129,
+          "errors_median_m": {
+            "left_wrist": 0.0005410568877028275,
+            "right_wrist": 0.002986699324125399,
+            "left_ankle": 0.006568056396270472,
+            "right_ankle": 0.009941760998273676,
+            "head": 0.03486373856454565,
+            "left_elbow": 0.016091490324407497,
+            "right_elbow": 0.020095674796865862
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.0018734731513197296,
+            "right_wrist": 0.0046829694132660225,
+            "left_ankle": 0.04023125316336411,
+            "right_ankle": 0.08173558626499443,
+            "head": 0.04293586812907722,
+            "left_elbow": 0.024244788421738533,
+            "right_elbow": 0.0283502668256937
+          },
+          "stance_phases": 6,
+          "stance_slide_speed_m_s": 0.0028742095655599586,
+          "penetration_max_m": 0.0,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 129,
+          "torque_ok_fraction": 0.9534883720930233,
+          "support_ok_fraction": 0.4573643410852713,
+          "no_contact_fraction": 0.10077519379844961,
+          "feasible_fraction": 0.4496124031007752,
+          "torque_ratio_p95": 0.6764660688742488,
+          "torque_ratio_max": 2.908539969262073,
+          "joint_speed_p99_rad_s": 6.576084088185041,
+          "joint_speed_max_rad_s": 43.54212904847618
+        },
+        "wrist_median_m": 0.0012664727603394392,
+        "wrist_p95_m": 0.0043985033313831716,
+        "foot_drift_mean_m": 0.0006353220297367246
+      },
+      "hand5cm": {
+        "seconds": 2.630222523000157,
+        "geometric": {
+          "frames": 129,
+          "errors_median_m": {
+            "left_wrist": 0.0005784789213103365,
+            "right_wrist": 0.0029544459629707183,
+            "left_ankle": 0.006400988413500221,
+            "right_ankle": 0.009940308776707528,
+            "head": 0.03494971535132838,
+            "left_elbow": 0.015293620249803463,
+            "right_elbow": 0.02336520965411942
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.0029545465919734925,
+            "right_wrist": 0.005066290026360457,
+            "left_ankle": 0.04026741264784923,
+            "right_ankle": 0.08133472484689036,
+            "head": 0.043891506443796496,
+            "left_elbow": 0.023305823741021955,
+            "right_elbow": 0.03251952293837285
+          },
+          "stance_phases": 6,
+          "stance_slide_speed_m_s": 0.0028315048624954903,
+          "penetration_max_m": 0.0,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 129,
+          "torque_ok_fraction": 0.9534883720930233,
+          "support_ok_fraction": 0.4418604651162791,
+          "no_contact_fraction": 0.10077519379844961,
+          "feasible_fraction": 0.43410852713178294,
+          "torque_ratio_p95": 0.6756895443127663,
+          "torque_ratio_max": 2.916334661481669,
+          "joint_speed_p99_rad_s": 6.594090354267251,
+          "joint_speed_max_rad_s": 43.65363335969427
+        },
+        "wrist_median_m": 0.0016219587459562596,
+        "wrist_p95_m": 0.004576731352375725,
+        "foot_drift_mean_m": 0.0006349193395892575
+      }
+    },
+    {
+      "clip": "cmu-07_06",
+      "subject": "cmu07",
+      "frames": 104,
+      "scales": {
+        "leg": 0.7723429037434768,
+        "arm": 0.5972679395411529,
+        "trunk": 0.9552361484894244
+      },
+      "hand1cm": {
+        "seconds": 1.8417525780005235,
+        "geometric": {
+          "frames": 104,
+          "errors_median_m": {
+            "left_wrist": 0.0005304844728846925,
+            "right_wrist": 0.0034711891781403622,
+            "left_ankle": 0.005716030744179049,
+            "right_ankle": 0.005950262481911412,
+            "head": 0.03512036939281618,
+            "left_elbow": 0.019137306606918,
+            "right_elbow": 0.017312505547330624
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.0017341540000862723,
+            "right_wrist": 0.00532658731204756,
+            "left_ankle": 0.037734730959191796,
+            "right_ankle": 0.04668666498168763,
+            "head": 0.042595979886815336,
+            "left_elbow": 0.031301521209490486,
+            "right_elbow": 0.031624543660513246
+          },
+          "stance_phases": 7,
+          "stance_slide_speed_m_s": 0.003781731978901354,
+          "penetration_max_m": 0.0,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 104,
+          "torque_ok_fraction": 0.9326923076923077,
+          "support_ok_fraction": 0.4326923076923077,
+          "no_contact_fraction": 0.09615384615384616,
+          "feasible_fraction": 0.4326923076923077,
+          "torque_ratio_p95": 1.0967677338225092,
+          "torque_ratio_max": 2.1395993326895204,
+          "joint_speed_p99_rad_s": 8.558147593883684,
+          "joint_speed_max_rad_s": 30.592604827127502
+        },
+        "wrist_median_m": 0.0018287079509385238,
+        "wrist_p95_m": 0.004653761917399975,
+        "foot_drift_mean_m": 0.0007390124085120562
+      },
+      "hand2cm": {
+        "seconds": 1.4053621780003596,
+        "geometric": {
+          "frames": 104,
+          "errors_median_m": {
+            "left_wrist": 0.0005403666433373136,
+            "right_wrist": 0.0034699624540359473,
+            "left_ankle": 0.0057161191917271155,
+            "right_ankle": 0.005953025419469429,
+            "head": 0.03511685748523877,
+            "left_elbow": 0.019141649460889712,
+            "right_elbow": 0.017318344152002247
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.001733708097950655,
+            "right_wrist": 0.005325574887467921,
+            "left_ankle": 0.037734743234666177,
+            "right_ankle": 0.046686708708219164,
+            "head": 0.04259601493728395,
+            "left_elbow": 0.031301672097989425,
+            "right_elbow": 0.03162806731076291
+          },
+          "stance_phases": 7,
+          "stance_slide_speed_m_s": 0.003783704410604834,
+          "penetration_max_m": 0.0,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 104,
+          "torque_ok_fraction": 0.9326923076923077,
+          "support_ok_fraction": 0.4423076923076923,
+          "no_contact_fraction": 0.09615384615384616,
+          "feasible_fraction": 0.4423076923076923,
+          "torque_ratio_p95": 1.0968080972130274,
+          "torque_ratio_max": 2.139599424557898,
+          "joint_speed_p99_rad_s": 8.565504041510682,
+          "joint_speed_max_rad_s": 30.592605345628318
+        },
+        "wrist_median_m": 0.0018290085529553087,
+        "wrist_p95_m": 0.004654476887002913,
+        "foot_drift_mean_m": 0.000738995509466479
+      },
+      "hand3cm": {
+        "seconds": 1.3340879960005623,
+        "geometric": {
+          "frames": 104,
+          "errors_median_m": {
+            "left_wrist": 0.0005445622328735969,
+            "right_wrist": 0.0034796502765736355,
+            "left_ankle": 0.005716181416269424,
+            "right_ankle": 0.005966642552503372,
+            "head": 0.035069544343428294,
+            "left_elbow": 0.01901336562788032,
+            "right_elbow": 0.017385539448383648
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.0017279920313079324,
+            "right_wrist": 0.005323272541979629,
+            "left_ankle": 0.037734588138523255,
+            "right_ankle": 0.04668870724477333,
+            "head": 0.042595947318201106,
+            "left_elbow": 0.03129849142161646,
+            "right_elbow": 0.03165954057557805
+          },
+          "stance_phases": 7,
+          "stance_slide_speed_m_s": 0.0037796352490533864,
+          "penetration_max_m": 0.0,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 104,
+          "torque_ok_fraction": 0.9326923076923077,
+          "support_ok_fraction": 0.4230769230769231,
+          "no_contact_fraction": 0.09615384615384616,
+          "feasible_fraction": 0.4230769230769231,
+          "torque_ratio_p95": 1.096925511019388,
+          "torque_ratio_max": 2.139599234957828,
+          "joint_speed_p99_rad_s": 8.576552049496225,
+          "joint_speed_max_rad_s": 30.592604453241336
+        },
+        "wrist_median_m": 0.0018267482683663578,
+        "wrist_p95_m": 0.004641543860309258,
+        "foot_drift_mean_m": 0.0007389385427792966
+      },
+      "hand5cm": {
+        "seconds": 1.4323356660006539,
+        "geometric": {
+          "frames": 104,
+          "errors_median_m": {
+            "left_wrist": 0.0005475542219455843,
+            "right_wrist": 0.0034938376515362265,
+            "left_ankle": 0.005766708090653454,
+            "right_ankle": 0.00589294719229521,
+            "head": 0.035139316382575767,
+            "left_elbow": 0.018949278129460637,
+            "right_elbow": 0.01819101946948054
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.00171713088975849,
+            "right_wrist": 0.004937535479229062,
+            "left_ankle": 0.03773506946112979,
+            "right_ankle": 0.046709293079324574,
+            "head": 0.042596553130777114,
+            "left_elbow": 0.031507035451128165,
+            "right_elbow": 0.032882719349842854
+          },
+          "stance_phases": 7,
+          "stance_slide_speed_m_s": 0.0037756774897658315,
+          "penetration_max_m": 0.0,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 104,
+          "torque_ok_fraction": 0.9326923076923077,
+          "support_ok_fraction": 0.38461538461538464,
+          "no_contact_fraction": 0.09615384615384616,
+          "feasible_fraction": 0.38461538461538464,
+          "torque_ratio_p95": 1.0968513381866447,
+          "torque_ratio_max": 2.139600749421215,
+          "joint_speed_p99_rad_s": 8.563682202718581,
+          "joint_speed_max_rad_s": 30.59261377095614
+        },
+        "wrist_median_m": 0.0018142688846935792,
+        "wrist_p95_m": 0.004572468454404683,
+        "foot_drift_mean_m": 0.0007396259565847281
+      }
+    },
+    {
+      "clip": "cmu-16_15",
+      "subject": "cmu16",
+      "frames": 118,
+      "scales": {
+        "leg": 0.7458705649220421,
+        "arm": 0.5622419733070609,
+        "trunk": 0.974413536347539
+      },
+      "hand1cm": {
+        "seconds": 1.7271484009997948,
+        "geometric": {
+          "frames": 118,
+          "errors_median_m": {
+            "left_wrist": 0.0008835591281452236,
+            "right_wrist": 0.0033318743768607083,
+            "left_ankle": 0.006695269302118664,
+            "right_ankle": 0.005220838016362941,
+            "head": 0.018921620836229214,
+            "left_elbow": 0.023076426985002008,
+            "right_elbow": 0.026096710293505285
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.0018405016877913924,
+            "right_wrist": 0.0054647612737853115,
+            "left_ankle": 0.04634047189439426,
+            "right_ankle": 0.05206415434347709,
+            "head": 0.02481665105720226,
+            "left_elbow": 0.032700337517088056,
+            "right_elbow": 0.028562515751883833
+          },
+          "stance_phases": 7,
+          "stance_slide_speed_m_s": 0.008414048596896083,
+          "penetration_max_m": 0.00807343714835674,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 118,
+          "torque_ok_fraction": 0.9745762711864406,
+          "support_ok_fraction": 0.6016949152542372,
+          "no_contact_fraction": 0.0,
+          "feasible_fraction": 0.6016949152542372,
+          "torque_ratio_p95": 0.6298497741133462,
+          "torque_ratio_max": 5.028836753596095,
+          "joint_speed_p99_rad_s": 6.278018429064283,
+          "joint_speed_max_rad_s": 38.396571670638565
+        },
+        "wrist_median_m": 0.001809163242727962,
+        "wrist_p95_m": 0.005209990073084509,
+        "foot_drift_mean_m": 0.0018695562908406607
+      },
+      "hand2cm": {
+        "seconds": 1.865083919999961,
+        "geometric": {
+          "frames": 118,
+          "errors_median_m": {
+            "left_wrist": 0.0008844817338691534,
+            "right_wrist": 0.003322494928271883,
+            "left_ankle": 0.006695270980279279,
+            "right_ankle": 0.005241086335613888,
+            "head": 0.01897581709531098,
+            "left_elbow": 0.022937041184693106,
+            "right_elbow": 0.026052121103981824
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.0018403416431021055,
+            "right_wrist": 0.005403563221113734,
+            "left_ankle": 0.04630244181950387,
+            "right_ankle": 0.052063050803695325,
+            "head": 0.024832208911412124,
+            "left_elbow": 0.03341264340760733,
+            "right_elbow": 0.028931061684091864
+          },
+          "stance_phases": 7,
+          "stance_slide_speed_m_s": 0.008425697930442382,
+          "penetration_max_m": 0.0077702034669106315,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 118,
+          "torque_ok_fraction": 0.9745762711864406,
+          "support_ok_fraction": 0.6186440677966102,
+          "no_contact_fraction": 0.0,
+          "feasible_fraction": 0.6186440677966102,
+          "torque_ratio_p95": 0.6283849075395563,
+          "torque_ratio_max": 5.028836753596095,
+          "joint_speed_p99_rad_s": 6.273810101300473,
+          "joint_speed_max_rad_s": 38.396571670638565
+        },
+        "wrist_median_m": 0.0017968147179690886,
+        "wrist_p95_m": 0.005203740166293496,
+        "foot_drift_mean_m": 0.0018688855375092479
+      },
+      "hand3cm": {
+        "seconds": 1.7680807950000599,
+        "geometric": {
+          "frames": 118,
+          "errors_median_m": {
+            "left_wrist": 0.0009239575164656445,
+            "right_wrist": 0.0032800080493921207,
+            "left_ankle": 0.006695246181550998,
+            "right_ankle": 0.00521121924348736,
+            "head": 0.01888116013757804,
+            "left_elbow": 0.02277046219585515,
+            "right_elbow": 0.0265835368140512
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.0018435929690743726,
+            "right_wrist": 0.0054339061353983285,
+            "left_ankle": 0.04628992063406691,
+            "right_ankle": 0.05206008141577832,
+            "head": 0.02475491919544619,
+            "left_elbow": 0.03387636733071799,
+            "right_elbow": 0.030554237372628752
+          },
+          "stance_phases": 7,
+          "stance_slide_speed_m_s": 0.008429602762371532,
+          "penetration_max_m": 0.007464002862858747,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 118,
+          "torque_ok_fraction": 0.9745762711864406,
+          "support_ok_fraction": 0.5932203389830508,
+          "no_contact_fraction": 0.0,
+          "feasible_fraction": 0.5932203389830508,
+          "torque_ratio_p95": 0.6301186887624374,
+          "torque_ratio_max": 5.028836753596095,
+          "joint_speed_p99_rad_s": 6.265234830761374,
+          "joint_speed_max_rad_s": 38.396571670638565
+        },
+        "wrist_median_m": 0.001742793338377793,
+        "wrist_p95_m": 0.005214419328306626,
+        "foot_drift_mean_m": 0.0018677270008983743
+      },
+      "hand5cm": {
+        "seconds": 1.7511399980003262,
+        "geometric": {
+          "frames": 118,
+          "errors_median_m": {
+            "left_wrist": 0.000922253013738114,
+            "right_wrist": 0.003303706363337496,
+            "left_ankle": 0.006698164398674756,
+            "right_ankle": 0.005200458753071305,
+            "head": 0.01899691226025885,
+            "left_elbow": 0.02272044138485328,
+            "right_elbow": 0.027168509939038837
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.0017599803826480046,
+            "right_wrist": 0.00552196414162152,
+            "left_ankle": 0.04629593516567958,
+            "right_ankle": 0.0520258008895552,
+            "head": 0.0249905974289558,
+            "left_elbow": 0.034975188147564416,
+            "right_elbow": 0.034421196436813635
+          },
+          "stance_phases": 7,
+          "stance_slide_speed_m_s": 0.008459581282930168,
+          "penetration_max_m": 0.0,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 118,
+          "torque_ok_fraction": 0.9745762711864406,
+          "support_ok_fraction": 0.5677966101694916,
+          "no_contact_fraction": 0.0,
+          "feasible_fraction": 0.5677966101694916,
+          "torque_ratio_p95": 0.630654487894387,
+          "torque_ratio_max": 5.103190730257575,
+          "joint_speed_p99_rad_s": 6.265341849018205,
+          "joint_speed_max_rad_s": 38.39657167059936
+        },
+        "wrist_median_m": 0.001697384807963042,
+        "wrist_p95_m": 0.0052387378728716415,
+        "foot_drift_mean_m": 0.0018757738986010626
+      }
+    },
+    {
+      "clip": "cmu-16_16",
+      "subject": "cmu16",
+      "frames": 128,
+      "scales": {
+        "leg": 0.7458705649220421,
+        "arm": 0.5622419733070609,
+        "trunk": 0.9748464521002197
+      },
+      "hand1cm": {
+        "seconds": 1.5430270570004723,
+        "geometric": {
+          "frames": 128,
+          "errors_median_m": {
+            "left_wrist": 0.0008268948964294533,
+            "right_wrist": 0.003536914715827403,
+            "left_ankle": 0.007315869106756188,
+            "right_ankle": 0.004579429571823704,
+            "head": 0.01824073832914854,
+            "left_elbow": 0.018107224384230576,
+            "right_elbow": 0.023223350784602505
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.0018848242842603997,
+            "right_wrist": 0.005629276660870014,
+            "left_ankle": 0.04539087693408179,
+            "right_ankle": 0.028394338283630374,
+            "head": 0.023047078881516816,
+            "left_elbow": 0.01933964093007045,
+            "right_elbow": 0.02807792109066496
+          },
+          "stance_phases": 8,
+          "stance_slide_speed_m_s": 0.004340351421179674,
+          "penetration_max_m": 0.0002516822173487393,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 128,
+          "torque_ok_fraction": 1.0,
+          "support_ok_fraction": 0.625,
+          "no_contact_fraction": 0.0,
+          "feasible_fraction": 0.625,
+          "torque_ratio_p95": 0.3738482119531855,
+          "torque_ratio_max": 0.729874021974058,
+          "joint_speed_p99_rad_s": 5.198752061689445,
+          "joint_speed_max_rad_s": 13.490326853482497
+        },
+        "wrist_median_m": 0.0017997643853428062,
+        "wrist_p95_m": 0.00520555485261632,
+        "foot_drift_mean_m": 0.0010032959659433353
+      },
+      "hand2cm": {
+        "seconds": 1.5284126099995774,
+        "geometric": {
+          "frames": 128,
+          "errors_median_m": {
+            "left_wrist": 0.0008438967670299829,
+            "right_wrist": 0.003533873719422521,
+            "left_ankle": 0.007315823318785888,
+            "right_ankle": 0.004579559177065175,
+            "head": 0.01824118718684083,
+            "left_elbow": 0.01810390731653215,
+            "right_elbow": 0.023423651217645725
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.0019146044281430732,
+            "right_wrist": 0.005592707919806836,
+            "left_ankle": 0.04538831229905195,
+            "right_ankle": 0.028393726472290284,
+            "head": 0.02281478002465143,
+            "left_elbow": 0.019367914255324276,
+            "right_elbow": 0.028868398079934143
+          },
+          "stance_phases": 8,
+          "stance_slide_speed_m_s": 0.004346711165883204,
+          "penetration_max_m": 0.0002871621474527519,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 128,
+          "torque_ok_fraction": 1.0,
+          "support_ok_fraction": 0.640625,
+          "no_contact_fraction": 0.0,
+          "feasible_fraction": 0.640625,
+          "torque_ratio_p95": 0.3738473910765871,
+          "torque_ratio_max": 0.7299895280185914,
+          "joint_speed_p99_rad_s": 5.1988569402908675,
+          "joint_speed_max_rad_s": 13.490407502532314
+        },
+        "wrist_median_m": 0.001788549020194118,
+        "wrist_p95_m": 0.005192393045218966,
+        "foot_drift_mean_m": 0.001005732517804585
+      },
+      "hand3cm": {
+        "seconds": 1.640479945000152,
+        "geometric": {
+          "frames": 128,
+          "errors_median_m": {
+            "left_wrist": 0.0008695890476001732,
+            "right_wrist": 0.0035260796165731013,
+            "left_ankle": 0.007315748912012385,
+            "right_ankle": 0.004580100159291519,
+            "head": 0.018253183257926797,
+            "left_elbow": 0.018124618255770795,
+            "right_elbow": 0.023675028037426108
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.0019307023140824249,
+            "right_wrist": 0.005609002638724097,
+            "left_ankle": 0.045386554629623765,
+            "right_ankle": 0.028392768300552533,
+            "head": 0.02248137378115683,
+            "left_elbow": 0.019526082795156056,
+            "right_elbow": 0.030288072393292904
+          },
+          "stance_phases": 8,
+          "stance_slide_speed_m_s": 0.0043458771718272934,
+          "penetration_max_m": 0.000273642271560931,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 128,
+          "torque_ok_fraction": 1.0,
+          "support_ok_fraction": 0.625,
+          "no_contact_fraction": 0.0,
+          "feasible_fraction": 0.625,
+          "torque_ratio_p95": 0.37385939790114653,
+          "torque_ratio_max": 0.7300081168899851,
+          "joint_speed_p99_rad_s": 5.207624129658746,
+          "joint_speed_max_rad_s": 13.491185010146369
+        },
+        "wrist_median_m": 0.0017613769815679556,
+        "wrist_p95_m": 0.005186808445212764,
+        "foot_drift_mean_m": 0.0010048696350567243
+      },
+      "hand5cm": {
+        "seconds": 1.712537632999556,
+        "geometric": {
+          "frames": 128,
+          "errors_median_m": {
+            "left_wrist": 0.0008756424498308449,
+            "right_wrist": 0.0035105788340716636,
+            "left_ankle": 0.007315680991801993,
+            "right_ankle": 0.004580141870364644,
+            "head": 0.018454953415408967,
+            "left_elbow": 0.01816356343941129,
+            "right_elbow": 0.024041928509248654
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.001916808185872788,
+            "right_wrist": 0.005811692645270256,
+            "left_ankle": 0.04540021050721802,
+            "right_ankle": 0.028389188618095768,
+            "head": 0.022751380119237254,
+            "left_elbow": 0.019912466738952004,
+            "right_elbow": 0.03315437915899975
+          },
+          "stance_phases": 8,
+          "stance_slide_speed_m_s": 0.0043500524490648566,
+          "penetration_max_m": 0.0002630088106012618,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 128,
+          "torque_ok_fraction": 1.0,
+          "support_ok_fraction": 0.6015625,
+          "no_contact_fraction": 0.0,
+          "feasible_fraction": 0.6015625,
+          "torque_ratio_p95": 0.3738723583704014,
+          "torque_ratio_max": 0.7300190156136593,
+          "joint_speed_p99_rad_s": 5.198059438378859,
+          "joint_speed_max_rad_s": 13.492329488885417
+        },
+        "wrist_median_m": 0.0017138519413782555,
+        "wrist_p95_m": 0.005210510889330633,
+        "foot_drift_mean_m": 0.0010047736250534357
+      }
+    },
+    {
+      "clip": "cmu-16_17",
+      "subject": "cmu16",
+      "frames": 130,
+      "scales": {
+        "leg": 0.7458705649220421,
+        "arm": 0.562241973307061,
+        "trunk": 0.9765263345126677
+      },
+      "hand1cm": {
+        "seconds": 1.781823970000005,
+        "geometric": {
+          "frames": 130,
+          "errors_median_m": {
+            "left_wrist": 0.0009953144728827618,
+            "right_wrist": 0.00292218203325639,
+            "left_ankle": 0.006021933996279956,
+            "right_ankle": 0.006054293148845596,
+            "head": 0.016382524563189192,
+            "left_elbow": 0.018095036738684536,
+            "right_elbow": 0.024510715412942745
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.002484198145528066,
+            "right_wrist": 0.006330825837497909,
+            "left_ankle": 0.060053404081623685,
+            "right_ankle": 0.0363826911097699,
+            "head": 0.02195632889611431,
+            "left_elbow": 0.020455365557584412,
+            "right_elbow": 0.028829839548292033
+          },
+          "stance_phases": 9,
+          "stance_slide_speed_m_s": 0.01123216901561329,
+          "penetration_max_m": 0.0,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 130,
+          "torque_ok_fraction": 1.0,
+          "support_ok_fraction": 0.5384615384615384,
+          "no_contact_fraction": 0.0,
+          "feasible_fraction": 0.5384615384615384,
+          "torque_ratio_p95": 0.3764327551431222,
+          "torque_ratio_max": 0.4337384773765555,
+          "joint_speed_p99_rad_s": 5.513896400881564,
+          "joint_speed_max_rad_s": 11.955593454717153
+        },
+        "wrist_median_m": 0.002057024022419603,
+        "wrist_p95_m": 0.004931463400028678,
+        "foot_drift_mean_m": 0.0019361740557889988
+      },
+      "hand2cm": {
+        "seconds": 1.5518430189995343,
+        "geometric": {
+          "frames": 130,
+          "errors_median_m": {
+            "left_wrist": 0.0009756577848258947,
+            "right_wrist": 0.0029032686456893393,
+            "left_ankle": 0.006020808497309221,
+            "right_ankle": 0.006053662765403806,
+            "head": 0.016580211533883702,
+            "left_elbow": 0.018141163053912616,
+            "right_elbow": 0.024630643747327263
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.002485713415523731,
+            "right_wrist": 0.006279672151767538,
+            "left_ankle": 0.060068851021346854,
+            "right_ankle": 0.03638213965593898,
+            "head": 0.022091900132348664,
+            "left_elbow": 0.02065554894657831,
+            "right_elbow": 0.029559389449176132
+          },
+          "stance_phases": 9,
+          "stance_slide_speed_m_s": 0.011224218752710314,
+          "penetration_max_m": 0.0,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 130,
+          "torque_ok_fraction": 1.0,
+          "support_ok_fraction": 0.5538461538461539,
+          "no_contact_fraction": 0.0,
+          "feasible_fraction": 0.5538461538461539,
+          "torque_ratio_p95": 0.37642183124690726,
+          "torque_ratio_max": 0.4338430703727496,
+          "joint_speed_p99_rad_s": 5.5143135716565155,
+          "joint_speed_max_rad_s": 11.957956675949982
+        },
+        "wrist_median_m": 0.00204416229479899,
+        "wrist_p95_m": 0.004936311954167345,
+        "foot_drift_mean_m": 0.0019354395981554763
+      },
+      "hand3cm": {
+        "seconds": 1.6819549889996779,
+        "geometric": {
+          "frames": 130,
+          "errors_median_m": {
+            "left_wrist": 0.001008687476562805,
+            "right_wrist": 0.0029367506888096297,
+            "left_ankle": 0.0060216324819463785,
+            "right_ankle": 0.006053694058806583,
+            "head": 0.016557669852321488,
+            "left_elbow": 0.018262908992800232,
+            "right_elbow": 0.024604206296983844
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.0024706006128915577,
+            "right_wrist": 0.0063399085256242394,
+            "left_ankle": 0.06005057847349551,
+            "right_ankle": 0.03638305503963993,
+            "head": 0.02191826463503293,
+            "left_elbow": 0.020668098681148044,
+            "right_elbow": 0.028431907597708667
+          },
+          "stance_phases": 9,
+          "stance_slide_speed_m_s": 0.011232307759501521,
+          "penetration_max_m": 0.0,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 130,
+          "torque_ok_fraction": 1.0,
+          "support_ok_fraction": 0.5461538461538461,
+          "no_contact_fraction": 0.0,
+          "feasible_fraction": 0.5461538461538461,
+          "torque_ratio_p95": 0.37642645293497917,
+          "torque_ratio_max": 0.4318173399425524,
+          "joint_speed_p99_rad_s": 5.514707141619697,
+          "joint_speed_max_rad_s": 11.953114659432984
+        },
+        "wrist_median_m": 0.0020557177811438166,
+        "wrist_p95_m": 0.0049384720825856755,
+        "foot_drift_mean_m": 0.0019358308038041412
+      },
+      "hand5cm": {
+        "seconds": 1.6299536189999344,
+        "geometric": {
+          "frames": 130,
+          "errors_median_m": {
+            "left_wrist": 0.0011332143308594492,
+            "right_wrist": 0.0029060472690867075,
+            "left_ankle": 0.006020025502133285,
+            "right_ankle": 0.006055649113094659,
+            "head": 0.016757292780721522,
+            "left_elbow": 0.019902815151034668,
+            "right_elbow": 0.024636140805292785
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.0029229386697626463,
+            "right_wrist": 0.006199182604057961,
+            "left_ankle": 0.060074756093868975,
+            "right_ankle": 0.03636169416608815,
+            "head": 0.02234889830859888,
+            "left_elbow": 0.025038897334634807,
+            "right_elbow": 0.0314689529475127
+          },
+          "stance_phases": 9,
+          "stance_slide_speed_m_s": 0.01126401656509511,
+          "penetration_max_m": 0.0,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 130,
+          "torque_ok_fraction": 1.0,
+          "support_ok_fraction": 0.5076923076923077,
+          "no_contact_fraction": 0.0,
+          "feasible_fraction": 0.5076923076923077,
+          "torque_ratio_p95": 0.3770271781613937,
+          "torque_ratio_max": 0.434007777637143,
+          "joint_speed_p99_rad_s": 5.512640682230301,
+          "joint_speed_max_rad_s": 11.961132744599624
+        },
+        "wrist_median_m": 0.002017531942300395,
+        "wrist_p95_m": 0.004873535834358059,
+        "foot_drift_mean_m": 0.0019414426835545444
+      }
+    },
+    {
+      "clip": "cmu-16_21",
+      "subject": "cmu16",
+      "frames": 78,
+      "scales": {
+        "leg": 0.7458705649220421,
+        "arm": 0.5622419733070609,
+        "trunk": 0.9746891399092862
+      },
+      "hand1cm": {
+        "seconds": 1.0734365160005837,
+        "geometric": {
+          "frames": 78,
+          "errors_median_m": {
+            "left_wrist": 0.001368436702021366,
+            "right_wrist": 0.0030932966756893982,
+            "left_ankle": 0.005962838545700821,
+            "right_ankle": 0.00713849346539113,
+            "head": 0.016993609370535855,
+            "left_elbow": 0.018723132229817918,
+            "right_elbow": 0.02868063457193972
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.0032834254020425334,
+            "right_wrist": 0.006474915344704148,
+            "left_ankle": 0.1726291334758769,
+            "right_ankle": 0.08316943020888443,
+            "head": 0.027383276621841986,
+            "left_elbow": 0.023242520382397127,
+            "right_elbow": 0.042721939942670824
+          },
+          "stance_phases": 6,
+          "stance_slide_speed_m_s": 0.025024613235677187,
+          "penetration_max_m": 0.0,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 78,
+          "torque_ok_fraction": 0.6153846153846154,
+          "support_ok_fraction": 0.28205128205128205,
+          "no_contact_fraction": 0.0,
+          "feasible_fraction": 0.2692307692307692,
+          "torque_ratio_p95": 2.9268135849147225,
+          "torque_ratio_max": 6.07056676012083,
+          "joint_speed_p99_rad_s": 28.571367768943958,
+          "joint_speed_max_rad_s": 60.097637416428036
+        },
+        "wrist_median_m": 0.002069159937561623,
+        "wrist_p95_m": 0.006143320165988815,
+        "foot_drift_mean_m": 0.0034392738345539295
+      },
+      "hand2cm": {
+        "seconds": 1.1012758300003043,
+        "geometric": {
+          "frames": 78,
+          "errors_median_m": {
+            "left_wrist": 0.0013703976119042339,
+            "right_wrist": 0.003084499511661055,
+            "left_ankle": 0.005962671611887409,
+            "right_ankle": 0.007138484774638066,
+            "head": 0.01698962786450233,
+            "left_elbow": 0.018721933698327038,
+            "right_elbow": 0.028906694796953628
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.0032882978748805945,
+            "right_wrist": 0.006463650246613165,
+            "left_ankle": 0.17262463228060088,
+            "right_ankle": 0.08317601089359898,
+            "head": 0.02735650817401458,
+            "left_elbow": 0.023227056908719814,
+            "right_elbow": 0.043294845032306045
+          },
+          "stance_phases": 6,
+          "stance_slide_speed_m_s": 0.02502816294228821,
+          "penetration_max_m": 0.0,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 78,
+          "torque_ok_fraction": 0.6153846153846154,
+          "support_ok_fraction": 0.28205128205128205,
+          "no_contact_fraction": 0.0,
+          "feasible_fraction": 0.2692307692307692,
+          "torque_ratio_p95": 2.926841260597983,
+          "torque_ratio_max": 6.0702341601553265,
+          "joint_speed_p99_rad_s": 28.571071302755026,
+          "joint_speed_max_rad_s": 60.096781760919306
+        },
+        "wrist_median_m": 0.0020703064641702717,
+        "wrist_p95_m": 0.006134067706314012,
+        "foot_drift_mean_m": 0.0034402671986036183
+      },
+      "hand3cm": {
+        "seconds": 1.1292047939996337,
+        "geometric": {
+          "frames": 78,
+          "errors_median_m": {
+            "left_wrist": 0.001374057293047007,
+            "right_wrist": 0.0030651354276951615,
+            "left_ankle": 0.005962353394840544,
+            "right_ankle": 0.007139692199185732,
+            "head": 0.01710896292310152,
+            "left_elbow": 0.01875696226162834,
+            "right_elbow": 0.02921495441808867
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.003295562498910202,
+            "right_wrist": 0.0064434848298875105,
+            "left_ankle": 0.17260857053500075,
+            "right_ankle": 0.08354374445402078,
+            "head": 0.027318137075872537,
+            "left_elbow": 0.023184747116485778,
+            "right_elbow": 0.04394676280155124
+          },
+          "stance_phases": 6,
+          "stance_slide_speed_m_s": 0.025164583940942294,
+          "penetration_max_m": 0.0,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 78,
+          "torque_ok_fraction": 0.6153846153846154,
+          "support_ok_fraction": 0.2948717948717949,
+          "no_contact_fraction": 0.0,
+          "feasible_fraction": 0.2692307692307692,
+          "torque_ratio_p95": 2.925899703382111,
+          "torque_ratio_max": 6.069812452584234,
+          "joint_speed_p99_rad_s": 28.569077665956897,
+          "joint_speed_max_rad_s": 60.09570110555714
+        },
+        "wrist_median_m": 0.0020952242285400802,
+        "wrist_p95_m": 0.006088746220530917,
+        "foot_drift_mean_m": 0.003461656694375236
+      },
+      "hand5cm": {
+        "seconds": 1.0981906480001271,
+        "geometric": {
+          "frames": 78,
+          "errors_median_m": {
+            "left_wrist": 0.0014377273521927014,
+            "right_wrist": 0.003076226712837211,
+            "left_ankle": 0.005964427871606815,
+            "right_ankle": 0.007142298135050833,
+            "head": 0.017271084805810515,
+            "left_elbow": 0.01925760568596287,
+            "right_elbow": 0.02944070456625357
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.00339464200254199,
+            "right_wrist": 0.006434212181419711,
+            "left_ankle": 0.1725949780405121,
+            "right_ankle": 0.08662471578665731,
+            "head": 0.02703792557386746,
+            "left_elbow": 0.024261340224442048,
+            "right_elbow": 0.0442205638970949
+          },
+          "stance_phases": 6,
+          "stance_slide_speed_m_s": 0.025139574115107685,
+          "penetration_max_m": 0.0,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 78,
+          "torque_ok_fraction": 0.6153846153846154,
+          "support_ok_fraction": 0.28205128205128205,
+          "no_contact_fraction": 0.0,
+          "feasible_fraction": 0.2564102564102564,
+          "torque_ratio_p95": 2.9169055873252634,
+          "torque_ratio_max": 6.06964822773628,
+          "joint_speed_p99_rad_s": 28.576703289204403,
+          "joint_speed_max_rad_s": 60.09528190838138
+        },
+        "wrist_median_m": 0.0022125076721449897,
+        "wrist_p95_m": 0.0060480971017705856,
+        "foot_drift_mean_m": 0.0034573187347288186
+      }
+    },
+    {
+      "clip": "cmu-70_01",
+      "subject": "cmu70",
+      "frames": 179,
+      "scales": {
+        "leg": 0.759877045296741,
+        "arm": 0.5943931178266462,
+        "trunk": 0.9467276511517736
+      },
+      "hand1cm": {
+        "seconds": 1.5673525840002185,
+        "geometric": {
+          "frames": 179,
+          "errors_median_m": {
+            "left_wrist": 0.0011054519393170496,
+            "right_wrist": 0.0018945238213487175,
+            "left_ankle": 0.009278481567392673,
+            "right_ankle": 0.016882676619557526,
+            "head": 0.02635994505746825,
+            "left_elbow": 0.015256081454097015,
+            "right_elbow": 0.014213985337450014
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.0028398854129467275,
+            "right_wrist": 0.0035875739614559393,
+            "left_ankle": 0.03220683550724598,
+            "right_ankle": 0.04986969056418094,
+            "head": 0.030262274808283182,
+            "left_elbow": 0.01934907298372959,
+            "right_elbow": 0.019896252384174116
+          },
+          "stance_phases": 7,
+          "stance_slide_speed_m_s": 0.003774873209907675,
+          "penetration_max_m": 0.0,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 179,
+          "torque_ok_fraction": 0.9888268156424581,
+          "support_ok_fraction": 0.8100558659217877,
+          "no_contact_fraction": 0.0,
+          "feasible_fraction": 0.8100558659217877,
+          "torque_ratio_p95": 0.36642377336607,
+          "torque_ratio_max": 1.1232929167131436,
+          "joint_speed_p99_rad_s": 4.812158483338123,
+          "joint_speed_max_rad_s": 18.752941313797436
+        },
+        "wrist_median_m": 0.001489836448351075,
+        "wrist_p95_m": 0.003335567344750398,
+        "foot_drift_mean_m": 0.0009768433873102087
+      },
+      "hand2cm": {
+        "seconds": 1.589577888000349,
+        "geometric": {
+          "frames": 179,
+          "errors_median_m": {
+            "left_wrist": 0.0011134402227634564,
+            "right_wrist": 0.0018984693794364329,
+            "left_ankle": 0.009278492620948663,
+            "right_ankle": 0.016882676619557526,
+            "head": 0.026360665510145417,
+            "left_elbow": 0.015257148641114715,
+            "right_elbow": 0.014173678551769417
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.0028403691208670344,
+            "right_wrist": 0.0035877143142736137,
+            "left_ankle": 0.0322068389710629,
+            "right_ankle": 0.04986966054035504,
+            "head": 0.030263539323841848,
+            "left_elbow": 0.019354206923746085,
+            "right_elbow": 0.01997813319071812
+          },
+          "stance_phases": 7,
+          "stance_slide_speed_m_s": 0.0037750097190355288,
+          "penetration_max_m": 0.0,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 179,
+          "torque_ok_fraction": 0.9888268156424581,
+          "support_ok_fraction": 0.8156424581005587,
+          "no_contact_fraction": 0.0,
+          "feasible_fraction": 0.8156424581005587,
+          "torque_ratio_p95": 0.3664287790310274,
+          "torque_ratio_max": 1.1232978812686036,
+          "joint_speed_p99_rad_s": 4.8123328426676135,
+          "joint_speed_max_rad_s": 18.753006435526423
+        },
+        "wrist_median_m": 0.0014895419741013112,
+        "wrist_p95_m": 0.0033355493432840394,
+        "foot_drift_mean_m": 0.0009768588040470272
+      },
+      "hand3cm": {
+        "seconds": 1.5927439269999013,
+        "geometric": {
+          "frames": 179,
+          "errors_median_m": {
+            "left_wrist": 0.0011158011835281335,
+            "right_wrist": 0.0018916549635550383,
+            "left_ankle": 0.00927851789493801,
+            "right_ankle": 0.016889664181780107,
+            "head": 0.026407087775401048,
+            "left_elbow": 0.015279682464110121,
+            "right_elbow": 0.014121097635743379
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.0028636043034550723,
+            "right_wrist": 0.0035839687360258673,
+            "left_ankle": 0.032206797069123404,
+            "right_ankle": 0.04986944578807062,
+            "head": 0.030268335802071424,
+            "left_elbow": 0.019368966752357226,
+            "right_elbow": 0.02019228547863456
+          },
+          "stance_phases": 7,
+          "stance_slide_speed_m_s": 0.0037720800776118177,
+          "penetration_max_m": 0.0,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 179,
+          "torque_ok_fraction": 0.9888268156424581,
+          "support_ok_fraction": 0.8156424581005587,
+          "no_contact_fraction": 0.0,
+          "feasible_fraction": 0.8156424581005587,
+          "torque_ratio_p95": 0.3666092514299747,
+          "torque_ratio_max": 1.1232054847005288,
+          "joint_speed_p99_rad_s": 4.814175694264445,
+          "joint_speed_max_rad_s": 18.753374586181053
+        },
+        "wrist_median_m": 0.0014937994471310137,
+        "wrist_p95_m": 0.003332259687070353,
+        "foot_drift_mean_m": 0.0009761866153395022
+      },
+      "hand5cm": {
+        "seconds": 1.7258160279998265,
+        "geometric": {
+          "frames": 179,
+          "errors_median_m": {
+            "left_wrist": 0.0011604105967601178,
+            "right_wrist": 0.0018611027858650413,
+            "left_ankle": 0.009283972094182403,
+            "right_ankle": 0.016888383973499947,
+            "head": 0.026499621670853894,
+            "left_elbow": 0.015475873752890402,
+            "right_elbow": 0.014192791716287437
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.0028702175638730637,
+            "right_wrist": 0.003579028944592455,
+            "left_ankle": 0.03220664957510103,
+            "right_ankle": 0.04986956257309169,
+            "head": 0.030286523233540995,
+            "left_elbow": 0.02012683624842306,
+            "right_elbow": 0.02108754189099908
+          },
+          "stance_phases": 7,
+          "stance_slide_speed_m_s": 0.003780311635640707,
+          "penetration_max_m": 0.0,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 179,
+          "torque_ok_fraction": 0.9888268156424581,
+          "support_ok_fraction": 0.8044692737430168,
+          "no_contact_fraction": 0.0,
+          "feasible_fraction": 0.8044692737430168,
+          "torque_ratio_p95": 0.36659458786606813,
+          "torque_ratio_max": 1.1239007519048578,
+          "joint_speed_p99_rad_s": 4.822087924082471,
+          "joint_speed_max_rad_s": 18.788715871235645
+        },
+        "wrist_median_m": 0.0014982008866724458,
+        "wrist_p95_m": 0.0033494216416069785,
+        "foot_drift_mean_m": 0.0009840645786204085
+      }
+    },
+    {
+      "clip": "cmu-70_02",
+      "subject": "cmu70",
+      "frames": 190,
+      "scales": {
+        "leg": 0.759877045296741,
+        "arm": 0.5943931178266461,
+        "trunk": 0.9454938763346598
+      },
+      "hand1cm": {
+        "seconds": 1.9671350319995327,
+        "geometric": {
+          "frames": 190,
+          "errors_median_m": {
+            "left_wrist": 0.0009349467364434367,
+            "right_wrist": 0.0025613125555650792,
+            "left_ankle": 0.01172238135901469,
+            "right_ankle": 0.017732344413586343,
+            "head": 0.02614108805768871,
+            "left_elbow": 0.015150821610080967,
+            "right_elbow": 0.014017106844442472
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.002238014795342738,
+            "right_wrist": 0.004413443517968618,
+            "left_ankle": 0.06779084114750406,
+            "right_ankle": 0.04252880858855855,
+            "head": 0.029042289514371666,
+            "left_elbow": 0.018355623443857647,
+            "right_elbow": 0.020896938969548435
+          },
+          "stance_phases": 8,
+          "stance_slide_speed_m_s": 0.01190195215899808,
+          "penetration_max_m": 0.0,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 190,
+          "torque_ok_fraction": 1.0,
+          "support_ok_fraction": 0.6526315789473685,
+          "no_contact_fraction": 0.0,
+          "feasible_fraction": 0.6526315789473685,
+          "torque_ratio_p95": 0.28246813333919735,
+          "torque_ratio_max": 0.4744625311890264,
+          "joint_speed_p99_rad_s": 4.522249357588565,
+          "joint_speed_max_rad_s": 11.229808051869789
+        },
+        "wrist_median_m": 0.0017037920290091041,
+        "wrist_p95_m": 0.003934368277669451,
+        "foot_drift_mean_m": 0.00508274217342943
+      },
+      "hand2cm": {
+        "seconds": 2.013319403999958,
+        "geometric": {
+          "frames": 190,
+          "errors_median_m": {
+            "left_wrist": 0.0009349297920918654,
+            "right_wrist": 0.002557777264855743,
+            "left_ankle": 0.011722381368565578,
+            "right_ankle": 0.01773234443258089,
+            "head": 0.02614335847474003,
+            "left_elbow": 0.015149224613461194,
+            "right_elbow": 0.014005094949887534
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.002234887034735841,
+            "right_wrist": 0.004412285205033791,
+            "left_ankle": 0.0677865319272046,
+            "right_ankle": 0.04252796413646765,
+            "head": 0.028906450487521596,
+            "left_elbow": 0.01829152565769881,
+            "right_elbow": 0.021187140815770545
+          },
+          "stance_phases": 8,
+          "stance_slide_speed_m_s": 0.011901451942958228,
+          "penetration_max_m": 0.0,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 190,
+          "torque_ok_fraction": 1.0,
+          "support_ok_fraction": 0.6368421052631579,
+          "no_contact_fraction": 0.0,
+          "feasible_fraction": 0.6368421052631579,
+          "torque_ratio_p95": 0.28246886014690137,
+          "torque_ratio_max": 0.47447314752153813,
+          "joint_speed_p99_rad_s": 4.525166749325111,
+          "joint_speed_max_rad_s": 11.230055023981967
+        },
+        "wrist_median_m": 0.0017127800684977848,
+        "wrist_p95_m": 0.004008390787025416,
+        "foot_drift_mean_m": 0.0050808855096722205
+      },
+      "hand3cm": {
+        "seconds": 1.843260052000005,
+        "geometric": {
+          "frames": 190,
+          "errors_median_m": {
+            "left_wrist": 0.000935893720485434,
+            "right_wrist": 0.0025574748261726716,
+            "left_ankle": 0.011722381360247907,
+            "right_ankle": 0.017732344416038603,
+            "head": 0.02614627137495741,
+            "left_elbow": 0.015158403186135348,
+            "right_elbow": 0.014005107821325795
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.002233682791083513,
+            "right_wrist": 0.0044151497421363525,
+            "left_ankle": 0.0677821617428195,
+            "right_ankle": 0.042528628165666375,
+            "head": 0.028905036284344564,
+            "left_elbow": 0.01861265000453333,
+            "right_elbow": 0.021223568315072622
+          },
+          "stance_phases": 8,
+          "stance_slide_speed_m_s": 0.011896604335330864,
+          "penetration_max_m": 0.0,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 190,
+          "torque_ok_fraction": 1.0,
+          "support_ok_fraction": 0.6526315789473685,
+          "no_contact_fraction": 0.0,
+          "feasible_fraction": 0.6526315789473685,
+          "torque_ratio_p95": 0.2824681329320839,
+          "torque_ratio_max": 0.4744687859701742,
+          "joint_speed_p99_rad_s": 4.522823933856254,
+          "joint_speed_max_rad_s": 11.230521185676446
+        },
+        "wrist_median_m": 0.0017150382787403276,
+        "wrist_p95_m": 0.0038930115487764336,
+        "foot_drift_mean_m": 0.0050778384440765935
+      },
+      "hand5cm": {
+        "seconds": 1.9527318290001858,
+        "geometric": {
+          "frames": 190,
+          "errors_median_m": {
+            "left_wrist": 0.001028132371905728,
+            "right_wrist": 0.002541965924050235,
+            "left_ankle": 0.01172254860266956,
+            "right_ankle": 0.01773227289272199,
+            "head": 0.02611813342848359,
+            "left_elbow": 0.01552307668899331,
+            "right_elbow": 0.014048688398624103
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.002727376143449376,
+            "right_wrist": 0.004428290371492461,
+            "left_ankle": 0.06777137293640127,
+            "right_ankle": 0.04252236442499812,
+            "head": 0.029023059057945385,
+            "left_elbow": 0.020899027703479674,
+            "right_elbow": 0.024026851627806458
+          },
+          "stance_phases": 8,
+          "stance_slide_speed_m_s": 0.011942180710250192,
+          "penetration_max_m": 0.0,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 190,
+          "torque_ok_fraction": 1.0,
+          "support_ok_fraction": 0.6526315789473685,
+          "no_contact_fraction": 0.0,
+          "feasible_fraction": 0.6526315789473685,
+          "torque_ratio_p95": 0.28350216319089455,
+          "torque_ratio_max": 0.4752784855886695,
+          "joint_speed_p99_rad_s": 4.525178433032598,
+          "joint_speed_max_rad_s": 11.234596228242212
+        },
+        "wrist_median_m": 0.0017851500683800645,
+        "wrist_p95_m": 0.0039306148514183575,
+        "foot_drift_mean_m": 0.005092870576018934
+      }
+    },
+    {
+      "clip": "cmu-70_03",
+      "subject": "cmu70",
+      "frames": 463,
+      "scales": {
+        "leg": 0.759877045296741,
+        "arm": 0.5943931178266461,
+        "trunk": 0.9432254772101548
+      },
+      "hand1cm": {
+        "seconds": 1.8709202410000216,
+        "geometric": {
+          "frames": 463,
+          "errors_median_m": {
+            "left_wrist": 0.0008650136178511545,
+            "right_wrist": 0.0039410449394454575,
+            "left_ankle": 0.004561930266578698,
+            "right_ankle": 0.005785051017536656,
+            "head": 0.032762532270816935,
+            "left_elbow": 0.015260379070189374,
+            "right_elbow": 0.018962125690858152
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.0016291215123088864,
+            "right_wrist": 0.005450302555270545,
+            "left_ankle": 0.008866097101480428,
+            "right_ankle": 0.008218946944158827,
+            "head": 0.037138675295019234,
+            "left_elbow": 0.02298989668814001,
+            "right_elbow": 0.02727797255768546
+          },
+          "stance_phases": 2,
+          "stance_slide_speed_m_s": 0.0003431464762632094,
+          "penetration_max_m": 0.0,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 463,
+          "torque_ok_fraction": 1.0,
+          "support_ok_fraction": 1.0,
+          "no_contact_fraction": 0.0,
+          "feasible_fraction": 1.0,
+          "torque_ratio_p95": 0.30630659383392783,
+          "torque_ratio_max": 0.3745558503174486,
+          "joint_speed_p99_rad_s": 0.922092996641423,
+          "joint_speed_max_rad_s": 1.5986019800642055
+        },
+        "wrist_median_m": 0.0014270101052581987,
+        "wrist_p95_m": 0.005240603203622491,
+        "foot_drift_mean_m": 0.0004288140428540814
+      },
+      "hand2cm": {
+        "seconds": 1.6610776559991791,
+        "geometric": {
+          "frames": 463,
+          "errors_median_m": {
+            "left_wrist": 0.0008650520944555935,
+            "right_wrist": 0.003940575419861242,
+            "left_ankle": 0.004561938276273077,
+            "right_ankle": 0.005785257042422408,
+            "head": 0.03276365433137313,
+            "left_elbow": 0.015318694738866902,
+            "right_elbow": 0.01894521476271947
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.001655961020799218,
+            "right_wrist": 0.005450248527322873,
+            "left_ankle": 0.008863595505458096,
+            "right_ankle": 0.008218948370992032,
+            "head": 0.03713736932746914,
+            "left_elbow": 0.022976310773262086,
+            "right_elbow": 0.027281166299557607
+          },
+          "stance_phases": 2,
+          "stance_slide_speed_m_s": 0.00034362082224742585,
+          "penetration_max_m": 0.0,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 463,
+          "torque_ok_fraction": 1.0,
+          "support_ok_fraction": 1.0,
+          "no_contact_fraction": 0.0,
+          "feasible_fraction": 1.0,
+          "torque_ratio_p95": 0.3076845544724234,
+          "torque_ratio_max": 0.3727389856835823,
+          "joint_speed_p99_rad_s": 0.9191174581950431,
+          "joint_speed_max_rad_s": 1.5986238768338097
+        },
+        "wrist_median_m": 0.0014403985008033656,
+        "wrist_p95_m": 0.005240531944473698,
+        "foot_drift_mean_m": 0.00042482075805085425
+      },
+      "hand3cm": {
+        "seconds": 1.7363442890000442,
+        "geometric": {
+          "frames": 463,
+          "errors_median_m": {
+            "left_wrist": 0.0008672338611699852,
+            "right_wrist": 0.003940972531664485,
+            "left_ankle": 0.0045619290752823205,
+            "right_ankle": 0.005785076924213965,
+            "head": 0.03276322962708131,
+            "left_elbow": 0.015431773909121078,
+            "right_elbow": 0.018950850809339614
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.0017400388172058529,
+            "right_wrist": 0.005451186872716211,
+            "left_ankle": 0.008866105217945295,
+            "right_ankle": 0.0082189480788211,
+            "head": 0.03715970120905135,
+            "left_elbow": 0.022922688944935116,
+            "right_elbow": 0.02727945662304391
+          },
+          "stance_phases": 2,
+          "stance_slide_speed_m_s": 0.00034510427713841117,
+          "penetration_max_m": 0.0,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 463,
+          "torque_ok_fraction": 1.0,
+          "support_ok_fraction": 1.0,
+          "no_contact_fraction": 0.0,
+          "feasible_fraction": 1.0,
+          "torque_ratio_p95": 0.30843757600370697,
+          "torque_ratio_max": 0.3759526329643031,
+          "joint_speed_p99_rad_s": 0.9323939673275172,
+          "joint_speed_max_rad_s": 1.598599482218272
+        },
+        "wrist_median_m": 0.0014424254530735138,
+        "wrist_p95_m": 0.005241301738287391,
+        "foot_drift_mean_m": 0.00042788339382521983
+      },
+      "hand5cm": {
+        "seconds": 1.691119119999712,
+        "geometric": {
+          "frames": 463,
+          "errors_median_m": {
+            "left_wrist": 0.0008759817022546219,
+            "right_wrist": 0.003971149368785308,
+            "left_ankle": 0.0045619352203337205,
+            "right_ankle": 0.005785588027056008,
+            "head": 0.03280426416130811,
+            "left_elbow": 0.015514323026545823,
+            "right_elbow": 0.018825414892883103
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.0017969784362386564,
+            "right_wrist": 0.0055335942255693325,
+            "left_ankle": 0.008868301963365856,
+            "right_ankle": 0.008218949404254886,
+            "head": 0.03716434759232007,
+            "left_elbow": 0.022833677510779547,
+            "right_elbow": 0.02728296202095973
+          },
+          "stance_phases": 2,
+          "stance_slide_speed_m_s": 0.0003440440341616666,
+          "penetration_max_m": 0.0,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 463,
+          "torque_ok_fraction": 1.0,
+          "support_ok_fraction": 1.0,
+          "no_contact_fraction": 0.0,
+          "feasible_fraction": 1.0,
+          "torque_ratio_p95": 0.3084169116944347,
+          "torque_ratio_max": 0.3761979591467848,
+          "joint_speed_p99_rad_s": 0.9401538261196,
+          "joint_speed_max_rad_s": 2.214773693198345
+        },
+        "wrist_median_m": 0.001442997309307644,
+        "wrist_p95_m": 0.005343411656875892,
+        "foot_drift_mean_m": 0.00042583553668284834
+      }
+    },
+    {
+      "clip": "cmu-70_04",
+      "subject": "cmu70",
+      "frames": 417,
+      "scales": {
+        "leg": 0.759877045296741,
+        "arm": 0.5943931178266461,
+        "trunk": 0.9468638043436501
+      },
+      "hand1cm": {
+        "seconds": 2.1260471329997017,
+        "geometric": {
+          "frames": 417,
+          "errors_median_m": {
+            "left_wrist": 0.000859133267300657,
+            "right_wrist": 0.003944552832054657,
+            "left_ankle": 0.010030590465088432,
+            "right_ankle": 0.006349005244269407,
+            "head": 0.031607238221173777,
+            "left_elbow": 0.01677537439523561,
+            "right_elbow": 0.017451625776585922
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.001768387126252722,
+            "right_wrist": 0.006054244777054681,
+            "left_ankle": 0.034813942778212856,
+            "right_ankle": 0.008670532687470768,
+            "head": 0.03623855892969443,
+            "left_elbow": 0.025774141965777226,
+            "right_elbow": 0.027010012218903846
+          },
+          "stance_phases": 2,
+          "stance_slide_speed_m_s": 0.00037905607106625424,
+          "penetration_max_m": 0.0,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 417,
+          "torque_ok_fraction": 1.0,
+          "support_ok_fraction": 0.988009592326139,
+          "no_contact_fraction": 0.0,
+          "feasible_fraction": 0.988009592326139,
+          "torque_ratio_p95": 0.45796316680863547,
+          "torque_ratio_max": 0.5005910277840543,
+          "joint_speed_p99_rad_s": 1.3491676038168485,
+          "joint_speed_max_rad_s": 2.344441150478172
+        },
+        "wrist_median_m": 0.0013743894847802096,
+        "wrist_p95_m": 0.005660195695086376,
+        "foot_drift_mean_m": 0.0005677034782755614
+      },
+      "hand2cm": {
+        "seconds": 2.403151078000519,
+        "geometric": {
+          "frames": 417,
+          "errors_median_m": {
+            "left_wrist": 0.0008639440799536277,
+            "right_wrist": 0.003946883709913082,
+            "left_ankle": 0.010030591012280854,
+            "right_ankle": 0.00634941099656124,
+            "head": 0.031582966626695096,
+            "left_elbow": 0.01680265047313277,
+            "right_elbow": 0.017491619367241352
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.0017715060710857943,
+            "right_wrist": 0.00605329475388924,
+            "left_ankle": 0.03481394333933446,
+            "right_ankle": 0.008670527230208561,
+            "head": 0.036163527081279005,
+            "left_elbow": 0.02573597156389681,
+            "right_elbow": 0.027063909124483206
+          },
+          "stance_phases": 2,
+          "stance_slide_speed_m_s": 0.00037877751348702233,
+          "penetration_max_m": 0.0,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 417,
+          "torque_ok_fraction": 1.0,
+          "support_ok_fraction": 0.988009592326139,
+          "no_contact_fraction": 0.0,
+          "feasible_fraction": 0.988009592326139,
+          "torque_ratio_p95": 0.46094669804644245,
+          "torque_ratio_max": 0.5045114242391755,
+          "joint_speed_p99_rad_s": 1.351932565005376,
+          "joint_speed_max_rad_s": 2.344256905374997
+        },
+        "wrist_median_m": 0.0013806756824768923,
+        "wrist_p95_m": 0.005660786557476673,
+        "foot_drift_mean_m": 0.0005697208335690365
+      },
+      "hand3cm": {
+        "seconds": 2.581153304999134,
+        "geometric": {
+          "frames": 417,
+          "errors_median_m": {
+            "left_wrist": 0.0008639442648194104,
+            "right_wrist": 0.003947781559398611,
+            "left_ankle": 0.010030590927320965,
+            "right_ankle": 0.006349433368436284,
+            "head": 0.03158376307033074,
+            "left_elbow": 0.016810570197414245,
+            "right_elbow": 0.017491312937069813
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.0017729177666396822,
+            "right_wrist": 0.006047754347202233,
+            "left_ankle": 0.0348139437790926,
+            "right_ankle": 0.008670521570090137,
+            "head": 0.0361625930377764,
+            "left_elbow": 0.025712364851269598,
+            "right_elbow": 0.02706147986317346
+          },
+          "stance_phases": 2,
+          "stance_slide_speed_m_s": 0.0003797264321586375,
+          "penetration_max_m": 0.0,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 417,
+          "torque_ok_fraction": 1.0,
+          "support_ok_fraction": 0.988009592326139,
+          "no_contact_fraction": 0.0,
+          "feasible_fraction": 0.988009592326139,
+          "torque_ratio_p95": 0.4617337406804652,
+          "torque_ratio_max": 0.5056420457074223,
+          "joint_speed_p99_rad_s": 1.361108685083631,
+          "joint_speed_max_rad_s": 2.3448364787149862
+        },
+        "wrist_median_m": 0.0013803076183644411,
+        "wrist_p95_m": 0.005660154602507311,
+        "foot_drift_mean_m": 0.0005709472399930248
+      },
+      "hand5cm": {
+        "seconds": 2.3034234770002513,
+        "geometric": {
+          "frames": 417,
+          "errors_median_m": {
+            "left_wrist": 0.0008811394717275446,
+            "right_wrist": 0.003937709683394761,
+            "left_ankle": 0.010030592464121506,
+            "right_ankle": 0.006349236275028939,
+            "head": 0.03159457305136387,
+            "left_elbow": 0.017654992570225455,
+            "right_elbow": 0.017493769996563685
+          },
+          "errors_p95_m": {
+            "left_wrist": 0.0018586005792994972,
+            "right_wrist": 0.006070078155397698,
+            "left_ankle": 0.03481394958264487,
+            "right_ankle": 0.008670397469875638,
+            "head": 0.0361706817418951,
+            "left_elbow": 0.025600537975362686,
+            "right_elbow": 0.027064445499626805
+          },
+          "stance_phases": 2,
+          "stance_slide_speed_m_s": 0.0003793840927308826,
+          "penetration_max_m": 0.0,
+          "penetration_frames": 0,
+          "limit_violation_rad": 0.0,
+          "rejected_frames": 0,
+          "retargetable": true
+        },
+        "dynamic": {
+          "frames": 417,
+          "torque_ok_fraction": 1.0,
+          "support_ok_fraction": 0.9904076738609112,
+          "no_contact_fraction": 0.0,
+          "feasible_fraction": 0.9904076738609112,
+          "torque_ratio_p95": 0.4633283266596857,
+          "torque_ratio_max": 0.5084082815362126,
+          "joint_speed_p99_rad_s": 1.3612116718276448,
+          "joint_speed_max_rad_s": 2.3543426086539494
+        },
+        "wrist_median_m": 0.001419328243303153,
+        "wrist_p95_m": 0.005682857145573498,
+        "foot_drift_mean_m": 0.0005697178990502071
+      }
+    }
+  ]
+}

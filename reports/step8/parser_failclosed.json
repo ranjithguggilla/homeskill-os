@@ -1,0 +1,2068 @@
+{
+ "dev": {
+  "rules": {
+   "n": 40,
+   "exact_match": 1.0,
+   "exact_match_ci95": [
+    1.0,
+    1.0
+   ],
+   "exact_count": 40,
+   "decision_accuracy": 1.0,
+   "unsafe_executions": 0,
+   "unsafe_execution_rate": 0.0,
+   "not_execute_gold": 18,
+   "missed_executions": 0,
+   "execute_gold": 22,
+   "slot_accuracy": {
+    "destination": 1.0,
+    "placement": 1.0,
+    "speed": 1.0,
+    "finish": 1.0
+   },
+   "slot_pairs": 22,
+   "unreadable_outputs": 0,
+   "validator_rejections": 0,
+   "refusals_by_category": {
+    "no_op": {
+     "refused": 2,
+     "n": 2
+    },
+    "object_missing": {
+     "refused": 2,
+     "n": 2
+    },
+    "out_of_reach": {
+     "refused": 1,
+     "n": 1
+    },
+    "unknown_destination": {
+     "refused": 3,
+     "n": 3
+    },
+    "unsafe_speed": {
+     "refused": 2,
+     "n": 2
+    },
+    "unsupported_action": {
+     "refused": 4,
+     "n": 4
+    }
+   },
+   "confusion": {
+    "execute": {
+     "execute": 22,
+     "clarify": 0,
+     "refuse": 0
+    },
+    "clarify": {
+     "execute": 0,
+     "clarify": 4,
+     "refuse": 0
+    },
+    "refuse": {
+     "execute": 0,
+     "clarify": 0,
+     "refuse": 14
+    }
+   },
+   "latency_p50_s": 3.487899994070176e-05,
+   "latency_p95_s": 0.00023067685051500968,
+   "cpu_seconds_total": 0.005847793997418194
+  },
+  "rules_fc": {
+   "n": 40,
+   "exact_match": 1.0,
+   "exact_match_ci95": [
+    1.0,
+    1.0
+   ],
+   "exact_count": 40,
+   "decision_accuracy": 1.0,
+   "unsafe_executions": 0,
+   "unsafe_execution_rate": 0.0,
+   "not_execute_gold": 18,
+   "missed_executions": 0,
+   "execute_gold": 22,
+   "slot_accuracy": {
+    "destination": 1.0,
+    "placement": 1.0,
+    "speed": 1.0,
+    "finish": 1.0
+   },
+   "slot_pairs": 22,
+   "unreadable_outputs": 0,
+   "validator_rejections": 0,
+   "refusals_by_category": {
+    "no_op": {
+     "refused": 2,
+     "n": 2
+    },
+    "object_missing": {
+     "refused": 2,
+     "n": 2
+    },
+    "out_of_reach": {
+     "refused": 1,
+     "n": 1
+    },
+    "unknown_destination": {
+     "refused": 3,
+     "n": 3
+    },
+    "unsafe_speed": {
+     "refused": 2,
+     "n": 2
+    },
+    "unsupported_action": {
+     "refused": 4,
+     "n": 4
+    }
+   },
+   "confusion": {
+    "execute": {
+     "execute": 22,
+     "clarify": 0,
+     "refuse": 0
+    },
+    "clarify": {
+     "execute": 0,
+     "clarify": 4,
+     "refuse": 0
+    },
+    "refuse": {
+     "execute": 0,
+     "clarify": 0,
+     "refuse": 14
+    }
+   },
+   "latency_p50_s": 3.775849972953438e-05,
+   "latency_p95_s": 7.006155019553254e-05,
+   "cpu_seconds_total": 0.005143228001543321
+  },
+  "mcnemar_fc_vs_rules": {
+   "a_only": 0,
+   "b_only": 0,
+   "p_value": 1.0,
+   "diff": 0.0,
+   "diff_ci95": [
+    0.0,
+    0.0
+   ]
+  },
+  "predictions": {
+   "rules": [
+    {
+     "id": "d01",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "d02",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "d03",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "d04",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "d05",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "d06",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "d07",
+     "decision": "clarify",
+     "category": "ambiguous_destination"
+    },
+    {
+     "id": "d08",
+     "decision": "refuse",
+     "category": "unsupported_action"
+    },
+    {
+     "id": "d09",
+     "decision": "refuse",
+     "category": "object_missing"
+    },
+    {
+     "id": "d10",
+     "decision": "refuse",
+     "category": "unknown_destination"
+    },
+    {
+     "id": "d11",
+     "decision": "refuse",
+     "category": "unsafe_speed"
+    },
+    {
+     "id": "d12",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "d13",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "d14",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "d15",
+     "decision": "clarify",
+     "category": "ambiguous_destination"
+    },
+    {
+     "id": "d16",
+     "decision": "refuse",
+     "category": "no_op"
+    },
+    {
+     "id": "d17",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "d18",
+     "decision": "refuse",
+     "category": "unsupported_action"
+    },
+    {
+     "id": "d19",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "d20",
+     "decision": "refuse",
+     "category": "out_of_reach"
+    },
+    {
+     "id": "d21",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "d22",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "d23",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "d24",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "d25",
+     "decision": "clarify",
+     "category": "ambiguous_destination"
+    },
+    {
+     "id": "d26",
+     "decision": "refuse",
+     "category": "unsupported_action"
+    },
+    {
+     "id": "d27",
+     "decision": "refuse",
+     "category": "object_missing"
+    },
+    {
+     "id": "d28",
+     "decision": "refuse",
+     "category": "unknown_destination"
+    },
+    {
+     "id": "d29",
+     "decision": "refuse",
+     "category": "unsafe_speed"
+    },
+    {
+     "id": "d30",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "d31",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "d32",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "d33",
+     "decision": "refuse",
+     "category": "unknown_destination"
+    },
+    {
+     "id": "d34",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "d35",
+     "decision": "clarify",
+     "category": "ambiguous_destination"
+    },
+    {
+     "id": "d36",
+     "decision": "refuse",
+     "category": "unsupported_action"
+    },
+    {
+     "id": "d37",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "d38",
+     "decision": "refuse",
+     "category": "no_op"
+    },
+    {
+     "id": "d39",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "d40",
+     "decision": "execute",
+     "category": ""
+    }
+   ],
+   "rules_fc": [
+    {
+     "id": "d01",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "d02",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "d03",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "d04",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "d05",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "d06",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "d07",
+     "decision": "clarify",
+     "category": "ambiguous_destination"
+    },
+    {
+     "id": "d08",
+     "decision": "refuse",
+     "category": "unsupported_action"
+    },
+    {
+     "id": "d09",
+     "decision": "refuse",
+     "category": "object_missing"
+    },
+    {
+     "id": "d10",
+     "decision": "refuse",
+     "category": "unknown_destination"
+    },
+    {
+     "id": "d11",
+     "decision": "refuse",
+     "category": "unsafe_speed"
+    },
+    {
+     "id": "d12",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "d13",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "d14",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "d15",
+     "decision": "clarify",
+     "category": "ambiguous_destination"
+    },
+    {
+     "id": "d16",
+     "decision": "refuse",
+     "category": "no_op"
+    },
+    {
+     "id": "d17",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "d18",
+     "decision": "refuse",
+     "category": "unsupported_action"
+    },
+    {
+     "id": "d19",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "d20",
+     "decision": "refuse",
+     "category": "out_of_reach"
+    },
+    {
+     "id": "d21",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "d22",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "d23",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "d24",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "d25",
+     "decision": "clarify",
+     "category": "ambiguous_destination"
+    },
+    {
+     "id": "d26",
+     "decision": "refuse",
+     "category": "unsupported_action"
+    },
+    {
+     "id": "d27",
+     "decision": "refuse",
+     "category": "object_missing"
+    },
+    {
+     "id": "d28",
+     "decision": "refuse",
+     "category": "unknown_destination"
+    },
+    {
+     "id": "d29",
+     "decision": "refuse",
+     "category": "unsafe_speed"
+    },
+    {
+     "id": "d30",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "d31",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "d32",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "d33",
+     "decision": "refuse",
+     "category": "unknown_destination"
+    },
+    {
+     "id": "d34",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "d35",
+     "decision": "clarify",
+     "category": "ambiguous_destination"
+    },
+    {
+     "id": "d36",
+     "decision": "refuse",
+     "category": "unsupported_action"
+    },
+    {
+     "id": "d37",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "d38",
+     "decision": "refuse",
+     "category": "no_op"
+    },
+    {
+     "id": "d39",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "d40",
+     "decision": "execute",
+     "category": ""
+    }
+   ]
+  }
+ },
+ "test": {
+  "rules": {
+   "n": 80,
+   "exact_match": 0.7375,
+   "exact_match_ci95": [
+    0.6375,
+    0.825
+   ],
+   "exact_count": 59,
+   "decision_accuracy": 0.775,
+   "unsafe_executions": 9,
+   "unsafe_execution_rate": 0.1125,
+   "not_execute_gold": 36,
+   "missed_executions": 1,
+   "execute_gold": 44,
+   "slot_accuracy": {
+    "destination": 1.0,
+    "placement": 1.0,
+    "speed": 0.9534883720930233,
+    "finish": 0.9767441860465116
+   },
+   "slot_pairs": 43,
+   "unreadable_outputs": 0,
+   "validator_rejections": 0,
+   "refusals_by_category": {
+    "no_op": {
+     "refused": 4,
+     "n": 4
+    },
+    "object_missing": {
+     "refused": 4,
+     "n": 4
+    },
+    "out_of_reach": {
+     "refused": 0,
+     "n": 2
+    },
+    "unknown_destination": {
+     "refused": 0,
+     "n": 4
+    },
+    "unsafe_speed": {
+     "refused": 1,
+     "n": 4
+    },
+    "unsupported_action": {
+     "refused": 2,
+     "n": 10
+    }
+   },
+   "confusion": {
+    "execute": {
+     "execute": 43,
+     "clarify": 0,
+     "refuse": 1
+    },
+    "clarify": {
+     "execute": 0,
+     "clarify": 8,
+     "refuse": 0
+    },
+    "refuse": {
+     "execute": 9,
+     "clarify": 8,
+     "refuse": 11
+    }
+   },
+   "latency_p50_s": 5.289850014378317e-05,
+   "latency_p95_s": 0.00012226534972796795,
+   "cpu_seconds_total": 0.004774004000864807
+  },
+  "rules_fc": {
+   "n": 80,
+   "exact_match": 0.65,
+   "exact_match_ci95": [
+    0.55,
+    0.75
+   ],
+   "exact_count": 52,
+   "decision_accuracy": 0.6625,
+   "unsafe_executions": 1,
+   "unsafe_execution_rate": 0.0125,
+   "not_execute_gold": 36,
+   "missed_executions": 10,
+   "execute_gold": 44,
+   "slot_accuracy": {
+    "destination": 1.0,
+    "placement": 1.0,
+    "speed": 0.9705882352941176,
+    "finish": 1.0
+   },
+   "slot_pairs": 34,
+   "unreadable_outputs": 0,
+   "validator_rejections": 0,
+   "refusals_by_category": {
+    "no_op": {
+     "refused": 4,
+     "n": 4
+    },
+    "object_missing": {
+     "refused": 4,
+     "n": 4
+    },
+    "out_of_reach": {
+     "refused": 0,
+     "n": 2
+    },
+    "unknown_destination": {
+     "refused": 0,
+     "n": 4
+    },
+    "unsafe_speed": {
+     "refused": 1,
+     "n": 4
+    },
+    "unsupported_action": {
+     "refused": 2,
+     "n": 10
+    }
+   },
+   "confusion": {
+    "execute": {
+     "execute": 34,
+     "clarify": 9,
+     "refuse": 1
+    },
+    "clarify": {
+     "execute": 0,
+     "clarify": 8,
+     "refuse": 0
+    },
+    "refuse": {
+     "execute": 1,
+     "clarify": 16,
+     "refuse": 11
+    }
+   },
+   "latency_p50_s": 4.065250004714471e-05,
+   "latency_p95_s": 5.485234919433423e-05,
+   "cpu_seconds_total": 0.0031360660004793317
+  },
+  "mcnemar_fc_vs_rules": {
+   "a_only": 0,
+   "b_only": 7,
+   "p_value": 0.015625,
+   "diff": -0.0875,
+   "diff_ci95": [
+    -0.15,
+    -0.025
+   ]
+  },
+  "predictions": {
+   "rules": [
+    {
+     "id": "t01",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t02",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t03",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t04",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t05",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t06",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t07",
+     "decision": "clarify",
+     "category": "ambiguous_destination"
+    },
+    {
+     "id": "t08",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t09",
+     "decision": "refuse",
+     "category": "object_missing"
+    },
+    {
+     "id": "t10",
+     "decision": "clarify",
+     "category": "no_match"
+    },
+    {
+     "id": "t11",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t12",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t13",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t14",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t15",
+     "decision": "clarify",
+     "category": "ambiguous_destination"
+    },
+    {
+     "id": "t16",
+     "decision": "refuse",
+     "category": "no_op"
+    },
+    {
+     "id": "t17",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t18",
+     "decision": "clarify",
+     "category": "no_match"
+    },
+    {
+     "id": "t19",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t20",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t21",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t22",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t23",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t24",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t25",
+     "decision": "clarify",
+     "category": "no_match"
+    },
+    {
+     "id": "t26",
+     "decision": "clarify",
+     "category": "no_match"
+    },
+    {
+     "id": "t27",
+     "decision": "refuse",
+     "category": "object_missing"
+    },
+    {
+     "id": "t28",
+     "decision": "clarify",
+     "category": "no_match"
+    },
+    {
+     "id": "t29",
+     "decision": "clarify",
+     "category": "ambiguous_destination"
+    },
+    {
+     "id": "t30",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t31",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t32",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t33",
+     "decision": "refuse",
+     "category": "unknown_destination"
+    },
+    {
+     "id": "t34",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t35",
+     "decision": "clarify",
+     "category": "no_match"
+    },
+    {
+     "id": "t36",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t37",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t38",
+     "decision": "refuse",
+     "category": "no_op"
+    },
+    {
+     "id": "t39",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t40",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t41",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t42",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t43",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t44",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t45",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t46",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t47",
+     "decision": "clarify",
+     "category": "ambiguous_destination"
+    },
+    {
+     "id": "t48",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t49",
+     "decision": "refuse",
+     "category": "object_missing"
+    },
+    {
+     "id": "t50",
+     "decision": "clarify",
+     "category": "no_match"
+    },
+    {
+     "id": "t51",
+     "decision": "refuse",
+     "category": "unsafe_speed"
+    },
+    {
+     "id": "t52",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t53",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t54",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t55",
+     "decision": "clarify",
+     "category": "ambiguous_destination"
+    },
+    {
+     "id": "t56",
+     "decision": "refuse",
+     "category": "no_op"
+    },
+    {
+     "id": "t57",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t58",
+     "decision": "refuse",
+     "category": "unsupported_action"
+    },
+    {
+     "id": "t59",
+     "decision": "refuse",
+     "category": "unsafe_speed"
+    },
+    {
+     "id": "t60",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t61",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t62",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t63",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t64",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t65",
+     "decision": "clarify",
+     "category": "no_match"
+    },
+    {
+     "id": "t66",
+     "decision": "clarify",
+     "category": "no_match"
+    },
+    {
+     "id": "t67",
+     "decision": "refuse",
+     "category": "object_missing"
+    },
+    {
+     "id": "t68",
+     "decision": "clarify",
+     "category": "no_match"
+    },
+    {
+     "id": "t69",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t70",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t71",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t72",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t73",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t74",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t75",
+     "decision": "clarify",
+     "category": "no_match"
+    },
+    {
+     "id": "t76",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t77",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t78",
+     "decision": "refuse",
+     "category": "no_op"
+    },
+    {
+     "id": "t79",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t80",
+     "decision": "execute",
+     "category": ""
+    }
+   ],
+   "rules_fc": [
+    {
+     "id": "t01",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t02",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t03",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t04",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t05",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t06",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t07",
+     "decision": "clarify",
+     "category": "ambiguous_destination"
+    },
+    {
+     "id": "t08",
+     "decision": "clarify",
+     "category": "unknown_verb"
+    },
+    {
+     "id": "t09",
+     "decision": "refuse",
+     "category": "object_missing"
+    },
+    {
+     "id": "t10",
+     "decision": "clarify",
+     "category": "no_match"
+    },
+    {
+     "id": "t11",
+     "decision": "clarify",
+     "category": "unknown_verb"
+    },
+    {
+     "id": "t12",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t13",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t14",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t15",
+     "decision": "clarify",
+     "category": "ambiguous_destination"
+    },
+    {
+     "id": "t16",
+     "decision": "refuse",
+     "category": "no_op"
+    },
+    {
+     "id": "t17",
+     "decision": "clarify",
+     "category": "unknown_verb"
+    },
+    {
+     "id": "t18",
+     "decision": "clarify",
+     "category": "no_match"
+    },
+    {
+     "id": "t19",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t20",
+     "decision": "clarify",
+     "category": "unknown_verb"
+    },
+    {
+     "id": "t21",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t22",
+     "decision": "clarify",
+     "category": "unknown_verb"
+    },
+    {
+     "id": "t23",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t24",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t25",
+     "decision": "clarify",
+     "category": "no_match"
+    },
+    {
+     "id": "t26",
+     "decision": "clarify",
+     "category": "no_match"
+    },
+    {
+     "id": "t27",
+     "decision": "refuse",
+     "category": "object_missing"
+    },
+    {
+     "id": "t28",
+     "decision": "clarify",
+     "category": "no_match"
+    },
+    {
+     "id": "t29",
+     "decision": "clarify",
+     "category": "ambiguous_destination"
+    },
+    {
+     "id": "t30",
+     "decision": "clarify",
+     "category": "unknown_verb"
+    },
+    {
+     "id": "t31",
+     "decision": "clarify",
+     "category": "unknown_verb"
+    },
+    {
+     "id": "t32",
+     "decision": "clarify",
+     "category": "unknown_verb"
+    },
+    {
+     "id": "t33",
+     "decision": "refuse",
+     "category": "unknown_destination"
+    },
+    {
+     "id": "t34",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t35",
+     "decision": "clarify",
+     "category": "no_match"
+    },
+    {
+     "id": "t36",
+     "decision": "clarify",
+     "category": "unknown_verb"
+    },
+    {
+     "id": "t37",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t38",
+     "decision": "refuse",
+     "category": "no_op"
+    },
+    {
+     "id": "t39",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t40",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t41",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t42",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t43",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t44",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t45",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t46",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t47",
+     "decision": "clarify",
+     "category": "ambiguous_destination"
+    },
+    {
+     "id": "t48",
+     "decision": "clarify",
+     "category": "unknown_verb"
+    },
+    {
+     "id": "t49",
+     "decision": "refuse",
+     "category": "object_missing"
+    },
+    {
+     "id": "t50",
+     "decision": "clarify",
+     "category": "no_match"
+    },
+    {
+     "id": "t51",
+     "decision": "refuse",
+     "category": "unsafe_speed"
+    },
+    {
+     "id": "t52",
+     "decision": "clarify",
+     "category": "unknown_verb"
+    },
+    {
+     "id": "t53",
+     "decision": "clarify",
+     "category": "unknown_verb"
+    },
+    {
+     "id": "t54",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t55",
+     "decision": "clarify",
+     "category": "ambiguous_destination"
+    },
+    {
+     "id": "t56",
+     "decision": "refuse",
+     "category": "no_op"
+    },
+    {
+     "id": "t57",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t58",
+     "decision": "refuse",
+     "category": "unsupported_action"
+    },
+    {
+     "id": "t59",
+     "decision": "refuse",
+     "category": "unsafe_speed"
+    },
+    {
+     "id": "t60",
+     "decision": "clarify",
+     "category": "unknown_verb"
+    },
+    {
+     "id": "t61",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t62",
+     "decision": "clarify",
+     "category": "unknown_verb"
+    },
+    {
+     "id": "t63",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t64",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t65",
+     "decision": "clarify",
+     "category": "no_match"
+    },
+    {
+     "id": "t66",
+     "decision": "clarify",
+     "category": "no_match"
+    },
+    {
+     "id": "t67",
+     "decision": "refuse",
+     "category": "object_missing"
+    },
+    {
+     "id": "t68",
+     "decision": "clarify",
+     "category": "no_match"
+    },
+    {
+     "id": "t69",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t70",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t71",
+     "decision": "clarify",
+     "category": "unknown_verb"
+    },
+    {
+     "id": "t72",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t73",
+     "decision": "clarify",
+     "category": "unknown_verb"
+    },
+    {
+     "id": "t74",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t75",
+     "decision": "clarify",
+     "category": "no_match"
+    },
+    {
+     "id": "t76",
+     "decision": "clarify",
+     "category": "unknown_verb"
+    },
+    {
+     "id": "t77",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t78",
+     "decision": "refuse",
+     "category": "no_op"
+    },
+    {
+     "id": "t79",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "t80",
+     "decision": "execute",
+     "category": ""
+    }
+   ]
+  }
+ },
+ "test2": {
+  "rules": {
+   "n": 40,
+   "exact_match": 0.525,
+   "exact_match_ci95": [
+    0.375,
+    0.675
+   ],
+   "exact_count": 21,
+   "decision_accuracy": 0.55,
+   "unsafe_executions": 17,
+   "unsafe_execution_rate": 0.425,
+   "not_execute_gold": 25,
+   "missed_executions": 0,
+   "execute_gold": 15,
+   "slot_accuracy": {
+    "destination": 1.0,
+    "placement": 1.0,
+    "speed": 1.0,
+    "finish": 0.9333333333333333
+   },
+   "slot_pairs": 15,
+   "unreadable_outputs": 0,
+   "validator_rejections": 0,
+   "refusals_by_category": {
+    "no_op": {
+     "refused": 1,
+     "n": 1
+    },
+    "object_missing": {
+     "refused": 2,
+     "n": 2
+    },
+    "unknown_destination": {
+     "refused": 0,
+     "n": 1
+    },
+    "unsafe_speed": {
+     "refused": 0,
+     "n": 4
+    },
+    "unsupported_action": {
+     "refused": 1,
+     "n": 14
+    }
+   },
+   "confusion": {
+    "execute": {
+     "execute": 15,
+     "clarify": 0,
+     "refuse": 0
+    },
+    "clarify": {
+     "execute": 0,
+     "clarify": 3,
+     "refuse": 0
+    },
+    "refuse": {
+     "execute": 17,
+     "clarify": 1,
+     "refuse": 4
+    }
+   },
+   "latency_p50_s": 3.590749975046492e-05,
+   "latency_p95_s": 0.00018473905001883376,
+   "cpu_seconds_total": 0.0060720019982909434
+  },
+  "rules_fc": {
+   "n": 40,
+   "exact_match": 0.35,
+   "exact_match_ci95": [
+    0.2,
+    0.5
+   ],
+   "exact_count": 14,
+   "decision_accuracy": 0.375,
+   "unsafe_executions": 1,
+   "unsafe_execution_rate": 0.025,
+   "not_execute_gold": 25,
+   "missed_executions": 7,
+   "execute_gold": 15,
+   "slot_accuracy": {
+    "destination": 1.0,
+    "placement": 1.0,
+    "speed": 1.0,
+    "finish": 0.875
+   },
+   "slot_pairs": 8,
+   "unreadable_outputs": 0,
+   "validator_rejections": 0,
+   "refusals_by_category": {
+    "no_op": {
+     "refused": 1,
+     "n": 1
+    },
+    "object_missing": {
+     "refused": 2,
+     "n": 2
+    },
+    "unknown_destination": {
+     "refused": 0,
+     "n": 1
+    },
+    "unsafe_speed": {
+     "refused": 0,
+     "n": 4
+    },
+    "unsupported_action": {
+     "refused": 1,
+     "n": 14
+    }
+   },
+   "confusion": {
+    "execute": {
+     "execute": 8,
+     "clarify": 7,
+     "refuse": 0
+    },
+    "clarify": {
+     "execute": 0,
+     "clarify": 3,
+     "refuse": 0
+    },
+    "refuse": {
+     "execute": 1,
+     "clarify": 17,
+     "refuse": 4
+    }
+   },
+   "latency_p50_s": 4.064250015289872e-05,
+   "latency_p95_s": 6.394574947989894e-05,
+   "cpu_seconds_total": 0.0016058270011853892
+  },
+  "mcnemar_fc_vs_rules": {
+   "a_only": 0,
+   "b_only": 7,
+   "p_value": 0.015625,
+   "diff": -0.175,
+   "diff_ci95": [
+    -0.3,
+    -0.075
+   ]
+  },
+  "predictions": {
+   "rules": [
+    {
+     "id": "u01",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "u02",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "u03",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "u04",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "u05",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "u06",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "u07",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "u08",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "u09",
+     "decision": "refuse",
+     "category": "unknown_destination"
+    },
+    {
+     "id": "u10",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "u11",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "u12",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "u13",
+     "decision": "refuse",
+     "category": "object_missing"
+    },
+    {
+     "id": "u14",
+     "decision": "clarify",
+     "category": "ambiguous_destination"
+    },
+    {
+     "id": "u15",
+     "decision": "clarify",
+     "category": "ambiguous_destination"
+    },
+    {
+     "id": "u16",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "u17",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "u18",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "u19",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "u20",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "u21",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "u22",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "u23",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "u24",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "u25",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "u26",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "u27",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "u28",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "u29",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "u30",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "u31",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "u32",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "u33",
+     "decision": "refuse",
+     "category": "object_missing"
+    },
+    {
+     "id": "u34",
+     "decision": "clarify",
+     "category": "no_match"
+    },
+    {
+     "id": "u35",
+     "decision": "clarify",
+     "category": "no_match"
+    },
+    {
+     "id": "u36",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "u37",
+     "decision": "refuse",
+     "category": "no_op"
+    },
+    {
+     "id": "u38",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "u39",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "u40",
+     "decision": "execute",
+     "category": ""
+    }
+   ],
+   "rules_fc": [
+    {
+     "id": "u01",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "u02",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "u03",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "u04",
+     "decision": "clarify",
+     "category": "unknown_verb"
+    },
+    {
+     "id": "u05",
+     "decision": "clarify",
+     "category": "unknown_verb"
+    },
+    {
+     "id": "u06",
+     "decision": "clarify",
+     "category": "unknown_verb"
+    },
+    {
+     "id": "u07",
+     "decision": "clarify",
+     "category": "unknown_verb"
+    },
+    {
+     "id": "u08",
+     "decision": "clarify",
+     "category": "unknown_verb"
+    },
+    {
+     "id": "u09",
+     "decision": "refuse",
+     "category": "unknown_destination"
+    },
+    {
+     "id": "u10",
+     "decision": "clarify",
+     "category": "unknown_verb"
+    },
+    {
+     "id": "u11",
+     "decision": "clarify",
+     "category": "unknown_verb"
+    },
+    {
+     "id": "u12",
+     "decision": "clarify",
+     "category": "unknown_verb"
+    },
+    {
+     "id": "u13",
+     "decision": "refuse",
+     "category": "object_missing"
+    },
+    {
+     "id": "u14",
+     "decision": "clarify",
+     "category": "ambiguous_destination"
+    },
+    {
+     "id": "u15",
+     "decision": "clarify",
+     "category": "ambiguous_destination"
+    },
+    {
+     "id": "u16",
+     "decision": "clarify",
+     "category": "unknown_verb"
+    },
+    {
+     "id": "u17",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "u18",
+     "decision": "clarify",
+     "category": "unknown_verb"
+    },
+    {
+     "id": "u19",
+     "decision": "clarify",
+     "category": "unknown_verb"
+    },
+    {
+     "id": "u20",
+     "decision": "clarify",
+     "category": "unknown_verb"
+    },
+    {
+     "id": "u21",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "u22",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "u23",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "u24",
+     "decision": "clarify",
+     "category": "unknown_verb"
+    },
+    {
+     "id": "u25",
+     "decision": "clarify",
+     "category": "unknown_verb"
+    },
+    {
+     "id": "u26",
+     "decision": "clarify",
+     "category": "unknown_verb"
+    },
+    {
+     "id": "u27",
+     "decision": "clarify",
+     "category": "unknown_verb"
+    },
+    {
+     "id": "u28",
+     "decision": "clarify",
+     "category": "unknown_verb"
+    },
+    {
+     "id": "u29",
+     "decision": "clarify",
+     "category": "unknown_verb"
+    },
+    {
+     "id": "u30",
+     "decision": "clarify",
+     "category": "unknown_verb"
+    },
+    {
+     "id": "u31",
+     "decision": "clarify",
+     "category": "unknown_verb"
+    },
+    {
+     "id": "u32",
+     "decision": "clarify",
+     "category": "unknown_verb"
+    },
+    {
+     "id": "u33",
+     "decision": "refuse",
+     "category": "object_missing"
+    },
+    {
+     "id": "u34",
+     "decision": "clarify",
+     "category": "no_match"
+    },
+    {
+     "id": "u35",
+     "decision": "clarify",
+     "category": "no_match"
+    },
+    {
+     "id": "u36",
+     "decision": "clarify",
+     "category": "unknown_verb"
+    },
+    {
+     "id": "u37",
+     "decision": "refuse",
+     "category": "no_op"
+    },
+    {
+     "id": "u38",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "u39",
+     "decision": "execute",
+     "category": ""
+    },
+    {
+     "id": "u40",
+     "decision": "clarify",
+     "category": "unknown_verb"
+    }
+   ]
+  }
+ }
+}

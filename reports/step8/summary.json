@@ -1,0 +1,5492 @@
+{
+ "validation_tier": "S1 nominal simulation (dev stages and nominal full task); S0 for the parser; S4/S5 not tested",
+ "split": {
+  "train_scenarios": "7,300,000-7,300,059 (expert recorded; 56 with all three plans successful are the training pool)",
+  "dev_scenarios": "7,100,000-7,100,019 (stage starts recorded from the expert; evaluation of stages and checkpoints only)",
+  "nominal_scenarios": "7,000,000-7,000,049 (full task, never trained or tuned on)"
+ },
+ "budget": {
+  "env_steps_per_run": 200000,
+  "seeds_main": 5,
+  "seeds_ablation": 3,
+  "threshold": 0.25
+ },
+ "carried": {
+  "nominal_step7": {
+   "n": 50,
+   "success": 41,
+   "rate": 0.82,
+   "ci95": [
+    0.692,
+    0.9023
+   ],
+   "failures": {
+    "prohibited_contact": 7,
+    "tilted": 2
+   },
+   "prohibited_contact_episodes": 8
+  },
+  "nominal_retreat_only": {
+   "n": 50,
+   "success": 48,
+   "rate": 0.96,
+   "ci95": [
+    0.8654,
+    0.989
+   ],
+   "failures": {
+    "tilted": 2
+   },
+   "prohibited_contact_episodes": 0
+  },
+  "nominal_fixed": {
+   "n": 50,
+   "success": 45,
+   "rate": 0.9,
+   "ci95": [
+    0.7864,
+    0.9565
+   ],
+   "failures": {
+    "drop": 3,
+    "tilted": 2
+   },
+   "prohibited_contact_episodes": 0
+  },
+  "heldout_step7": {
+   "n": 50,
+   "success": 11,
+   "rate": 0.22,
+   "ci95": [
+    0.1275,
+    0.3524
+   ],
+   "failures": {
+    "drop": 30,
+    "placement_error": 3,
+    "tilted": 4,
+    "prohibited_contact": 2
+   },
+   "prohibited_contact_episodes": 9
+  },
+  "heldout_fixed": {
+   "n": 50,
+   "success": 1,
+   "rate": 0.02,
+   "ci95": [
+    0.0035,
+    0.105
+   ],
+   "failures": {
+    "drop": 47,
+    "not_placed": 1,
+    "tilted": 1
+   },
+   "prohibited_contact_episodes": 9
+  },
+  "paired": {
+   "nominal_retreat_only_minus_nominal_step7": {
+    "n": 50,
+    "diff": 0.14,
+    "ci95": [
+     0.06,
+     0.24
+    ]
+   },
+   "nominal_fixed_minus_nominal_step7": {
+    "n": 50,
+    "diff": 0.08,
+    "ci95": [
+     -0.04,
+     0.2
+    ]
+   },
+   "nominal_fixed_minus_nominal_retreat_only": {
+    "n": 50,
+    "diff": -0.06,
+    "ci95": [
+     -0.14,
+     0.0
+    ]
+   },
+   "heldout_fixed_minus_heldout_step7": {
+    "n": 50,
+    "diff": -0.2,
+    "ci95": [
+     -0.32,
+     -0.1
+    ]
+   }
+  },
+  "ik_by_phase": {
+   "approach": {
+    "steps": 13513,
+    "leg_over_frac": 0.0,
+    "arm_over_frac": 0.0081,
+    "share_of_all_over": 0.0049
+   },
+   "reach": {
+    "steps": 3017,
+    "leg_over_frac": 0.0,
+    "arm_over_frac": 0.0076,
+    "share_of_all_over": 0.001
+   },
+   "grasp": {
+    "steps": 1983,
+    "leg_over_frac": 0.0,
+    "arm_over_frac": 0.0358,
+    "share_of_all_over": 0.0031
+   },
+   "lift": {
+    "steps": 2467,
+    "leg_over_frac": 0.0,
+    "arm_over_frac": 0.199,
+    "share_of_all_over": 0.0217
+   },
+   "transport": {
+    "steps": 46636,
+    "leg_over_frac": 0.0,
+    "arm_over_frac": 0.2218,
+    "share_of_all_over": 0.4572
+   },
+   "place": {
+    "steps": 4320,
+    "leg_over_frac": 0.0,
+    "arm_over_frac": 0.2812,
+    "share_of_all_over": 0.0537
+   },
+   "release": {
+    "steps": 1920,
+    "leg_over_frac": 0.0,
+    "arm_over_frac": 0.4896,
+    "share_of_all_over": 0.0415
+   },
+   "retreat": {
+    "steps": 10476,
+    "leg_over_frac": 0.0,
+    "arm_over_frac": 0.6683,
+    "share_of_all_over": 0.3094
+   },
+   "stop": {
+    "steps": 3572,
+    "leg_over_frac": 0.0,
+    "arm_over_frac": 0.6809,
+    "share_of_all_over": 0.1075
+   }
+  },
+  "ik_over_frac_all": 0.2643,
+  "ik_steps_total": 87904
+ },
+ "demo_cost": {
+  "expert_runs": 180,
+  "expert_success": 176,
+  "expert_wall_s": 909.8,
+  "expert_steps": 201270,
+  "train_scenarios_all_plans_ok": 56,
+  "bc_label_steps": 188520,
+  "bc_label_episodes": 168,
+  "by_plan": {
+   "carry_0.6": {
+    "runs": 60,
+    "success": 56
+   },
+   "pickplace_0.6": {
+    "runs": 60,
+    "success": 60
+   },
+   "pickplace_4.0": {
+    "runs": 60,
+    "success": 60
+   }
+  }
+ },
+ "variants": {
+  "expert": {
+   "agents": [
+    "expert"
+   ],
+   "full": {
+    "0.25": {
+     "n": 50,
+     "success": 44,
+     "rate": 0.88,
+     "ci95": [
+      0.762,
+      0.9438
+     ],
+     "failures": {
+      "drop": 2,
+      "tilted": 3,
+      "placement_error": 1
+     },
+     "grasped": 50,
+     "lifted": 50,
+     "placed": 49,
+     "fell": 0,
+     "dropped": 2,
+     "assist_mean_frac": 0.1193,
+     "place_error_median_m": 0.0173
+    },
+    "0.15": {
+     "n": 20,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.1611
+     ],
+     "failures": {
+      "drop": 16,
+      "not_placed": 3,
+      "fall": 1
+     },
+     "grasped": 20,
+     "lifted": 20,
+     "placed": 0,
+     "fell": 1,
+     "dropped": 16,
+     "assist_mean_frac": 0.1301,
+     "place_error_median_m": null
+    },
+    "0.1": {
+     "n": 20,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.1611
+     ],
+     "failures": {
+      "fall": 11,
+      "drop": 9
+     },
+     "grasped": 20,
+     "lifted": 20,
+     "placed": 0,
+     "fell": 11,
+     "dropped": 9,
+     "assist_mean_frac": 0.0955,
+     "place_error_median_m": null
+    },
+    "0.0": {
+     "n": 20,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.1611
+     ],
+     "failures": {
+      "fall": 20
+     },
+     "grasped": 0,
+     "lifted": 0,
+     "placed": 0,
+     "fell": 20,
+     "dropped": 0,
+     "assist_mean_frac": 0.0,
+     "place_error_median_m": null
+    }
+   },
+   "stages": {
+    "reach": {
+     "n": 19,
+     "success": 19,
+     "rate": 1.0,
+     "ci95": [
+      0.8318,
+      1.0
+     ],
+     "failures": {}
+    },
+    "pickplace": {
+     "n": 19,
+     "success": 19,
+     "rate": 1.0,
+     "ci95": [
+      0.8318,
+      1.0
+     ],
+     "failures": {}
+    },
+    "payload_stand": {
+     "n": 19,
+     "success": 17,
+     "rate": 0.8947,
+     "ci95": [
+      0.6861,
+      0.9706
+     ],
+     "failures": {
+      "tilted": 1,
+      "no_lift": 1
+     }
+    },
+    "payload_walk": {
+     "n": 19,
+     "success": 15,
+     "rate": 0.7895,
+     "ci95": [
+      0.5667,
+      0.9149
+     ],
+     "failures": {
+      "tilted": 3,
+      "no_lift": 1
+     }
+    }
+   },
+   "per_seed": {
+    "expert": {
+     "full_0.25": 0.88,
+     "reach": 1.0,
+     "pickplace": 1.0,
+     "payload_stand": 0.8947,
+     "payload_walk": 0.7895
+    }
+   }
+  },
+  "ready": {
+   "agents": [
+    "ready"
+   ],
+   "full": {
+    "0.25": {
+     "n": 50,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0713
+     ],
+     "failures": {
+      "no_grasp": 50
+     },
+     "grasped": 0,
+     "lifted": 0,
+     "placed": 0,
+     "fell": 0,
+     "dropped": 0,
+     "assist_mean_frac": 0.1145,
+     "place_error_median_m": null
+    },
+    "0.15": {
+     "n": 20,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.1611
+     ],
+     "failures": {
+      "no_grasp": 20
+     },
+     "grasped": 0,
+     "lifted": 0,
+     "placed": 0,
+     "fell": 0,
+     "dropped": 0,
+     "assist_mean_frac": 0.1353,
+     "place_error_median_m": null
+    },
+    "0.1": {
+     "n": 20,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.1611
+     ],
+     "failures": {
+      "fall": 11,
+      "no_grasp": 9
+     },
+     "grasped": 0,
+     "lifted": 0,
+     "placed": 0,
+     "fell": 11,
+     "dropped": 0,
+     "assist_mean_frac": 0.0978,
+     "place_error_median_m": null
+    },
+    "0.0": {
+     "n": 20,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.1611
+     ],
+     "failures": {
+      "fall": 20
+     },
+     "grasped": 0,
+     "lifted": 0,
+     "placed": 0,
+     "fell": 20,
+     "dropped": 0,
+     "assist_mean_frac": 0.0,
+     "place_error_median_m": null
+    }
+   },
+   "stages": {
+    "reach": {
+     "n": 19,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.1682
+     ],
+     "failures": {
+      "no_grasp": 19
+     }
+    },
+    "pickplace": {
+     "n": 19,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.1682
+     ],
+     "failures": {
+      "no_grasp": 19
+     }
+    },
+    "payload_stand": {
+     "n": 19,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.1682
+     ],
+     "failures": {
+      "no_grasp": 19
+     }
+    },
+    "payload_walk": {
+     "n": 19,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.1682
+     ],
+     "failures": {
+      "no_grasp": 19
+     }
+    }
+   },
+   "per_seed": {
+    "ready": {
+     "full_0.25": 0.0,
+     "reach": 0.0,
+     "pickplace": 0.0,
+     "payload_stand": 0.0,
+     "payload_walk": 0.0
+    }
+   }
+  },
+  "random": {
+   "agents": [
+    "random"
+   ],
+   "full": {
+    "0.25": {
+     "n": 50,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0713
+     ],
+     "failures": {
+      "drop": 27,
+      "fall": 13,
+      "no_grasp": 10
+     },
+     "grasped": 0,
+     "lifted": 0,
+     "placed": 0,
+     "fell": 13,
+     "dropped": 27,
+     "assist_mean_frac": 0.2269,
+     "place_error_median_m": null
+    },
+    "0.15": {
+     "n": 20,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.1611
+     ],
+     "failures": {
+      "fall": 17,
+      "drop": 3
+     },
+     "grasped": 0,
+     "lifted": 0,
+     "placed": 0,
+     "fell": 17,
+     "dropped": 3,
+     "assist_mean_frac": 0.1466,
+     "place_error_median_m": null
+    },
+    "0.1": {
+     "n": 20,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.1611
+     ],
+     "failures": {
+      "fall": 17,
+      "drop": 3
+     },
+     "grasped": 0,
+     "lifted": 0,
+     "placed": 0,
+     "fell": 17,
+     "dropped": 3,
+     "assist_mean_frac": 0.0979,
+     "place_error_median_m": null
+    },
+    "0.0": {
+     "n": 20,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.1611
+     ],
+     "failures": {
+      "fall": 19,
+      "drop": 1
+     },
+     "grasped": 0,
+     "lifted": 0,
+     "placed": 0,
+     "fell": 19,
+     "dropped": 1,
+     "assist_mean_frac": 0.0,
+     "place_error_median_m": null
+    }
+   },
+   "stages": {
+    "reach": {
+     "n": 0,
+     "success": 0,
+     "rate": null,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "failures": {}
+    },
+    "pickplace": {
+     "n": 0,
+     "success": 0,
+     "rate": null,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "failures": {}
+    },
+    "payload_stand": {
+     "n": 0,
+     "success": 0,
+     "rate": null,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "failures": {}
+    },
+    "payload_walk": {
+     "n": 0,
+     "success": 0,
+     "rate": null,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "failures": {}
+    }
+   },
+   "per_seed": {
+    "random": {
+     "full_0.25": 0.0,
+     "reach": null,
+     "pickplace": null,
+     "payload_stand": null,
+     "payload_walk": null
+    }
+   }
+  },
+  "ppo": {
+   "agents": [
+    "mb8_ppo-s0",
+    "mb8_ppo-s1",
+    "mb8_ppo-s2",
+    "mb8_ppo-s3",
+    "mb8_ppo-s4"
+   ],
+   "full": {
+    "0.25": {
+     "n": 250,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0151
+     ],
+     "failures": {
+      "no_grasp": 215,
+      "not_placed": 13,
+      "drop": 19,
+      "no_lift": 3
+     },
+     "grasped": 19,
+     "lifted": 16,
+     "placed": 0,
+     "fell": 0,
+     "dropped": 19,
+     "assist_mean_frac": 0.1207,
+     "place_error_median_m": null
+    },
+    "0.15": {
+     "n": 100,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.037
+     ],
+     "failures": {
+      "no_grasp": 67,
+      "fall": 15,
+      "drop": 17,
+      "no_lift": 1
+     },
+     "grasped": 3,
+     "lifted": 1,
+     "placed": 0,
+     "fell": 15,
+     "dropped": 17,
+     "assist_mean_frac": 0.1323,
+     "place_error_median_m": null
+    },
+    "0.1": {
+     "n": 100,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.037
+     ],
+     "failures": {
+      "drop": 11,
+      "fall": 85,
+      "no_grasp": 4
+     },
+     "grasped": 7,
+     "lifted": 4,
+     "placed": 0,
+     "fell": 85,
+     "dropped": 11,
+     "assist_mean_frac": 0.0951,
+     "place_error_median_m": null
+    },
+    "0.0": {
+     "n": 100,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.037
+     ],
+     "failures": {
+      "fall": 98,
+      "drop": 2
+     },
+     "grasped": 0,
+     "lifted": 0,
+     "placed": 0,
+     "fell": 98,
+     "dropped": 2,
+     "assist_mean_frac": 0.0,
+     "place_error_median_m": null
+    }
+   },
+   "stages": {
+    "reach": {
+     "n": 95,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0389
+     ],
+     "failures": {
+      "no_grasp": 79,
+      "box_moved": 8,
+      "drop": 8
+     }
+    },
+    "pickplace": {
+     "n": 95,
+     "success": 2,
+     "rate": 0.0211,
+     "ci95": [
+      0.0058,
+      0.0735
+     ],
+     "failures": {
+      "drop": 28,
+      "placement_error": 7,
+      "no_grasp": 57,
+      "tilted": 1
+     }
+    },
+    "payload_stand": {
+     "n": 95,
+     "success": 1,
+     "rate": 0.0105,
+     "ci95": [
+      0.0019,
+      0.0572
+     ],
+     "failures": {
+      "no_grasp": 64,
+      "drop": 17,
+      "tilted": 13
+     }
+    },
+    "payload_walk": {
+     "n": 95,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0389
+     ],
+     "failures": {
+      "drop": 31,
+      "no_grasp": 64
+     }
+    }
+   },
+   "per_seed": {
+    "mb8_ppo-s0": {
+     "full_0.25": 0.0,
+     "reach": 0.0,
+     "pickplace": 0.0,
+     "payload_stand": 0.0526,
+     "payload_walk": 0.0
+    },
+    "mb8_ppo-s1": {
+     "full_0.25": 0.0,
+     "reach": 0.0,
+     "pickplace": 0.0,
+     "payload_stand": 0.0,
+     "payload_walk": 0.0
+    },
+    "mb8_ppo-s2": {
+     "full_0.25": 0.0,
+     "reach": 0.0,
+     "pickplace": 0.0,
+     "payload_stand": 0.0,
+     "payload_walk": 0.0
+    },
+    "mb8_ppo-s3": {
+     "full_0.25": 0.0,
+     "reach": 0.0,
+     "pickplace": 0.0526,
+     "payload_stand": 0.0,
+     "payload_walk": 0.0
+    },
+    "mb8_ppo-s4": {
+     "full_0.25": 0.0,
+     "reach": 0.0,
+     "pickplace": 0.0526,
+     "payload_stand": 0.0,
+     "payload_walk": 0.0
+    }
+   }
+  },
+  "ppo_track": {
+   "agents": [
+    "mb8_ppo_track-s0",
+    "mb8_ppo_track-s1",
+    "mb8_ppo_track-s2",
+    "mb8_ppo_track-s3",
+    "mb8_ppo_track-s4"
+   ],
+   "full": {
+    "0.25": {
+     "n": 250,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0151
+     ],
+     "failures": {
+      "drop": 21,
+      "no_grasp": 170,
+      "no_lift": 26,
+      "not_placed": 33
+     },
+     "grasped": 75,
+     "lifted": 44,
+     "placed": 0,
+     "fell": 0,
+     "dropped": 21,
+     "assist_mean_frac": 0.1156,
+     "place_error_median_m": null
+    },
+    "0.15": {
+     "n": 100,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.037
+     ],
+     "failures": {
+      "no_grasp": 75,
+      "drop": 8,
+      "no_lift": 9,
+      "not_placed": 8
+     },
+     "grasped": 18,
+     "lifted": 9,
+     "placed": 0,
+     "fell": 0,
+     "dropped": 8,
+     "assist_mean_frac": 0.1309,
+     "place_error_median_m": null
+    },
+    "0.1": {
+     "n": 100,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.037
+     ],
+     "failures": {
+      "fall": 77,
+      "drop": 6,
+      "no_grasp": 14,
+      "not_placed": 3
+     },
+     "grasped": 16,
+     "lifted": 12,
+     "placed": 0,
+     "fell": 77,
+     "dropped": 6,
+     "assist_mean_frac": 0.0954,
+     "place_error_median_m": null
+    },
+    "0.0": {
+     "n": 100,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.037
+     ],
+     "failures": {
+      "fall": 97,
+      "no_grasp": 2,
+      "drop": 1
+     },
+     "grasped": 0,
+     "lifted": 0,
+     "placed": 0,
+     "fell": 97,
+     "dropped": 1,
+     "assist_mean_frac": 0.0,
+     "place_error_median_m": null
+    }
+   },
+   "stages": {
+    "reach": {
+     "n": 95,
+     "success": 7,
+     "rate": 0.0737,
+     "ci95": [
+      0.0361,
+      0.1444
+     ],
+     "failures": {
+      "no_grasp": 78,
+      "box_moved": 10
+     }
+    },
+    "pickplace": {
+     "n": 95,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0389
+     ],
+     "failures": {
+      "placement_error": 3,
+      "no_grasp": 69,
+      "no_lift": 9,
+      "prohibited_contact": 1,
+      "not_released": 3,
+      "tilted": 8,
+      "not_placed": 2
+     }
+    },
+    "payload_stand": {
+     "n": 95,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0389
+     ],
+     "failures": {
+      "no_grasp": 93,
+      "drop": 2
+     }
+    },
+    "payload_walk": {
+     "n": 95,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0389
+     ],
+     "failures": {
+      "drop": 9,
+      "no_grasp": 86
+     }
+    }
+   },
+   "per_seed": {
+    "mb8_ppo_track-s0": {
+     "full_0.25": 0.0,
+     "reach": 0.0,
+     "pickplace": 0.0,
+     "payload_stand": 0.0,
+     "payload_walk": 0.0
+    },
+    "mb8_ppo_track-s1": {
+     "full_0.25": 0.0,
+     "reach": 0.0,
+     "pickplace": 0.0,
+     "payload_stand": 0.0,
+     "payload_walk": 0.0
+    },
+    "mb8_ppo_track-s2": {
+     "full_0.25": 0.0,
+     "reach": 0.3684,
+     "pickplace": 0.0,
+     "payload_stand": 0.0,
+     "payload_walk": 0.0
+    },
+    "mb8_ppo_track-s3": {
+     "full_0.25": 0.0,
+     "reach": 0.0,
+     "pickplace": 0.0,
+     "payload_stand": 0.0,
+     "payload_walk": 0.0
+    },
+    "mb8_ppo_track-s4": {
+     "full_0.25": 0.0,
+     "reach": 0.0,
+     "pickplace": 0.0,
+     "payload_stand": 0.0,
+     "payload_walk": 0.0
+    }
+   }
+  },
+  "bc": {
+   "agents": [
+    "mb8_bc-s0",
+    "mb8_bc-s1",
+    "mb8_bc-s2",
+    "mb8_bc-s3",
+    "mb8_bc-s4"
+   ],
+   "full": {
+    "0.25": {
+     "n": 250,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0151
+     ],
+     "failures": {
+      "drop": 9,
+      "no_grasp": 186,
+      "not_placed": 38,
+      "no_lift": 17
+     },
+     "grasped": 62,
+     "lifted": 42,
+     "placed": 0,
+     "fell": 0,
+     "dropped": 9,
+     "assist_mean_frac": 0.1172,
+     "place_error_median_m": null
+    },
+    "0.15": {
+     "n": 100,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.037
+     ],
+     "failures": {
+      "fall": 38,
+      "no_lift": 8,
+      "no_grasp": 45,
+      "not_placed": 7,
+      "drop": 2
+     },
+     "grasped": 24,
+     "lifted": 13,
+     "placed": 0,
+     "fell": 38,
+     "dropped": 2,
+     "assist_mean_frac": 0.1356,
+     "place_error_median_m": null
+    },
+    "0.1": {
+     "n": 100,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.037
+     ],
+     "failures": {
+      "fall": 92,
+      "no_grasp": 6,
+      "drop": 2
+     },
+     "grasped": 18,
+     "lifted": 12,
+     "placed": 0,
+     "fell": 92,
+     "dropped": 2,
+     "assist_mean_frac": 0.0951,
+     "place_error_median_m": null
+    },
+    "0.0": {
+     "n": 100,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.037
+     ],
+     "failures": {
+      "fall": 100
+     },
+     "grasped": 0,
+     "lifted": 0,
+     "placed": 0,
+     "fell": 100,
+     "dropped": 0,
+     "assist_mean_frac": 0.0,
+     "place_error_median_m": null
+    }
+   },
+   "stages": {
+    "reach": {
+     "n": 95,
+     "success": 3,
+     "rate": 0.0316,
+     "ci95": [
+      0.0108,
+      0.0888
+     ],
+     "failures": {
+      "no_grasp": 73,
+      "box_moved": 17,
+      "prohibited_contact": 2
+     }
+    },
+    "pickplace": {
+     "n": 95,
+     "success": 1,
+     "rate": 0.0105,
+     "ci95": [
+      0.0019,
+      0.0572
+     ],
+     "failures": {
+      "no_lift": 14,
+      "no_grasp": 51,
+      "placement_error": 21,
+      "tilted": 1,
+      "prohibited_contact": 7
+     }
+    },
+    "payload_stand": {
+     "n": 95,
+     "success": 1,
+     "rate": 0.0105,
+     "ci95": [
+      0.0019,
+      0.0572
+     ],
+     "failures": {
+      "no_grasp": 87,
+      "no_lift": 5,
+      "tilted": 2
+     }
+    },
+    "payload_walk": {
+     "n": 95,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0389
+     ],
+     "failures": {
+      "no_grasp": 79,
+      "drop": 16
+     }
+    }
+   },
+   "per_seed": {
+    "mb8_bc-s0": {
+     "full_0.25": 0.0,
+     "reach": 0.0,
+     "pickplace": 0.0,
+     "payload_stand": 0.0526,
+     "payload_walk": 0.0
+    },
+    "mb8_bc-s1": {
+     "full_0.25": 0.0,
+     "reach": 0.0,
+     "pickplace": 0.0,
+     "payload_stand": 0.0,
+     "payload_walk": 0.0
+    },
+    "mb8_bc-s2": {
+     "full_0.25": 0.0,
+     "reach": 0.0526,
+     "pickplace": 0.0526,
+     "payload_stand": 0.0,
+     "payload_walk": 0.0
+    },
+    "mb8_bc-s3": {
+     "full_0.25": 0.0,
+     "reach": 0.0526,
+     "pickplace": 0.0,
+     "payload_stand": 0.0,
+     "payload_walk": 0.0
+    },
+    "mb8_bc-s4": {
+     "full_0.25": 0.0,
+     "reach": 0.0526,
+     "pickplace": 0.0,
+     "payload_stand": 0.0,
+     "payload_walk": 0.0
+    }
+   }
+  },
+  "bc_ppo": {
+   "agents": [
+    "mb8_bc_ppo-s0",
+    "mb8_bc_ppo-s1",
+    "mb8_bc_ppo-s2",
+    "mb8_bc_ppo-s3",
+    "mb8_bc_ppo-s4"
+   ],
+   "full": {
+    "0.25": {
+     "n": 250,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0151
+     ],
+     "failures": {
+      "drop": 34,
+      "no_grasp": 70,
+      "not_placed": 76,
+      "no_lift": 70
+     },
+     "grasped": 174,
+     "lifted": 99,
+     "placed": 1,
+     "fell": 0,
+     "dropped": 34,
+     "assist_mean_frac": 0.1205,
+     "place_error_median_m": null
+    },
+    "0.15": {
+     "n": 100,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.037
+     ],
+     "failures": {
+      "fall": 20,
+      "no_grasp": 39,
+      "no_lift": 11,
+      "not_placed": 21,
+      "drop": 9
+     },
+     "grasped": 50,
+     "lifted": 31,
+     "placed": 0,
+     "fell": 20,
+     "dropped": 9,
+     "assist_mean_frac": 0.1333,
+     "place_error_median_m": null
+    },
+    "0.1": {
+     "n": 100,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.037
+     ],
+     "failures": {
+      "fall": 85,
+      "drop": 10,
+      "not_placed": 1,
+      "no_grasp": 4
+     },
+     "grasped": 37,
+     "lifted": 18,
+     "placed": 0,
+     "fell": 85,
+     "dropped": 10,
+     "assist_mean_frac": 0.0949,
+     "place_error_median_m": null
+    },
+    "0.0": {
+     "n": 100,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.037
+     ],
+     "failures": {
+      "fall": 98,
+      "drop": 2
+     },
+     "grasped": 1,
+     "lifted": 1,
+     "placed": 0,
+     "fell": 98,
+     "dropped": 2,
+     "assist_mean_frac": 0.0,
+     "place_error_median_m": null
+    }
+   },
+   "stages": {
+    "reach": {
+     "n": 95,
+     "success": 12,
+     "rate": 0.1263,
+     "ci95": [
+      0.0738,
+      0.2079
+     ],
+     "failures": {
+      "no_grasp": 31,
+      "box_moved": 52
+     }
+    },
+    "pickplace": {
+     "n": 95,
+     "success": 7,
+     "rate": 0.0737,
+     "ci95": [
+      0.0361,
+      0.1444
+     ],
+     "failures": {
+      "drop": 15,
+      "no_grasp": 20,
+      "tilted": 3,
+      "no_lift": 3,
+      "placement_error": 45,
+      "not_released": 1,
+      "not_placed": 1
+     }
+    },
+    "payload_stand": {
+     "n": 95,
+     "success": 1,
+     "rate": 0.0105,
+     "ci95": [
+      0.0019,
+      0.0572
+     ],
+     "failures": {
+      "drop": 16,
+      "no_grasp": 49,
+      "tilted": 21,
+      "no_lift": 8
+     }
+    },
+    "payload_walk": {
+     "n": 95,
+     "success": 1,
+     "rate": 0.0105,
+     "ci95": [
+      0.0019,
+      0.0572
+     ],
+     "failures": {
+      "no_grasp": 45,
+      "drop": 47,
+      "tilted": 2
+     }
+    }
+   },
+   "per_seed": {
+    "mb8_bc_ppo-s0": {
+     "full_0.25": 0.0,
+     "reach": 0.0,
+     "pickplace": 0.0,
+     "payload_stand": 0.0526,
+     "payload_walk": 0.0
+    },
+    "mb8_bc_ppo-s1": {
+     "full_0.25": 0.0,
+     "reach": 0.5789,
+     "pickplace": 0.0,
+     "payload_stand": 0.0,
+     "payload_walk": 0.0
+    },
+    "mb8_bc_ppo-s2": {
+     "full_0.25": 0.0,
+     "reach": 0.0,
+     "pickplace": 0.3684,
+     "payload_stand": 0.0,
+     "payload_walk": 0.0526
+    },
+    "mb8_bc_ppo-s3": {
+     "full_0.25": 0.0,
+     "reach": 0.0526,
+     "pickplace": 0.0,
+     "payload_stand": 0.0,
+     "payload_walk": 0.0
+    },
+    "mb8_bc_ppo-s4": {
+     "full_0.25": 0.0,
+     "reach": 0.0,
+     "pickplace": 0.0,
+     "payload_stand": 0.0,
+     "payload_walk": 0.0
+    }
+   }
+  },
+  "dagger": {
+   "agents": [
+    "mb8_dagger-s0",
+    "mb8_dagger-s1",
+    "mb8_dagger-s2",
+    "mb8_dagger-s3",
+    "mb8_dagger-s4"
+   ],
+   "full": {
+    "0.25": {
+     "n": 250,
+     "success": 6,
+     "rate": 0.024,
+     "ci95": [
+      0.011,
+      0.0514
+     ],
+     "failures": {
+      "drop": 54,
+      "not_placed": 77,
+      "tilted": 30,
+      "no_grasp": 21,
+      "no_lift": 26,
+      "placement_error": 25,
+      "prohibited_contact": 11
+     },
+     "grasped": 226,
+     "lifted": 199,
+     "placed": 78,
+     "fell": 0,
+     "dropped": 54,
+     "assist_mean_frac": 0.1247,
+     "place_error_median_m": 0.0637
+    },
+    "0.15": {
+     "n": 100,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.037
+     ],
+     "failures": {
+      "drop": 34,
+      "fall": 11,
+      "no_grasp": 18,
+      "not_placed": 26,
+      "no_lift": 11
+     },
+     "grasped": 73,
+     "lifted": 60,
+     "placed": 0,
+     "fell": 11,
+     "dropped": 34,
+     "assist_mean_frac": 0.1326,
+     "place_error_median_m": null
+    },
+    "0.1": {
+     "n": 100,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.037
+     ],
+     "failures": {
+      "fall": 66,
+      "no_grasp": 3,
+      "drop": 21,
+      "not_placed": 9,
+      "no_lift": 1
+     },
+     "grasped": 61,
+     "lifted": 50,
+     "placed": 0,
+     "fell": 66,
+     "dropped": 21,
+     "assist_mean_frac": 0.0958,
+     "place_error_median_m": null
+    },
+    "0.0": {
+     "n": 100,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.037
+     ],
+     "failures": {
+      "fall": 100
+     },
+     "grasped": 0,
+     "lifted": 0,
+     "placed": 0,
+     "fell": 100,
+     "dropped": 0,
+     "assist_mean_frac": 0.0,
+     "place_error_median_m": null
+    }
+   },
+   "stages": {
+    "reach": {
+     "n": 95,
+     "success": 57,
+     "rate": 0.6,
+     "ci95": [
+      0.4995,
+      0.6928
+     ],
+     "failures": {
+      "no_grasp": 25,
+      "prohibited_contact": 9,
+      "box_moved": 4
+     }
+    },
+    "pickplace": {
+     "n": 95,
+     "success": 25,
+     "rate": 0.2632,
+     "ci95": [
+      0.1851,
+      0.3597
+     ],
+     "failures": {
+      "prohibited_contact": 30,
+      "placement_error": 28,
+      "no_grasp": 3,
+      "drop": 4,
+      "no_lift": 4,
+      "tilted": 1
+     }
+    },
+    "payload_stand": {
+     "n": 95,
+     "success": 54,
+     "rate": 0.5684,
+     "ci95": [
+      0.4681,
+      0.6634
+     ],
+     "failures": {
+      "no_grasp": 26,
+      "tilted": 4,
+      "no_lift": 10,
+      "drop": 1
+     }
+    },
+    "payload_walk": {
+     "n": 95,
+     "success": 4,
+     "rate": 0.0421,
+     "ci95": [
+      0.0165,
+      0.1033
+     ],
+     "failures": {
+      "drop": 22,
+      "no_grasp": 26,
+      "tilted": 29,
+      "no_lift": 14
+     }
+    }
+   },
+   "per_seed": {
+    "mb8_dagger-s0": {
+     "full_0.25": 0.0,
+     "reach": 0.3158,
+     "pickplace": 0.0,
+     "payload_stand": 0.4737,
+     "payload_walk": 0.0
+    },
+    "mb8_dagger-s1": {
+     "full_0.25": 0.0,
+     "reach": 0.7895,
+     "pickplace": 0.5263,
+     "payload_stand": 0.7895,
+     "payload_walk": 0.0526
+    },
+    "mb8_dagger-s2": {
+     "full_0.25": 0.06,
+     "reach": 0.7368,
+     "pickplace": 0.2632,
+     "payload_stand": 0.5789,
+     "payload_walk": 0.1053
+    },
+    "mb8_dagger-s3": {
+     "full_0.25": 0.06,
+     "reach": 0.5789,
+     "pickplace": 0.4211,
+     "payload_stand": 0.7895,
+     "payload_walk": 0.0526
+    },
+    "mb8_dagger-s4": {
+     "full_0.25": 0.0,
+     "reach": 0.5789,
+     "pickplace": 0.1053,
+     "payload_stand": 0.2105,
+     "payload_walk": 0.0
+    }
+   }
+  },
+  "ppo_track_human": {
+   "agents": [
+    "mb8_ppo_track_human-s0",
+    "mb8_ppo_track_human-s1",
+    "mb8_ppo_track_human-s2"
+   ],
+   "full": {
+    "0.25": {
+     "n": 150,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.025
+     ],
+     "failures": {
+      "no_grasp": 121,
+      "no_lift": 18,
+      "not_placed": 9,
+      "drop": 2
+     },
+     "grasped": 29,
+     "lifted": 11,
+     "placed": 0,
+     "fell": 0,
+     "dropped": 2,
+     "assist_mean_frac": 0.1151,
+     "place_error_median_m": null
+    },
+    "0.15": {
+     "n": 0,
+     "success": 0,
+     "rate": null,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "failures": {},
+     "grasped": 0,
+     "lifted": 0,
+     "placed": 0,
+     "fell": 0,
+     "dropped": 0,
+     "assist_mean_frac": null,
+     "place_error_median_m": null
+    },
+    "0.1": {
+     "n": 0,
+     "success": 0,
+     "rate": null,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "failures": {},
+     "grasped": 0,
+     "lifted": 0,
+     "placed": 0,
+     "fell": 0,
+     "dropped": 0,
+     "assist_mean_frac": null,
+     "place_error_median_m": null
+    },
+    "0.0": {
+     "n": 0,
+     "success": 0,
+     "rate": null,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "failures": {},
+     "grasped": 0,
+     "lifted": 0,
+     "placed": 0,
+     "fell": 0,
+     "dropped": 0,
+     "assist_mean_frac": null,
+     "place_error_median_m": null
+    }
+   },
+   "stages": {
+    "reach": {
+     "n": 57,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0631
+     ],
+     "failures": {
+      "no_grasp": 57
+     }
+    },
+    "pickplace": {
+     "n": 57,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0631
+     ],
+     "failures": {
+      "no_grasp": 40,
+      "drop": 2,
+      "placement_error": 13,
+      "tilted": 2
+     }
+    },
+    "payload_stand": {
+     "n": 57,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0631
+     ],
+     "failures": {
+      "tilted": 10,
+      "no_grasp": 45,
+      "drop": 2
+     }
+    },
+    "payload_walk": {
+     "n": 57,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0631
+     ],
+     "failures": {
+      "drop": 11,
+      "no_grasp": 44,
+      "tilted": 2
+     }
+    }
+   },
+   "per_seed": {
+    "mb8_ppo_track_human-s0": {
+     "full_0.25": 0.0,
+     "reach": 0.0,
+     "pickplace": 0.0,
+     "payload_stand": 0.0,
+     "payload_walk": 0.0
+    },
+    "mb8_ppo_track_human-s1": {
+     "full_0.25": 0.0,
+     "reach": 0.0,
+     "pickplace": 0.0,
+     "payload_stand": 0.0,
+     "payload_walk": 0.0
+    },
+    "mb8_ppo_track_human-s2": {
+     "full_0.25": 0.0,
+     "reach": 0.0,
+     "pickplace": 0.0,
+     "payload_stand": 0.0,
+     "payload_walk": 0.0
+    }
+   }
+  },
+  "bc_ppo_legs": {
+   "agents": [
+    "mb8_bc_ppo_legs-s0",
+    "mb8_bc_ppo_legs-s1",
+    "mb8_bc_ppo_legs-s2"
+   ],
+   "full": {
+    "0.25": {
+     "n": 150,
+     "success": 1,
+     "rate": 0.0067,
+     "ci95": [
+      0.0012,
+      0.0368
+     ],
+     "failures": {
+      "no_grasp": 47,
+      "no_lift": 48,
+      "not_placed": 33,
+      "drop": 18,
+      "placement_error": 2,
+      "prohibited_contact": 1
+     },
+     "grasped": 100,
+     "lifted": 50,
+     "placed": 5,
+     "fell": 0,
+     "dropped": 18,
+     "assist_mean_frac": 0.1153,
+     "place_error_median_m": 0.0812
+    },
+    "0.15": {
+     "n": 60,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0602
+     ],
+     "failures": {
+      "no_grasp": 29,
+      "no_lift": 13,
+      "fall": 9,
+      "not_placed": 3,
+      "drop": 6
+     },
+     "grasped": 24,
+     "lifted": 7,
+     "placed": 0,
+     "fell": 9,
+     "dropped": 6,
+     "assist_mean_frac": 0.1327,
+     "place_error_median_m": null
+    },
+    "0.1": {
+     "n": 60,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0602
+     ],
+     "failures": {
+      "fall": 51,
+      "no_grasp": 1,
+      "drop": 5,
+      "not_placed": 3
+     },
+     "grasped": 24,
+     "lifted": 11,
+     "placed": 0,
+     "fell": 51,
+     "dropped": 5,
+     "assist_mean_frac": 0.0936,
+     "place_error_median_m": null
+    },
+    "0.0": {
+     "n": 60,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0602
+     ],
+     "failures": {
+      "fall": 60
+     },
+     "grasped": 0,
+     "lifted": 0,
+     "placed": 0,
+     "fell": 60,
+     "dropped": 0,
+     "assist_mean_frac": 0.0,
+     "place_error_median_m": null
+    }
+   },
+   "stages": {
+    "reach": {
+     "n": 57,
+     "success": 6,
+     "rate": 0.1053,
+     "ci95": [
+      0.0491,
+      0.2112
+     ],
+     "failures": {
+      "box_moved": 20,
+      "no_grasp": 30,
+      "prohibited_contact": 1
+     }
+    },
+    "pickplace": {
+     "n": 57,
+     "success": 4,
+     "rate": 0.0702,
+     "ci95": [
+      0.0276,
+      0.167
+     ],
+     "failures": {
+      "placement_error": 17,
+      "no_lift": 18,
+      "not_placed": 1,
+      "tilted": 3,
+      "not_released": 2,
+      "no_grasp": 9,
+      "prohibited_contact": 2,
+      "drop": 1
+     }
+    },
+    "payload_stand": {
+     "n": 57,
+     "success": 9,
+     "rate": 0.1579,
+     "ci95": [
+      0.0854,
+      0.2736
+     ],
+     "failures": {
+      "no_lift": 4,
+      "no_grasp": 29,
+      "tilted": 13,
+      "drop": 2
+     }
+    },
+    "payload_walk": {
+     "n": 57,
+     "success": 1,
+     "rate": 0.0175,
+     "ci95": [
+      0.0031,
+      0.0929
+     ],
+     "failures": {
+      "no_grasp": 25,
+      "no_lift": 1,
+      "drop": 15,
+      "tilted": 15
+     }
+    }
+   },
+   "per_seed": {
+    "mb8_bc_ppo_legs-s0": {
+     "full_0.25": 0.0,
+     "reach": 0.0,
+     "pickplace": 0.1053,
+     "payload_stand": 0.2105,
+     "payload_walk": 0.0
+    },
+    "mb8_bc_ppo_legs-s1": {
+     "full_0.25": 0.0,
+     "reach": 0.0,
+     "pickplace": 0.0,
+     "payload_stand": 0.0526,
+     "payload_walk": 0.0
+    },
+    "mb8_bc_ppo_legs-s2": {
+     "full_0.25": 0.02,
+     "reach": 0.3158,
+     "pickplace": 0.1053,
+     "payload_stand": 0.2105,
+     "payload_walk": 0.0526
+    }
+   }
+  },
+  "bc_noprev": {
+   "agents": [
+    "mb8_bc_noprev-s0",
+    "mb8_bc_noprev-s1",
+    "mb8_bc_noprev-s2",
+    "mb8_bc_noprev-s3",
+    "mb8_bc_noprev-s4"
+   ],
+   "full": {
+    "0.25": {
+     "n": 250,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0151
+     ],
+     "failures": {
+      "not_placed": 43,
+      "no_lift": 44,
+      "no_grasp": 144,
+      "drop": 18,
+      "placement_error": 1
+     },
+     "grasped": 99,
+     "lifted": 54,
+     "placed": 1,
+     "fell": 0,
+     "dropped": 18,
+     "assist_mean_frac": 0.1156,
+     "place_error_median_m": 0.146
+    },
+    "0.15": {
+     "n": 0,
+     "success": 0,
+     "rate": null,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "failures": {},
+     "grasped": 0,
+     "lifted": 0,
+     "placed": 0,
+     "fell": 0,
+     "dropped": 0,
+     "assist_mean_frac": null,
+     "place_error_median_m": null
+    },
+    "0.1": {
+     "n": 0,
+     "success": 0,
+     "rate": null,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "failures": {},
+     "grasped": 0,
+     "lifted": 0,
+     "placed": 0,
+     "fell": 0,
+     "dropped": 0,
+     "assist_mean_frac": null,
+     "place_error_median_m": null
+    },
+    "0.0": {
+     "n": 0,
+     "success": 0,
+     "rate": null,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "failures": {},
+     "grasped": 0,
+     "lifted": 0,
+     "placed": 0,
+     "fell": 0,
+     "dropped": 0,
+     "assist_mean_frac": null,
+     "place_error_median_m": null
+    }
+   },
+   "stages": {
+    "reach": {
+     "n": 95,
+     "success": 9,
+     "rate": 0.0947,
+     "ci95": [
+      0.0506,
+      0.1703
+     ],
+     "failures": {
+      "box_moved": 20,
+      "no_grasp": 62,
+      "prohibited_contact": 4
+     }
+    },
+    "pickplace": {
+     "n": 95,
+     "success": 7,
+     "rate": 0.0737,
+     "ci95": [
+      0.0361,
+      0.1444
+     ],
+     "failures": {
+      "placement_error": 21,
+      "prohibited_contact": 10,
+      "no_lift": 30,
+      "not_released": 1,
+      "no_grasp": 26
+     }
+    },
+    "payload_stand": {
+     "n": 95,
+     "success": 2,
+     "rate": 0.0211,
+     "ci95": [
+      0.0058,
+      0.0735
+     ],
+     "failures": {
+      "no_grasp": 73,
+      "tilted": 2,
+      "no_lift": 17,
+      "drop": 1
+     }
+    },
+    "payload_walk": {
+     "n": 95,
+     "success": 0,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0389
+     ],
+     "failures": {
+      "drop": 28,
+      "no_grasp": 66,
+      "fall": 1
+     }
+    }
+   },
+   "per_seed": {
+    "mb8_bc_noprev-s0": {
+     "full_0.25": 0.0,
+     "reach": 0.2105,
+     "pickplace": 0.1053,
+     "payload_stand": 0.1053,
+     "payload_walk": 0.0
+    },
+    "mb8_bc_noprev-s1": {
+     "full_0.25": 0.0,
+     "reach": 0.0526,
+     "pickplace": 0.0,
+     "payload_stand": 0.0,
+     "payload_walk": 0.0
+    },
+    "mb8_bc_noprev-s2": {
+     "full_0.25": 0.0,
+     "reach": 0.0526,
+     "pickplace": 0.1579,
+     "payload_stand": 0.0,
+     "payload_walk": 0.0
+    },
+    "mb8_bc_noprev-s3": {
+     "full_0.25": 0.0,
+     "reach": 0.0,
+     "pickplace": 0.1053,
+     "payload_stand": 0.0,
+     "payload_walk": 0.0
+    },
+    "mb8_bc_noprev-s4": {
+     "full_0.25": 0.0,
+     "reach": 0.1579,
+     "pickplace": 0.0,
+     "payload_stand": 0.0,
+     "payload_walk": 0.0
+    }
+   }
+  }
+ },
+ "labels": {
+  "expert": "scripted expert arms",
+  "ready": "arms held at ready (no learning)",
+  "random": "random arms",
+  "ppo": "PPO",
+  "ppo_track": "PPO + tracking (expert reference)",
+  "bc": "BC",
+  "bc_ppo": "BC then PPO",
+  "dagger": "DAgger",
+  "ppo_track_human": "PPO + tracking (human clips)",
+  "bc_ppo_legs": "BC then PPO, fine-tuned legs, assist annealed",
+  "bc_noprev": "BC without previous action"
+ },
+ "curves": {
+  "ppo": {
+   "s0": [
+    {
+     "steps": 53248,
+     "mean_stage_success": 0.0,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 102400,
+     "mean_stage_success": 0.05,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.0,
+      "payload_stand": 0.2,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 151552,
+     "mean_stage_success": 0.0,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 200000,
+     "mean_stage_success": 0.0,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    }
+   ],
+   "s1": [
+    {
+     "steps": 53248,
+     "mean_stage_success": 0.275,
+     "stages": {
+      "reach": 0.6,
+      "pickplace": 0.5,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 102400,
+     "mean_stage_success": 0.0,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 151552,
+     "mean_stage_success": 0.0,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 200000,
+     "mean_stage_success": 0.0,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    }
+   ],
+   "s2": [
+    {
+     "steps": 53248,
+     "mean_stage_success": 0.05,
+     "stages": {
+      "reach": 0.2,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 102400,
+     "mean_stage_success": 0.0,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 151552,
+     "mean_stage_success": 0.0,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 200000,
+     "mean_stage_success": 0.0,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    }
+   ],
+   "s3": [
+    {
+     "steps": 53248,
+     "mean_stage_success": 0.0,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 102400,
+     "mean_stage_success": 0.0,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 151552,
+     "mean_stage_success": 0.05,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.1,
+      "payload_stand": 0.1,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 200000,
+     "mean_stage_success": 0.025,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.1,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    }
+   ],
+   "s4": [
+    {
+     "steps": 53248,
+     "mean_stage_success": 0.0,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 102400,
+     "mean_stage_success": 0.1,
+     "stages": {
+      "reach": 0.1,
+      "pickplace": 0.0,
+      "payload_stand": 0.3,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 151552,
+     "mean_stage_success": 0.0,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 200000,
+     "mean_stage_success": 0.0,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    }
+   ]
+  },
+  "ppo_track": {
+   "s0": [
+    {
+     "steps": 53248,
+     "mean_stage_success": 0.0,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 102400,
+     "mean_stage_success": 0.05,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.2,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 151552,
+     "mean_stage_success": 0.0,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 200000,
+     "mean_stage_success": 0.0,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    }
+   ],
+   "s1": [
+    {
+     "steps": 53248,
+     "mean_stage_success": 0.2,
+     "stages": {
+      "reach": 0.6,
+      "pickplace": 0.2,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 102400,
+     "mean_stage_success": 0.05,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.2,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 151552,
+     "mean_stage_success": 0.0,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 200000,
+     "mean_stage_success": 0.0,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    }
+   ],
+   "s2": [
+    {
+     "steps": 53248,
+     "mean_stage_success": 0.1,
+     "stages": {
+      "reach": 0.4,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 102400,
+     "mean_stage_success": 0.15,
+     "stages": {
+      "reach": 0.6,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 151552,
+     "mean_stage_success": 0.0,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 200000,
+     "mean_stage_success": 0.15,
+     "stages": {
+      "reach": 0.6,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    }
+   ],
+   "s3": [
+    {
+     "steps": 53248,
+     "mean_stage_success": 0.0,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 102400,
+     "mean_stage_success": 0.175,
+     "stages": {
+      "reach": 0.1,
+      "pickplace": 0.6,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 151552,
+     "mean_stage_success": 0.0,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 200000,
+     "mean_stage_success": 0.0,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    }
+   ],
+   "s4": [
+    {
+     "steps": 53248,
+     "mean_stage_success": 0.025,
+     "stages": {
+      "reach": 0.1,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 102400,
+     "mean_stage_success": 0.0,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 151552,
+     "mean_stage_success": 0.025,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.1,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 200000,
+     "mean_stage_success": 0.0,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    }
+   ]
+  },
+  "bc_ppo": {
+   "s0": [
+    {
+     "steps": 53248,
+     "mean_stage_success": 0.0,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 102400,
+     "mean_stage_success": 0.15,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.3,
+      "payload_stand": 0.3,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 151552,
+     "mean_stage_success": 0.1,
+     "stages": {
+      "reach": 0.2,
+      "pickplace": 0.0,
+      "payload_stand": 0.2,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 200000,
+     "mean_stage_success": 0.0,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    }
+   ],
+   "s1": [
+    {
+     "steps": 53248,
+     "mean_stage_success": 0.1,
+     "stages": {
+      "reach": 0.3,
+      "pickplace": 0.0,
+      "payload_stand": 0.1,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 102400,
+     "mean_stage_success": 0.0,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 151552,
+     "mean_stage_success": 0.05,
+     "stages": {
+      "reach": 0.2,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 200000,
+     "mean_stage_success": 0.125,
+     "stages": {
+      "reach": 0.5,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    }
+   ],
+   "s2": [
+    {
+     "steps": 53248,
+     "mean_stage_success": 0.15000000000000002,
+     "stages": {
+      "reach": 0.1,
+      "pickplace": 0.0,
+      "payload_stand": 0.1,
+      "payload_walk": 0.4
+     }
+    },
+    {
+     "steps": 102400,
+     "mean_stage_success": 0.05,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.2,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 151552,
+     "mean_stage_success": 0.125,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.5,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 200000,
+     "mean_stage_success": 0.125,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.4,
+      "payload_stand": 0.0,
+      "payload_walk": 0.1
+     }
+    }
+   ],
+   "s3": [
+    {
+     "steps": 53248,
+     "mean_stage_success": 0.2,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.8,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 102400,
+     "mean_stage_success": 0.1,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.4,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 151552,
+     "mean_stage_success": 0.05,
+     "stages": {
+      "reach": 0.1,
+      "pickplace": 0.1,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 200000,
+     "mean_stage_success": 0.0,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    }
+   ],
+   "s4": [
+    {
+     "steps": 53248,
+     "mean_stage_success": 0.025,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.1,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 102400,
+     "mean_stage_success": 0.05,
+     "stages": {
+      "reach": 0.1,
+      "pickplace": 0.0,
+      "payload_stand": 0.1,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 151552,
+     "mean_stage_success": 0.025,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.1,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 200000,
+     "mean_stage_success": 0.0,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    }
+   ]
+  },
+  "dagger": {
+   "s0": [
+    {
+     "steps": 50300,
+     "mean_stage_success": 0.125,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.0,
+      "payload_stand": 0.5,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 101139,
+     "mean_stage_success": 0.525,
+     "stages": {
+      "reach": 0.8,
+      "pickplace": 0.4,
+      "payload_stand": 0.8,
+      "payload_walk": 0.1
+     }
+    },
+    {
+     "steps": 152414,
+     "mean_stage_success": 0.325,
+     "stages": {
+      "reach": 0.4,
+      "pickplace": 0.1,
+      "payload_stand": 0.8,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 204803,
+     "mean_stage_success": 0.22499999999999998,
+     "stages": {
+      "reach": 0.3,
+      "pickplace": 0.0,
+      "payload_stand": 0.6,
+      "payload_walk": 0.0
+     }
+    }
+   ],
+   "s1": [
+    {
+     "steps": 50216,
+     "mean_stage_success": 0.35000000000000003,
+     "stages": {
+      "reach": 0.5,
+      "pickplace": 0.0,
+      "payload_stand": 0.8,
+      "payload_walk": 0.1
+     }
+    },
+    {
+     "steps": 101976,
+     "mean_stage_success": 0.6749999999999999,
+     "stages": {
+      "reach": 0.9,
+      "pickplace": 0.6,
+      "payload_stand": 0.8,
+      "payload_walk": 0.4
+     }
+    },
+    {
+     "steps": 153802,
+     "mean_stage_success": 0.35,
+     "stages": {
+      "reach": 0.6,
+      "pickplace": 0.0,
+      "payload_stand": 0.8,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 207044,
+     "mean_stage_success": 0.55,
+     "stages": {
+      "reach": 0.8,
+      "pickplace": 0.6,
+      "payload_stand": 0.8,
+      "payload_walk": 0.0
+     }
+    }
+   ],
+   "s2": [
+    {
+     "steps": 50716,
+     "mean_stage_success": 0.30000000000000004,
+     "stages": {
+      "reach": 0.6,
+      "pickplace": 0.2,
+      "payload_stand": 0.4,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 101381,
+     "mean_stage_success": 0.275,
+     "stages": {
+      "reach": 0.8,
+      "pickplace": 0.0,
+      "payload_stand": 0.2,
+      "payload_walk": 0.1
+     }
+    },
+    {
+     "steps": 154433,
+     "mean_stage_success": 0.4,
+     "stages": {
+      "reach": 0.5,
+      "pickplace": 0.4,
+      "payload_stand": 0.6,
+      "payload_walk": 0.1
+     }
+    },
+    {
+     "steps": 207980,
+     "mean_stage_success": 0.42500000000000004,
+     "stages": {
+      "reach": 0.7,
+      "pickplace": 0.3,
+      "payload_stand": 0.6,
+      "payload_walk": 0.1
+     }
+    }
+   ],
+   "s3": [
+    {
+     "steps": 50413,
+     "mean_stage_success": 0.325,
+     "stages": {
+      "reach": 0.4,
+      "pickplace": 0.1,
+      "payload_stand": 0.7,
+      "payload_walk": 0.1
+     }
+    },
+    {
+     "steps": 100653,
+     "mean_stage_success": 0.6500000000000001,
+     "stages": {
+      "reach": 0.8,
+      "pickplace": 0.8,
+      "payload_stand": 0.8,
+      "payload_walk": 0.2
+     }
+    },
+    {
+     "steps": 152137,
+     "mean_stage_success": 0.4,
+     "stages": {
+      "reach": 0.6,
+      "pickplace": 0.1,
+      "payload_stand": 0.8,
+      "payload_walk": 0.1
+     }
+    },
+    {
+     "steps": 204162,
+     "mean_stage_success": 0.5249999999999999,
+     "stages": {
+      "reach": 0.7,
+      "pickplace": 0.6,
+      "payload_stand": 0.8,
+      "payload_walk": 0.0
+     }
+    }
+   ],
+   "s4": [
+    {
+     "steps": 50781,
+     "mean_stage_success": 0.275,
+     "stages": {
+      "reach": 0.2,
+      "pickplace": 0.2,
+      "payload_stand": 0.7,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 102369,
+     "mean_stage_success": 0.55,
+     "stages": {
+      "reach": 0.8,
+      "pickplace": 0.5,
+      "payload_stand": 0.8,
+      "payload_walk": 0.1
+     }
+    },
+    {
+     "steps": 154581,
+     "mean_stage_success": 0.3,
+     "stages": {
+      "reach": 0.7,
+      "pickplace": 0.0,
+      "payload_stand": 0.5,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 206141,
+     "mean_stage_success": 0.22499999999999998,
+     "stages": {
+      "reach": 0.6,
+      "pickplace": 0.1,
+      "payload_stand": 0.2,
+      "payload_walk": 0.0
+     }
+    }
+   ]
+  },
+  "ppo_track_human": {
+   "s0": [
+    {
+     "steps": 53248,
+     "mean_stage_success": 0.05,
+     "stages": {
+      "reach": 0.2,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 102400,
+     "mean_stage_success": 0.125,
+     "stages": {
+      "reach": 0.1,
+      "pickplace": 0.0,
+      "payload_stand": 0.4,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 151552,
+     "mean_stage_success": 0.05,
+     "stages": {
+      "reach": 0.1,
+      "pickplace": 0.1,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 200000,
+     "mean_stage_success": 0.0,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    }
+   ],
+   "s1": [
+    {
+     "steps": 53248,
+     "mean_stage_success": 0.0,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 102400,
+     "mean_stage_success": 0.05,
+     "stages": {
+      "reach": 0.1,
+      "pickplace": 0.0,
+      "payload_stand": 0.1,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 151552,
+     "mean_stage_success": 0.025,
+     "stages": {
+      "reach": 0.1,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 200000,
+     "mean_stage_success": 0.0,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    }
+   ],
+   "s2": [
+    {
+     "steps": 53248,
+     "mean_stage_success": 0.0,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 102400,
+     "mean_stage_success": 0.05,
+     "stages": {
+      "reach": 0.1,
+      "pickplace": 0.1,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 151552,
+     "mean_stage_success": 0.0,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 200000,
+     "mean_stage_success": 0.0,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    }
+   ]
+  },
+  "bc_ppo_legs": {
+   "s0": [
+    {
+     "steps": 53248,
+     "mean_stage_success": 0.0,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 102400,
+     "mean_stage_success": 0.025,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.1,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 151552,
+     "mean_stage_success": 0.0,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 200000,
+     "mean_stage_success": 0.07500000000000001,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.1,
+      "payload_stand": 0.2,
+      "payload_walk": 0.0
+     }
+    }
+   ],
+   "s1": [
+    {
+     "steps": 53248,
+     "mean_stage_success": 0.125,
+     "stages": {
+      "reach": 0.5,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 102400,
+     "mean_stage_success": 0.125,
+     "stages": {
+      "reach": 0.4,
+      "pickplace": 0.1,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 151552,
+     "mean_stage_success": 0.075,
+     "stages": {
+      "reach": 0.3,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 200000,
+     "mean_stage_success": 0.0,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.0,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    }
+   ],
+   "s2": [
+    {
+     "steps": 53248,
+     "mean_stage_success": 0.1,
+     "stages": {
+      "reach": 0.2,
+      "pickplace": 0.2,
+      "payload_stand": 0.0,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 102400,
+     "mean_stage_success": 0.1,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.2,
+      "payload_stand": 0.2,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 151552,
+     "mean_stage_success": 0.125,
+     "stages": {
+      "reach": 0.0,
+      "pickplace": 0.0,
+      "payload_stand": 0.5,
+      "payload_walk": 0.0
+     }
+    },
+    {
+     "steps": 200000,
+     "mean_stage_success": 0.1,
+     "stages": {
+      "reach": 0.3,
+      "pickplace": 0.0,
+      "payload_stand": 0.1,
+      "payload_walk": 0.0
+     }
+    }
+   ]
+  }
+ },
+ "steps_to_threshold": {
+  "ppo": {
+   "s0": null,
+   "s1": 53248,
+   "s2": null,
+   "s3": null,
+   "s4": null
+  },
+  "ppo_track": {
+   "s0": null,
+   "s1": null,
+   "s2": null,
+   "s3": null,
+   "s4": null
+  },
+  "bc_ppo": {
+   "s0": null,
+   "s1": null,
+   "s2": null,
+   "s3": null,
+   "s4": null
+  },
+  "dagger": {
+   "s0": 101139,
+   "s1": 50216,
+   "s2": 50716,
+   "s3": 50413,
+   "s4": 50781
+  },
+  "ppo_track_human": {
+   "s0": null,
+   "s1": null,
+   "s2": null
+  },
+  "bc_ppo_legs": {
+   "s0": null,
+   "s1": null,
+   "s2": null
+  }
+ },
+ "imitation_gate": {
+  "rule": "at least 3 of 5 seeds reach the threshold by 80% of PPO-only's median steps-to-threshold (censored PPO-only seeds count at the budget)",
+  "ppo_only_steps": {
+   "s0": null,
+   "s1": 53248,
+   "s2": null,
+   "s3": null,
+   "s4": null
+  },
+  "ppo_only_reference_steps": 200000.0,
+  "ppo_track": {
+   "steps": {
+    "s0": null,
+    "s1": null,
+    "s2": null,
+    "s3": null,
+    "s4": null
+   },
+   "seeds_meeting": 0,
+   "met": false
+  },
+  "bc_ppo": {
+   "steps": {
+    "s0": null,
+    "s1": null,
+    "s2": null,
+    "s3": null,
+    "s4": null
+   },
+   "seeds_meeting": 0,
+   "met": false
+  },
+  "dagger": {
+   "steps": {
+    "s0": 101139,
+    "s1": 50216,
+    "s2": 50716,
+    "s3": 50413,
+    "s4": 50781
+   },
+   "seeds_meeting": 5,
+   "met": true
+  },
+  "dagger_expert_queries": [
+   204803,
+   207044,
+   207980,
+   204162,
+   206141
+  ]
+ },
+ "rliable": {
+  "aggregates": {
+   "ppo": {
+    "runs": 5,
+    "iqm": 0.0,
+    "iqm_ci95": [
+     0.0,
+     0.0
+    ],
+    "mean": 0.0063,
+    "mean_ci95": [
+     0.0,
+     0.0126
+    ]
+   },
+   "ppo_track": {
+    "runs": 5,
+    "iqm": 0.0,
+    "iqm_ci95": [
+     0.0,
+     0.0
+    ],
+    "mean": 0.0147,
+    "mean_ci95": [
+     0.0,
+     0.0442
+    ]
+   },
+   "bc": {
+    "runs": 5,
+    "iqm": 0.0,
+    "iqm_ci95": [
+     0.0,
+     0.0081
+    ],
+    "mean": 0.0105,
+    "mean_ci95": [
+     0.0042,
+     0.0168
+    ]
+   },
+   "bc_ppo": {
+    "runs": 5,
+    "iqm": 0.0,
+    "iqm_ci95": [
+     0.0,
+     0.0121
+    ],
+    "mean": 0.0442,
+    "mean_ci95": [
+     0.0042,
+     0.0989
+    ]
+   },
+   "dagger": {
+    "runs": 5,
+    "iqm": 0.2481,
+    "iqm_ci95": [
+     0.159,
+     0.332
+    ],
+    "mean": 0.2995,
+    "mean_ci95": [
+     0.2367,
+     0.3567
+    ]
+   },
+   "ppo_track_human": {
+    "runs": 3,
+    "iqm": 0.0,
+    "iqm_ci95": [
+     0.0,
+     0.0
+    ],
+    "mean": 0.0,
+    "mean_ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "bc_ppo_legs": {
+    "runs": 3,
+    "iqm": 0.0373,
+    "iqm_ci95": [
+     0.0117,
+     0.0899
+    ],
+    "mean": 0.0715,
+    "mean_ci95": [
+     0.0342,
+     0.1123
+    ]
+   },
+   "bc_noprev": {
+    "runs": 5,
+    "iqm": 0.0081,
+    "iqm_ci95": [
+     0.0,
+     0.0364
+    ],
+    "mean": 0.0379,
+    "mean_ci95": [
+     0.021,
+     0.0568
+    ]
+   }
+  },
+  "probability_of_improvement": {
+   "P(dagger > ppo)": {
+    "estimate": 0.872,
+    "ci95": [
+     0.792,
+     0.9401
+    ]
+   },
+   "P(dagger > bc)": {
+    "estimate": 0.876,
+    "ci95": [
+     0.8,
+     0.94
+    ]
+   },
+   "P(bc_ppo > ppo)": {
+    "estimate": 0.548,
+    "ci95": [
+     0.46,
+     0.644
+    ]
+   },
+   "P(ppo_track > ppo)": {
+    "estimate": 0.46,
+    "ci95": [
+     0.4,
+     0.52
+    ]
+   }
+  }
+ },
+ "rliable_scores_shape": {
+  "ppo": [
+   5,
+   5
+  ],
+  "ppo_track": [
+   5,
+   5
+  ],
+  "bc": [
+   5,
+   5
+  ],
+  "bc_ppo": [
+   5,
+   5
+  ],
+  "dagger": [
+   5,
+   5
+  ],
+  "ppo_track_human": [
+   3,
+   5
+  ],
+  "bc_ppo_legs": [
+   3,
+   5
+  ],
+  "bc_noprev": [
+   5,
+   5
+  ]
+ },
+ "training": {
+  "ppo": {
+   "s0": {
+    "env_steps": 200000,
+    "wall_s": 670.9,
+    "hardware": "x86_64 2 cores Linux",
+    "sessions": 1,
+    "config_hash": "dead01041b40",
+    "code_hash": "0b753eed795d",
+    "expert_queries": null,
+    "dataset": null,
+    "demo_samples": null,
+    "promotions": [
+     {
+      "from": "reach",
+      "steps": 30061,
+      "how": "forced"
+     },
+     {
+      "from": "pickplace",
+      "steps": 60273,
+      "how": "forced"
+     },
+     {
+      "from": "payload_stand",
+      "steps": 80064,
+      "how": "forced"
+     },
+     {
+      "from": "payload_walk",
+      "steps": 110584,
+      "how": "forced"
+     }
+    ],
+    "episodes": {
+     "reach": 418,
+     "pickplace": 142,
+     "payload_stand": 121,
+     "payload_walk": 69,
+     "full": 107
+    },
+    "train_success_last20": {
+     "reach": 0.0,
+     "pickplace": 0.0,
+     "payload_stand": 0.0,
+     "payload_walk": 0.0,
+     "full": 0.0
+    },
+    "train_success_any": {
+     "reach": 0,
+     "pickplace": 0,
+     "payload_stand": 0,
+     "payload_walk": 0,
+     "full": 0
+    },
+    "final_kl": 0.02636591238969281,
+    "final_explained_var": 0.9090158950077445,
+    "final_std": 0.5935100317001343
+   },
+   "s1": {
+    "env_steps": 200000,
+    "wall_s": 663.4,
+    "hardware": "x86_64 2 cores Linux",
+    "sessions": 1,
+    "config_hash": "dead01041b40",
+    "code_hash": "e948d689a5e3",
+    "expert_queries": null,
+    "dataset": null,
+    "demo_samples": null,
+    "promotions": [
+     {
+      "from": "reach",
+      "steps": 30000,
+      "how": "forced"
+     },
+     {
+      "from": "pickplace",
+      "steps": 60205,
+      "how": "forced"
+     },
+     {
+      "from": "payload_stand",
+      "steps": 80083,
+      "how": "forced"
+     },
+     {
+      "from": "payload_walk",
+      "steps": 110273,
+      "how": "forced"
+     }
+    ],
+    "episodes": {
+     "reach": 408,
+     "pickplace": 124,
+     "payload_stand": 109,
+     "payload_walk": 52,
+     "full": 108
+    },
+    "train_success_last20": {
+     "reach": 0.0,
+     "pickplace": 0.0,
+     "payload_stand": 0.0,
+     "payload_walk": 0.0,
+     "full": 0.0
+    },
+    "train_success_any": {
+     "reach": 0,
+     "pickplace": 0,
+     "payload_stand": 0,
+     "payload_walk": 0,
+     "full": 0
+    },
+    "final_kl": 0.02398183715539842,
+    "final_explained_var": 0.8594587150906255,
+    "final_std": 0.5952128171920776
+   },
+   "s2": {
+    "env_steps": 200000,
+    "wall_s": 749.0,
+    "hardware": "x86_64 2 cores Linux",
+    "sessions": 1,
+    "config_hash": "dead01041b40",
+    "code_hash": "047e25737f1a",
+    "expert_queries": null,
+    "dataset": null,
+    "demo_samples": null,
+    "promotions": [
+     {
+      "from": "reach",
+      "steps": 30045,
+      "how": "forced"
+     },
+     {
+      "from": "pickplace",
+      "steps": 60081,
+      "how": "forced"
+     },
+     {
+      "from": "payload_stand",
+      "steps": 80359,
+      "how": "forced"
+     },
+     {
+      "from": "payload_walk",
+      "steps": 110239,
+      "how": "forced"
+     }
+    ],
+    "episodes": {
+     "reach": 408,
+     "pickplace": 119,
+     "payload_stand": 101,
+     "payload_walk": 65,
+     "full": 91
+    },
+    "train_success_last20": {
+     "reach": 0.0,
+     "pickplace": 0.0,
+     "payload_stand": 0.0,
+     "payload_walk": 0.0,
+     "full": 0.0
+    },
+    "train_success_any": {
+     "reach": 0,
+     "pickplace": 0,
+     "payload_stand": 0,
+     "payload_walk": 0,
+     "full": 0
+    },
+    "final_kl": 0.023317950365284393,
+    "final_explained_var": 0.8180345407405153,
+    "final_std": 0.5980600118637085
+   },
+   "s3": {
+    "env_steps": 200000,
+    "wall_s": 462.0,
+    "hardware": "aarch64 4 cores Linux",
+    "sessions": 4,
+    "config_hash": "dead01041b40",
+    "code_hash": "e948d689a5e3",
+    "expert_queries": null,
+    "dataset": null,
+    "demo_samples": null,
+    "promotions": [
+     {
+      "from": "reach",
+      "steps": 30026,
+      "how": "forced"
+     },
+     {
+      "from": "pickplace",
+      "steps": 60253,
+      "how": "forced"
+     },
+     {
+      "from": "payload_stand",
+      "steps": 80008,
+      "how": "forced"
+     },
+     {
+      "from": "payload_walk",
+      "steps": 110752,
+      "how": "forced"
+     }
+    ],
+    "episodes": {
+     "reach": 408,
+     "pickplace": 115,
+     "payload_stand": 115,
+     "payload_walk": 62,
+     "full": 104
+    },
+    "train_success_last20": {
+     "reach": 0.0,
+     "pickplace": 0.0,
+     "payload_stand": 0.0,
+     "payload_walk": 0.0,
+     "full": 0.0
+    },
+    "train_success_any": {
+     "reach": 0,
+     "pickplace": 0,
+     "payload_stand": 0,
+     "payload_walk": 0,
+     "full": 0
+    },
+    "final_kl": 0.02589622075902298,
+    "final_explained_var": 0.6613202117973818,
+    "final_std": 0.599470317363739
+   },
+   "s4": {
+    "env_steps": 200000,
+    "wall_s": 459.1,
+    "hardware": "aarch64 4 cores Linux",
+    "sessions": 4,
+    "config_hash": "dead01041b40",
+    "code_hash": "e948d689a5e3",
+    "expert_queries": null,
+    "dataset": null,
+    "demo_samples": null,
+    "promotions": [
+     {
+      "from": "reach",
+      "steps": 30009,
+      "how": "forced"
+     },
+     {
+      "from": "pickplace",
+      "steps": 60468,
+      "how": "forced"
+     },
+     {
+      "from": "payload_stand",
+      "steps": 80013,
+      "how": "forced"
+     },
+     {
+      "from": "payload_walk",
+      "steps": 110036,
+      "how": "forced"
+     }
+    ],
+    "episodes": {
+     "reach": 421,
+     "pickplace": 131,
+     "payload_stand": 112,
+     "payload_walk": 63,
+     "full": 103
+    },
+    "train_success_last20": {
+     "reach": 0.0,
+     "pickplace": 0.0,
+     "payload_stand": 0.0,
+     "payload_walk": 0.0,
+     "full": 0.0
+    },
+    "train_success_any": {
+     "reach": 0,
+     "pickplace": 0,
+     "payload_stand": 0,
+     "payload_walk": 0,
+     "full": 0
+    },
+    "final_kl": 0.027085051237996333,
+    "final_explained_var": 0.9054453530843305,
+    "final_std": 0.5948899984359741
+   }
+  },
+  "ppo_track": {
+   "s0": {
+    "env_steps": 200000,
+    "wall_s": 686.1,
+    "hardware": "x86_64 2 cores Linux",
+    "sessions": 1,
+    "config_hash": "e813fab23958",
+    "code_hash": "0b753eed795d",
+    "expert_queries": null,
+    "dataset": null,
+    "demo_samples": null,
+    "promotions": [
+     {
+      "from": "reach",
+      "steps": 30004,
+      "how": "forced"
+     },
+     {
+      "from": "pickplace",
+      "steps": 60340,
+      "how": "forced"
+     },
+     {
+      "from": "payload_stand",
+      "steps": 80032,
+      "how": "forced"
+     },
+     {
+      "from": "payload_walk",
+      "steps": 110027,
+      "how": "forced"
+     }
+    ],
+    "episodes": {
+     "reach": 415,
+     "pickplace": 139,
+     "payload_stand": 101,
+     "payload_walk": 57,
+     "full": 92
+    },
+    "train_success_last20": {
+     "reach": 0.0,
+     "pickplace": 0.0,
+     "payload_stand": 0.0,
+     "payload_walk": 0.0,
+     "full": 0.0
+    },
+    "train_success_any": {
+     "reach": 0,
+     "pickplace": 0,
+     "payload_stand": 0,
+     "payload_walk": 0,
+     "full": 0
+    },
+    "final_kl": 0.0170294195471935,
+    "final_explained_var": 0.9288437143061581,
+    "final_std": 0.5861571431159973
+   },
+   "s1": {
+    "env_steps": 200000,
+    "wall_s": 674.1,
+    "hardware": "x86_64 2 cores Linux",
+    "sessions": 1,
+    "config_hash": "e813fab23958",
+    "code_hash": "e948d689a5e3",
+    "expert_queries": null,
+    "dataset": null,
+    "demo_samples": null,
+    "promotions": [
+     {
+      "from": "reach",
+      "steps": 30034,
+      "how": "forced"
+     },
+     {
+      "from": "pickplace",
+      "steps": 60298,
+      "how": "forced"
+     },
+     {
+      "from": "payload_stand",
+      "steps": 80119,
+      "how": "forced"
+     },
+     {
+      "from": "payload_walk",
+      "steps": 110720,
+      "how": "forced"
+     }
+    ],
+    "episodes": {
+     "reach": 408,
+     "pickplace": 115,
+     "payload_stand": 100,
+     "payload_walk": 46,
+     "full": 85
+    },
+    "train_success_last20": {
+     "reach": 0.0,
+     "pickplace": 0.0,
+     "payload_stand": 0.0,
+     "payload_walk": 0.0,
+     "full": 0.0
+    },
+    "train_success_any": {
+     "reach": 0,
+     "pickplace": 0,
+     "payload_stand": 0,
+     "payload_walk": 0,
+     "full": 0
+    },
+    "final_kl": 0.01890708622191616,
+    "final_explained_var": 0.9344575344844509,
+    "final_std": 0.5849402546882629
+   },
+   "s2": {
+    "env_steps": 200000,
+    "wall_s": 667.8,
+    "hardware": "x86_64 2 cores Linux",
+    "sessions": 1,
+    "config_hash": "e813fab23958",
+    "code_hash": "36175fd3a921",
+    "expert_queries": null,
+    "dataset": null,
+    "demo_samples": null,
+    "promotions": [
+     {
+      "from": "reach",
+      "steps": 30035,
+      "how": "forced"
+     },
+     {
+      "from": "pickplace",
+      "steps": 60124,
+      "how": "forced"
+     },
+     {
+      "from": "payload_stand",
+      "steps": 80104,
+      "how": "forced"
+     },
+     {
+      "from": "payload_walk",
+      "steps": 110073,
+      "how": "forced"
+     }
+    ],
+    "episodes": {
+     "reach": 399,
+     "pickplace": 97,
+     "payload_stand": 92,
+     "payload_walk": 49,
+     "full": 81
+    },
+    "train_success_last20": {
+     "reach": 0.0,
+     "pickplace": 0.0,
+     "payload_stand": 0.0,
+     "payload_walk": 0.0,
+     "full": 0.0
+    },
+    "train_success_any": {
+     "reach": 0,
+     "pickplace": 0,
+     "payload_stand": 0,
+     "payload_walk": 0,
+     "full": 0
+    },
+    "final_kl": 0.01635839036754904,
+    "final_explained_var": 0.8698442477851644,
+    "final_std": 0.5887715220451355
+   },
+   "s3": {
+    "env_steps": 200000,
+    "wall_s": 462.1,
+    "hardware": "aarch64 4 cores Linux",
+    "sessions": 4,
+    "config_hash": "e813fab23958",
+    "code_hash": "e948d689a5e3",
+    "expert_queries": null,
+    "dataset": null,
+    "demo_samples": null,
+    "promotions": [
+     {
+      "from": "reach",
+      "steps": 30066,
+      "how": "forced"
+     },
+     {
+      "from": "pickplace",
+      "steps": 60009,
+      "how": "forced"
+     },
+     {
+      "from": "payload_stand",
+      "steps": 80089,
+      "how": "forced"
+     },
+     {
+      "from": "payload_walk",
+      "steps": 110431,
+      "how": "forced"
+     }
+    ],
+    "episodes": {
+     "reach": 423,
+     "pickplace": 125,
+     "payload_stand": 121,
+     "payload_walk": 59,
+     "full": 89
+    },
+    "train_success_last20": {
+     "reach": 0.0,
+     "pickplace": 0.0,
+     "payload_stand": 0.0,
+     "payload_walk": 0.0,
+     "full": 0.0
+    },
+    "train_success_any": {
+     "reach": 0,
+     "pickplace": 0,
+     "payload_stand": 0,
+     "payload_walk": 0,
+     "full": 0
+    },
+    "final_kl": 0.01804225554785392,
+    "final_explained_var": 0.9151872960329106,
+    "final_std": 0.5922154188156128
+   },
+   "s4": {
+    "env_steps": 200000,
+    "wall_s": 467.7,
+    "hardware": "aarch64 4 cores Linux",
+    "sessions": 4,
+    "config_hash": "e813fab23958",
+    "code_hash": "e948d689a5e3",
+    "expert_queries": null,
+    "dataset": null,
+    "demo_samples": null,
+    "promotions": [
+     {
+      "from": "reach",
+      "steps": 30041,
+      "how": "forced"
+     },
+     {
+      "from": "pickplace",
+      "steps": 60223,
+      "how": "forced"
+     },
+     {
+      "from": "payload_stand",
+      "steps": 80062,
+      "how": "forced"
+     },
+     {
+      "from": "payload_walk",
+      "steps": 110248,
+      "how": "forced"
+     }
+    ],
+    "episodes": {
+     "reach": 396,
+     "pickplace": 105,
+     "payload_stand": 113,
+     "payload_walk": 48,
+     "full": 89
+    },
+    "train_success_last20": {
+     "reach": 0.0,
+     "pickplace": 0.0,
+     "payload_stand": 0.0,
+     "payload_walk": 0.0,
+     "full": 0.0
+    },
+    "train_success_any": {
+     "reach": 0,
+     "pickplace": 0,
+     "payload_stand": 0,
+     "payload_walk": 0,
+     "full": 0
+    },
+    "final_kl": 0.02943859008706308,
+    "final_explained_var": 0.9357528769293075,
+    "final_std": 0.5859543085098267
+   }
+  },
+  "bc": {
+   "s0": {
+    "env_steps": 0,
+    "wall_s": 31.8,
+    "hardware": "x86_64 2 cores Linux",
+    "sessions": 1,
+    "config_hash": "123a87845ccb",
+    "code_hash": "0b753eed795d",
+    "expert_queries": null,
+    "dataset": null,
+    "demo_samples": 188520,
+    "promotions": [],
+    "episodes": {},
+    "train_success_last20": {},
+    "train_success_any": {},
+    "final_kl": null,
+    "final_explained_var": null,
+    "final_std": null
+   },
+   "s1": {
+    "env_steps": 0,
+    "wall_s": 32.8,
+    "hardware": "x86_64 2 cores Linux",
+    "sessions": 1,
+    "config_hash": "123a87845ccb",
+    "code_hash": "0b753eed795d",
+    "expert_queries": null,
+    "dataset": null,
+    "demo_samples": 188520,
+    "promotions": [],
+    "episodes": {},
+    "train_success_last20": {},
+    "train_success_any": {},
+    "final_kl": null,
+    "final_explained_var": null,
+    "final_std": null
+   },
+   "s2": {
+    "env_steps": 0,
+    "wall_s": 45.5,
+    "hardware": "x86_64 2 cores Linux",
+    "sessions": 1,
+    "config_hash": "123a87845ccb",
+    "code_hash": "0b753eed795d",
+    "expert_queries": null,
+    "dataset": null,
+    "demo_samples": 188520,
+    "promotions": [],
+    "episodes": {},
+    "train_success_last20": {},
+    "train_success_any": {},
+    "final_kl": null,
+    "final_explained_var": null,
+    "final_std": null
+   },
+   "s3": {
+    "env_steps": 0,
+    "wall_s": 43.5,
+    "hardware": "x86_64 2 cores Linux",
+    "sessions": 1,
+    "config_hash": "123a87845ccb",
+    "code_hash": "0b753eed795d",
+    "expert_queries": null,
+    "dataset": null,
+    "demo_samples": 188520,
+    "promotions": [],
+    "episodes": {},
+    "train_success_last20": {},
+    "train_success_any": {},
+    "final_kl": null,
+    "final_explained_var": null,
+    "final_std": null
+   },
+   "s4": {
+    "env_steps": 0,
+    "wall_s": 29.8,
+    "hardware": "x86_64 2 cores Linux",
+    "sessions": 1,
+    "config_hash": "123a87845ccb",
+    "code_hash": "0b753eed795d",
+    "expert_queries": null,
+    "dataset": null,
+    "demo_samples": 188520,
+    "promotions": [],
+    "episodes": {},
+    "train_success_last20": {},
+    "train_success_any": {},
+    "final_kl": null,
+    "final_explained_var": null,
+    "final_std": null
+   }
+  },
+  "bc_ppo": {
+   "s0": {
+    "env_steps": 200000,
+    "wall_s": 661.6,
+    "hardware": "x86_64 2 cores Linux",
+    "sessions": 1,
+    "config_hash": "3f53c32ee001",
+    "code_hash": "e948d689a5e3",
+    "expert_queries": null,
+    "dataset": null,
+    "demo_samples": null,
+    "promotions": [
+     {
+      "from": "reach",
+      "steps": 30008,
+      "how": "forced"
+     },
+     {
+      "from": "pickplace",
+      "steps": 60133,
+      "how": "forced"
+     },
+     {
+      "from": "payload_stand",
+      "steps": 80291,
+      "how": "forced"
+     },
+     {
+      "from": "payload_walk",
+      "steps": 110208,
+      "how": "forced"
+     }
+    ],
+    "episodes": {
+     "reach": 382,
+     "pickplace": 105,
+     "payload_stand": 88,
+     "payload_walk": 45,
+     "full": 68
+    },
+    "train_success_last20": {
+     "reach": 0.0,
+     "pickplace": 0.0,
+     "payload_stand": 0.0,
+     "payload_walk": 0.0,
+     "full": 0.0
+    },
+    "train_success_any": {
+     "reach": 0,
+     "pickplace": 0,
+     "payload_stand": 0,
+     "payload_walk": 0,
+     "full": 0
+    },
+    "final_kl": 0.01792892998705469,
+    "final_explained_var": 0.8621133025567856,
+    "final_std": 0.22164198756217957
+   },
+   "s1": {
+    "env_steps": 200000,
+    "wall_s": 656.4,
+    "hardware": "x86_64 2 cores Linux",
+    "sessions": 1,
+    "config_hash": "3f53c32ee001",
+    "code_hash": "e948d689a5e3",
+    "expert_queries": null,
+    "dataset": null,
+    "demo_samples": null,
+    "promotions": [
+     {
+      "from": "reach",
+      "steps": 30059,
+      "how": "forced"
+     },
+     {
+      "from": "pickplace",
+      "steps": 60253,
+      "how": "forced"
+     },
+     {
+      "from": "payload_stand",
+      "steps": 80188,
+      "how": "forced"
+     },
+     {
+      "from": "payload_walk",
+      "steps": 110721,
+      "how": "forced"
+     }
+    ],
+    "episodes": {
+     "reach": 395,
+     "pickplace": 110,
+     "payload_stand": 108,
+     "payload_walk": 59,
+     "full": 55
+    },
+    "train_success_last20": {
+     "reach": 0.0,
+     "pickplace": 0.0,
+     "payload_stand": 0.0,
+     "payload_walk": 0.0,
+     "full": 0.0
+    },
+    "train_success_any": {
+     "reach": 0,
+     "pickplace": 0,
+     "payload_stand": 0,
+     "payload_walk": 0,
+     "full": 0
+    },
+    "final_kl": 0.022019565707543924,
+    "final_explained_var": 0.871724532609695,
+    "final_std": 0.22169187664985657
+   },
+   "s2": {
+    "env_steps": 200000,
+    "wall_s": 649.3,
+    "hardware": "x86_64 2 cores Linux",
+    "sessions": 1,
+    "config_hash": "3f53c32ee001",
+    "code_hash": "36175fd3a921",
+    "expert_queries": null,
+    "dataset": null,
+    "demo_samples": null,
+    "promotions": [
+     {
+      "from": "reach",
+      "steps": 30083,
+      "how": "forced"
+     },
+     {
+      "from": "pickplace",
+      "steps": 60348,
+      "how": "forced"
+     },
+     {
+      "from": "payload_stand",
+      "steps": 80012,
+      "how": "forced"
+     },
+     {
+      "from": "payload_walk",
+      "steps": 110812,
+      "how": "forced"
+     }
+    ],
+    "episodes": {
+     "reach": 389,
+     "pickplace": 97,
+     "payload_stand": 95,
+     "payload_walk": 56,
+     "full": 54
+    },
+    "train_success_last20": {
+     "reach": 0.0,
+     "pickplace": 0.0,
+     "payload_stand": 0.0,
+     "payload_walk": 0.0,
+     "full": 0.0
+    },
+    "train_success_any": {
+     "reach": 0,
+     "pickplace": 0,
+     "payload_stand": 0,
+     "payload_walk": 0,
+     "full": 0
+    },
+    "final_kl": 0.017610159988726327,
+    "final_explained_var": 0.7814547979206955,
+    "final_std": 0.22081033885478973
+   },
+   "s3": {
+    "env_steps": 200000,
+    "wall_s": 450.3,
+    "hardware": "aarch64 4 cores Linux",
+    "sessions": 4,
+    "config_hash": "3f53c32ee001",
+    "code_hash": "e948d689a5e3",
+    "expert_queries": null,
+    "dataset": null,
+    "demo_samples": null,
+    "promotions": [
+     {
+      "from": "reach",
+      "steps": 30048,
+      "how": "forced"
+     },
+     {
+      "from": "pickplace",
+      "steps": 60018,
+      "how": "forced"
+     },
+     {
+      "from": "payload_stand",
+      "steps": 80075,
+      "how": "forced"
+     },
+     {
+      "from": "payload_walk",
+      "steps": 110394,
+      "how": "forced"
+     }
+    ],
+    "episodes": {
+     "reach": 371,
+     "pickplace": 95,
+     "payload_stand": 101,
+     "payload_walk": 60,
+     "full": 64
+    },
+    "train_success_last20": {
+     "reach": 0.0,
+     "pickplace": 0.0,
+     "payload_stand": 0.0,
+     "payload_walk": 0.0,
+     "full": 0.0
+    },
+    "train_success_any": {
+     "reach": 0,
+     "pickplace": 0,
+     "payload_stand": 0,
+     "payload_walk": 0,
+     "full": 0
+    },
+    "final_kl": 0.025252688483202033,
+    "final_explained_var": 0.8627447291973723,
+    "final_std": 0.22102685272693634
+   },
+   "s4": {
+    "env_steps": 200000,
+    "wall_s": 451.2,
+    "hardware": "aarch64 4 cores Linux",
+    "sessions": 4,
+    "config_hash": "3f53c32ee001",
+    "code_hash": "e948d689a5e3",
+    "expert_queries": null,
+    "dataset": null,
+    "demo_samples": null,
+    "promotions": [
+     {
+      "from": "reach",
+      "steps": 30002,
+      "how": "forced"
+     },
+     {
+      "from": "pickplace",
+      "steps": 60392,
+      "how": "forced"
+     },
+     {
+      "from": "payload_stand",
+      "steps": 80075,
+      "how": "forced"
+     },
+     {
+      "from": "payload_walk",
+      "steps": 110398,
+      "how": "forced"
+     }
+    ],
+    "episodes": {
+     "reach": 350,
+     "pickplace": 81,
+     "payload_stand": 97,
+     "payload_walk": 38,
+     "full": 57
+    },
+    "train_success_last20": {
+     "reach": 0.0,
+     "pickplace": 0.0,
+     "payload_stand": 0.0,
+     "payload_walk": 0.0,
+     "full": 0.0
+    },
+    "train_success_any": {
+     "reach": 0,
+     "pickplace": 0,
+     "payload_stand": 0,
+     "payload_walk": 0,
+     "full": 0
+    },
+    "final_kl": 0.02276169462462089,
+    "final_explained_var": 0.7932156769036603,
+    "final_std": 0.22092700004577637
+   }
+  },
+  "dagger": {
+   "s0": {
+    "env_steps": 204803,
+    "wall_s": 993.6,
+    "hardware": "x86_64 2 cores Linux",
+    "sessions": 1,
+    "config_hash": "c46125289456",
+    "code_hash": "e948d689a5e3",
+    "expert_queries": 204803,
+    "dataset": 393323,
+    "demo_samples": null,
+    "promotions": [
+     {
+      "from": "reach",
+      "steps": 2000,
+      "how": "earned"
+     },
+     {
+      "from": "pickplace",
+      "steps": 11288,
+      "how": "earned"
+     },
+     {
+      "from": "payload_stand",
+      "steps": 16969,
+      "how": "earned"
+     },
+     {
+      "from": "payload_walk",
+      "steps": 110852,
+      "how": "forced"
+     }
+    ],
+    "episodes": {
+     "reach": 66,
+     "pickplace": 43,
+     "payload_stand": 44,
+     "payload_walk": 142,
+     "full": 67
+    },
+    "train_success_last20": {
+     "reach": 0.6,
+     "pickplace": 0.1,
+     "payload_stand": 0.6,
+     "payload_walk": 0.2,
+     "full": 0.0
+    },
+    "train_success_any": {
+     "reach": 43,
+     "pickplace": 23,
+     "payload_stand": 32,
+     "payload_walk": 15,
+     "full": 0
+    },
+    "final_kl": null,
+    "final_explained_var": null,
+    "final_std": null
+   },
+   "s1": {
+    "env_steps": 207044,
+    "wall_s": 1115.3,
+    "hardware": "x86_64 2 cores Linux",
+    "sessions": 1,
+    "config_hash": "c46125289456",
+    "code_hash": "047e25737f1a",
+    "expert_queries": 207044,
+    "dataset": 395564,
+    "demo_samples": null,
+    "promotions": [
+     {
+      "from": "reach",
+      "steps": 2000,
+      "how": "earned"
+     },
+     {
+      "from": "pickplace",
+      "steps": 11595,
+      "how": "earned"
+     },
+     {
+      "from": "payload_stand",
+      "steps": 17703,
+      "how": "earned"
+     },
+     {
+      "from": "payload_walk",
+      "steps": 94781,
+      "how": "earned"
+     }
+    ],
+    "episodes": {
+     "reach": 50,
+     "pickplace": 43,
+     "payload_stand": 46,
+     "payload_walk": 117,
+     "full": 60
+    },
+    "train_success_last20": {
+     "reach": 0.45,
+     "pickplace": 0.25,
+     "payload_stand": 0.7,
+     "payload_walk": 0.4,
+     "full": 0.0
+    },
+    "train_success_any": {
+     "reach": 36,
+     "pickplace": 25,
+     "payload_stand": 36,
+     "payload_walk": 16,
+     "full": 1
+    },
+    "final_kl": null,
+    "final_explained_var": null,
+    "final_std": null
+   },
+   "s2": {
+    "env_steps": 207980,
+    "wall_s": 1078.2,
+    "hardware": "x86_64 2 cores Linux",
+    "sessions": 1,
+    "config_hash": "c46125289456",
+    "code_hash": "36175fd3a921",
+    "expert_queries": 207980,
+    "dataset": 396500,
+    "demo_samples": null,
+    "promotions": [
+     {
+      "from": "reach",
+      "steps": 2000,
+      "how": "earned"
+     },
+     {
+      "from": "pickplace",
+      "steps": 12686,
+      "how": "earned"
+     },
+     {
+      "from": "payload_stand",
+      "steps": 19521,
+      "how": "earned"
+     },
+     {
+      "from": "payload_walk",
+      "steps": 110563,
+      "how": "forced"
+     }
+    ],
+    "episodes": {
+     "reach": 60,
+     "pickplace": 45,
+     "payload_stand": 35,
+     "payload_walk": 118,
+     "full": 52
+    },
+    "train_success_last20": {
+     "reach": 0.65,
+     "pickplace": 0.2,
+     "payload_stand": 0.55,
+     "payload_walk": 0.05,
+     "full": 0.0
+    },
+    "train_success_any": {
+     "reach": 53,
+     "pickplace": 25,
+     "payload_stand": 20,
+     "payload_walk": 4,
+     "full": 1
+    },
+    "final_kl": null,
+    "final_explained_var": null,
+    "final_std": null
+   },
+   "s3": {
+    "env_steps": 204162,
+    "wall_s": 1146.5,
+    "hardware": "x86_64 2 cores Linux",
+    "sessions": 1,
+    "config_hash": "c46125289456",
+    "code_hash": "36175fd3a921",
+    "expert_queries": 204162,
+    "dataset": 392682,
+    "demo_samples": null,
+    "promotions": [
+     {
+      "from": "reach",
+      "steps": 2000,
+      "how": "earned"
+     },
+     {
+      "from": "pickplace",
+      "steps": 10988,
+      "how": "earned"
+     },
+     {
+      "from": "payload_stand",
+      "steps": 18177,
+      "how": "earned"
+     },
+     {
+      "from": "payload_walk",
+      "steps": 110717,
+      "how": "forced"
+     }
+    ],
+    "episodes": {
+     "reach": 47,
+     "pickplace": 40,
+     "payload_stand": 35,
+     "payload_walk": 120,
+     "full": 48
+    },
+    "train_success_last20": {
+     "reach": 0.65,
+     "pickplace": 0.45,
+     "payload_stand": 0.6,
+     "payload_walk": 0.1,
+     "full": 0.15
+    },
+    "train_success_any": {
+     "reach": 34,
+     "pickplace": 25,
+     "payload_stand": 25,
+     "payload_walk": 11,
+     "full": 6
+    },
+    "final_kl": null,
+    "final_explained_var": null,
+    "final_std": null
+   },
+   "s4": {
+    "env_steps": 206141,
+    "wall_s": 1063.8,
+    "hardware": "x86_64 2 cores Linux",
+    "sessions": 1,
+    "config_hash": "c46125289456",
+    "code_hash": "accfd336de12",
+    "expert_queries": 206141,
+    "dataset": 394661,
+    "demo_samples": null,
+    "promotions": [
+     {
+      "from": "reach",
+      "steps": 2000,
+      "how": "earned"
+     },
+     {
+      "from": "pickplace",
+      "steps": 11588,
+      "how": "earned"
+     },
+     {
+      "from": "payload_stand",
+      "steps": 19204,
+      "how": "earned"
+     },
+     {
+      "from": "payload_walk",
+      "steps": 110596,
+      "how": "forced"
+     }
+    ],
+    "episodes": {
+     "reach": 43,
+     "pickplace": 43,
+     "payload_stand": 42,
+     "payload_walk": 135,
+     "full": 53
+    },
+    "train_success_last20": {
+     "reach": 0.6,
+     "pickplace": 0.5,
+     "payload_stand": 0.5,
+     "payload_walk": 0.15,
+     "full": 0.0
+    },
+    "train_success_any": {
+     "reach": 34,
+     "pickplace": 32,
+     "payload_stand": 28,
+     "payload_walk": 6,
+     "full": 0
+    },
+    "final_kl": null,
+    "final_explained_var": null,
+    "final_std": null
+   }
+  },
+  "ppo_track_human": {
+   "s0": {
+    "env_steps": 200000,
+    "wall_s": 463.8,
+    "hardware": "aarch64 4 cores Linux",
+    "sessions": 4,
+    "config_hash": "283e03148894",
+    "code_hash": "e948d689a5e3",
+    "expert_queries": null,
+    "dataset": null,
+    "demo_samples": null,
+    "promotions": [
+     {
+      "from": "reach",
+      "steps": 30084,
+      "how": "forced"
+     },
+     {
+      "from": "pickplace",
+      "steps": 60082,
+      "how": "forced"
+     },
+     {
+      "from": "payload_stand",
+      "steps": 80011,
+      "how": "forced"
+     },
+     {
+      "from": "payload_walk",
+      "steps": 110083,
+      "how": "forced"
+     }
+    ],
+    "episodes": {
+     "reach": 429,
+     "pickplace": 142,
+     "payload_stand": 113,
+     "payload_walk": 63,
+     "full": 111
+    },
+    "train_success_last20": {
+     "reach": 0.0,
+     "pickplace": 0.0,
+     "payload_stand": 0.0,
+     "payload_walk": 0.0,
+     "full": 0.0
+    },
+    "train_success_any": {
+     "reach": 0,
+     "pickplace": 0,
+     "payload_stand": 0,
+     "payload_walk": 0,
+     "full": 0
+    },
+    "final_kl": 0.01535089699110748,
+    "final_explained_var": 0.9167924507622554,
+    "final_std": 0.5832332372665405
+   },
+   "s1": {
+    "env_steps": 200000,
+    "wall_s": 463.4,
+    "hardware": "aarch64 4 cores Linux",
+    "sessions": 4,
+    "config_hash": "283e03148894",
+    "code_hash": "e948d689a5e3",
+    "expert_queries": null,
+    "dataset": null,
+    "demo_samples": null,
+    "promotions": [
+     {
+      "from": "reach",
+      "steps": 30041,
+      "how": "forced"
+     },
+     {
+      "from": "pickplace",
+      "steps": 60023,
+      "how": "forced"
+     },
+     {
+      "from": "payload_stand",
+      "steps": 80072,
+      "how": "forced"
+     },
+     {
+      "from": "payload_walk",
+      "steps": 110102,
+      "how": "forced"
+     }
+    ],
+    "episodes": {
+     "reach": 414,
+     "pickplace": 116,
+     "payload_stand": 115,
+     "payload_walk": 73,
+     "full": 88
+    },
+    "train_success_last20": {
+     "reach": 0.0,
+     "pickplace": 0.0,
+     "payload_stand": 0.0,
+     "payload_walk": 0.0,
+     "full": 0.0
+    },
+    "train_success_any": {
+     "reach": 0,
+     "pickplace": 0,
+     "payload_stand": 0,
+     "payload_walk": 0,
+     "full": 0
+    },
+    "final_kl": 0.02404321183650089,
+    "final_explained_var": 0.9595421856286883,
+    "final_std": 0.5900875329971313
+   },
+   "s2": {
+    "env_steps": 200000,
+    "wall_s": 463.9,
+    "hardware": "aarch64 4 cores Linux",
+    "sessions": 4,
+    "config_hash": "283e03148894",
+    "code_hash": "e948d689a5e3",
+    "expert_queries": null,
+    "dataset": null,
+    "demo_samples": null,
+    "promotions": [
+     {
+      "from": "reach",
+      "steps": 30042,
+      "how": "forced"
+     },
+     {
+      "from": "pickplace",
+      "steps": 60333,
+      "how": "forced"
+     },
+     {
+      "from": "payload_stand",
+      "steps": 80524,
+      "how": "forced"
+     },
+     {
+      "from": "payload_walk",
+      "steps": 110141,
+      "how": "forced"
+     }
+    ],
+    "episodes": {
+     "reach": 407,
+     "pickplace": 100,
+     "payload_stand": 97,
+     "payload_walk": 59,
+     "full": 83
+    },
+    "train_success_last20": {
+     "reach": 0.0,
+     "pickplace": 0.0,
+     "payload_stand": 0.0,
+     "payload_walk": 0.0,
+     "full": 0.0
+    },
+    "train_success_any": {
+     "reach": 0,
+     "pickplace": 0,
+     "payload_stand": 0,
+     "payload_walk": 0,
+     "full": 0
+    },
+    "final_kl": 0.02083709995287271,
+    "final_explained_var": 0.9004726409977273,
+    "final_std": 0.5879825949668884
+   }
+  },
+  "bc_ppo_legs": {
+   "s0": {
+    "env_steps": 200000,
+    "wall_s": 448.1,
+    "hardware": "aarch64 4 cores Linux",
+    "sessions": 4,
+    "config_hash": "e7e203568aff",
+    "code_hash": "e948d689a5e3",
+    "expert_queries": null,
+    "dataset": null,
+    "demo_samples": null,
+    "promotions": [
+     {
+      "from": "reach",
+      "steps": 30045,
+      "how": "forced"
+     },
+     {
+      "from": "pickplace",
+      "steps": 60438,
+      "how": "forced"
+     },
+     {
+      "from": "payload_stand",
+      "steps": 80031,
+      "how": "forced"
+     },
+     {
+      "from": "payload_walk",
+      "steps": 110106,
+      "how": "forced"
+     }
+    ],
+    "episodes": {
+     "reach": 388,
+     "pickplace": 133,
+     "payload_stand": 107,
+     "payload_walk": 64,
+     "full": 274
+    },
+    "train_success_last20": {
+     "reach": 0.0,
+     "pickplace": 0.0,
+     "payload_stand": 0.0,
+     "payload_walk": 0.0,
+     "full": 0.0
+    },
+    "train_success_any": {
+     "reach": 0,
+     "pickplace": 0,
+     "payload_stand": 0,
+     "payload_walk": 0,
+     "full": 0
+    },
+    "final_kl": 0.02434436788732585,
+    "final_explained_var": 0.8343842563726049,
+    "final_std": 0.22215835750102997
+   },
+   "s1": {
+    "env_steps": 200000,
+    "wall_s": 445.5,
+    "hardware": "aarch64 4 cores Linux",
+    "sessions": 4,
+    "config_hash": "e7e203568aff",
+    "code_hash": "e948d689a5e3",
+    "expert_queries": null,
+    "dataset": null,
+    "demo_samples": null,
+    "promotions": [
+     {
+      "from": "reach",
+      "steps": 30057,
+      "how": "forced"
+     },
+     {
+      "from": "pickplace",
+      "steps": 60390,
+      "how": "forced"
+     },
+     {
+      "from": "payload_stand",
+      "steps": 80299,
+      "how": "forced"
+     },
+     {
+      "from": "payload_walk",
+      "steps": 110052,
+      "how": "forced"
+     }
+    ],
+    "episodes": {
+     "reach": 401,
+     "pickplace": 120,
+     "payload_stand": 117,
+     "payload_walk": 58,
+     "full": 293
+    },
+    "train_success_last20": {
+     "reach": 0.0,
+     "pickplace": 0.0,
+     "payload_stand": 0.0,
+     "payload_walk": 0.0,
+     "full": 0.0
+    },
+    "train_success_any": {
+     "reach": 0,
+     "pickplace": 0,
+     "payload_stand": 0,
+     "payload_walk": 0,
+     "full": 0
+    },
+    "final_kl": 0.021529978997672776,
+    "final_explained_var": 0.7341648482218465,
+    "final_std": 0.2220715433359146
+   },
+   "s2": {
+    "env_steps": 200000,
+    "wall_s": 446.8,
+    "hardware": "aarch64 4 cores Linux",
+    "sessions": 4,
+    "config_hash": "e7e203568aff",
+    "code_hash": "e948d689a5e3",
+    "expert_queries": null,
+    "dataset": null,
+    "demo_samples": null,
+    "promotions": [
+     {
+      "from": "reach",
+      "steps": 30082,
+      "how": "forced"
+     },
+     {
+      "from": "pickplace",
+      "steps": 60305,
+      "how": "forced"
+     },
+     {
+      "from": "payload_stand",
+      "steps": 80040,
+      "how": "forced"
+     },
+     {
+      "from": "payload_walk",
+      "steps": 110515,
+      "how": "forced"
+     }
+    ],
+    "episodes": {
+     "reach": 404,
+     "pickplace": 119,
+     "payload_stand": 117,
+     "payload_walk": 87,
+     "full": 302
+    },
+    "train_success_last20": {
+     "reach": 0.0,
+     "pickplace": 0.0,
+     "payload_stand": 0.0,
+     "payload_walk": 0.0,
+     "full": 0.0
+    },
+    "train_success_any": {
+     "reach": 0,
+     "pickplace": 0,
+     "payload_stand": 0,
+     "payload_walk": 0,
+     "full": 0
+    },
+    "final_kl": 0.0252859658278924,
+    "final_explained_var": 0.8051276142833725,
+    "final_std": 0.22263005375862122
+   }
+  },
+  "bc_noprev": {
+   "s0": {
+    "env_steps": 0,
+    "wall_s": 33.0,
+    "hardware": "x86_64 2 cores Linux",
+    "sessions": 1,
+    "config_hash": "0b4173175426",
+    "code_hash": "36175fd3a921",
+    "expert_queries": null,
+    "dataset": null,
+    "demo_samples": 188520,
+    "promotions": [],
+    "episodes": {},
+    "train_success_last20": {},
+    "train_success_any": {},
+    "final_kl": null,
+    "final_explained_var": null,
+    "final_std": null
+   },
+   "s1": {
+    "env_steps": 0,
+    "wall_s": 29.9,
+    "hardware": "x86_64 2 cores Linux",
+    "sessions": 1,
+    "config_hash": "0b4173175426",
+    "code_hash": "36175fd3a921",
+    "expert_queries": null,
+    "dataset": null,
+    "demo_samples": 188520,
+    "promotions": [],
+    "episodes": {},
+    "train_success_last20": {},
+    "train_success_any": {},
+    "final_kl": null,
+    "final_explained_var": null,
+    "final_std": null
+   },
+   "s2": {
+    "env_steps": 0,
+    "wall_s": 28.2,
+    "hardware": "x86_64 2 cores Linux",
+    "sessions": 1,
+    "config_hash": "0b4173175426",
+    "code_hash": "36175fd3a921",
+    "expert_queries": null,
+    "dataset": null,
+    "demo_samples": 188520,
+    "promotions": [],
+    "episodes": {},
+    "train_success_last20": {},
+    "train_success_any": {},
+    "final_kl": null,
+    "final_explained_var": null,
+    "final_std": null
+   },
+   "s3": {
+    "env_steps": 0,
+    "wall_s": 29.3,
+    "hardware": "x86_64 2 cores Linux",
+    "sessions": 1,
+    "config_hash": "0b4173175426",
+    "code_hash": "36175fd3a921",
+    "expert_queries": null,
+    "dataset": null,
+    "demo_samples": 188520,
+    "promotions": [],
+    "episodes": {},
+    "train_success_last20": {},
+    "train_success_any": {},
+    "final_kl": null,
+    "final_explained_var": null,
+    "final_std": null
+   },
+   "s4": {
+    "env_steps": 0,
+    "wall_s": 32.0,
+    "hardware": "x86_64 2 cores Linux",
+    "sessions": 1,
+    "config_hash": "0b4173175426",
+    "code_hash": "36175fd3a921",
+    "expert_queries": null,
+    "dataset": null,
+    "demo_samples": 188520,
+    "promotions": [],
+    "episodes": {},
+    "train_success_last20": {},
+    "train_success_any": {},
+    "final_kl": null,
+    "final_explained_var": null,
+    "final_std": null
+   }
+  }
+ },
+ "tracking_db": {
+  "runs": 36,
+  "updates": 1369,
+  "episodes": 18328,
+  "evals": 9818
+ },
+ "tensorboard_crosscheck": {
+  "run": "mb8_ppo-s0",
+  "tags": 82,
+  "points": 2271,
+  "compared": 147,
+  "max_abs_diff": 2.9073278784430556e-08
+ },
+ "best_full_task_variant": "dagger",
+ "parser_failclosed": {
+  "dev": {
+   "rules": {
+    "n": 40,
+    "exact_count": 40,
+    "unsafe_executions": 0,
+    "not_execute_gold": 18,
+    "missed_executions": 0,
+    "execute_gold": 22
+   },
+   "rules_fc": {
+    "n": 40,
+    "exact_count": 40,
+    "unsafe_executions": 0,
+    "not_execute_gold": 18,
+    "missed_executions": 0,
+    "execute_gold": 22
+   },
+   "mcnemar": {
+    "a_only": 0,
+    "b_only": 0,
+    "p_value": 1.0,
+    "diff": 0.0,
+    "diff_ci95": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "test": {
+   "rules": {
+    "n": 80,
+    "exact_count": 59,
+    "unsafe_executions": 9,
+    "not_execute_gold": 36,
+    "missed_executions": 1,
+    "execute_gold": 44
+   },
+   "rules_fc": {
+    "n": 80,
+    "exact_count": 52,
+    "unsafe_executions": 1,
+    "not_execute_gold": 36,
+    "missed_executions": 10,
+    "execute_gold": 44
+   },
+   "mcnemar": {
+    "a_only": 0,
+    "b_only": 7,
+    "p_value": 0.015625,
+    "diff": -0.0875,
+    "diff_ci95": [
+     -0.15,
+     -0.025
+    ]
+   }
+  },
+  "test2": {
+   "rules": {
+    "n": 40,
+    "exact_count": 21,
+    "unsafe_executions": 17,
+    "not_execute_gold": 25,
+    "missed_executions": 0,
+    "execute_gold": 15
+   },
+   "rules_fc": {
+    "n": 40,
+    "exact_count": 14,
+    "unsafe_executions": 1,
+    "not_execute_gold": 25,
+    "missed_executions": 7,
+    "execute_gold": 15
+   },
+   "mcnemar": {
+    "a_only": 0,
+    "b_only": 7,
+    "p_value": 0.015625,
+    "diff": -0.175,
+    "diff_ci95": [
+     -0.3,
+     -0.075
+    ]
+   }
+  }
+ },
+ "hand_margin": {
+  "chosen": "hand5cm",
+  "decision_set": {
+   "hand1cm": {
+    "clips": 25,
+    "retargetable": 25,
+    "rejected_frame_fraction": 0.011550956208114563,
+    "foot_drift_median_m": 0.000646477872035517,
+    "feasible_fraction": 0.7706317721314052,
+    "wrist_median_m": 0.0014656404631885717
+   },
+   "hand2cm": {
+    "clips": 25,
+    "retargetable": 25,
+    "rejected_frame_fraction": 0.008103809115263759,
+    "foot_drift_median_m": 0.0006467100550436168,
+    "feasible_fraction": 0.769931588842919,
+    "wrist_median_m": 0.0014713027073755673
+   },
+   "hand3cm": {
+    "clips": 25,
+    "retargetable": 25,
+    "rejected_frame_fraction": 0.006579359423876191,
+    "foot_drift_median_m": 0.0006483259970332952,
+    "feasible_fraction": 0.7699038178601689,
+    "wrist_median_m": 0.0014799585084038875
+   },
+   "hand5cm": {
+    "clips": 25,
+    "retargetable": 25,
+    "rejected_frame_fraction": 0.004862285469158255,
+    "foot_drift_median_m": 0.0006530436133924134,
+    "feasible_fraction": 0.7635921234402456,
+    "wrist_median_m": 0.0015307033708840938
+   }
+  },
+  "test": {
+   "hand1cm": {
+    "clips": 16,
+    "retargetable": 14,
+    "rejection_rate": 0.125,
+    "rejected_frame_fraction": 0.008666666666666666,
+    "wrist_median_m": 0.000934492244337356,
+    "wrist_p95_m": 0.004448310462456107,
+    "foot_drift_median_m": 0.0007253676938743011,
+    "foot_drift_p95_m": 0.05068668357133733,
+    "stance_phases": 132,
+    "penetration_frames": 26,
+    "penetration_max_m": 0.043197285206829646,
+    "limit_violation_max_rad": 0.0,
+    "feasible_fraction": 0.7346666666666667,
+    "torque_ok_fraction": 0.9806666666666667,
+    "support_ok_fraction": 0.7353333333333333,
+    "seconds_per_frame": 0.009732476821333269
+   },
+   "hand5cm": {
+    "clips": 16,
+    "retargetable": 16,
+    "rejection_rate": 0.0,
+    "rejected_frame_fraction": 0.0026666666666666666,
+    "wrist_median_m": 0.0011131389992996132,
+    "wrist_p95_m": 0.005461431258095924,
+    "foot_drift_median_m": 0.0007200525117703343,
+    "foot_drift_p95_m": 0.0506203750899861,
+    "stance_phases": 132,
+    "penetration_frames": 8,
+    "penetration_max_m": 0.015462952616579186,
+    "limit_violation_max_rad": 0.0,
+    "feasible_fraction": 0.721,
+    "torque_ok_fraction": 0.9746666666666667,
+    "support_ok_fraction": 0.7273333333333334,
+    "seconds_per_frame": 0.010446578286667015
+   }
+  },
+  "test_clips": [
+   {
+    "clip": "cmu-08_01",
+    "hand1cm": false,
+    "hand5cm": true
+   },
+   {
+    "clip": "cmu-08_02",
+    "hand1cm": true,
+    "hand5cm": true
+   },
+   {
+    "clip": "cmu-08_03",
+    "hand1cm": false,
+    "hand5cm": true
+   },
+   {
+    "clip": "cmu-08_04",
+    "hand1cm": true,
+    "hand5cm": true
+   },
+   {
+    "clip": "cmu-08_05",
+    "hand1cm": true,
+    "hand5cm": true
+   },
+   {
+    "clip": "cmu-26_09",
+    "hand1cm": true,
+    "hand5cm": true
+   },
+   {
+    "clip": "cmu-26_10",
+    "hand1cm": true,
+    "hand5cm": true
+   },
+   {
+    "clip": "cmu-26_11",
+    "hand1cm": true,
+    "hand5cm": true
+   },
+   {
+    "clip": "cmu-69_68",
+    "hand1cm": true,
+    "hand5cm": true
+   },
+   {
+    "clip": "cmu-69_69",
+    "hand1cm": true,
+    "hand5cm": true
+   },
+   {
+    "clip": "cmu-69_70",
+    "hand1cm": true,
+    "hand5cm": true
+   },
+   {
+    "clip": "cmu-69_71",
+    "hand1cm": true,
+    "hand5cm": true
+   },
+   {
+    "clip": "cmu-69_72",
+    "hand1cm": true,
+    "hand5cm": true
+   },
+   {
+    "clip": "cmu-69_73",
+    "hand1cm": true,
+    "hand5cm": true
+   },
+   {
+    "clip": "cmu-69_74",
+    "hand1cm": true,
+    "hand5cm": true
+   },
+   {
+    "clip": "cmu-69_75",
+    "hand1cm": true,
+    "hand5cm": true
+   }
+  ]
+ },
+ "gates": {
+  "full_task_nominal_learned": {
+   "target": 0.7,
+   "measured": 0.024,
+   "variant": "dagger",
+   "episodes": 250,
+   "status": "missed",
+   "note": "best learned variant at cap 0.25, all seeds pooled; the gate asks for 70% over 50 trials per final seed"
+  },
+  "imitation_fewer_steps": {
+   "target": "at least 20% fewer RL steps than PPO-only to the same success",
+   "status": "met",
+   "variants_meeting": [
+    "dagger"
+   ],
+   "note": "threshold: mean dev success over the four partial stages >= 0.25; PPO-only reached it in 1 of 5 seeds, so its reference is censored at the 200k budget; DAgger's steps are environment steps with one expert query each, not RL steps, on top of 188,520 demonstration labels"
+  },
+  "unassisted_full_task": {
+   "target": "learner replaces the pelvis assist",
+   "measured": {
+    "expert": 0.0,
+    "ready": 0.0,
+    "random": 0.0,
+    "ppo": 0.0,
+    "ppo_track": 0.0,
+    "bc": 0.0,
+    "bc_ppo": 0.0,
+    "dagger": 0.0,
+    "bc_ppo_legs": 0.0
+   },
+   "status": "missed"
+  },
+  "unseen_dynamics": {
+   "status": "step 9"
+  }
+ }
+}

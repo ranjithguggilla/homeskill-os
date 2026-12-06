@@ -1,0 +1,164 @@
+{
+  "grid": {
+    "hand1cm": 0.01,
+    "hand2cm": 0.02,
+    "hand3cm": 0.03,
+    "hand5cm": 0.05
+  },
+  "decision_set": {
+    "hand1cm": {
+      "clips": 25,
+      "retargetable": 25,
+      "rejected_frame_fraction": 0.011550956208114563,
+      "foot_drift_median_m": 0.000646477872035517,
+      "feasible_fraction": 0.7706317721314052,
+      "wrist_median_m": 0.0014656404631885717
+    },
+    "hand2cm": {
+      "clips": 25,
+      "retargetable": 25,
+      "rejected_frame_fraction": 0.008103809115263759,
+      "foot_drift_median_m": 0.0006467100550436168,
+      "feasible_fraction": 0.769931588842919,
+      "wrist_median_m": 0.0014713027073755673
+    },
+    "hand3cm": {
+      "clips": 25,
+      "retargetable": 25,
+      "rejected_frame_fraction": 0.006579359423876191,
+      "foot_drift_median_m": 0.0006483259970332952,
+      "feasible_fraction": 0.7699038178601689,
+      "wrist_median_m": 0.0014799585084038875
+    },
+    "hand5cm": {
+      "clips": 25,
+      "retargetable": 25,
+      "rejected_frame_fraction": 0.004862285469158255,
+      "foot_drift_median_m": 0.0006530436133924134,
+      "feasible_fraction": 0.7635921234402456,
+      "wrist_median_m": 0.0015307033708840938
+    }
+  },
+  "chosen": "hand5cm",
+  "rule": "Step eight, carried from step six: the hand-capsule clearance, decided on train + dev.\n\nRule (written before the runs): the same ``choose`` ordering as the step-six tuning (most\nretargetable clips, then fewest rejected frames, then lowest foot drift, then most feasible\nframes) over train and dev clips pooled; ties go to the shipped 0.01 m. The chosen margin\nthen runs once on test; that is a second test run and is reported as one.\n",
+  "test": {
+    "hand1cm": {
+      "clips": 16,
+      "retargetable": 14,
+      "rejection_rate": 0.125,
+      "rejected_frame_fraction": 0.008666666666666666,
+      "wrist_median_m": 0.000934492244337356,
+      "wrist_p95_m": 0.004448310462456107,
+      "foot_drift_median_m": 0.0007253676938743011,
+      "foot_drift_p95_m": 0.05068668357133733,
+      "stance_phases": 132,
+      "penetration_frames": 26,
+      "penetration_max_m": 0.043197285206829646,
+      "limit_violation_max_rad": 0.0,
+      "feasible_fraction": 0.7346666666666667,
+      "torque_ok_fraction": 0.9806666666666667,
+      "support_ok_fraction": 0.7353333333333333,
+      "seconds_per_frame": 0.009732476821333269
+    },
+    "hand5cm": {
+      "clips": 16,
+      "retargetable": 16,
+      "rejection_rate": 0.0,
+      "rejected_frame_fraction": 0.0026666666666666666,
+      "wrist_median_m": 0.0011131389992996132,
+      "wrist_p95_m": 0.005461431258095924,
+      "foot_drift_median_m": 0.0007200525117703343,
+      "foot_drift_p95_m": 0.0506203750899861,
+      "stance_phases": 132,
+      "penetration_frames": 8,
+      "penetration_max_m": 0.015462952616579186,
+      "limit_violation_max_rad": 0.0,
+      "feasible_fraction": 0.721,
+      "torque_ok_fraction": 0.9746666666666667,
+      "support_ok_fraction": 0.7273333333333334,
+      "seconds_per_frame": 0.010446578286667015
+    }
+  },
+  "test_clips": [
+    {
+      "clip": "cmu-08_01",
+      "hand1cm": false,
+      "hand5cm": true
+    },
+    {
+      "clip": "cmu-08_02",
+      "hand1cm": true,
+      "hand5cm": true
+    },
+    {
+      "clip": "cmu-08_03",
+      "hand1cm": false,
+      "hand5cm": true
+    },
+    {
+      "clip": "cmu-08_04",
+      "hand1cm": true,
+      "hand5cm": true
+    },
+    {
+      "clip": "cmu-08_05",
+      "hand1cm": true,
+      "hand5cm": true
+    },
+    {
+      "clip": "cmu-26_09",
+      "hand1cm": true,
+      "hand5cm": true
+    },
+    {
+      "clip": "cmu-26_10",
+      "hand1cm": true,
+      "hand5cm": true
+    },
+    {
+      "clip": "cmu-26_11",
+      "hand1cm": true,
+      "hand5cm": true
+    },
+    {
+      "clip": "cmu-69_68",
+      "hand1cm": true,
+      "hand5cm": true
+    },
+    {
+      "clip": "cmu-69_69",
+      "hand1cm": true,
+      "hand5cm": true
+    },
+    {
+      "clip": "cmu-69_70",
+      "hand1cm": true,
+      "hand5cm": true
+    },
+    {
+      "clip": "cmu-69_71",
+      "hand1cm": true,
+      "hand5cm": true
+    },
+    {
+      "clip": "cmu-69_72",
+      "hand1cm": true,
+      "hand5cm": true
+    },
+    {
+      "clip": "cmu-69_73",
+      "hand1cm": true,
+      "hand5cm": true
+    },
+    {
+      "clip": "cmu-69_74",
+      "hand1cm": true,
+      "hand5cm": true
+    },
+    {
+      "clip": "cmu-69_75",
+      "hand1cm": true,
+      "hand5cm": true
+    }
+  ]
+}
