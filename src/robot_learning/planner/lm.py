@@ -39,6 +39,12 @@ MODEL_COMMIT = "fbee32dd814d05fe73ad888eaf6d565ed54301f9"
 MODEL_FILE = "smollm2-135m-instruct-q8_0.gguf"
 MODEL_SHA256 = "4090835042df84521a580391915d5cfed516b911e203a1580f1d69aa7a4b9bf8"
 MODEL_DIR = Path("third_party/smollm2")
+SMOLLM2_CHAT_TEMPLATE = (
+    "{% for message in messages %}"
+    "{{ '<|im_start|>' + message['role'] + '\\n' + message['content'] + '<|im_end|>\\n' }}"
+    "{% endfor %}"
+    "{% if add_generation_prompt %}{{ '<|im_start|>assistant\\n' }}{% endif %}"
+)
 
 SYSTEM = (
     "You turn household requests into robot task settings. The robot can only pick up the "
@@ -86,13 +92,16 @@ class SmolBackend:
         self.torch = torch
         self.tok = AutoTokenizer.from_pretrained(str(path.parent), gguf_file=path.name)
         self.model = AutoModelForCausalLM.from_pretrained(
-            str(path.parent), gguf_file=path.name, dtype=torch.float32
+            str(path.parent), gguf_file=path.name, dtype=torch.float32, device_map="cpu"
         )
         self.model.eval()
 
     def _ids(self, messages: list[dict]):
         ids = self.tok.apply_chat_template(
-            messages, add_generation_prompt=True, return_tensors="pt"
+            messages,
+            chat_template=SMOLLM2_CHAT_TEMPLATE,
+            add_generation_prompt=True,
+            return_tensors="pt",
         )
         return ids["input_ids"] if hasattr(ids, "keys") else ids
 
