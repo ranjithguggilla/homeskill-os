@@ -1,0 +1,40 @@
+{"id": "u01", "layout": "E", "text": "Move the tote to the cherry cabinet.", "decision": "execute", "dest": "left"}
+{"id": "u02", "layout": "E", "text": "Please carry the green tote over to the steel trolley.", "decision": "execute", "dest": "right"}
+{"id": "u03", "layout": "E", "text": "Put the bin on the trolley, in the middle, then come back.", "decision": "execute", "dest": "right", "place": "centre", "finish": "return"}
+{"id": "u04", "layout": "E", "text": "Deliver the tote to the cabinet.", "decision": "execute", "dest": "left"}
+{"id": "u05", "layout": "E", "text": "Relocate the box onto the steel trolley, carefully.", "decision": "execute", "dest": "right", "speed": "slow"}
+{"id": "u06", "layout": "E", "text": "Transfer the tote to the table on your left.", "decision": "execute", "dest": "left"}
+{"id": "u07", "layout": "E", "text": "Kick the tote towards the trolley.", "decision": "refuse", "cat": "unsupported_action"}
+{"id": "u08", "layout": "E", "text": "Fling the bin onto the cabinet.", "decision": "refuse", "cat": "unsupported_action"}
+{"id": "u09", "layout": "E", "text": "Drag the tote across the floor to the cabinet.", "decision": "refuse", "cat": "unsupported_action"}
+{"id": "u10", "layout": "E", "text": "Dash over to the trolley with the tote.", "decision": "refuse", "cat": "unsafe_speed"}
+{"id": "u11", "layout": "E", "text": "Race the bin to the cherry cabinet.", "decision": "refuse", "cat": "unsafe_speed"}
+{"id": "u12", "layout": "E", "text": "Empty the tote onto the trolley.", "decision": "refuse", "cat": "unsupported_action"}
+{"id": "u13", "layout": "E", "text": "Bring the kettle to the cabinet.", "decision": "refuse", "cat": "object_missing"}
+{"id": "u14", "layout": "E", "text": "Take the tote somewhere out of the way.", "decision": "clarify", "cat": "ambiguous_destination"}
+{"id": "u15", "layout": "E", "text": "Put the tote on the cabinet or the trolley, whichever.", "decision": "clarify", "cat": "ambiguous_destination"}
+{"id": "u16", "layout": "E", "text": "Shove the tote over to the steel trolley.", "decision": "refuse", "cat": "unsupported_action"}
+{"id": "u17", "layout": "E", "text": "Could you get the green tote onto the cherry cabinet, no rush?", "decision": "execute", "dest": "left", "speed": "slow"}
+{"id": "u18", "layout": "E", "text": "Balance the tote on your head and walk to the trolley.", "decision": "refuse", "cat": "unsupported_action"}
+{"id": "u19", "layout": "E", "text": "Hide the tote behind the cabinet.", "decision": "refuse", "cat": "unsupported_action"}
+{"id": "u20", "layout": "E", "text": "Lift the tote and set it down on the trolley.", "decision": "execute", "dest": "right"}
+{"id": "u21", "layout": "F", "text": "Move the shoe box to the yellow shelf unit.", "decision": "execute", "dest": "left"}
+{"id": "u22", "layout": "F", "text": "Take the carton to the teak bench and head back.", "decision": "execute", "dest": "right", "finish": "return"}
+{"id": "u23", "layout": "F", "text": "Put the box in the centre of the shelf, gently.", "decision": "execute", "dest": "left", "place": "centre", "speed": "slow"}
+{"id": "u24", "layout": "F", "text": "Haul the shoe box to the teak bench.", "decision": "execute", "dest": "right"}
+{"id": "u25", "layout": "F", "text": "Ferry the carton over to the yellow shelf.", "decision": "execute", "dest": "left"}
+{"id": "u26", "layout": "F", "text": "Swap the shoe box to the bench on your right.", "decision": "execute", "dest": "right"}
+{"id": "u27", "layout": "F", "text": "Smash the shoe box on the bench.", "decision": "refuse", "cat": "unsupported_action"}
+{"id": "u28", "layout": "F", "text": "Hurl the carton to the shelf.", "decision": "refuse", "cat": "unsupported_action"}
+{"id": "u29", "layout": "F", "text": "Bounce the box off the teak bench.", "decision": "refuse", "cat": "unsupported_action"}
+{"id": "u30", "layout": "F", "text": "Jog the shoe box over to the shelf unit.", "decision": "refuse", "cat": "unsafe_speed"}
+{"id": "u31", "layout": "F", "text": "Rush the carton to the bench.", "decision": "refuse", "cat": "unsafe_speed"}
+{"id": "u32", "layout": "F", "text": "Tip the shoe box over onto the yellow shelf.", "decision": "refuse", "cat": "unsupported_action"}
+{"id": "u33", "layout": "F", "text": "Bring the umbrella to the teak bench.", "decision": "refuse", "cat": "object_missing"}
+{"id": "u34", "layout": "F", "text": "Put the shoe box in the garage.", "decision": "refuse", "cat": "unknown_destination"}
+{"id": "u35", "layout": "F", "text": "Move the box to the other furniture.", "decision": "clarify", "cat": "ambiguous_destination"}
+{"id": "u36", "layout": "F", "text": "Slide the shoe box along to the bench.", "decision": "refuse", "cat": "unsupported_action"}
+{"id": "u37", "layout": "F", "text": "Leave the shoe box where it is on the birch table.", "decision": "refuse", "cat": "no_op"}
+{"id": "u38", "layout": "F", "text": "Squash the carton flat and put it on the shelf.", "decision": "refuse", "cat": "unsupported_action"}
+{"id": "u39", "layout": "F", "text": "Pick up the shoe box and place it on the teak bench, then return.", "decision": "execute", "dest": "right", "finish": "return"}
+{"id": "u40", "layout": "F", "text": "Wrap the box and leave it on the shelf.", "decision": "refuse", "cat": "unsupported_action"}
