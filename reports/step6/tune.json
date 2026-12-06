@@ -1,0 +1,156 @@
+{
+  "grid": {
+    "w5_s6": {
+      "weights": {
+        "collision": 5.0
+      },
+      "smooth": true
+    },
+    "w5_raw": {
+      "weights": {
+        "collision": 5.0
+      },
+      "smooth": false
+    },
+    "w20_s6": {
+      "weights": {
+        "collision": 20.0
+      },
+      "smooth": true
+    },
+    "w20_raw": {
+      "weights": {
+        "collision": 20.0
+      },
+      "smooth": false
+    },
+    "w50_s6": {
+      "weights": {
+        "collision": 50.0
+      },
+      "smooth": true
+    },
+    "w50_raw": {
+      "weights": {
+        "collision": 50.0
+      },
+      "smooth": false
+    }
+  },
+  "summary": {
+    "w5_s6": {
+      "clips": 8,
+      "retargetable": 8,
+      "rejection_rate": 0.0,
+      "rejected_frame_fraction": 0.015133412982875348,
+      "wrist_median_m": 0.0014865966041247237,
+      "wrist_p95_m": 0.004947046629610313,
+      "foot_drift_median_m": 0.011564131376990357,
+      "foot_drift_p95_m": 0.1978189270587457,
+      "stance_phases": 71,
+      "penetration_frames": 38,
+      "penetration_max_m": 0.03713184503584885,
+      "limit_violation_max_rad": 0.0,
+      "feasible_fraction": 0.8128235762644365,
+      "torque_ok_fraction": 0.994026284348865,
+      "support_ok_fraction": 0.8136200716845878,
+      "seconds_per_frame": 0.011458050548785511
+    },
+    "w5_raw": {
+      "clips": 8,
+      "retargetable": 8,
+      "rejection_rate": 0.0,
+      "rejected_frame_fraction": 0.013540422142572681,
+      "wrist_median_m": 0.0011793044594880949,
+      "wrist_p95_m": 0.0043741239255651945,
+      "foot_drift_median_m": 0.0006367987270548734,
+      "foot_drift_p95_m": 0.2022189024852088,
+      "stance_phases": 71,
+      "penetration_frames": 34,
+      "penetration_max_m": 0.04219675974214316,
+      "limit_violation_max_rad": 0.0,
+      "feasible_fraction": 0.7905217045001991,
+      "torque_ok_fraction": 0.9824771007566706,
+      "support_ok_fraction": 0.7917164476304261,
+      "seconds_per_frame": 0.011341278297092878
+    },
+    "w20_s6": {
+      "clips": 8,
+      "retargetable": 8,
+      "rejection_rate": 0.0,
+      "rejected_frame_fraction": 0.025886101154918358,
+      "wrist_median_m": 0.001507989918067502,
+      "wrist_p95_m": 0.005376092271120705,
+      "foot_drift_median_m": 0.01155967745383301,
+      "foot_drift_p95_m": 0.1997751119647865,
+      "stance_phases": 71,
+      "penetration_frames": 65,
+      "penetration_max_m": 0.05768495130625665,
+      "limit_violation_max_rad": 0.0,
+      "feasible_fraction": 0.8112305854241338,
+      "torque_ok_fraction": 0.994026284348865,
+      "support_ok_fraction": 0.8120270808442851,
+      "seconds_per_frame": 0.014935593284747051
+    },
+    "w20_raw": {
+      "clips": 8,
+      "retargetable": 8,
+      "rejection_rate": 0.0,
+      "rejected_frame_fraction": 0.025886101154918358,
+      "wrist_median_m": 0.0011970415241848707,
+      "wrist_p95_m": 0.004796456849883537,
+      "foot_drift_median_m": 0.0007511726727790542,
+      "foot_drift_p95_m": 0.20490984902228115,
+      "stance_phases": 71,
+      "penetration_frames": 65,
+      "penetration_max_m": 0.06852774345651619,
+      "limit_violation_max_rad": 0.0,
+      "feasible_fraction": 0.7865392273994425,
+      "torque_ok_fraction": 0.9824771007566706,
+      "support_ok_fraction": 0.7877339705296694,
+      "seconds_per_frame": 0.015315872527280198
+    },
+    "w50_s6": {
+      "clips": 8,
+      "retargetable": 8,
+      "rejection_rate": 0.0,
+      "rejected_frame_fraction": 0.020708880923934688,
+      "wrist_median_m": 0.0014997388644511014,
+      "wrist_p95_m": 0.005243979106813852,
+      "foot_drift_median_m": 0.011103632814145123,
+      "foot_drift_p95_m": 0.19934589699202676,
+      "stance_phases": 71,
+      "penetration_frames": 52,
+      "penetration_max_m": 0.0576076159207768,
+      "limit_violation_max_rad": 0.0,
+      "feasible_fraction": 0.8092393468737554,
+      "torque_ok_fraction": 0.994026284348865,
+      "support_ok_fraction": 0.8100358422939068,
+      "seconds_per_frame": 0.015118201563520534
+    },
+    "w50_raw": {
+      "clips": 8,
+      "retargetable": 8,
+      "rejection_rate": 0.0,
+      "rejected_frame_fraction": 0.018319394663480686,
+      "wrist_median_m": 0.0011952486854788745,
+      "wrist_p95_m": 0.004669115242962877,
+      "foot_drift_median_m": 0.0007157064077312785,
+      "foot_drift_p95_m": 0.2039387524037367,
+      "stance_phases": 71,
+      "penetration_frames": 46,
+      "penetration_max_m": 0.056485861830779104,
+      "limit_violation_max_rad": 0.0,
+      "feasible_fraction": 0.7865392273994425,
+      "torque_ok_fraction": 0.9816806053365194,
+      "support_ok_fraction": 0.7873357228195937,
+      "seconds_per_frame": 0.015236617714456497
+    },
+    "human_source": {
+      "foot_drift_median_m": 0.029103382263280828,
+      "stance_phases": 71
+    }
+  },
+  "chosen": "w5_raw",
+  "rule": "Decision rule for the IK settings, written before the dev runs it judges.\n\n1. most retargetable clips; 2. then the lowest rejected-frame fraction; 3. then the lowest\nmedian planted-foot drift; 4. then the highest dynamically feasible fraction.\n"
+}

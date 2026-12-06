@@ -1,0 +1,2396 @@
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v0"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v0"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v0"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v0", "operation": "normalise_quats", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v0"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v0"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v0"}, "ok": true}
+{"tool": "recall", "args": {"subject_id": "cmu15"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v0"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v0", "operation": "set_unit", "params": {"unit": "cmu_bvh_unit"}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v0"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v0"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v0"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v0", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v0"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v0"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v0"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v0"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-15_01~v0"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-15_01~v0", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-15_01~v0"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v1"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v1"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v1"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v1", "operation": "sort_by_time", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v1"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v1"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v1", "operation": "drop_duplicate_times", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v1"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-15_06~v1"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v1"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v1", "operation": "fix_frame_rate", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v1"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v1"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v1"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v1", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v1"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v1"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v1"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v1"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-15_06~v1"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-15_06~v1", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-15_06~v1"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v2"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v2"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v2", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v2"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v2"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v2"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v2", "operation": "fill_gaps", "params": {"max_gap_s": 0.2}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v2"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v2"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v2"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v2"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v2"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v2"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-15_07~v2"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-15_07~v2", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-15_07~v2"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v3"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v3"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v3", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v3"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v3"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v3"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v3", "operation": "normalise_quats", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v3"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v3"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v3"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v3"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v3", "operation": "fill_gaps", "params": {"max_gap_s": 0.2}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v3"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-64_26~v3"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v3"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v3"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v3", "operation": "keep_longest_segment", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v3"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v3"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v3"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v3"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v3"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_26~v3", "decision": "reject", "reason": "only 1.21 s usable"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v4"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v4"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_27~v4", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v4"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v4"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v4"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_27~v4", "operation": "fuzzy_names", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v4"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v4"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v4"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v4"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v4"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v4"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_27~v4"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_27~v4", "decision": "reject", "reason": "bones differ from cmu15's usual body by a median 3.8% (provenance doubt)"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v5"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v5"}, "ok": true}
+{"tool": "recall", "args": {"subject_id": "cmu64"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v5"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_28~v5", "operation": "set_unit", "params": {"unit": "mm"}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v5"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v5"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v5"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_28~v5", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v5"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v5"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v5"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_28~v5", "operation": "fill_gaps", "params": {"max_gap_s": 0.2}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v5"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-64_28~v5"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v5"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v5"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_28~v5", "operation": "keep_longest_segment", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v5"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v5"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v5"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v5"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v5"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_28~v5"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_28~v5", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_28~v5"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v6"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v6"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v6"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_29~v6", "operation": "normalise_quats", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v6"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v6"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v6"}, "ok": true}
+{"tool": "recall", "args": {"subject_id": "cmu64"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v6"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_29~v6", "operation": "set_unit", "params": {"unit": "cm"}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v6"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v6"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v6"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_29~v6", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v6"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v6"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v6"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v6"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_29~v6"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_29~v6", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_29~v6"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v7"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v7"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_30~v7", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v7"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v7"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v7"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_30~v7", "operation": "normalise_quats", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v7"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v7"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v7"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v7"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_30~v7", "operation": "fuzzy_names", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v7"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v7"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v7"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v7"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v7", "only": ["motion"]}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v7"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_30~v7", "operation": "keep_longest_segment", "params": {"cut_after": [215]}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v7"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v7"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v7"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v7"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v7"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_30~v7"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_30~v7", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_30~v7"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v8"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v8"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v8", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v8"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v8"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v8"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v8"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-15_01~v8"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-15_01~v8", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-15_01~v8"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v9"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v9"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v9"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v9", "operation": "sort_by_time", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v9"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v9"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v9", "operation": "drop_duplicate_times", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v9"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v9"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v9", "operation": "fix_frame_rate", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v9"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v9"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v9"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v9", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v9"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v9"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v9"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v9"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-15_06~v9"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-15_06~v9", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-15_06~v9"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v10"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v10"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v10"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v10", "operation": "sort_by_time", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v10"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v10"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v10", "operation": "drop_duplicate_times", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v10"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v10"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v10", "operation": "fix_frame_rate", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v10"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v10"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v10"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v10", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v10"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v10"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v10"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v10"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-15_07~v10"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-15_07~v10", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-15_07~v10"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v11"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v11"}, "ok": true}
+{"tool": "recall", "args": {"subject_id": "cmu64"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v11"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v11", "operation": "set_unit", "params": {"unit": "cmu_bvh_unit"}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v11"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v11"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v11"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v11", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v11"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v11"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v11"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v11", "operation": "fill_gaps", "params": {"max_gap_s": 0.2}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v11"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v11"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v11"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v11", "operation": "keep_longest_segment", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v11"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v11"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v11"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v11"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v11"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_26~v11"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_26~v11", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_26~v11"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v12"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v12"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_27~v12", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v12"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v12"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v12", "only": ["motion"]}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v12"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_27~v12", "operation": "keep_longest_segment", "params": {"cut_after": [283]}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v12"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v12"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v12"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v12"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v12"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_27~v12"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_27~v12", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_27~v12"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v13"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v13"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_28~v13", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v13"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v13"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v13"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v13"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_28~v13"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_28~v13", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_28~v13"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v14"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v14"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_29~v14", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v14"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v14"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v14"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v14"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_29~v14"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_29~v14", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_29~v14"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v15"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v15"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_30~v15", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v15"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v15"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v15", "only": ["motion"]}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v15"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_30~v15", "operation": "remove_spikes", "params": {"frames": [410, 485, 550]}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v15"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v15"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v15"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v15"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v15"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_30~v15"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_30~v15", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_30~v15"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v16"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v16"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v16"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v16", "operation": "sort_by_time", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v16"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v16"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v16", "operation": "drop_duplicate_times", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v16"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v16"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v16", "operation": "fix_frame_rate", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v16"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v16"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v16"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v16", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v16"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v16"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v16", "only": ["motion"]}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v16"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v16", "operation": "remove_spikes", "params": {"frames": [672, 962, 1521, 1776]}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v16"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v16"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v16"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v16"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v16"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-15_01~v16"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-15_01~v16", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-15_01~v16"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v17"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v17"}, "ok": true}
+{"tool": "recall", "args": {"subject_id": "cmu15"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v17"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v17", "operation": "set_unit", "params": {"unit": "cmu_bvh_unit"}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v17"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v17"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v17"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v17", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v17"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v17"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v17"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v17"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-15_06~v17"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-15_06~v17", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-15_06~v17"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v18"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v18"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v18"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v18", "operation": "sort_by_time", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v18"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-15_07~v18"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v18"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v18", "operation": "drop_duplicate_times", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v18"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v18"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v18", "operation": "fix_frame_rate", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v18"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v18"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v18"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v18", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v18"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v18"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v18"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v18", "operation": "fill_gaps", "params": {"max_gap_s": 0.2}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v18"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v18"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v18"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v18"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v18"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v18"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-15_07~v18"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-15_07~v18", "decision": "reject", "reason": "bones differ from cmu64's usual body by a median 3.8% (provenance doubt)"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v19"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v19"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v19", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v19"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v19"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v19"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v19"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_26~v19"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_26~v19", "decision": "reject", "reason": "bones differ from cmu15's usual body by a median 3.8% (provenance doubt)"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v20"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v20"}, "ok": true}
+{"tool": "recall", "args": {"subject_id": "cmu64"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v20"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_27~v20", "operation": "set_unit", "params": {"unit": "cmu_bvh_unit"}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v20"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v20"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v20"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_27~v20", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v20"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v20"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v20", "only": ["motion"]}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v20"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_27~v20", "operation": "keep_longest_segment", "params": {"cut_after": [296]}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v20"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v20"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v20"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v20"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v20"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_27~v20"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_27~v20", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_27~v20"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v21"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v21"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v21"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_28~v21", "operation": "fuzzy_names", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v21"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v21"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v21"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v21"}, "ok": true}
+{"tool": "recall", "args": {"subject_id": "cmu64"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v21"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_28~v21", "operation": "set_unit", "params": {"unit": "cm"}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v21"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v21"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v21"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_28~v21", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v21"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v21"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v21"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v21"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_28~v21"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_28~v21", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_28~v21"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v22"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v22"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v22"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_29~v22", "operation": "sort_by_time", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v22"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v22"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_29~v22", "operation": "drop_duplicate_times", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v22"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v22"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_29~v22", "operation": "fix_frame_rate", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v22"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v22"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v22"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_29~v22", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v22"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v22"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v22"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v22"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_29~v22"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_29~v22", "decision": "reject", "reason": "bones differ from cmu15's usual body by a median 3.8% (provenance doubt)"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v23"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v23"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_30~v23", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v23"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v23"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v23"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_30~v23", "operation": "fuzzy_names", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v23"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v23"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v23"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v23"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v23"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_30~v23", "operation": "fill_gaps", "params": {"max_gap_s": 0.2}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v23"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-64_30~v23"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v23"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v23"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_30~v23", "operation": "keep_longest_segment", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v23"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v23"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v23"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v23"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v23"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_30~v23"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_30~v23", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_30~v23"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v24"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v24"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v24"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v24", "operation": "sort_by_time", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v24"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v24"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v24", "operation": "drop_duplicate_times", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v24"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v24"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v24", "operation": "fix_frame_rate", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v24"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v24"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v24"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v24", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v24"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v24"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v24"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v24", "operation": "fuzzy_names", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v24"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v24"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v24"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v24"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v24"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v24", "operation": "fill_gaps", "params": {"max_gap_s": 0.2}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v24"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v24"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v24"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v24"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v24"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v24"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-15_01~v24"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-15_01~v24", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-15_01~v24"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v25"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v25"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v25"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v25", "operation": "sort_by_time", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v25"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-15_06~v25"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v25"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v25", "operation": "drop_duplicate_times", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v25"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-15_06~v25"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v25"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v25", "operation": "fix_frame_rate", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v25"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v25"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v25"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v25", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v25"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v25"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v25"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v25"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-15_06~v25"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-15_06~v25", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-15_06~v25"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v26"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v26"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v26"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v26", "operation": "sort_by_time", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v26"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-15_07~v26"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v26"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v26", "operation": "drop_duplicate_times", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v26"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-15_07~v26"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v26"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v26", "operation": "fix_frame_rate", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v26"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v26"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v26"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v26", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v26"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v26"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v26"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v26", "operation": "fill_gaps", "params": {"max_gap_s": 0.2}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v26"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v26"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v26"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v26", "operation": "keep_longest_segment", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v26"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v26"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v26"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v26"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v26"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-15_07~v26"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-15_07~v26", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-15_07~v26"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v27"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v27"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v27"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v27", "operation": "sort_by_time", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v27"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-64_26~v27"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v27"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v27", "operation": "drop_duplicate_times", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v27"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-64_26~v27"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v27"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v27", "operation": "fix_frame_rate", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v27"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v27"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v27"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v27", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v27"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v27"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v27"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v27", "operation": "fill_gaps", "params": {"max_gap_s": 0.2}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v27"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-64_26~v27"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v27"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v27"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v27", "operation": "keep_longest_segment", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v27"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v27"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v27"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v27"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v27"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_26~v27"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_26~v27", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_26~v27"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v28"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v28"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v28"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_27~v28", "operation": "sort_by_time", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v28"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v28"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_27~v28", "operation": "drop_duplicate_times", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v28"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v28"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_27~v28", "operation": "fix_frame_rate", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v28"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v28"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v28"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_27~v28", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v28"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v28"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v28", "only": ["motion"]}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v28"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_27~v28", "operation": "remove_spikes", "params": {"frames": [203, 375, 507]}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v28"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v28"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v28"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v28"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v28"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_27~v28"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_27~v28", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_27~v28"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v29"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v29"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_28~v29", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v29"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v29"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v29"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_28~v29", "operation": "swap_left_right", "params": {"limbs": ["arm", "leg"]}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v29"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v29"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v29"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v29"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v29"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_28~v29"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_28~v29", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_28~v29"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v30"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v30"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_29~v30", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v30"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v30"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v30"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v30"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_29~v30"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_29~v30", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_29~v30"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v31"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v31"}, "ok": true}
+{"tool": "recall", "args": {"subject_id": "cmu64"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v31"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_30~v31", "operation": "set_unit", "params": {"unit": "mm"}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v31"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v31"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v31"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_30~v31", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v31"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v31"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v31"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v31"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_30~v31"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_30~v31", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_30~v31"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v32"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v32"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v32", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v32"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v32"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v32"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v32"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-15_01~v32"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-15_01~v32", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-15_01~v32"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v33"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v33"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v33", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v33"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v33"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v33"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v33"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-15_06~v33"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-15_06~v33", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-15_06~v33"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v34"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v34"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v34", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v34"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v34"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v34"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v34"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-15_07~v34"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-15_07~v34", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-15_07~v34"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v35"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v35"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v35"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v35", "operation": "sort_by_time", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v35"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-64_26~v35"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v35"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v35", "operation": "drop_duplicate_times", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v35"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-64_26~v35"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v35"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v35", "operation": "fix_frame_rate", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v35"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v35"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v35"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v35", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v35"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v35"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v35"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v35"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_26~v35"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_26~v35", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_26~v35"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v36"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v36"}, "ok": true}
+{"tool": "recall", "args": {"subject_id": "cmu64"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v36"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_27~v36", "operation": "set_unit", "params": {"unit": "cmu_bvh_unit"}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v36"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v36"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v36"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_27~v36", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v36"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v36"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v36"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v36"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_27~v36"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_27~v36", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_27~v36"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v37"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v37"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_28~v37", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v37"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v37"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v37"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v37"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_28~v37"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_28~v37", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_28~v37"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v38"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v38"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_29~v38", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v38"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v38"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v38"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_29~v38", "operation": "fuzzy_names", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v38"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v38"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v38"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v38"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v38"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v38"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_29~v38"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_29~v38", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_29~v38"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v39"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v39"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v39"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_30~v39", "operation": "sort_by_time", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v39"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v39"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_30~v39", "operation": "drop_duplicate_times", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v39"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v39"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_30~v39", "operation": "fix_frame_rate", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v39"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v39"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v39"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_30~v39", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v39"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v39"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v39"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_30~v39", "operation": "fill_gaps", "params": {"max_gap_s": 0.2}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v39"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-64_30~v39"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v39"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v39"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_30~v39", "operation": "keep_longest_segment", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v39"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v39"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v39"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v39"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v39"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_30~v39", "decision": "reject", "reason": "only 1.14 s usable"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v40"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v40"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v40", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v40"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v40"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v40"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v40"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-15_01~v40"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-15_01~v40", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-15_01~v40"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v41"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v41"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v41"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v41", "operation": "sort_by_time", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v41"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v41"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v41", "operation": "drop_duplicate_times", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v41"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v41"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v41", "operation": "fix_frame_rate", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v41"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v41"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v41"}, "ok": true}
+{"tool": "recall", "args": {"subject_id": "cmu15"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v41"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v41", "operation": "set_unit", "params": {"unit": "cm"}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v41"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v41"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v41"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v41", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v41"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v41"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v41"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v41"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-15_06~v41"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-15_06~v41", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-15_06~v41"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v42"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v42"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v42", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v42"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v42"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v42"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v42"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-15_07~v42"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-15_07~v42", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-15_07~v42"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v43"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v43"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v43"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v43", "operation": "normalise_quats", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v43"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v43"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v43"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v43"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v43", "operation": "fuzzy_names", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v43"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v43"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v43"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v43"}, "ok": true}
+{"tool": "recall", "args": {"subject_id": "cmu64"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v43"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v43", "operation": "set_unit", "params": {"unit": "mm"}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v43"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v43"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v43"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v43", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v43"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v43"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v43"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v43"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_26~v43"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_26~v43", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_26~v43"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v44"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v44"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v44"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_27~v44", "operation": "sort_by_time", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v44"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-64_27~v44"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v44"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_27~v44", "operation": "drop_duplicate_times", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v44"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-64_27~v44"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v44"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_27~v44", "operation": "fix_frame_rate", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v44"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v44"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v44"}, "ok": true}
+{"tool": "recall", "args": {"subject_id": "cmu64"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v44"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_27~v44", "operation": "set_unit", "params": {"unit": "cmu_bvh_unit"}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v44"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v44"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v44"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_27~v44", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v44"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v44"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v44"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v44"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_27~v44"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_27~v44", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_27~v44"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v45"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v45"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_28~v45", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v45"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v45"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v45"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_28~v45", "operation": "normalise_quats", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v45"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v45"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v45"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v45"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v45"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_28~v45"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_28~v45", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_28~v45"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v46"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v46"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_29~v46", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v46"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v46"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v46"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v46"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_29~v46"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_29~v46", "decision": "reject", "reason": "bones differ from cmu15's usual body by a median 3.8% (provenance doubt)"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v47"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v47"}, "ok": true}
+{"tool": "recall", "args": {"subject_id": "cmu64"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v47"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_30~v47", "operation": "set_unit", "params": {"unit": "cmu_bvh_unit"}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v47"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v47"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v47"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_30~v47", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v47"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v47"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v47"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_30~v47", "operation": "fill_gaps", "params": {"max_gap_s": 0.2}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v47"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-64_30~v47"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v47"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v47"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_30~v47", "operation": "keep_longest_segment", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v47"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v47"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v47"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v47"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v47"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_30~v47", "decision": "reject", "reason": "only 1.30 s usable"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v48"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v48"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v48", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v48"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v48"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v48"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v48"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-15_01~v48"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-15_01~v48", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-15_01~v48"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v49"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v49"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v49", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v49"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v49"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v49", "only": ["motion"]}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v49"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v49", "operation": "keep_longest_segment", "params": {"cut_after": [946]}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v49"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v49"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v49"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v49"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v49"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-15_06~v49"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-15_06~v49", "decision": "reject", "reason": "bones differ from cmu64's usual body by a median 3.8% (provenance doubt)"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v50"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v50"}, "ok": true}
+{"tool": "recall", "args": {"subject_id": "cmu15"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v50"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v50", "operation": "set_unit", "params": {"unit": "mm"}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v50"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v50"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v50"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v50", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v50"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v50"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v50"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v50", "operation": "fill_gaps", "params": {"max_gap_s": 0.2}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v50"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-15_07~v50"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v50"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v50"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v50", "operation": "keep_longest_segment", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v50"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v50"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v50"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v50"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v50"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-15_07~v50"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-15_07~v50", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-15_07~v50"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v51"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v51"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v51"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v51", "operation": "sort_by_time", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v51"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-64_26~v51"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v51"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v51", "operation": "drop_duplicate_times", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v51"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-64_26~v51"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v51"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v51", "operation": "fix_frame_rate", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v51"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v51"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v51"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v51", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v51"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v51"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v51"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v51"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_26~v51"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_26~v51", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_26~v51"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v52"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v52"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v52"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_27~v52", "operation": "sort_by_time", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v52"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-64_27~v52"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v52"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_27~v52", "operation": "drop_duplicate_times", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v52"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-64_27~v52"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v52"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_27~v52", "operation": "fix_frame_rate", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v52"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v52"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v52"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_27~v52", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v52"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v52"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v52"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v52"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_27~v52"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_27~v52", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_27~v52"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v53"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v53"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v53"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_28~v53", "operation": "sort_by_time", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v53"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v53"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_28~v53", "operation": "drop_duplicate_times", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v53"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v53"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_28~v53", "operation": "fix_frame_rate", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v53"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v53"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v53"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_28~v53", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v53"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v53"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v53", "only": ["motion"]}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v53"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_28~v53", "operation": "remove_spikes", "params": {"frames": [37, 82, 365, 394]}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v53"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v53"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v53"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v53"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v53"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_28~v53"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_28~v53", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_28~v53"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v54"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v54"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v54"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_29~v54", "operation": "sort_by_time", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v54"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-64_29~v54"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v54"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_29~v54", "operation": "drop_duplicate_times", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v54"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v54"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_29~v54", "operation": "fix_frame_rate", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v54"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v54"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v54"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_29~v54", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v54"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v54"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v54"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_29~v54", "operation": "fill_gaps", "params": {"max_gap_s": 0.2}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v54"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-64_29~v54"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v54"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v54"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_29~v54", "operation": "keep_longest_segment", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v54"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v54"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v54"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v54"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v54"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_29~v54", "decision": "reject", "reason": "only 0.81 s usable"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v55"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v55"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_30~v55", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v55"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v55"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v55"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_30~v55", "operation": "normalise_quats", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v55"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v55"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v55"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v55"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v55"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_30~v55"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_30~v55", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_30~v55"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v56"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v56"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v56"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v56", "operation": "sort_by_time", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v56"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v56"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v56", "operation": "drop_duplicate_times", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v56"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v56"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v56", "operation": "fix_frame_rate", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v56"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v56"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v56"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v56", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v56"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v56"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v56"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v56", "operation": "normalise_quats", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v56"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v56"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v56"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v56", "only": ["motion"]}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v56"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v56", "operation": "remove_spikes", "params": {"frames": [135, 1020, 1367, 1411]}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v56"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v56"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v56"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v56"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v56"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-15_01~v56"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-15_01~v56", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-15_01~v56"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v57"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v57"}, "ok": true}
+{"tool": "recall", "args": {"subject_id": "cmu15"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v57"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v57", "operation": "set_unit", "params": {"unit": "mm"}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v57"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v57"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v57"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v57", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v57"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v57"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v57"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v57", "operation": "fill_gaps", "params": {"max_gap_s": 0.2}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v57"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v57"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v57"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v57"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v57"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v57"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-15_06~v57"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-15_06~v57", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-15_06~v57"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v58"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v58"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v58"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v58", "operation": "sort_by_time", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v58"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-15_07~v58"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v58"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v58", "operation": "drop_duplicate_times", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v58"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v58"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v58", "operation": "fix_frame_rate", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v58"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v58"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v58"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v58", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v58"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v58"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v58", "only": ["motion"]}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v58"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v58", "operation": "remove_spikes", "params": {"frames": [640, 2252]}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v58"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v58"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v58"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v58"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v58"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-15_07~v58"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-15_07~v58", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-15_07~v58"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v59"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v59"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v59", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v59"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v59"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v59"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v59"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_26~v59"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_26~v59", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_26~v59"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v60"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v60"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v60"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_27~v60", "operation": "sort_by_time", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v60"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-64_27~v60"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v60"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_27~v60", "operation": "drop_duplicate_times", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v60"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-64_27~v60"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v60"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_27~v60", "operation": "fix_frame_rate", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v60"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v60"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v60"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_27~v60", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v60"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v60"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v60"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v60"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_27~v60"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_27~v60", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_27~v60"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v61"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v61"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v61"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_28~v61", "operation": "sort_by_time", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v61"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-64_28~v61"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v61"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_28~v61", "operation": "drop_duplicate_times", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v61"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v61"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_28~v61", "operation": "fix_frame_rate", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v61"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v61"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v61"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_28~v61", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v61"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v61"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v61"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v61"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_28~v61"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_28~v61", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_28~v61"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v62"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v62"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_29~v62", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v62"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v62"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v62"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_29~v62", "operation": "normalise_quats", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v62"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v62"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v62"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v62"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v62"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_29~v62"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_29~v62", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_29~v62"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v63"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v63"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_30~v63", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v63"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v63"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v63"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_30~v63", "operation": "normalise_quats", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v63"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v63"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v63"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v63"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v63"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_30~v63"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_30~v63", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_30~v63"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v64"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v64"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v64"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v64", "operation": "sort_by_time", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v64"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-15_01~v64"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v64"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v64", "operation": "drop_duplicate_times", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v64"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v64"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v64", "operation": "fix_frame_rate", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v64"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v64"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v64"}, "ok": true}
+{"tool": "recall", "args": {"subject_id": "cmu64"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v64"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v64", "operation": "set_unit", "params": {"unit": "cmu_bvh_unit"}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v64"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v64"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v64"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v64", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v64"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v64"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v64"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v64"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-15_01~v64"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-15_01~v64", "decision": "reject", "reason": "bones differ from cmu64's usual body by a median 3.8% (provenance doubt)"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v65"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v65"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v65", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v65"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v65"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v65"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v65", "operation": "fill_gaps", "params": {"max_gap_s": 0.2}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v65"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-15_06~v65"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v65"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v65"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v65", "operation": "keep_longest_segment", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v65"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v65"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v65"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v65"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v65"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-15_06~v65", "decision": "reject", "reason": "only 0.73 s usable"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v66"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v66"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v66", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v66"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v66"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v66"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v66", "operation": "normalise_quats", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v66"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v66"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v66"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v66"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v66"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-15_07~v66"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-15_07~v66", "decision": "reject", "reason": "bones differ from cmu64's usual body by a median 3.8% (provenance doubt)"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v67"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v67"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v67"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v67", "operation": "fuzzy_names", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v67"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v67"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v67"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v67"}, "ok": true}
+{"tool": "recall", "args": {"subject_id": "cmu64"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v67"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v67", "operation": "set_unit", "params": {"unit": "cm"}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v67"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v67"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v67"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v67", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v67"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v67"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v67"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v67"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_26~v67"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_26~v67", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_26~v67"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v68"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v68"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_27~v68", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v68"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v68"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v68"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v68"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_27~v68"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_27~v68", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_27~v68"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v69"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v69"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_28~v69", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v69"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v69"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v69"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_28~v69", "operation": "fill_gaps", "params": {"max_gap_s": 0.2}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v69"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v69"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v69"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v69"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v69", "only": ["motion"]}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v69"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_28~v69", "operation": "remove_spikes", "params": {"frames": [273]}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v69"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v69"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v69"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v69"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v69"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_28~v69"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_28~v69", "decision": "reject", "reason": "bones differ from cmu15's usual body by a median 3.8% (provenance doubt)"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v70"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v70"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_29~v70", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v70"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v70"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v70"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v70"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_29~v70"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_29~v70", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_29~v70"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v71"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v71"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_30~v71", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v71"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v71"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v71"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v71"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_30~v71"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_30~v71", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_30~v71"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v72"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v72"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v72", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v72"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v72"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v72"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v72"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-15_01~v72"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-15_01~v72", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-15_01~v72"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v73"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v73"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v73"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v73", "operation": "sort_by_time", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v73"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-15_06~v73"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v73"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v73", "operation": "drop_duplicate_times", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v73"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-15_06~v73"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v73"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v73", "operation": "fix_frame_rate", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v73"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v73"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v73"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v73", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v73"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v73"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v73"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v73", "operation": "fuzzy_names", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v73"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v73"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v73"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v73"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v73"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v73"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-15_06~v73"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-15_06~v73", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-15_06~v73"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v74"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v74"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v74", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v74"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v74"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v74"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v74", "operation": "fuzzy_names", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v74"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v74"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v74"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v74", "operation": "swap_left_right", "params": {"limbs": ["leg"]}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v74"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v74"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v74"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v74"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v74"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-15_07~v74"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-15_07~v74", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-15_07~v74"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v75"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v75"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v75", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v75"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v75"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v75", "only": ["motion"]}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v75"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v75", "operation": "keep_longest_segment", "params": {"cut_after": [275]}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v75"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v75"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v75"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v75"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v75"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_26~v75"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_26~v75", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_26~v75"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v76"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v76"}, "ok": true}
+{"tool": "recall", "args": {"subject_id": "cmu64"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v76"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_27~v76", "operation": "set_unit", "params": {"unit": "cmu_bvh_unit"}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v76"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v76"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v76"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_27~v76", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v76"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v76"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v76"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_27~v76", "operation": "fill_gaps", "params": {"max_gap_s": 0.2}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v76"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-64_27~v76"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v76"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v76"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_27~v76", "operation": "keep_longest_segment", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v76"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v76"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v76"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v76"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v76"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_27~v76"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_27~v76", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_27~v76"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v77"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v77"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v77"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_28~v77", "operation": "sort_by_time", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v77"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-64_28~v77"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v77"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_28~v77", "operation": "drop_duplicate_times", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v77"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v77"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_28~v77", "operation": "fix_frame_rate", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v77"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v77"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v77"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_28~v77", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v77"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v77"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v77"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_28~v77", "operation": "fill_gaps", "params": {"max_gap_s": 0.2}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v77"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-64_28~v77"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v77"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v77"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_28~v77", "operation": "keep_longest_segment", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v77"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v77"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v77"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v77"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v77"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_28~v77", "decision": "reject", "reason": "only 1.16 s usable"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v78"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v78"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_29~v78", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v78"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v78"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v78"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v78"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_29~v78"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_29~v78", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_29~v78"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v79"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v79"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_30~v79", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v79"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v79"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v79"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_30~v79", "operation": "fill_gaps", "params": {"max_gap_s": 0.2}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v79"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v79"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v79"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v79"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v79", "only": ["motion"]}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v79"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_30~v79", "operation": "keep_longest_segment", "params": {"cut_after": [239]}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v79"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v79"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v79"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v79"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v79"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_30~v79"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_30~v79", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_30~v79"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v80"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v80"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v80", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v80"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v80"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v80"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v80", "operation": "fuzzy_names", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v80"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v80"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v80"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v80"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v80"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v80"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-15_01~v80"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-15_01~v80", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-15_01~v80"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v81"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v81"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v81", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v81"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v81"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v81"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v81"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-15_06~v81"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-15_06~v81", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-15_06~v81"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v82"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v82"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v82", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v82"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v82"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v82"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v82"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-15_07~v82"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-15_07~v82", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-15_07~v82"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v83"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v83"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v83"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v83", "operation": "sort_by_time", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v83"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v83"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v83", "operation": "drop_duplicate_times", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v83"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v83"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v83", "operation": "fix_frame_rate", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v83"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v83"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v83"}, "ok": true}
+{"tool": "recall", "args": {"subject_id": "cmu64"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v83"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v83", "operation": "set_unit", "params": {"unit": "mm"}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v83"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v83"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v83"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v83", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v83"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v83"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v83"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v83"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_26~v83"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_26~v83", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_26~v83"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v84"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v84"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_27~v84", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v84"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v84"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v84"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_27~v84", "operation": "fuzzy_names", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v84"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v84"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v84"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v84"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v84"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v84"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_27~v84"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_27~v84", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_27~v84"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v85"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v85"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_28~v85", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v85"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v85"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v85"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v85"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_28~v85"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_28~v85", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_28~v85"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v86"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v86"}, "ok": true}
+{"tool": "recall", "args": {"subject_id": "cmu64"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v86"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_29~v86", "operation": "set_unit", "params": {"unit": "cmu_bvh_unit"}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v86"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v86"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v86"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_29~v86", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v86"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v86"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v86", "only": ["motion"]}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v86"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_29~v86", "operation": "remove_spikes", "params": {"frames": [117, 430]}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v86"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v86"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v86"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v86"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v86"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_29~v86"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_29~v86", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_29~v86"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v87"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v87"}, "ok": true}
+{"tool": "recall", "args": {"subject_id": "cmu15"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v87"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_30~v87", "operation": "set_unit", "params": {"unit": "cmu_bvh_unit"}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v87"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v87"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v87"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_30~v87", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v87"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v87"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v87"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v87"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_30~v87"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_30~v87", "decision": "reject", "reason": "bones differ from cmu15's usual body by a median 3.8% (provenance doubt)"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v88"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v88"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v88"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v88", "operation": "sort_by_time", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v88"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-15_01~v88"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v88"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v88", "operation": "drop_duplicate_times", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v88"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v88"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v88", "operation": "fix_frame_rate", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v88"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v88"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v88"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v88", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v88"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v88"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v88"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v88", "operation": "fill_gaps", "params": {"max_gap_s": 0.2}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v88"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-15_01~v88"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v88"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v88"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v88", "operation": "keep_longest_segment", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v88"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v88"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v88"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v88"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v88"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-15_01~v88", "decision": "reject", "reason": "only 1.22 s usable"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v89"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v89"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v89"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v89", "operation": "sort_by_time", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v89"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-15_06~v89"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v89"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v89", "operation": "drop_duplicate_times", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v89"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v89"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v89", "operation": "fix_frame_rate", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v89"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v89"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v89"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v89", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v89"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v89"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v89"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v89"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-15_06~v89"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-15_06~v89", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-15_06~v89"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v90"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v90"}, "ok": true}
+{"tool": "recall", "args": {"subject_id": "cmu15"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v90"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v90", "operation": "set_unit", "params": {"unit": "cm"}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v90"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v90"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v90"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v90", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v90"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v90"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v90"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v90", "operation": "fill_gaps", "params": {"max_gap_s": 0.2}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v90"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-15_07~v90"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v90"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v90"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v90", "operation": "keep_longest_segment", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v90"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v90"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v90"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v90"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v90"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-15_07~v90", "decision": "reject", "reason": "only 0.93 s usable"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v91"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v91"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v91", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v91"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v91"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v91"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v91", "operation": "swap_left_right", "params": {"limbs": ["leg"]}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v91"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v91"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v91"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v91", "only": ["motion"]}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v91"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v91", "operation": "remove_spikes", "params": {"frames": [18, 283, 305, 372]}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v91"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v91"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v91"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v91", "only": ["motion"]}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v91"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v91", "operation": "keep_longest_segment", "params": {"cut_after": [217]}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v91"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v91"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v91"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v91"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v91"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_26~v91"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_26~v91", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_26~v91"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v92"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v92"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v92"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_27~v92", "operation": "sort_by_time", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v92"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v92"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_27~v92", "operation": "drop_duplicate_times", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v92"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v92"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_27~v92", "operation": "fix_frame_rate", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v92"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v92"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v92"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_27~v92", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v92"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v92"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v92"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_27~v92", "operation": "swap_left_right", "params": {"limbs": ["arm"]}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v92"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v92"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v92"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v92"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v92"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_27~v92"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_27~v92", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_27~v92"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v93"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v93"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_28~v93", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v93"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v93"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v93"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_28~v93", "operation": "fuzzy_names", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v93"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v93"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v93"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v93"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v93", "only": ["motion"]}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v93"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_28~v93", "operation": "keep_longest_segment", "params": {"cut_after": [308]}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v93"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v93"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v93"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v93"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v93"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_28~v93"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_28~v93", "decision": "reject", "reason": "bones differ from cmu15's usual body by a median 3.8% (provenance doubt)"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v94"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v94"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_29~v94", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v94"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v94"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v94"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_29~v94", "operation": "swap_left_right", "params": {"limbs": ["leg"]}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v94"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v94"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v94"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v94"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v94"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_29~v94"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_29~v94", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_29~v94"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v95"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v95"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v95"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_30~v95", "operation": "sort_by_time", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v95"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v95"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_30~v95", "operation": "drop_duplicate_times", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v95"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v95"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_30~v95", "operation": "fix_frame_rate", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v95"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v95"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v95"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_30~v95", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v95"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v95"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v95"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v95"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_30~v95"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_30~v95", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_30~v95"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v96"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v96"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v96", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v96"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v96"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v96"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v96", "operation": "normalise_quats", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v96"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v96"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v96"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v96"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v96", "operation": "fill_gaps", "params": {"max_gap_s": 0.2}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v96"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v96"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v96"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v96"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v96", "only": ["motion"]}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v96"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v96", "operation": "remove_spikes", "params": {"frames": [1124, 1698]}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v96"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v96"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v96"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v96"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v96"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-15_01~v96"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-15_01~v96", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-15_01~v96"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v97"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v97"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v97", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v97"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v97"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v97"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v97", "operation": "fuzzy_names", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v97"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v97"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v97"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v97"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v97"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v97", "operation": "fill_gaps", "params": {"max_gap_s": 0.2}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v97"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-15_06~v97"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v97"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v97"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v97", "operation": "keep_longest_segment", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v97"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v97"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v97"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v97"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v97"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-15_06~v97"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-15_06~v97", "decision": "reject", "reason": "bones differ from cmu64's usual body by a median 3.8% (provenance doubt)"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v98"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v98"}, "ok": true}
+{"tool": "recall", "args": {"subject_id": "cmu15"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v98"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v98", "operation": "set_unit", "params": {"unit": "cmu_bvh_unit"}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v98"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v98"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v98"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v98", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v98"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v98"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v98"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v98", "operation": "fill_gaps", "params": {"max_gap_s": 0.2}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v98"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-15_07~v98"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v98"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v98"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v98", "operation": "keep_longest_segment", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v98"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v98"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v98"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v98"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v98"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-15_07~v98", "decision": "reject", "reason": "only 1.10 s usable"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v99"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v99"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v99"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v99", "operation": "sort_by_time", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v99"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v99"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v99", "operation": "drop_duplicate_times", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v99"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v99"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v99", "operation": "fix_frame_rate", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v99"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v99"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v99"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v99", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v99"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v99"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v99", "only": ["motion"]}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v99"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v99", "operation": "remove_spikes", "params": {"frames": [210, 364]}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v99"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v99"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v99"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v99"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v99"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_26~v99"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_26~v99", "decision": "reject", "reason": "bones differ from cmu15's usual body by a median 3.8% (provenance doubt)"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v100"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v100"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_27~v100", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v100"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v100"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v100"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v100"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_27~v100"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_27~v100", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_27~v100"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v101"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v101"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_28~v101", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v101"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v101"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v101"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v101"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_28~v101"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_28~v101", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_28~v101"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v102"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v102"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_29~v102", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v102"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v102"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v102"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_29~v102", "operation": "swap_left_right", "params": {"limbs": ["arm", "leg"]}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v102"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v102"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v102"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v102"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_29~v102", "operation": "fill_gaps", "params": {"max_gap_s": 0.2}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v102"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-64_29~v102"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v102"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v102"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_29~v102", "operation": "keep_longest_segment", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v102"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v102"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v102"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v102"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v102"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_29~v102"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_29~v102", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_29~v102"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v103"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v103"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v103"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_30~v103", "operation": "sort_by_time", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v103"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-64_30~v103"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v103"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_30~v103", "operation": "drop_duplicate_times", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v103"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-64_30~v103"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v103"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_30~v103", "operation": "fix_frame_rate", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v103"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v103"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v103"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_30~v103", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v103"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v103"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v103"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_30~v103", "operation": "fill_gaps", "params": {"max_gap_s": 0.2}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v103"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v103"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v103"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v103"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v103"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v103"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_30~v103"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_30~v103", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_30~v103"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v104"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v104"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v104"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v104", "operation": "sort_by_time", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v104"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v104"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v104", "operation": "drop_duplicate_times", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v104"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v104"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v104", "operation": "fix_frame_rate", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v104"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v104"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v104"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v104", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v104"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v104"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v104"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v104", "operation": "fill_gaps", "params": {"max_gap_s": 0.2}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v104"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v104"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v104"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v104"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v104"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v104"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-15_01~v104"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-15_01~v104", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-15_01~v104"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v105"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v105"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v105"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v105", "operation": "sort_by_time", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v105"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v105"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v105", "operation": "drop_duplicate_times", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v105"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v105"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v105", "operation": "fix_frame_rate", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v105"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v105"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v105"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v105", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v105"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v105"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v105"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v105", "operation": "normalise_quats", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v105"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v105"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v105"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v105"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v105"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-15_06~v105"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-15_06~v105", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-15_06~v105"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v106"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v106"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v106"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v106", "operation": "sort_by_time", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v106"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-15_07~v106"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v106"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v106", "operation": "drop_duplicate_times", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v106"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v106"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v106", "operation": "fix_frame_rate", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v106"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v106"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v106"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v106", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v106"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v106"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v106", "only": ["motion"]}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v106"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v106", "operation": "keep_longest_segment", "params": {"cut_after": [1522]}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v106"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v106"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v106"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v106"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v106"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-15_07~v106"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-15_07~v106", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-15_07~v106"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v107"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v107"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v107", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v107"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v107"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v107", "only": ["motion"]}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v107"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v107", "operation": "remove_spikes", "params": {"frames": [16, 230, 379]}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v107"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v107"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v107"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v107"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v107"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_26~v107"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_26~v107", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_26~v107"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v108"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v108"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_27~v108", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v108"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v108"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v108"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_27~v108", "operation": "normalise_quats", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v108"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v108"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v108"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v108"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_27~v108", "operation": "fill_gaps", "params": {"max_gap_s": 0.2}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v108"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-64_27~v108"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v108"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v108"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_27~v108", "operation": "keep_longest_segment", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v108"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v108"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v108"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v108", "only": ["motion"]}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v108"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_27~v108", "operation": "remove_spikes", "params": {"frames": [30]}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v108"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v108"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v108"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v108"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v108"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_27~v108", "decision": "reject", "reason": "only 1.18 s usable"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v109"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v109"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_28~v109", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v109"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v109"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v109"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v109"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_28~v109"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_28~v109", "decision": "reject", "reason": "bones differ from cmu15's usual body by a median 3.8% (provenance doubt)"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v110"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v110"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_29~v110", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v110"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v110"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v110", "only": ["motion"]}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v110"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_29~v110", "operation": "keep_longest_segment", "params": {"cut_after": [328]}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v110"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v110"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v110"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v110"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v110"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_29~v110"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_29~v110", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_29~v110"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v111"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v111"}, "ok": true}
+{"tool": "recall", "args": {"subject_id": "cmu64"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v111"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_30~v111", "operation": "set_unit", "params": {"unit": "cmu_bvh_unit"}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v111"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v111"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v111"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_30~v111", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v111"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v111"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v111"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_30~v111", "operation": "fill_gaps", "params": {"max_gap_s": 0.2}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v111"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v111"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v111"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v111"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v111", "only": ["motion"]}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v111"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_30~v111", "operation": "remove_spikes", "params": {"frames": [50, 207]}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v111"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v111"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v111"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v111"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v111"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_30~v111"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_30~v111", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_30~v111"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v112"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v112"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v112", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v112"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v112"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v112", "only": ["motion"]}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v112"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01~v112", "operation": "keep_longest_segment", "params": {"cut_after": [1524]}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v112"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v112"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v112"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01~v112"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01~v112"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-15_01~v112"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-15_01~v112", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-15_01~v112"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v113"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v113"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v113"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v113", "operation": "sort_by_time", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v113"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-15_06~v113"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v113"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v113", "operation": "drop_duplicate_times", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v113"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v113"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v113", "operation": "fix_frame_rate", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v113"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v113"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v113"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v113", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v113"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v113"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v113"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v113", "operation": "fuzzy_names", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v113"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v113"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v113"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v113"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v113"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06~v113", "operation": "fill_gaps", "params": {"max_gap_s": 0.2}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v113"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v113"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v113"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v113"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06~v113"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06~v113"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-15_06~v113"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-15_06~v113", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-15_06~v113"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v114"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v114"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v114"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v114", "operation": "sort_by_time", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v114"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-15_07~v114"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v114"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v114", "operation": "drop_duplicate_times", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v114"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v114"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v114", "operation": "fix_frame_rate", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v114"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v114"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v114"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v114", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v114"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v114"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v114"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v114", "operation": "fill_gaps", "params": {"max_gap_s": 0.2}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v114"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-15_07~v114"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v114"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v114"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07~v114", "operation": "keep_longest_segment", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v114"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v114"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v114"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07~v114"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07~v114"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-15_07~v114", "decision": "reject", "reason": "only 0.80 s usable"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v115"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v115"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v115"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v115", "operation": "sort_by_time", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v115"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v115"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v115", "operation": "drop_duplicate_times", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v115"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v115"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v115", "operation": "fix_frame_rate", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v115"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v115"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v115"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26~v115", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v115"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v115"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26~v115"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26~v115"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_26~v115"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_26~v115", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_26~v115"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v116"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v116"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_27~v116", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v116"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v116"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27~v116"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27~v116"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_27~v116"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_27~v116", "decision": "reject", "reason": "bones differ from cmu15's usual body by a median 3.8% (provenance doubt)"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v117"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v117"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v117"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_28~v117", "operation": "sort_by_time", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v117"}, "ok": true}
+{"tool": "undo", "args": {"clip_id": "cmu-64_28~v117"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v117"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_28~v117", "operation": "drop_duplicate_times", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v117"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v117"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_28~v117", "operation": "fix_frame_rate", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v117"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v117"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v117"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_28~v117", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v117"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v117"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v117"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_28~v117", "operation": "fuzzy_names", "params": {}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v117"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v117"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v117"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v117"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28~v117"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28~v117"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_28~v117"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_28~v117", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_28~v117"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v118"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v118"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_29~v118", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v118"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v118"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v118", "only": ["motion"]}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v118"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_29~v118", "operation": "keep_longest_segment", "params": {"cut_after": [332]}}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v118"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v118"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v118"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29~v118"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29~v118"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_29~v118"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_29~v118", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_29~v118"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v119"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v119"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_30~v119", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v119"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v119"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30~v119"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30~v119"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_30~v119"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_30~v119", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_30~v119"}, "ok": true}
+{"tool": "audit", "args": {"subject_id": "cmu15"}, "ok": true}
+{"tool": "audit", "args": {"subject_id": "cmu64"}, "ok": true}

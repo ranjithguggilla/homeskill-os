@@ -1,0 +1,37 @@
+{
+  "before": {
+    "train": {
+      "clips": 17,
+      "augmented": 0,
+      "performers": 4
+    },
+    "test": {
+      "clips": 16,
+      "augmented": 0,
+      "performers": 3
+    },
+    "dev": {
+      "clips": 8,
+      "augmented": 0,
+      "performers": 2
+    }
+  },
+  "after": {
+    "train": {
+      "clips": 17,
+      "augmented": 51,
+      "performers": 4
+    },
+    "test": {
+      "clips": 16,
+      "augmented": 48,
+      "performers": 3
+    },
+    "dev": {
+      "clips": 8,
+      "augmented": 24,
+      "performers": 2
+    }
+  },
+  "planted_leak": "caught"
+}

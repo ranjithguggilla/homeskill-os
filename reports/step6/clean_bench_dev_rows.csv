@@ -1,0 +1,481 @@
+arm,clip,kinds,expected,decision,outcome,reason,tool_calls,seconds,detected,mpjpe_m,kept
+scripted,cmu-15_01~v0,quat_scale+renamed_joint+unit_unlabelled,accept,reject,wrong_reject,implausible height nan m for the declared unit,7,0.012453064000055747,quat_norm+units,,
+scripted,cmu-15_06~v1,renamed_joint+time_shuffle+wrong_rate,accept,accept,good_accept,passed,13,0.15105347899998378,timestamps,0.0,1.0
+scripted,cmu-15_07~v2,short_gaps,accept,accept,good_accept,passed,13,0.1481409740001709,missing,1.3162033935301203e-05,1.0
+scripted,cmu-64_26~v3,quat_scale+mostly_missing+renamed_joint,reject,reject,correct_reject,only 1.21 s left after cleaning,13,0.02587971999992078,missing+quat_norm,,
+scripted,cmu-64_27~v4,mislabelled_subject+renamed_joint,reject,reject,correct_reject,keypoints not found: ['right_knee'],9,0.003608973999916998,joint_mapping,,
+scripted,cmu-64_28~v5,sign_flips+long_gap+wrong_unit,accept,reject,wrong_reject,implausible height 80.37 m for the declared unit,7,0.002036416000009922,units,,
+scripted,cmu-64_29~v6,quat_scale+wrong_unit,accept,reject,wrong_reject,implausible height 8.04 m for the declared unit,7,0.002269427000101132,quat_norm+units,,
+scripted,cmu-64_30~v7,splice+quat_scale+renamed_joint,accept,reject,wrong_reject,keypoints not found: ['right_toe'],9,0.0037968159999763884,joint_mapping+quat_norm,,
+scripted,cmu-15_01~v8,clean,accept,accept,good_accept,passed,13,0.1501737379999213,,0.0,1.0
+scripted,cmu-15_06~v9,time_shuffle,accept,accept,good_accept,passed,13,0.15222430399990117,timestamps,0.0,1.0
+scripted,cmu-15_07~v10,time_shuffle,accept,accept,good_accept,passed,13,0.14820792700015772,timestamps,0.0,1.0
+scripted,cmu-64_26~v11,short_gaps+long_gap+unit_unlabelled,accept,reject,wrong_reject,implausible height nan m for the declared unit,7,0.0023410900000726542,units,,
+scripted,cmu-64_27~v12,splice,accept,accept,good_accept,passed,13,0.0372850210001161,continuity,6.44140495086511e-17,0.5026362038664324
+scripted,cmu-64_28~v13,clean,accept,accept,good_accept,passed,13,0.03467281600001115,,0.0,1.0
+scripted,cmu-64_29~v14,clean,accept,accept,good_accept,passed,13,0.038998913000114044,,0.0,1.0
+scripted,cmu-64_30~v15,spikes,accept,accept,good_accept,passed,14,0.06421673699992425,outliers,1.1320952361699112e-06,1.0
+scripted,cmu-15_01~v16,spikes+time_shuffle,accept,accept,good_accept,passed,14,0.30796703000009984,outliers+timestamps,1.1776294643006517e-06,1.0
+scripted,cmu-15_06~v17,unit_unlabelled,accept,reject,wrong_reject,implausible height nan m for the declared unit,7,0.010793107000154123,units,,
+scripted,cmu-15_07~v18,mislabelled_subject+short_gaps+duplicate_frames,reject,accept,bad_accept,passed,13,0.18320348400015973,missing+timestamps,1.040237533745734e-05,1.0
+scripted,cmu-64_26~v19,mislabelled_subject,reject,accept,bad_accept,passed,13,0.05464613399999507,,0.0,1.0
+scripted,cmu-64_27~v20,splice+unit_unlabelled,accept,reject,wrong_reject,implausible height nan m for the declared unit,7,0.0031052809999891906,units,,
+scripted,cmu-64_28~v21,wrong_unit+renamed_joint,accept,reject,wrong_reject,implausible height 8.04 m for the declared unit,7,0.0022837940000499657,units,,
+scripted,cmu-64_29~v22,mislabelled_subject+time_shuffle,reject,accept,bad_accept,passed,13,0.04358641300018462,timestamps,0.0,1.0
+scripted,cmu-64_30~v23,long_gap+renamed_joint,accept,reject,wrong_reject,keypoints not found: ['right_knee'],9,0.004550525000013295,joint_mapping,,
+scripted,cmu-15_01~v24,short_gaps+renamed_joint+time_shuffle,accept,reject,wrong_reject,keypoints not found: ['left_toe'],9,0.018248373000005813,joint_mapping+timestamps,,
+scripted,cmu-15_06~v25,wrong_rate,accept,accept,good_accept,passed,13,0.15437516599990886,timestamps,0.0,1.0
+scripted,cmu-15_07~v26,long_gap+short_gaps+wrong_rate,accept,accept,good_accept,passed,13,0.13017252300005566,missing+timestamps,2.2860992280257207e-05,0.6339025406080799
+scripted,cmu-64_26~v27,long_gap+wrong_rate,accept,accept,good_accept,passed,13,0.030073041000150624,missing+timestamps,0.0,0.5249110320284698
+scripted,cmu-64_27~v28,spikes+time_shuffle,accept,accept,good_accept,passed,14,0.05746492899993427,outliers+timestamps,2.4586922781461174e-06,1.0
+scripted,cmu-64_28~v29,lr_swap,accept,reject,wrong_reject,"left/right labels on the wrong side: ['hip', 'knee', 'ankle', 'toe', 'shoulder', 'elbow', 'wrist', 'hand']",9,0.0036380710000685212,joint_mapping,,
+scripted,cmu-64_29~v30,clean,accept,accept,good_accept,passed,13,0.04241002599997046,,0.0,1.0
+scripted,cmu-64_30~v31,wrong_unit,accept,reject,wrong_reject,implausible height 80.37 m for the declared unit,7,0.0026051900001675676,units,,
+scripted,cmu-15_01~v32,clean,accept,accept,good_accept,passed,13,0.16715982599998824,,0.0,1.0
+scripted,cmu-15_06~v33,clean,accept,accept,good_accept,passed,13,0.16385137900010704,,0.0,1.0
+scripted,cmu-15_07~v34,sign_flips,accept,accept,good_accept,passed,13,0.15892362399995363,,0.0,1.0
+scripted,cmu-64_26~v35,wrong_rate,accept,accept,good_accept,passed,13,0.04065354399995158,timestamps,0.0,1.0
+scripted,cmu-64_27~v36,unit_unlabelled,accept,reject,wrong_reject,implausible height nan m for the declared unit,7,0.0024244530000032682,units,,
+scripted,cmu-64_28~v37,clean,accept,accept,good_accept,passed,13,0.04034511400004703,,0.0,1.0
+scripted,cmu-64_29~v38,sign_flips+renamed_joint,accept,reject,wrong_reject,keypoints not found: ['left_toe'],9,0.0036764450001101068,joint_mapping,,
+scripted,cmu-64_30~v39,mostly_missing+splice+time_shuffle,reject,reject,correct_reject,only 1.14 s left after cleaning,13,0.026187473999925714,missing+timestamps,,
+scripted,cmu-15_01~v40,clean,accept,accept,good_accept,passed,13,0.20370772400019632,,0.0,1.0
+scripted,cmu-15_06~v41,wrong_unit+time_shuffle,accept,reject,wrong_reject,implausible height 8.03 m for the declared unit,7,0.011548001999926782,timestamps+units,,
+scripted,cmu-15_07~v42,clean,accept,accept,good_accept,passed,13,0.240769341000032,,0.0,1.0
+scripted,cmu-64_26~v43,quat_scale+renamed_joint+wrong_unit,accept,reject,wrong_reject,implausible height 80.37 m for the declared unit,7,0.0028022249998684856,quat_norm+units,,
+scripted,cmu-64_27~v44,unit_unlabelled+wrong_rate,accept,reject,wrong_reject,implausible height nan m for the declared unit,7,0.0023390429998926265,timestamps+units,,
+scripted,cmu-64_28~v45,quat_scale,accept,accept,good_accept,passed,13,0.036974478000047384,quat_norm,2.039965350314463e-16,1.0
+scripted,cmu-64_29~v46,mislabelled_subject,reject,accept,bad_accept,passed,13,0.03972853800019038,,0.0,1.0
+scripted,cmu-64_30~v47,mostly_missing+unit_unlabelled,reject,reject,correct_reject,implausible height nan m for the declared unit,7,0.0024421830000846967,units,,
+scripted,cmu-15_01~v48,clean,accept,accept,good_accept,passed,13,0.1622764730000199,,0.0,1.0
+scripted,cmu-15_06~v49,mislabelled_subject+splice,reject,accept,bad_accept,passed,13,0.15320931899987045,continuity,1.488144244231356e-16,0.6059975010412328
+scripted,cmu-15_07~v50,long_gap+wrong_unit,accept,reject,wrong_reject,implausible height 80.30 m for the declared unit,7,0.008997426999940217,units,,
+scripted,cmu-64_26~v51,wrong_rate,accept,accept,good_accept,passed,13,0.03433021299997563,timestamps,0.0,1.0
+scripted,cmu-64_27~v52,wrong_rate,accept,accept,good_accept,passed,13,0.05452241199986929,timestamps,0.0,1.0
+scripted,cmu-64_28~v53,spikes+time_shuffle,accept,accept,good_accept,passed,14,0.058026006000091,outliers+timestamps,1.8512130516185841e-06,1.0
+scripted,cmu-64_29~v54,long_gap+mostly_missing+duplicate_frames,reject,reject,correct_reject,only 0.81 s left after cleaning,13,0.01735161000010521,missing+timestamps,,
+scripted,cmu-64_30~v55,quat_scale,accept,accept,good_accept,passed,13,0.0520140700000411,quat_norm,1.9611691884937286e-16,1.0
+scripted,cmu-15_01~v56,spikes+quat_scale+time_shuffle,accept,accept,good_accept,passed,14,0.2483320139999705,outliers+quat_norm+timestamps,1.0341333257293939e-06,1.0
+scripted,cmu-15_06~v57,short_gaps+wrong_unit,accept,reject,wrong_reject,implausible height 80.30 m for the declared unit,7,0.008953313000120033,units,,
+scripted,cmu-15_07~v58,spikes+duplicate_frames+wrong_rate,accept,accept,good_accept,passed,14,0.2603680170000189,outliers+timestamps,1.9507276829523328e-07,1.0
+scripted,cmu-64_26~v59,clean,accept,accept,good_accept,passed,13,0.040872290000152134,,0.0,1.0
+scripted,cmu-64_27~v60,wrong_rate,accept,accept,good_accept,passed,13,0.039006362000009176,timestamps,0.0,1.0
+scripted,cmu-64_28~v61,duplicate_frames,accept,accept,good_accept,passed,13,0.0377383860000009,timestamps,0.0,1.0
+scripted,cmu-64_29~v62,quat_scale,accept,accept,good_accept,passed,13,0.04294658599997092,quat_norm,1.98764626292879e-16,1.0
+scripted,cmu-64_30~v63,quat_scale,accept,accept,good_accept,passed,13,0.043780945999969845,quat_norm,1.9493120210173531e-16,1.0
+scripted,cmu-15_01~v64,mislabelled_subject+unit_unlabelled+duplicate_frames,reject,reject,correct_reject,implausible height nan m for the declared unit,7,0.010578770999927656,timestamps+units,,
+scripted,cmu-15_06~v65,sign_flips+short_gaps+mostly_missing,reject,reject,correct_reject,only 0.73 s left after cleaning,13,0.0567324070000268,missing,,
+scripted,cmu-15_07~v66,quat_scale+mislabelled_subject,reject,accept,bad_accept,passed,13,0.16503587400006836,quat_norm,1.7464170376305185e-16,1.0
+scripted,cmu-64_26~v67,renamed_joint+wrong_unit,accept,reject,wrong_reject,implausible height 2.41 m for the declared unit,7,0.00257838300012736,units,,
+scripted,cmu-64_27~v68,clean,accept,accept,good_accept,passed,13,0.04223426299995481,,0.0,1.0
+scripted,cmu-64_28~v69,mislabelled_subject+short_gaps+spikes,reject,accept,bad_accept,passed,14,0.061635838999791304,missing+outliers,5.851479946956677e-05,1.0
+scripted,cmu-64_29~v70,clean,accept,accept,good_accept,passed,13,0.05853126500005601,,0.0,1.0
+scripted,cmu-64_30~v71,clean,accept,accept,good_accept,passed,13,0.06990877199996248,,0.0,1.0
+scripted,cmu-15_01~v72,clean,accept,accept,good_accept,passed,13,0.22728913100013415,,0.0,1.0
+scripted,cmu-15_06~v73,renamed_joint+wrong_rate,accept,reject,wrong_reject,keypoints not found: ['left_hand'],9,0.01753863299995828,joint_mapping+timestamps,,
+scripted,cmu-15_07~v74,renamed_joint+lr_swap,accept,reject,wrong_reject,keypoints not found: ['left_shoulder'],9,0.015616274999956659,joint_mapping,,
+scripted,cmu-64_26~v75,splice,accept,accept,good_accept,passed,13,0.041799763999961215,continuity,9.96794264450382e-17,0.5106761565836299
+scripted,cmu-64_27~v76,long_gap+unit_unlabelled,accept,reject,wrong_reject,implausible height nan m for the declared unit,7,0.002378838999902655,units,,
+scripted,cmu-64_28~v77,mislabelled_subject+mostly_missing+duplicate_frames,reject,reject,correct_reject,only 1.16 s left after cleaning,13,0.01897829500012449,missing+timestamps,,
+scripted,cmu-64_29~v78,clean,accept,accept,good_accept,passed,13,0.05008026199993765,,0.0,1.0
+scripted,cmu-64_30~v79,short_gaps+splice,accept,accept,good_accept,passed,13,0.05193872499989993,continuity+missing,3.682637146923718e-05,0.612012987012987
+scripted,cmu-15_01~v80,renamed_joint,accept,reject,wrong_reject,keypoints not found: ['left_knee'],9,0.015585452999857807,joint_mapping,,
+scripted,cmu-15_06~v81,clean,accept,accept,good_accept,passed,13,0.1553962870000305,,0.0,1.0
+scripted,cmu-15_07~v82,clean,accept,accept,good_accept,passed,13,0.1674295540001367,,0.0,1.0
+scripted,cmu-64_26~v83,renamed_joint+wrong_unit+time_shuffle,accept,reject,wrong_reject,implausible height 80.37 m for the declared unit,7,0.0029184620000251016,timestamps+units,,
+scripted,cmu-64_27~v84,renamed_joint,accept,reject,wrong_reject,keypoints not found: ['left_elbow'],9,0.003958735999958662,joint_mapping,,
+scripted,cmu-64_28~v85,clean,accept,accept,good_accept,passed,13,0.052613959999916915,,0.0,1.0
+scripted,cmu-64_29~v86,spikes+unit_unlabelled,accept,reject,wrong_reject,implausible height nan m for the declared unit,7,0.003440220000129557,units,,
+scripted,cmu-64_30~v87,mislabelled_subject+unit_unlabelled,reject,reject,correct_reject,implausible height nan m for the declared unit,7,0.0032776059999832796,units,,
+scripted,cmu-15_01~v88,mostly_missing+duplicate_frames,reject,reject,correct_reject,only 1.22 s left after cleaning,13,0.06869826499996634,missing+timestamps,,
+scripted,cmu-15_06~v89,duplicate_frames,accept,accept,good_accept,passed,13,0.20560184900000422,timestamps,0.0,1.0
+scripted,cmu-15_07~v90,splice+mostly_missing+wrong_unit,reject,reject,correct_reject,implausible height 8.03 m for the declared unit,7,0.009603364999975383,units,,
+scripted,cmu-64_26~v91,splice+spikes+lr_swap,accept,reject,wrong_reject,"left/right labels on the wrong side: ['hip', 'knee', 'ankle', 'toe']",9,0.004061621000118976,joint_mapping,,
+scripted,cmu-64_27~v92,lr_swap+time_shuffle,accept,reject,wrong_reject,"left/right labels on the wrong side: ['shoulder', 'elbow', 'wrist', 'hand']",9,0.0038049570000566746,joint_mapping+timestamps,,
+scripted,cmu-64_28~v93,mislabelled_subject+splice+renamed_joint,reject,reject,correct_reject,keypoints not found: ['left_wrist'],9,0.0034506439999404392,joint_mapping,,
+scripted,cmu-64_29~v94,lr_swap,accept,reject,wrong_reject,"left/right labels on the wrong side: ['hip', 'knee', 'ankle', 'toe']",9,0.003600707000032344,joint_mapping,,
+scripted,cmu-64_30~v95,time_shuffle,accept,accept,good_accept,passed,13,0.04406788100004633,timestamps,0.0,1.0
+scripted,cmu-15_01~v96,spikes+quat_scale+short_gaps,accept,accept,good_accept,passed,14,0.3010628889999225,missing+outliers+quat_norm,3.780791547081599e-05,1.0
+scripted,cmu-15_06~v97,mislabelled_subject+long_gap+renamed_joint,reject,reject,correct_reject,keypoints not found: ['right_hand'],9,0.021601876999966407,joint_mapping,,
+scripted,cmu-15_07~v98,mostly_missing+unit_unlabelled,reject,reject,correct_reject,implausible height nan m for the declared unit,7,0.009052046000078917,units,,
+scripted,cmu-64_26~v99,spikes+mislabelled_subject+time_shuffle,reject,accept,bad_accept,passed,14,0.09617116699996586,outliers+timestamps,6.34104348207527e-07,1.0
+scripted,cmu-64_27~v100,clean,accept,accept,good_accept,passed,13,0.06948787600003925,,0.0,1.0
+scripted,cmu-64_28~v101,clean,accept,accept,good_accept,passed,13,0.06359293200011962,,0.0,1.0
+scripted,cmu-64_29~v102,long_gap+lr_swap,accept,reject,wrong_reject,"left/right labels on the wrong side: ['hip', 'knee', 'ankle', 'toe', 'shoulder', 'elbow', 'wrist', 'hand']",9,0.005124667000018235,joint_mapping,,
+scripted,cmu-64_30~v103,short_gaps+wrong_rate,accept,accept,good_accept,passed,13,0.07165403400017567,missing+timestamps,3.65089082742758e-05,1.0
+scripted,cmu-15_01~v104,short_gaps+duplicate_frames+time_shuffle,accept,accept,good_accept,passed,13,0.22381343799997921,missing+timestamps,1.5063012489352363e-05,1.0
+scripted,cmu-15_06~v105,quat_scale+time_shuffle,accept,accept,good_accept,passed,13,0.1588016019998122,quat_norm+timestamps,1.913215753558698e-16,1.0
+scripted,cmu-15_07~v106,sign_flips+splice+duplicate_frames,accept,accept,good_accept,passed,13,0.16858959599994705,continuity+timestamps,0.0,0.6339025406080799
+scripted,cmu-64_26~v107,sign_flips+spikes,accept,accept,good_accept,passed,14,0.06664425200006008,outliers,1.4414146552560947e-06,1.0
+scripted,cmu-64_27~v108,spikes+mostly_missing+quat_scale,reject,reject,correct_reject,only 1.18 s left after cleaning,14,0.03860543400014649,missing+outliers+quat_norm,,
+scripted,cmu-64_28~v109,mislabelled_subject,reject,accept,bad_accept,passed,13,0.039716236000003846,,0.0,1.0
+scripted,cmu-64_29~v110,splice,accept,accept,good_accept,passed,13,0.044627998999885676,continuity,0.0,0.5664939550949913
+scripted,cmu-64_30~v111,short_gaps+spikes+unit_unlabelled,accept,reject,wrong_reject,implausible height nan m for the declared unit,7,0.006354485999963799,units,,
+scripted,cmu-15_01~v112,splice,accept,accept,good_accept,passed,13,0.17344085700005962,continuity,0.0,0.6347355268638067
+scripted,cmu-15_06~v113,short_gaps+renamed_joint+duplicate_frames,accept,reject,wrong_reject,keypoints not found: ['left_toe'],9,0.022728870000037205,joint_mapping+timestamps,,
+scripted,cmu-15_07~v114,mostly_missing+duplicate_frames,reject,reject,correct_reject,only 0.80 s left after cleaning,13,0.05120535099990775,missing+timestamps,,
+scripted,cmu-64_26~v115,time_shuffle,accept,accept,good_accept,passed,13,0.0428453949998584,timestamps,0.0,1.0
+scripted,cmu-64_27~v116,mislabelled_subject,reject,accept,bad_accept,passed,13,0.04510797500006447,,0.0,1.0
+scripted,cmu-64_28~v117,renamed_joint+duplicate_frames,accept,reject,wrong_reject,keypoints not found: ['left_shoulder'],9,0.0036792749999676744,joint_mapping+timestamps,,
+scripted,cmu-64_29~v118,splice,accept,accept,good_accept,passed,13,0.04428948899999341,continuity,0.0,0.5734024179620034
+scripted,cmu-64_30~v119,clean,accept,accept,good_accept,passed,13,0.04432327700010319,,0.0,1.0
+scripted_plus,cmu-15_01~v0,quat_scale+renamed_joint+unit_unlabelled,accept,accept,good_accept,passed,15,0.26581214300017564,quat_norm+units,2.296867751730049e-16,1.0
+scripted_plus,cmu-15_06~v1,renamed_joint+time_shuffle+wrong_rate,accept,accept,good_accept,passed,14,0.36309638400007316,timestamps,0.0,1.0
+scripted_plus,cmu-15_07~v2,short_gaps,accept,accept,good_accept,passed,14,0.2823140999998941,missing,1.3162033935301203e-05,1.0
+scripted_plus,cmu-64_26~v3,quat_scale+mostly_missing+renamed_joint,reject,reject,correct_reject,too short,14,0.048061502999871664,missing+quat_norm,,
+scripted_plus,cmu-64_27~v4,mislabelled_subject+renamed_joint,reject,accept,bad_accept,passed,14,0.08223439800008236,joint_mapping,0.0,1.0
+scripted_plus,cmu-64_28~v5,sign_flips+long_gap+wrong_unit,accept,accept,good_accept,passed,15,0.054079262999948696,missing+units,2.1177643849859342e-16,0.504835589941973
+scripted_plus,cmu-64_29~v6,quat_scale+wrong_unit,accept,accept,good_accept,passed,15,0.06850952300010249,quat_norm+units,2.3089567057857456e-16,1.0
+scripted_plus,cmu-64_30~v7,splice+quat_scale+renamed_joint,accept,accept,good_accept,passed,14,0.08078365599999415,continuity+joint_mapping+quat_norm,2.753247993194782e-16,0.650974025974026
+scripted_plus,cmu-15_01~v8,clean,accept,accept,good_accept,passed,14,0.30418168300002435,,0.0,1.0
+scripted_plus,cmu-15_06~v9,time_shuffle,accept,accept,good_accept,passed,14,0.3520891319999464,timestamps,0.0,1.0
+scripted_plus,cmu-15_07~v10,time_shuffle,accept,accept,good_accept,passed,14,0.2594073870000102,timestamps,0.0,1.0
+scripted_plus,cmu-64_26~v11,short_gaps+long_gap+unit_unlabelled,accept,accept,good_accept,passed,15,0.056435954999869864,missing+units,0.00010467076503761904,0.5142348754448398
+scripted_plus,cmu-64_27~v12,splice,accept,accept,good_accept,passed,14,0.07364698800006408,continuity,6.44140495086511e-17,0.5026362038664324
+scripted_plus,cmu-64_28~v13,clean,accept,accept,good_accept,passed,14,0.07300885899985587,,0.0,1.0
+scripted_plus,cmu-64_29~v14,clean,accept,accept,good_accept,passed,14,0.0903246919999674,,0.0,1.0
+scripted_plus,cmu-64_30~v15,spikes,accept,accept,good_accept,passed,15,0.11401168899988079,outliers,1.1320952361699112e-06,1.0
+scripted_plus,cmu-15_01~v16,spikes+time_shuffle,accept,accept,good_accept,passed,15,0.35194940299993505,timestamps,1.1776294643006517e-06,1.0
+scripted_plus,cmu-15_06~v17,unit_unlabelled,accept,accept,good_accept,passed,15,0.25814572200010844,units,0.0,1.0
+scripted_plus,cmu-15_07~v18,mislabelled_subject+short_gaps+duplicate_frames,reject,accept,bad_accept,passed,14,0.26629665700011174,missing+timestamps,1.040237533745734e-05,1.0
+scripted_plus,cmu-64_26~v19,mislabelled_subject,reject,accept,bad_accept,passed,14,0.07954518499991536,,0.0,1.0
+scripted_plus,cmu-64_27~v20,splice+unit_unlabelled,accept,accept,good_accept,passed,15,0.0607882960000552,units,0.0,0.5202108963093146
+scripted_plus,cmu-64_28~v21,wrong_unit+renamed_joint,accept,accept,good_accept,passed,15,0.06598710100001881,joint_mapping+units,0.009613246616948989,1.0
+scripted_plus,cmu-64_29~v22,mislabelled_subject+time_shuffle,reject,accept,bad_accept,passed,14,0.06817476499986697,timestamps,0.0,1.0
+scripted_plus,cmu-64_30~v23,long_gap+renamed_joint,accept,accept,good_accept,passed,14,0.07644420199994784,joint_mapping+missing,0.0,0.4935064935064935
+scripted_plus,cmu-15_01~v24,short_gaps+renamed_joint+time_shuffle,accept,accept,good_accept,passed,14,0.2573076220000985,joint_mapping+missing+timestamps,7.942534171389975e-06,1.0
+scripted_plus,cmu-15_06~v25,wrong_rate,accept,accept,good_accept,passed,14,0.3044688640000004,timestamps,0.0,1.0
+scripted_plus,cmu-15_07~v26,long_gap+short_gaps+wrong_rate,accept,accept,good_accept,passed,14,0.2739426470000126,missing+timestamps,2.2860992280257207e-05,0.6339025406080799
+scripted_plus,cmu-64_26~v27,long_gap+wrong_rate,accept,accept,good_accept,passed,14,0.06629901800010884,missing+timestamps,0.0,0.5249110320284698
+scripted_plus,cmu-64_27~v28,spikes+time_shuffle,accept,accept,good_accept,passed,15,0.0944623440000214,timestamps,2.4586922781461174e-06,1.0
+scripted_plus,cmu-64_28~v29,lr_swap,accept,accept,good_accept,passed,15,0.07907318100001248,joint_mapping,0.0,1.0
+scripted_plus,cmu-64_29~v30,clean,accept,accept,good_accept,passed,14,0.11492614299982051,,0.0,1.0
+scripted_plus,cmu-64_30~v31,wrong_unit,accept,accept,good_accept,passed,15,0.0738797199999226,units,7.771767074330815e-17,1.0
+scripted_plus,cmu-15_01~v32,clean,accept,accept,good_accept,passed,14,0.3733379989998866,,0.0,1.0
+scripted_plus,cmu-15_06~v33,clean,accept,accept,good_accept,passed,14,0.34407647900002303,,0.0,1.0
+scripted_plus,cmu-15_07~v34,sign_flips,accept,accept,good_accept,passed,14,0.26121186399996077,,0.0,1.0
+scripted_plus,cmu-64_26~v35,wrong_rate,accept,accept,good_accept,passed,14,0.08069626799988328,timestamps,0.0,1.0
+scripted_plus,cmu-64_27~v36,unit_unlabelled,accept,accept,good_accept,passed,15,0.07068220200017095,units,0.0,1.0
+scripted_plus,cmu-64_28~v37,clean,accept,accept,good_accept,passed,14,0.0671358079998754,,0.0,1.0
+scripted_plus,cmu-64_29~v38,sign_flips+renamed_joint,accept,accept,good_accept,passed,14,0.0749640779999936,joint_mapping,0.0,1.0
+scripted_plus,cmu-64_30~v39,mostly_missing+splice+time_shuffle,reject,reject,correct_reject,too short,14,0.0394661510001697,missing+timestamps,,
+scripted_plus,cmu-15_01~v40,clean,accept,accept,good_accept,passed,14,0.27605602199992063,,0.0,1.0
+scripted_plus,cmu-15_06~v41,wrong_unit+time_shuffle,accept,accept,good_accept,passed,15,0.26262662599992836,timestamps+units,1.183404657585974e-16,1.0
+scripted_plus,cmu-15_07~v42,clean,accept,accept,good_accept,passed,14,0.3164434180000626,,0.0,1.0
+scripted_plus,cmu-64_26~v43,quat_scale+renamed_joint+wrong_unit,accept,accept,good_accept,passed,15,0.07322643699990294,joint_mapping+quat_norm+units,2.266979199126052e-16,1.0
+scripted_plus,cmu-64_27~v44,unit_unlabelled+wrong_rate,accept,accept,good_accept,passed,15,0.0664156059999641,timestamps+units,0.0,1.0
+scripted_plus,cmu-64_28~v45,quat_scale,accept,accept,good_accept,passed,14,0.06908671600012894,quat_norm,2.039965350314463e-16,1.0
+scripted_plus,cmu-64_29~v46,mislabelled_subject,reject,accept,bad_accept,passed,14,0.06930401699992217,,0.0,1.0
+scripted_plus,cmu-64_30~v47,mostly_missing+unit_unlabelled,reject,reject,correct_reject,too short,15,0.031158082000047216,missing+units,,
+scripted_plus,cmu-15_01~v48,clean,accept,accept,good_accept,passed,14,0.33415675399987776,,0.0,1.0
+scripted_plus,cmu-15_06~v49,mislabelled_subject+splice,reject,accept,bad_accept,passed,14,0.2923845119998987,continuity,1.488144244231356e-16,0.6059975010412328
+scripted_plus,cmu-15_07~v50,long_gap+wrong_unit,accept,accept,good_accept,passed,15,0.2620895529998961,missing+units,2.519286205045624e-16,0.6368179925031237
+scripted_plus,cmu-64_26~v51,wrong_rate,accept,accept,good_accept,passed,14,0.07280609200006438,timestamps,0.0,1.0
+scripted_plus,cmu-64_27~v52,wrong_rate,accept,accept,good_accept,passed,14,0.07186252700012119,timestamps,0.0,1.0
+scripted_plus,cmu-64_28~v53,spikes+time_shuffle,accept,accept,good_accept,passed,15,0.07568076500001553,timestamps,1.8512130516185841e-06,1.0
+scripted_plus,cmu-64_29~v54,long_gap+mostly_missing+duplicate_frames,reject,reject,correct_reject,too short,14,0.030133513999999195,missing+timestamps,,
+scripted_plus,cmu-64_30~v55,quat_scale,accept,accept,good_accept,passed,14,0.07600494499979504,quat_norm,1.9611691884937286e-16,1.0
+scripted_plus,cmu-15_01~v56,spikes+quat_scale+time_shuffle,accept,accept,good_accept,passed,15,0.33923129300001165,quat_norm+timestamps,1.0341333257293939e-06,1.0
+scripted_plus,cmu-15_06~v57,short_gaps+wrong_unit,accept,accept,good_accept,passed,15,0.24361586899999566,missing+units,5.8414954305157785e-05,1.0
+scripted_plus,cmu-15_07~v58,spikes+duplicate_frames+wrong_rate,accept,accept,good_accept,passed,15,0.4264319420001357,timestamps,1.9507276829523328e-07,1.0
+scripted_plus,cmu-64_26~v59,clean,accept,accept,good_accept,passed,14,0.06711430999985168,,0.0,1.0
+scripted_plus,cmu-64_27~v60,wrong_rate,accept,accept,good_accept,passed,14,0.07240328899979431,timestamps,0.0,1.0
+scripted_plus,cmu-64_28~v61,duplicate_frames,accept,accept,good_accept,passed,14,0.05738948699990942,timestamps,0.0,1.0
+scripted_plus,cmu-64_29~v62,quat_scale,accept,accept,good_accept,passed,14,0.08816113600005338,quat_norm,1.98764626292879e-16,1.0
+scripted_plus,cmu-64_30~v63,quat_scale,accept,accept,good_accept,passed,14,0.12665406800010715,quat_norm,1.9493120210173531e-16,1.0
+scripted_plus,cmu-15_01~v64,mislabelled_subject+unit_unlabelled+duplicate_frames,reject,accept,bad_accept,passed,15,0.2801831549998042,timestamps+units,0.0,1.0
+scripted_plus,cmu-15_06~v65,sign_flips+short_gaps+mostly_missing,reject,reject,correct_reject,too short,14,0.10544237699991754,missing,,
+scripted_plus,cmu-15_07~v66,quat_scale+mislabelled_subject,reject,accept,bad_accept,passed,14,0.292151499000056,quat_norm,1.7464170376305185e-16,1.0
+scripted_plus,cmu-64_26~v67,renamed_joint+wrong_unit,accept,reject,wrong_reject,still failing ['units'],15,0.02715284300006715,joint_mapping+units,,
+scripted_plus,cmu-64_27~v68,clean,accept,accept,good_accept,passed,14,0.06048444899988681,,0.0,1.0
+scripted_plus,cmu-64_28~v69,mislabelled_subject+short_gaps+spikes,reject,accept,bad_accept,passed,15,0.10126678100004938,missing+outliers,5.851479946956677e-05,1.0
+scripted_plus,cmu-64_29~v70,clean,accept,accept,good_accept,passed,14,0.08800439799983906,,0.0,1.0
+scripted_plus,cmu-64_30~v71,clean,accept,accept,good_accept,passed,14,0.08544591600002605,,0.0,1.0
+scripted_plus,cmu-15_01~v72,clean,accept,accept,good_accept,passed,14,0.3563307419999546,,0.0,1.0
+scripted_plus,cmu-15_06~v73,renamed_joint+wrong_rate,accept,accept,good_accept,passed,14,0.33954285599998,joint_mapping+timestamps,0.0,1.0
+scripted_plus,cmu-15_07~v74,renamed_joint+lr_swap,accept,accept,good_accept,passed,15,0.3067971640000451,joint_mapping,0.009193754911218988,1.0
+scripted_plus,cmu-64_26~v75,splice,accept,accept,good_accept,passed,14,0.10801080999999613,continuity,9.96794264450382e-17,0.5106761565836299
+scripted_plus,cmu-64_27~v76,long_gap+unit_unlabelled,accept,accept,good_accept,passed,15,0.06638409000015599,missing+units,0.0,0.45518453427065025
+scripted_plus,cmu-64_28~v77,mislabelled_subject+mostly_missing+duplicate_frames,reject,reject,correct_reject,too short,14,0.03448951699988356,missing+timestamps,,
+scripted_plus,cmu-64_29~v78,clean,accept,accept,good_accept,passed,14,0.0929835090000779,,0.0,1.0
+scripted_plus,cmu-64_30~v79,short_gaps+splice,accept,accept,good_accept,passed,14,0.0974161929998445,continuity+missing,3.682637146923718e-05,0.612012987012987
+scripted_plus,cmu-15_01~v80,renamed_joint,accept,accept,good_accept,passed,14,0.27888618099996165,joint_mapping,0.0,1.0
+scripted_plus,cmu-15_06~v81,clean,accept,accept,good_accept,passed,14,0.3093290030001299,,0.0,1.0
+scripted_plus,cmu-15_07~v82,clean,accept,accept,good_accept,passed,14,0.3847205969998413,,0.0,1.0
+scripted_plus,cmu-64_26~v83,renamed_joint+wrong_unit+time_shuffle,accept,accept,good_accept,passed,15,0.0818932780000523,timestamps+units,7.727359051049764e-17,1.0
+scripted_plus,cmu-64_27~v84,renamed_joint,accept,accept,good_accept,passed,14,0.07672654599991802,joint_mapping,0.0,1.0
+scripted_plus,cmu-64_28~v85,clean,accept,accept,good_accept,passed,14,0.07161018400006469,,0.0,1.0
+scripted_plus,cmu-64_29~v86,spikes+unit_unlabelled,accept,accept,good_accept,passed,16,0.0943397040000491,units,5.069742128493041e-07,1.0
+scripted_plus,cmu-64_30~v87,mislabelled_subject+unit_unlabelled,reject,accept,bad_accept,passed,15,0.072573870000042,units,0.0,1.0
+scripted_plus,cmu-15_01~v88,mostly_missing+duplicate_frames,reject,reject,correct_reject,too short,14,0.07969336900009694,missing+timestamps,,
+scripted_plus,cmu-15_06~v89,duplicate_frames,accept,accept,good_accept,passed,14,0.25203142899999875,timestamps,0.0,1.0
+scripted_plus,cmu-15_07~v90,splice+mostly_missing+wrong_unit,reject,reject,correct_reject,too short,15,0.08270971999991161,missing+units,,
+scripted_plus,cmu-64_26~v91,splice+spikes+lr_swap,accept,accept,good_accept,passed,16,0.09742993299983027,continuity+joint_mapping+outliers,2.8241209929239157e-06,0.6138790035587188
+scripted_plus,cmu-64_27~v92,lr_swap+time_shuffle,accept,accept,good_accept,passed,15,0.06753272399987509,joint_mapping+timestamps,0.0,1.0
+scripted_plus,cmu-64_28~v93,mislabelled_subject+splice+renamed_joint,reject,accept,bad_accept,passed,14,0.06620461299985436,continuity+joint_mapping,0.0,0.5957446808510638
+scripted_plus,cmu-64_29~v94,lr_swap,accept,accept,good_accept,passed,15,0.07849153300003309,joint_mapping,0.0,1.0
+scripted_plus,cmu-64_30~v95,time_shuffle,accept,accept,good_accept,passed,14,0.07135054000013952,timestamps,0.0,1.0
+scripted_plus,cmu-15_01~v96,spikes+quat_scale+short_gaps,accept,accept,good_accept,passed,15,0.4261470650001229,missing+outliers+quat_norm,3.780791547081599e-05,1.0
+scripted_plus,cmu-15_06~v97,mislabelled_subject+long_gap+renamed_joint,reject,accept,bad_accept,passed,14,0.23383692199990946,joint_mapping+missing,0.0,0.5326947105372761
+scripted_plus,cmu-15_07~v98,mostly_missing+unit_unlabelled,reject,reject,correct_reject,too short,15,0.0638085329999285,missing+units,,
+scripted_plus,cmu-64_26~v99,spikes+mislabelled_subject+time_shuffle,reject,accept,bad_accept,passed,15,0.08606162199998835,timestamps,6.34104348207527e-07,1.0
+scripted_plus,cmu-64_27~v100,clean,accept,accept,good_accept,passed,14,0.0768550210000285,,0.0,1.0
+scripted_plus,cmu-64_28~v101,clean,accept,accept,good_accept,passed,14,0.08288332600000103,,0.0,1.0
+scripted_plus,cmu-64_29~v102,long_gap+lr_swap,accept,accept,good_accept,passed,15,0.0745891510000547,joint_mapping+missing,0.0,0.4991364421416235
+scripted_plus,cmu-64_30~v103,short_gaps+wrong_rate,accept,accept,good_accept,passed,14,0.07279071600009956,missing+timestamps,3.65089082742758e-05,1.0
+scripted_plus,cmu-15_01~v104,short_gaps+duplicate_frames+time_shuffle,accept,accept,good_accept,passed,14,0.22847981199993228,missing+timestamps,1.5063012489352363e-05,1.0
+scripted_plus,cmu-15_06~v105,quat_scale+time_shuffle,accept,accept,good_accept,passed,14,0.22724851900011345,quat_norm+timestamps,1.913215753558698e-16,1.0
+scripted_plus,cmu-15_07~v106,sign_flips+splice+duplicate_frames,accept,accept,good_accept,passed,14,0.2971844989999681,timestamps,0.0,0.6339025406080799
+scripted_plus,cmu-64_26~v107,sign_flips+spikes,accept,accept,good_accept,passed,15,0.11447818599981474,outliers,1.4414146552560947e-06,1.0
+scripted_plus,cmu-64_27~v108,spikes+mostly_missing+quat_scale,reject,reject,correct_reject,too short,15,0.0757837500000278,missing+outliers+quat_norm,,
+scripted_plus,cmu-64_28~v109,mislabelled_subject,reject,accept,bad_accept,passed,14,0.08843171100011205,,0.0,1.0
+scripted_plus,cmu-64_29~v110,splice,accept,accept,good_accept,passed,14,0.091842675999942,continuity,0.0,0.5664939550949913
+scripted_plus,cmu-64_30~v111,short_gaps+spikes+unit_unlabelled,accept,accept,good_accept,passed,16,0.09456107899995914,missing+units,5.167808177856844e-05,1.0
+scripted_plus,cmu-15_01~v112,splice,accept,accept,good_accept,passed,14,0.280929973999946,continuity,0.0,0.6347355268638067
+scripted_plus,cmu-15_06~v113,short_gaps+renamed_joint+duplicate_frames,accept,accept,good_accept,passed,14,0.23761502999991535,joint_mapping+missing+timestamps,9.344880898451909e-06,1.0
+scripted_plus,cmu-15_07~v114,mostly_missing+duplicate_frames,reject,reject,correct_reject,too short,14,0.06532185199989726,missing+timestamps,,
+scripted_plus,cmu-64_26~v115,time_shuffle,accept,accept,good_accept,passed,14,0.06167096099989067,timestamps,0.0,1.0
+scripted_plus,cmu-64_27~v116,mislabelled_subject,reject,accept,bad_accept,passed,14,0.0727040130000205,,0.0,1.0
+scripted_plus,cmu-64_28~v117,renamed_joint+duplicate_frames,accept,accept,good_accept,passed,14,0.057389361000105055,joint_mapping+timestamps,0.009913867210512522,1.0
+scripted_plus,cmu-64_29~v118,splice,accept,accept,good_accept,passed,14,0.06918440699996609,continuity,0.0,0.5734024179620034
+scripted_plus,cmu-64_30~v119,clean,accept,accept,good_accept,passed,14,0.06700507000005018,,0.0,1.0
+team_no_memory,cmu-15_01~v0,quat_scale+renamed_joint+unit_unlabelled,accept,accept,good_accept,"validator clean, performer consistent",18,0.32758764400000473,quat_norm+units,2.296867751730049e-16,1.0
+team_no_memory,cmu-15_06~v1,renamed_joint+time_shuffle+wrong_rate,accept,accept,good_accept,"validator clean, performer consistent",20,0.4751493670000855,timestamps,1.6188714196908756e-16,1.0
+team_no_memory,cmu-15_07~v2,short_gaps,accept,accept,good_accept,"validator clean, performer consistent",14,0.48613942799988763,missing,1.3162033935449554e-05,1.0
+team_no_memory,cmu-64_26~v3,quat_scale+mostly_missing+renamed_joint,reject,reject,correct_reject,only 1.21 s usable,23,0.14785382300010497,missing+quat_norm,,
+team_no_memory,cmu-64_27~v4,mislabelled_subject+renamed_joint,reject,accept,bad_accept,"validator clean, performer consistent",14,0.11873535799986712,joint_mapping,1.6644514660791515e-16,1.0
+team_no_memory,cmu-64_28~v5,sign_flips+long_gap+wrong_unit,accept,accept,good_accept,"validator clean, performer consistent",23,0.15947841199999857,missing+units,2.706785771334573e-16,0.504835589941973
+team_no_memory,cmu-64_29~v6,quat_scale+wrong_unit,accept,accept,good_accept,"validator clean, performer consistent",18,0.09580697299998064,quat_norm+units,2.3089567057857456e-16,1.0
+team_no_memory,cmu-64_30~v7,splice+quat_scale+renamed_joint,accept,accept,good_accept,"validator clean, performer consistent",25,0.2210989679999784,continuity+joint_mapping+quat_norm,2.883051780342193e-16,0.650974025974026
+team_no_memory,cmu-15_01~v8,clean,accept,accept,good_accept,"validator clean, performer consistent",8,0.22098853499983306,,1.9809378998357874e-16,1.0
+team_no_memory,cmu-15_06~v9,time_shuffle,accept,accept,good_accept,"validator clean, performer consistent",19,0.5628318110000237,timestamps,1.6188714196908756e-16,1.0
+team_no_memory,cmu-15_07~v10,time_shuffle,accept,accept,good_accept,"validator clean, performer consistent",19,0.5592909260001306,timestamps,1.4994165701406757e-16,1.0
+team_no_memory,cmu-64_26~v11,short_gaps+long_gap+unit_unlabelled,accept,accept,good_accept,"validator clean, performer consistent",22,0.21664668699986578,missing+units,0.00010467076503778354,0.5142348754448398
+team_no_memory,cmu-64_27~v12,splice,accept,accept,good_accept,"validator clean, performer consistent",14,0.11366050900005575,continuity,1.9163006077265012e-16,0.5026362038664324
+team_no_memory,cmu-64_28~v13,clean,accept,accept,good_accept,"validator clean, performer consistent",8,0.06308383300006426,,1.7195267142643523e-16,1.0
+team_no_memory,cmu-64_29~v14,clean,accept,accept,good_accept,"validator clean, performer consistent",8,0.0662555890000931,,1.6797799846612546e-16,1.0
+team_no_memory,cmu-64_30~v15,spikes,accept,accept,good_accept,"validator clean, performer consistent",14,0.15934816999993018,outliers,1.1320952363410174e-06,1.0
+team_no_memory,cmu-15_01~v16,spikes+time_shuffle,accept,accept,good_accept,"validator clean, performer consistent",25,0.801432400999829,outliers+timestamps,1.1776294644984036e-06,1.0
+team_no_memory,cmu-15_06~v17,unit_unlabelled,accept,accept,good_accept,"validator clean, performer consistent",13,0.3568669940000291,units,1.6188714196908756e-16,1.0
+team_no_memory,cmu-15_07~v18,mislabelled_subject+short_gaps+duplicate_frames,reject,accept,bad_accept,"validator clean, performer consistent",26,0.8931371700000454,missing+timestamps,1.0402375337606496e-05,1.0
+team_no_memory,cmu-64_26~v19,mislabelled_subject,reject,accept,bad_accept,"validator clean, performer consistent",8,0.07141015899992453,,1.6694210656411558e-16,1.0
+team_no_memory,cmu-64_27~v20,splice+unit_unlabelled,accept,accept,good_accept,"validator clean, performer consistent",19,0.13622578399986196,continuity+units,1.6942273651188471e-16,0.5202108963093146
+team_no_memory,cmu-64_28~v21,wrong_unit+renamed_joint,accept,accept,good_accept,"validator clean, performer consistent",19,0.09808191699994495,joint_mapping+units,0.009613246616949109,1.0
+team_no_memory,cmu-64_29~v22,mislabelled_subject+time_shuffle,reject,accept,bad_accept,"validator clean, performer consistent",19,0.15432229100019867,timestamps,1.6797799846612546e-16,1.0
+team_no_memory,cmu-64_30~v23,long_gap+renamed_joint,accept,accept,good_accept,"validator clean, performer consistent",24,0.24884612500000003,joint_mapping+missing,1.6740717568032386e-16,0.4935064935064935
+team_no_memory,cmu-15_01~v24,short_gaps+renamed_joint+time_shuffle,accept,accept,good_accept,"validator clean, performer consistent",31,1.047141646,joint_mapping+missing+timestamps,7.942534171586927e-06,1.0
+team_no_memory,cmu-15_06~v25,wrong_rate,accept,accept,good_accept,"validator clean, performer consistent",21,0.6223738669998511,timestamps,1.6188714196908756e-16,1.0
+team_no_memory,cmu-15_07~v26,long_gap+short_gaps+wrong_rate,accept,accept,good_accept,"validator clean, performer consistent",30,0.9672645470000134,missing+timestamps,2.286099228040688e-05,0.6339025406080799
+team_no_memory,cmu-64_26~v27,long_gap+wrong_rate,accept,accept,good_accept,"validator clean, performer consistent",31,0.29722317000005205,missing+timestamps,1.7398903831151257e-16,0.5249110320284698
+team_no_memory,cmu-64_27~v28,spikes+time_shuffle,accept,accept,good_accept,"validator clean, performer consistent",25,0.2437888599999951,outliers+timestamps,2.458692278312147e-06,1.0
+team_no_memory,cmu-64_28~v29,lr_swap,accept,accept,good_accept,"validator clean, performer consistent",13,0.10758431800013568,joint_mapping,1.7195267142643523e-16,1.0
+team_no_memory,cmu-64_29~v30,clean,accept,accept,good_accept,"validator clean, performer consistent",8,0.06659811300005458,,1.6797799846612546e-16,1.0
+team_no_memory,cmu-64_30~v31,wrong_unit,accept,accept,good_accept,"validator clean, performer consistent",13,0.09467001699999855,units,2.091662018355827e-16,1.0
+team_no_memory,cmu-15_01~v32,clean,accept,accept,good_accept,"validator clean, performer consistent",8,0.23088722500006043,,1.9809378998357874e-16,1.0
+team_no_memory,cmu-15_06~v33,clean,accept,accept,good_accept,"validator clean, performer consistent",8,0.24405599100009567,,1.6188714196908756e-16,1.0
+team_no_memory,cmu-15_07~v34,sign_flips,accept,accept,good_accept,"validator clean, performer consistent",8,0.22432174300001861,,1.4994165701406757e-16,1.0
+team_no_memory,cmu-64_26~v35,wrong_rate,accept,accept,good_accept,"validator clean, performer consistent",21,0.18453245199998491,timestamps,1.6694210656411558e-16,1.0
+team_no_memory,cmu-64_27~v36,unit_unlabelled,accept,accept,good_accept,"validator clean, performer consistent",13,0.09524299400004566,units,1.6644514660791515e-16,1.0
+team_no_memory,cmu-64_28~v37,clean,accept,accept,good_accept,"validator clean, performer consistent",8,0.06272916000011719,,1.7195267142643523e-16,1.0
+team_no_memory,cmu-64_29~v38,sign_flips+renamed_joint,accept,accept,good_accept,"validator clean, performer consistent",14,0.13401747500006422,joint_mapping,1.6797799846612546e-16,1.0
+team_no_memory,cmu-64_30~v39,mostly_missing+splice+time_shuffle,reject,reject,correct_reject,only 1.14 s usable,29,0.20568245300000854,missing+timestamps,,
+team_no_memory,cmu-15_01~v40,clean,accept,accept,good_accept,"validator clean, performer consistent",8,0.2293221980000908,,1.9809378998357874e-16,1.0
+team_no_memory,cmu-15_06~v41,wrong_unit+time_shuffle,accept,accept,good_accept,"validator clean, performer consistent",24,0.35036902400020153,timestamps+units,2.1609359541842649e-16,1.0
+team_no_memory,cmu-15_07~v42,clean,accept,accept,good_accept,"validator clean, performer consistent",8,0.21210062999989532,,1.4994165701406757e-16,1.0
+team_no_memory,cmu-64_26~v43,quat_scale+renamed_joint+wrong_unit,accept,accept,good_accept,"validator clean, performer consistent",24,0.11311337699999058,joint_mapping+quat_norm+units,2.266979199126052e-16,1.0
+team_no_memory,cmu-64_27~v44,unit_unlabelled+wrong_rate,accept,accept,good_accept,"validator clean, performer consistent",26,0.11464920499997788,timestamps+units,1.6644514660791515e-16,1.0
+team_no_memory,cmu-64_28~v45,quat_scale,accept,accept,good_accept,"validator clean, performer consistent",13,0.10439259899999342,quat_norm,2.3549008712365506e-16,1.0
+team_no_memory,cmu-64_29~v46,mislabelled_subject,reject,accept,bad_accept,"validator clean, performer consistent",8,0.084206654999889,,1.6797799846612546e-16,1.0
+team_no_memory,cmu-64_30~v47,mostly_missing+unit_unlabelled,reject,reject,correct_reject,only 1.30 s usable,23,0.13699823700017077,missing+units,,
+team_no_memory,cmu-15_01~v48,clean,accept,accept,good_accept,"validator clean, performer consistent",8,0.22519745599993257,,1.9809378998357874e-16,1.0
+team_no_memory,cmu-15_06~v49,mislabelled_subject+splice,reject,accept,bad_accept,"validator clean, performer consistent",14,0.37358365800014326,continuity,2.4091228763212117e-16,0.6059975010412328
+team_no_memory,cmu-15_07~v50,long_gap+wrong_unit,accept,accept,good_accept,"validator clean, performer consistent",23,0.6444089130000066,missing+units,3.294360755082537e-16,0.6368179925031237
+team_no_memory,cmu-64_26~v51,wrong_rate,accept,accept,good_accept,"validator clean, performer consistent",21,0.17696956600002522,timestamps,1.6694210656411558e-16,1.0
+team_no_memory,cmu-64_27~v52,wrong_rate,accept,accept,good_accept,"validator clean, performer consistent",21,0.17715079999993577,timestamps,1.6644514660791515e-16,1.0
+team_no_memory,cmu-64_28~v53,spikes+time_shuffle,accept,accept,good_accept,"validator clean, performer consistent",25,0.22205164399997557,outliers+timestamps,1.8512130517893809e-06,1.0
+team_no_memory,cmu-64_29~v54,long_gap+mostly_missing+duplicate_frames,reject,reject,correct_reject,only 0.81 s usable,30,0.1873011029999816,missing+timestamps,,
+team_no_memory,cmu-64_30~v55,quat_scale,accept,accept,good_accept,"validator clean, performer consistent",13,0.15266105699993204,quat_norm,2.2532987999758626e-16,1.0
+team_no_memory,cmu-15_01~v56,spikes+quat_scale+time_shuffle,accept,accept,good_accept,"validator clean, performer consistent",30,0.980810603000009,outliers+quat_norm+timestamps,1.034133325762425e-06,1.0
+team_no_memory,cmu-15_06~v57,short_gaps+wrong_unit,accept,accept,good_accept,"validator clean, performer consistent",19,0.5822985920001429,missing+units,5.8414954305209826e-05,1.0
+team_no_memory,cmu-15_07~v58,spikes+duplicate_frames+wrong_rate,accept,accept,good_accept,"validator clean, performer consistent",26,0.7806781079998473,outliers+timestamps,1.9507276844504161e-07,1.0
+team_no_memory,cmu-64_26~v59,clean,accept,accept,good_accept,"validator clean, performer consistent",8,0.06854644200006987,,1.6694210656411558e-16,1.0
+team_no_memory,cmu-64_27~v60,wrong_rate,accept,accept,good_accept,"validator clean, performer consistent",21,0.24265736899997137,timestamps,1.6644514660791515e-16,1.0
+team_no_memory,cmu-64_28~v61,duplicate_frames,accept,accept,good_accept,"validator clean, performer consistent",20,0.1588835930001551,timestamps,1.7195267142643523e-16,1.0
+team_no_memory,cmu-64_29~v62,quat_scale,accept,accept,good_accept,"validator clean, performer consistent",13,0.12807272600002761,quat_norm,2.305064078980732e-16,1.0
+team_no_memory,cmu-64_30~v63,quat_scale,accept,accept,good_accept,"validator clean, performer consistent",13,0.12088689300003352,quat_norm,2.231074810275683e-16,1.0
+team_no_memory,cmu-15_01~v64,mislabelled_subject+unit_unlabelled+duplicate_frames,reject,accept,bad_accept,"validator clean, performer consistent",25,0.3435510940000768,timestamps+units,1.9809378998357874e-16,1.0
+team_no_memory,cmu-15_06~v65,sign_flips+short_gaps+mostly_missing,reject,reject,correct_reject,only 0.73 s usable,18,0.21610182799986433,missing,,
+team_no_memory,cmu-15_07~v66,quat_scale+mislabelled_subject,reject,accept,bad_accept,"validator clean, performer consistent",13,0.4571289360001174,quat_norm,2.0678819737296823e-16,1.0
+team_no_memory,cmu-64_26~v67,renamed_joint+wrong_unit,accept,accept,good_accept,"validator clean, performer consistent",19,0.10210988800008636,joint_mapping+units,2.0598557653724795e-16,1.0
+team_no_memory,cmu-64_27~v68,clean,accept,accept,good_accept,"validator clean, performer consistent",8,0.06771389000005001,,1.6644514660791515e-16,1.0
+team_no_memory,cmu-64_28~v69,mislabelled_subject+short_gaps+spikes,reject,accept,bad_accept,"validator clean, performer consistent",20,0.22331060800001978,missing+outliers,5.851479946973109e-05,1.0
+team_no_memory,cmu-64_29~v70,clean,accept,accept,good_accept,"validator clean, performer consistent",8,0.06707917399990038,,1.6797799846612546e-16,1.0
+team_no_memory,cmu-64_30~v71,clean,accept,accept,good_accept,"validator clean, performer consistent",8,0.07101084700002502,,1.7158074980447832e-16,1.0
+team_no_memory,cmu-15_01~v72,clean,accept,accept,good_accept,"validator clean, performer consistent",8,0.22082034999993994,,1.9809378998357874e-16,1.0
+team_no_memory,cmu-15_06~v73,renamed_joint+wrong_rate,accept,accept,good_accept,"validator clean, performer consistent",27,0.8076350189999175,joint_mapping+timestamps,1.6188714196908756e-16,1.0
+team_no_memory,cmu-15_07~v74,renamed_joint+lr_swap,accept,accept,good_accept,"validator clean, performer consistent",17,0.5334320980000484,joint_mapping,0.009193754911219137,1.0
+team_no_memory,cmu-64_26~v75,splice,accept,accept,good_accept,"validator clean, performer consistent",14,0.12493637000011404,continuity,2.236719188299979e-16,0.5106761565836299
+team_no_memory,cmu-64_27~v76,long_gap+unit_unlabelled,accept,accept,good_accept,"validator clean, performer consistent",23,0.1826482889998715,missing+units,1.6001664594775982e-16,0.45518453427065025
+team_no_memory,cmu-64_28~v77,mislabelled_subject+mostly_missing+duplicate_frames,reject,reject,correct_reject,only 1.16 s usable,30,0.19933825300017816,missing+timestamps,,
+team_no_memory,cmu-64_29~v78,clean,accept,accept,good_accept,"validator clean, performer consistent",8,0.08322920999989947,,1.6797799846612546e-16,1.0
+team_no_memory,cmu-64_30~v79,short_gaps+splice,accept,accept,good_accept,"validator clean, performer consistent",20,0.24184256600005938,continuity+missing,3.682637146934285e-05,0.612012987012987
+team_no_memory,cmu-15_01~v80,renamed_joint,accept,accept,good_accept,"validator clean, performer consistent",14,0.4450793030000568,joint_mapping,1.9809378998357874e-16,1.0
+team_no_memory,cmu-15_06~v81,clean,accept,accept,good_accept,"validator clean, performer consistent",8,0.19889587300008316,,1.6188714196908756e-16,1.0
+team_no_memory,cmu-15_07~v82,clean,accept,accept,good_accept,"validator clean, performer consistent",8,0.1892558580000241,,1.4994165701406757e-16,1.0
+team_no_memory,cmu-64_26~v83,renamed_joint+wrong_unit+time_shuffle,accept,accept,good_accept,"validator clean, performer consistent",24,0.1022751809998681,timestamps+units,2.0426753241547354e-16,1.0
+team_no_memory,cmu-64_27~v84,renamed_joint,accept,accept,good_accept,"validator clean, performer consistent",14,0.09808903500015731,joint_mapping,1.6644514660791515e-16,1.0
+team_no_memory,cmu-64_28~v85,clean,accept,accept,good_accept,"validator clean, performer consistent",8,0.04737796800009164,,1.7195267142643523e-16,1.0
+team_no_memory,cmu-64_29~v86,spikes+unit_unlabelled,accept,accept,good_accept,"validator clean, performer consistent",19,0.14259796600003938,outliers+units,5.069742130163476e-07,1.0
+team_no_memory,cmu-64_30~v87,mislabelled_subject+unit_unlabelled,reject,accept,bad_accept,"validator clean, performer consistent",13,0.07447580799998832,units,1.7158074980447832e-16,1.0
+team_no_memory,cmu-15_01~v88,mostly_missing+duplicate_frames,reject,reject,correct_reject,only 1.22 s usable,30,0.3345092479999039,missing+timestamps,,
+team_no_memory,cmu-15_06~v89,duplicate_frames,accept,accept,good_accept,"validator clean, performer consistent",20,0.4376485079999384,timestamps,1.6188714196908756e-16,1.0
+team_no_memory,cmu-15_07~v90,splice+mostly_missing+wrong_unit,reject,reject,correct_reject,only 0.93 s usable,23,0.33074479600009,missing+units,,
+team_no_memory,cmu-64_26~v91,splice+spikes+lr_swap,accept,accept,good_accept,"validator clean, performer consistent",25,0.3070633339998494,continuity+joint_mapping+outliers,2.8241209930184823e-06,0.6138790035587188
+team_no_memory,cmu-64_27~v92,lr_swap+time_shuffle,accept,accept,good_accept,"validator clean, performer consistent",24,0.24292347499999778,joint_mapping+timestamps,1.6644514660791515e-16,1.0
+team_no_memory,cmu-64_28~v93,mislabelled_subject+splice+renamed_joint,reject,accept,bad_accept,"validator clean, performer consistent",20,0.2114509729999554,continuity+joint_mapping,1.781634740094777e-16,0.5957446808510638
+team_no_memory,cmu-64_29~v94,lr_swap,accept,accept,good_accept,"validator clean, performer consistent",13,0.11384448699982386,joint_mapping,1.6797799846612546e-16,1.0
+team_no_memory,cmu-64_30~v95,time_shuffle,accept,accept,good_accept,"validator clean, performer consistent",19,0.19570664200000465,timestamps,1.7158074980447832e-16,1.0
+team_no_memory,cmu-15_01~v96,spikes+quat_scale+short_gaps,accept,accept,good_accept,"validator clean, performer consistent",25,1.0971986150000248,missing+outliers+quat_norm,3.7807915470846325e-05,1.0
+team_no_memory,cmu-15_06~v97,mislabelled_subject+long_gap+renamed_joint,reject,accept,bad_accept,"validator clean, performer consistent",24,0.8846984459999021,joint_mapping+missing,1.6282916065415512e-16,0.5326947105372761
+team_no_memory,cmu-15_07~v98,mostly_missing+unit_unlabelled,reject,reject,correct_reject,only 1.10 s usable,23,0.2742035239998586,missing+units,,
+team_no_memory,cmu-64_26~v99,spikes+mislabelled_subject+time_shuffle,reject,accept,bad_accept,"validator clean, performer consistent",25,0.2402708029999303,outliers+timestamps,6.341043483739807e-07,1.0
+team_no_memory,cmu-64_27~v100,clean,accept,accept,good_accept,"validator clean, performer consistent",8,0.06742115199995169,,1.6644514660791515e-16,1.0
+team_no_memory,cmu-64_28~v101,clean,accept,accept,good_accept,"validator clean, performer consistent",8,0.06264326700011225,,1.7195267142643523e-16,1.0
+team_no_memory,cmu-64_29~v102,long_gap+lr_swap,accept,accept,good_accept,"validator clean, performer consistent",23,0.20925675600005889,joint_mapping+missing,1.759647175241758e-16,0.4991364421416235
+team_no_memory,cmu-64_30~v103,short_gaps+wrong_rate,accept,accept,good_accept,"validator clean, performer consistent",27,0.28548039899988,missing+timestamps,3.650890827444243e-05,1.0
+team_no_memory,cmu-15_01~v104,short_gaps+duplicate_frames+time_shuffle,accept,accept,good_accept,"validator clean, performer consistent",25,0.7511301639999601,missing+timestamps,1.5063012489548991e-05,1.0
+team_no_memory,cmu-15_06~v105,quat_scale+time_shuffle,accept,accept,good_accept,"validator clean, performer consistent",24,0.8681106680000994,quat_norm+timestamps,2.2221039997865756e-16,1.0
+team_no_memory,cmu-15_07~v106,sign_flips+splice+duplicate_frames,accept,accept,good_accept,"validator clean, performer consistent",26,0.6610641079998913,continuity+timestamps,1.4951344229393586e-16,0.6339025406080799
+team_no_memory,cmu-64_26~v107,sign_flips+spikes,accept,accept,good_accept,"validator clean, performer consistent",14,0.15271244700011266,outliers,1.441414655422212e-06,1.0
+team_no_memory,cmu-64_27~v108,spikes+mostly_missing+quat_scale,reject,reject,correct_reject,only 1.18 s usable,29,0.1960931910000454,missing+outliers+quat_norm,,
+team_no_memory,cmu-64_28~v109,mislabelled_subject,reject,accept,bad_accept,"validator clean, performer consistent",8,0.06752553900014391,,1.7195267142643523e-16,1.0
+team_no_memory,cmu-64_29~v110,splice,accept,accept,good_accept,"validator clean, performer consistent",14,0.10806388500009234,continuity,1.809359172003085e-16,0.5664939550949913
+team_no_memory,cmu-64_30~v111,short_gaps+spikes+unit_unlabelled,accept,accept,good_accept,"validator clean, performer consistent",25,0.27743074999989403,missing+outliers+units,5.167808177873315e-05,1.0
+team_no_memory,cmu-15_01~v112,splice,accept,accept,good_accept,"validator clean, performer consistent",14,0.35248997700000473,continuity,1.943956445868768e-16,0.6347355268638067
+team_no_memory,cmu-15_06~v113,short_gaps+renamed_joint+duplicate_frames,accept,accept,good_accept,"validator clean, performer consistent",32,0.9623126890001004,joint_mapping+missing+timestamps,9.344880898612437e-06,1.0
+team_no_memory,cmu-15_07~v114,mostly_missing+duplicate_frames,reject,reject,correct_reject,only 0.80 s usable,30,0.3371975239999756,missing+timestamps,,
+team_no_memory,cmu-64_26~v115,time_shuffle,accept,accept,good_accept,"validator clean, performer consistent",19,0.15578965899999275,timestamps,1.6694210656411558e-16,1.0
+team_no_memory,cmu-64_27~v116,mislabelled_subject,reject,accept,bad_accept,"validator clean, performer consistent",8,0.06683007500009808,,1.6644514660791515e-16,1.0
+team_no_memory,cmu-64_28~v117,renamed_joint+duplicate_frames,accept,accept,good_accept,"validator clean, performer consistent",26,0.19581141899993781,joint_mapping+timestamps,0.009913867210512689,1.0
+team_no_memory,cmu-64_29~v118,splice,accept,accept,good_accept,"validator clean, performer consistent",14,0.10699408200002836,continuity,1.8174589592091784e-16,0.5734024179620034
+team_no_memory,cmu-64_30~v119,clean,accept,accept,good_accept,"validator clean, performer consistent",8,0.07024801299985484,,1.7158074980447832e-16,1.0
+team,cmu-15_01~v0,quat_scale+renamed_joint+unit_unlabelled,accept,accept,good_accept,"validator clean, performer consistent",21,0.3926529059999666,quat_norm+units,2.296867751730049e-16,1.0
+team,cmu-15_06~v1,renamed_joint+time_shuffle+wrong_rate,accept,accept,good_accept,"validator clean, performer consistent",22,0.5195917940000072,timestamps,1.6188714196908756e-16,1.0
+team,cmu-15_07~v2,short_gaps,accept,accept,good_accept,"validator clean, performer consistent",16,0.5370332259999486,missing,1.3162033935449554e-05,1.0
+team,cmu-64_26~v3,quat_scale+mostly_missing+renamed_joint,reject,reject,correct_reject,only 1.21 s usable,23,0.16049390500006666,missing+quat_norm,,
+team,cmu-64_27~v4,mislabelled_subject+renamed_joint,reject,reject,correct_reject,bones differ from cmu15's usual body by a median 3.8% (provenance doubt),15,0.1325874340000155,joint_mapping,,
+team,cmu-64_28~v5,sign_flips+long_gap+wrong_unit,accept,accept,good_accept,"validator clean, performer consistent",26,0.1829347499999585,missing+units,2.706785771334573e-16,0.504835589941973
+team,cmu-64_29~v6,quat_scale+wrong_unit,accept,accept,good_accept,"validator clean, performer consistent",21,0.11048579899988908,quat_norm+units,2.3089567057857456e-16,1.0
+team,cmu-64_30~v7,splice+quat_scale+renamed_joint,accept,accept,good_accept,"validator clean, performer consistent",27,0.2577147770000465,continuity+joint_mapping+quat_norm,2.883051780342193e-16,0.650974025974026
+team,cmu-15_01~v8,clean,accept,accept,good_accept,"validator clean, performer consistent",10,0.23412305600004402,,1.9809378998357874e-16,1.0
+team,cmu-15_06~v9,time_shuffle,accept,accept,good_accept,"validator clean, performer consistent",21,0.49550424500012014,timestamps,1.6188714196908756e-16,1.0
+team,cmu-15_07~v10,time_shuffle,accept,accept,good_accept,"validator clean, performer consistent",21,0.510872862000042,timestamps,1.4994165701406757e-16,1.0
+team,cmu-64_26~v11,short_gaps+long_gap+unit_unlabelled,accept,accept,good_accept,"validator clean, performer consistent",25,0.19052844900011223,missing+units,0.00010467076503778354,0.5142348754448398
+team,cmu-64_27~v12,splice,accept,accept,good_accept,"validator clean, performer consistent",16,0.11524711599986404,continuity,1.9163006077265012e-16,0.5026362038664324
+team,cmu-64_28~v13,clean,accept,accept,good_accept,"validator clean, performer consistent",10,0.06773407399987263,,1.7195267142643523e-16,1.0
+team,cmu-64_29~v14,clean,accept,accept,good_accept,"validator clean, performer consistent",10,0.07765869699983341,,1.6797799846612546e-16,1.0
+team,cmu-64_30~v15,spikes,accept,accept,good_accept,"validator clean, performer consistent",16,0.1874310030000288,outliers,1.1320952363410174e-06,1.0
+team,cmu-15_01~v16,spikes+time_shuffle,accept,accept,good_accept,"validator clean, performer consistent",27,0.8923078520001582,outliers+timestamps,1.1776294644984036e-06,1.0
+team,cmu-15_06~v17,unit_unlabelled,accept,accept,good_accept,"validator clean, performer consistent",16,0.32744555299996136,units,1.6188714196908756e-16,1.0
+team,cmu-15_07~v18,mislabelled_subject+short_gaps+duplicate_frames,reject,reject,correct_reject,bones differ from cmu64's usual body by a median 3.8% (provenance doubt),27,0.7168203660000927,missing+timestamps,,
+team,cmu-64_26~v19,mislabelled_subject,reject,reject,correct_reject,bones differ from cmu15's usual body by a median 3.8% (provenance doubt),9,0.05588271200008421,,,
+team,cmu-64_27~v20,splice+unit_unlabelled,accept,accept,good_accept,"validator clean, performer consistent",22,0.1370686200000364,continuity+units,1.6942273651188471e-16,0.5202108963093146
+team,cmu-64_28~v21,wrong_unit+renamed_joint,accept,accept,good_accept,"validator clean, performer consistent",22,0.11010164499998609,joint_mapping+units,0.009613246616949109,1.0
+team,cmu-64_29~v22,mislabelled_subject+time_shuffle,reject,reject,correct_reject,bones differ from cmu15's usual body by a median 3.8% (provenance doubt),20,0.15251382700012073,timestamps,,
+team,cmu-64_30~v23,long_gap+renamed_joint,accept,accept,good_accept,"validator clean, performer consistent",26,0.22443744300016988,joint_mapping+missing,1.6740717568032386e-16,0.4935064935064935
+team,cmu-15_01~v24,short_gaps+renamed_joint+time_shuffle,accept,accept,good_accept,"validator clean, performer consistent",33,1.0865442180001992,joint_mapping+missing+timestamps,7.942534171586927e-06,1.0
+team,cmu-15_06~v25,wrong_rate,accept,accept,good_accept,"validator clean, performer consistent",23,0.591402804999916,timestamps,1.6188714196908756e-16,1.0
+team,cmu-15_07~v26,long_gap+short_gaps+wrong_rate,accept,accept,good_accept,"validator clean, performer consistent",32,0.9426036520001162,missing+timestamps,2.286099228040688e-05,0.6339025406080799
+team,cmu-64_26~v27,long_gap+wrong_rate,accept,accept,good_accept,"validator clean, performer consistent",33,0.28451086099994427,missing+timestamps,1.7398903831151257e-16,0.5249110320284698
+team,cmu-64_27~v28,spikes+time_shuffle,accept,accept,good_accept,"validator clean, performer consistent",27,0.2505796680000003,outliers+timestamps,2.458692278312147e-06,1.0
+team,cmu-64_28~v29,lr_swap,accept,accept,good_accept,"validator clean, performer consistent",15,0.11622163399988494,joint_mapping,1.7195267142643523e-16,1.0
+team,cmu-64_29~v30,clean,accept,accept,good_accept,"validator clean, performer consistent",10,0.07320216999983131,,1.6797799846612546e-16,1.0
+team,cmu-64_30~v31,wrong_unit,accept,accept,good_accept,"validator clean, performer consistent",16,0.10156645500001105,units,2.091662018355827e-16,1.0
+team,cmu-15_01~v32,clean,accept,accept,good_accept,"validator clean, performer consistent",10,0.2235979709998901,,1.9809378998357874e-16,1.0
+team,cmu-15_06~v33,clean,accept,accept,good_accept,"validator clean, performer consistent",10,0.22202630400011003,,1.6188714196908756e-16,1.0
+team,cmu-15_07~v34,sign_flips,accept,accept,good_accept,"validator clean, performer consistent",10,0.2377660750000814,,1.4994165701406757e-16,1.0
+team,cmu-64_26~v35,wrong_rate,accept,accept,good_accept,"validator clean, performer consistent",23,0.19455014800018944,timestamps,1.6694210656411558e-16,1.0
+team,cmu-64_27~v36,unit_unlabelled,accept,accept,good_accept,"validator clean, performer consistent",16,0.09734445100002631,units,1.6644514660791515e-16,1.0
+team,cmu-64_28~v37,clean,accept,accept,good_accept,"validator clean, performer consistent",10,0.06581627000014123,,1.7195267142643523e-16,1.0
+team,cmu-64_29~v38,sign_flips+renamed_joint,accept,accept,good_accept,"validator clean, performer consistent",16,0.14301351699987208,joint_mapping,1.6797799846612546e-16,1.0
+team,cmu-64_30~v39,mostly_missing+splice+time_shuffle,reject,reject,correct_reject,only 1.14 s usable,29,0.25066753800001607,missing+timestamps,,
+team,cmu-15_01~v40,clean,accept,accept,good_accept,"validator clean, performer consistent",10,0.23667004300000372,,1.9809378998357874e-16,1.0
+team,cmu-15_06~v41,wrong_unit+time_shuffle,accept,accept,good_accept,"validator clean, performer consistent",27,0.4063519849999011,timestamps+units,2.1609359541842649e-16,1.0
+team,cmu-15_07~v42,clean,accept,accept,good_accept,"validator clean, performer consistent",10,0.29689841200001865,,1.4994165701406757e-16,1.0
+team,cmu-64_26~v43,quat_scale+renamed_joint+wrong_unit,accept,accept,good_accept,"validator clean, performer consistent",27,0.13292275200001313,joint_mapping+quat_norm+units,2.266979199126052e-16,1.0
+team,cmu-64_27~v44,unit_unlabelled+wrong_rate,accept,accept,good_accept,"validator clean, performer consistent",29,0.1412834349998775,timestamps+units,1.6644514660791515e-16,1.0
+team,cmu-64_28~v45,quat_scale,accept,accept,good_accept,"validator clean, performer consistent",15,0.11776984199991603,quat_norm,2.3549008712365506e-16,1.0
+team,cmu-64_29~v46,mislabelled_subject,reject,reject,correct_reject,bones differ from cmu15's usual body by a median 3.8% (provenance doubt),9,0.058750605000113865,,,
+team,cmu-64_30~v47,mostly_missing+unit_unlabelled,reject,reject,correct_reject,only 1.30 s usable,24,0.1681106890000592,missing+units,,
+team,cmu-15_01~v48,clean,accept,accept,good_accept,"validator clean, performer consistent",10,0.22803554100005385,,1.9809378998357874e-16,1.0
+team,cmu-15_06~v49,mislabelled_subject+splice,reject,reject,correct_reject,bones differ from cmu64's usual body by a median 3.8% (provenance doubt),15,0.3196679119998862,continuity,,
+team,cmu-15_07~v50,long_gap+wrong_unit,accept,accept,good_accept,"validator clean, performer consistent",26,0.628621800000019,missing+units,3.294360755082537e-16,0.6368179925031237
+team,cmu-64_26~v51,wrong_rate,accept,accept,good_accept,"validator clean, performer consistent",23,0.18017540100004226,timestamps,1.6694210656411558e-16,1.0
+team,cmu-64_27~v52,wrong_rate,accept,accept,good_accept,"validator clean, performer consistent",23,0.18000001499990503,timestamps,1.6644514660791515e-16,1.0
+team,cmu-64_28~v53,spikes+time_shuffle,accept,accept,good_accept,"validator clean, performer consistent",27,0.22670238299997436,outliers+timestamps,1.8512130517893809e-06,1.0
+team,cmu-64_29~v54,long_gap+mostly_missing+duplicate_frames,reject,reject,correct_reject,only 0.81 s usable,30,0.1536100460000398,missing+timestamps,,
+team,cmu-64_30~v55,quat_scale,accept,accept,good_accept,"validator clean, performer consistent",15,0.1343515399998978,quat_norm,2.2532987999758626e-16,1.0
+team,cmu-15_01~v56,spikes+quat_scale+time_shuffle,accept,accept,good_accept,"validator clean, performer consistent",32,1.0049517399997967,outliers+quat_norm+timestamps,1.034133325762425e-06,1.0
+team,cmu-15_06~v57,short_gaps+wrong_unit,accept,accept,good_accept,"validator clean, performer consistent",22,0.6363571760000468,missing+units,5.8414954305209826e-05,1.0
+team,cmu-15_07~v58,spikes+duplicate_frames+wrong_rate,accept,accept,good_accept,"validator clean, performer consistent",28,0.8183423250000033,outliers+timestamps,1.9507276844504161e-07,1.0
+team,cmu-64_26~v59,clean,accept,accept,good_accept,"validator clean, performer consistent",10,0.07291144800001348,,1.6694210656411558e-16,1.0
+team,cmu-64_27~v60,wrong_rate,accept,accept,good_accept,"validator clean, performer consistent",23,0.19546177699999134,timestamps,1.6644514660791515e-16,1.0
+team,cmu-64_28~v61,duplicate_frames,accept,accept,good_accept,"validator clean, performer consistent",22,0.12500214900001083,timestamps,1.7195267142643523e-16,1.0
+team,cmu-64_29~v62,quat_scale,accept,accept,good_accept,"validator clean, performer consistent",15,0.12253697599999214,quat_norm,2.305064078980732e-16,1.0
+team,cmu-64_30~v63,quat_scale,accept,accept,good_accept,"validator clean, performer consistent",15,0.14888311699996848,quat_norm,2.231074810275683e-16,1.0
+team,cmu-15_01~v64,mislabelled_subject+unit_unlabelled+duplicate_frames,reject,reject,correct_reject,bones differ from cmu64's usual body by a median 3.8% (provenance doubt),27,0.3049536529999841,timestamps+units,,
+team,cmu-15_06~v65,sign_flips+short_gaps+mostly_missing,reject,reject,correct_reject,only 0.73 s usable,18,0.19975835200011716,missing,,
+team,cmu-15_07~v66,quat_scale+mislabelled_subject,reject,reject,correct_reject,bones differ from cmu64's usual body by a median 3.8% (provenance doubt),14,0.33083942500002195,quat_norm,,
+team,cmu-64_26~v67,renamed_joint+wrong_unit,accept,accept,good_accept,"validator clean, performer consistent",22,0.09173838900005649,joint_mapping+units,2.0598557653724795e-16,1.0
+team,cmu-64_27~v68,clean,accept,accept,good_accept,"validator clean, performer consistent",10,0.11050285399983295,,1.6644514660791515e-16,1.0
+team,cmu-64_28~v69,mislabelled_subject+short_gaps+spikes,reject,reject,correct_reject,bones differ from cmu15's usual body by a median 3.8% (provenance doubt),21,0.24181310899984965,missing+outliers,,
+team,cmu-64_29~v70,clean,accept,accept,good_accept,"validator clean, performer consistent",10,0.07399479600007908,,1.6797799846612546e-16,1.0
+team,cmu-64_30~v71,clean,accept,accept,good_accept,"validator clean, performer consistent",10,0.07538622500010206,,1.7158074980447832e-16,1.0
+team,cmu-15_01~v72,clean,accept,accept,good_accept,"validator clean, performer consistent",10,0.23821161500018206,,1.9809378998357874e-16,1.0
+team,cmu-15_06~v73,renamed_joint+wrong_rate,accept,accept,good_accept,"validator clean, performer consistent",29,0.8302223569999114,joint_mapping+timestamps,1.6188714196908756e-16,1.0
+team,cmu-15_07~v74,renamed_joint+lr_swap,accept,accept,good_accept,"validator clean, performer consistent",19,0.5697712670000783,joint_mapping,0.009193754911219137,1.0
+team,cmu-64_26~v75,splice,accept,accept,good_accept,"validator clean, performer consistent",16,0.11711991199990734,continuity,2.236719188299979e-16,0.5106761565836299
+team,cmu-64_27~v76,long_gap+unit_unlabelled,accept,accept,good_accept,"validator clean, performer consistent",26,0.19259541299993543,missing+units,1.6001664594775982e-16,0.45518453427065025
+team,cmu-64_28~v77,mislabelled_subject+mostly_missing+duplicate_frames,reject,reject,correct_reject,only 1.16 s usable,30,0.1488469900000382,missing+timestamps,,
+team,cmu-64_29~v78,clean,accept,accept,good_accept,"validator clean, performer consistent",10,0.0721563160000187,,1.6797799846612546e-16,1.0
+team,cmu-64_30~v79,short_gaps+splice,accept,accept,good_accept,"validator clean, performer consistent",22,0.20957618900001762,continuity+missing,3.682637146934285e-05,0.612012987012987
+team,cmu-15_01~v80,renamed_joint,accept,accept,good_accept,"validator clean, performer consistent",16,0.5074989719998939,joint_mapping,1.9809378998357874e-16,1.0
+team,cmu-15_06~v81,clean,accept,accept,good_accept,"validator clean, performer consistent",10,0.3211399159999928,,1.6188714196908756e-16,1.0
+team,cmu-15_07~v82,clean,accept,accept,good_accept,"validator clean, performer consistent",10,0.2386379820000002,,1.4994165701406757e-16,1.0
+team,cmu-64_26~v83,renamed_joint+wrong_unit+time_shuffle,accept,accept,good_accept,"validator clean, performer consistent",27,0.12455088399997294,timestamps+units,2.0426753241547354e-16,1.0
+team,cmu-64_27~v84,renamed_joint,accept,accept,good_accept,"validator clean, performer consistent",16,0.1352259249999861,joint_mapping,1.6644514660791515e-16,1.0
+team,cmu-64_28~v85,clean,accept,accept,good_accept,"validator clean, performer consistent",10,0.06699532200013891,,1.7195267142643523e-16,1.0
+team,cmu-64_29~v86,spikes+unit_unlabelled,accept,accept,good_accept,"validator clean, performer consistent",22,0.18530140799998662,outliers+units,5.069742130163476e-07,1.0
+team,cmu-64_30~v87,mislabelled_subject+unit_unlabelled,reject,reject,correct_reject,bones differ from cmu15's usual body by a median 3.8% (provenance doubt),15,0.08441058500011422,units,,
+team,cmu-15_01~v88,mostly_missing+duplicate_frames,reject,reject,correct_reject,only 1.22 s usable,30,0.3309890909999922,missing+timestamps,,
+team,cmu-15_06~v89,duplicate_frames,accept,accept,good_accept,"validator clean, performer consistent",22,0.3995908500000951,timestamps,1.6188714196908756e-16,1.0
+team,cmu-15_07~v90,splice+mostly_missing+wrong_unit,reject,reject,correct_reject,only 0.93 s usable,24,0.25639892499998496,missing+units,,
+team,cmu-64_26~v91,splice+spikes+lr_swap,accept,accept,good_accept,"validator clean, performer consistent",27,0.2431572049999886,continuity+joint_mapping+outliers,2.8241209930184823e-06,0.6138790035587188
+team,cmu-64_27~v92,lr_swap+time_shuffle,accept,accept,good_accept,"validator clean, performer consistent",26,0.19535575899999458,joint_mapping+timestamps,1.6644514660791515e-16,1.0
+team,cmu-64_28~v93,mislabelled_subject+splice+renamed_joint,reject,reject,correct_reject,bones differ from cmu15's usual body by a median 3.8% (provenance doubt),21,0.1538063460000103,continuity+joint_mapping,,
+team,cmu-64_29~v94,lr_swap,accept,accept,good_accept,"validator clean, performer consistent",15,0.11292856399995799,joint_mapping,1.6797799846612546e-16,1.0
+team,cmu-64_30~v95,time_shuffle,accept,accept,good_accept,"validator clean, performer consistent",21,0.15503125800000817,timestamps,1.7158074980447832e-16,1.0
+team,cmu-15_01~v96,spikes+quat_scale+short_gaps,accept,accept,good_accept,"validator clean, performer consistent",27,1.0228394860000662,missing+outliers+quat_norm,3.7807915470846325e-05,1.0
+team,cmu-15_06~v97,mislabelled_subject+long_gap+renamed_joint,reject,reject,correct_reject,bones differ from cmu64's usual body by a median 3.8% (provenance doubt),25,0.7101646270000401,joint_mapping+missing,,
+team,cmu-15_07~v98,mostly_missing+unit_unlabelled,reject,reject,correct_reject,only 1.10 s usable,24,0.24339852999992218,missing+units,,
+team,cmu-64_26~v99,spikes+mislabelled_subject+time_shuffle,reject,reject,correct_reject,bones differ from cmu15's usual body by a median 3.8% (provenance doubt),26,0.22346068999991076,outliers+timestamps,,
+team,cmu-64_27~v100,clean,accept,accept,good_accept,"validator clean, performer consistent",10,0.0694199080000999,,1.6644514660791515e-16,1.0
+team,cmu-64_28~v101,clean,accept,accept,good_accept,"validator clean, performer consistent",10,0.06538847499996336,,1.7195267142643523e-16,1.0
+team,cmu-64_29~v102,long_gap+lr_swap,accept,accept,good_accept,"validator clean, performer consistent",25,0.21455266500015568,joint_mapping+missing,1.759647175241758e-16,0.4991364421416235
+team,cmu-64_30~v103,short_gaps+wrong_rate,accept,accept,good_accept,"validator clean, performer consistent",29,0.2922047609999936,missing+timestamps,3.650890827444243e-05,1.0
+team,cmu-15_01~v104,short_gaps+duplicate_frames+time_shuffle,accept,accept,good_accept,"validator clean, performer consistent",27,0.8706249140000182,missing+timestamps,1.5063012489548991e-05,1.0
+team,cmu-15_06~v105,quat_scale+time_shuffle,accept,accept,good_accept,"validator clean, performer consistent",26,0.6990350279997983,quat_norm+timestamps,2.2221039997865756e-16,1.0
+team,cmu-15_07~v106,sign_flips+splice+duplicate_frames,accept,accept,good_accept,"validator clean, performer consistent",28,0.5791692929999499,continuity+timestamps,1.4951344229393586e-16,0.6339025406080799
+team,cmu-64_26~v107,sign_flips+spikes,accept,accept,good_accept,"validator clean, performer consistent",16,0.12599750899994433,outliers,1.441414655422212e-06,1.0
+team,cmu-64_27~v108,spikes+mostly_missing+quat_scale,reject,reject,correct_reject,only 1.18 s usable,29,0.15243693700017502,missing+outliers+quat_norm,,
+team,cmu-64_28~v109,mislabelled_subject,reject,reject,correct_reject,bones differ from cmu15's usual body by a median 3.8% (provenance doubt),9,0.040791090000084296,,,
+team,cmu-64_29~v110,splice,accept,accept,good_accept,"validator clean, performer consistent",16,0.10208025800011455,continuity,1.809359172003085e-16,0.5664939550949913
+team,cmu-64_30~v111,short_gaps+spikes+unit_unlabelled,accept,accept,good_accept,"validator clean, performer consistent",28,0.3402289660000406,missing+outliers+units,5.167808177873315e-05,1.0
+team,cmu-15_01~v112,splice,accept,accept,good_accept,"validator clean, performer consistent",16,0.39796160900004907,continuity,1.943956445868768e-16,0.6347355268638067
+team,cmu-15_06~v113,short_gaps+renamed_joint+duplicate_frames,accept,accept,good_accept,"validator clean, performer consistent",34,0.9613139610000871,joint_mapping+missing+timestamps,9.344880898612437e-06,1.0
+team,cmu-15_07~v114,mostly_missing+duplicate_frames,reject,reject,correct_reject,only 0.80 s usable,30,0.34537045499996566,missing+timestamps,,
+team,cmu-64_26~v115,time_shuffle,accept,accept,good_accept,"validator clean, performer consistent",21,0.1757950650001021,timestamps,1.6694210656411558e-16,1.0
+team,cmu-64_27~v116,mislabelled_subject,reject,reject,correct_reject,bones differ from cmu15's usual body by a median 3.8% (provenance doubt),9,0.05838134300006459,,,
+team,cmu-64_28~v117,renamed_joint+duplicate_frames,accept,accept,good_accept,"validator clean, performer consistent",28,0.19321401100000912,joint_mapping+timestamps,0.009913867210512689,1.0
+team,cmu-64_29~v118,splice,accept,accept,good_accept,"validator clean, performer consistent",16,0.14180219900003976,continuity,1.8174589592091784e-16,0.5734024179620034
+team,cmu-64_30~v119,clean,accept,accept,good_accept,"validator clean, performer consistent",10,0.09142347900001369,,1.7158074980447832e-16,1.0

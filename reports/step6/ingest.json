@@ -1,0 +1,821 @@
+{
+  "clips": 41,
+  "accepted": 41,
+  "seconds": 6.8,
+  "raw_findings_failed": 0,
+  "sign_flip_clips": 6,
+  "frame_report": {
+    "rejected_frame_rows": 0,
+    "rejected_clips": 0
+  },
+  "by_split": {
+    "train": {
+      "clips": 17,
+      "performers": 4,
+      "seconds_30hz": 100.5
+    },
+    "dev": {
+      "clips": 8,
+      "performers": 2,
+      "seconds_30hz": 83.4
+    },
+    "test": {
+      "clips": 16,
+      "performers": 3,
+      "seconds_30hz": 99.5
+    }
+  },
+  "rows": [
+    {
+      "clip": "cmu-02_01",
+      "subject": "cmu02",
+      "split": "train",
+      "description": "walk",
+      "raw_frames": 343,
+      "raw_rate_hz": 120.0,
+      "raw_checks_failed": [],
+      "raw_info": [],
+      "decision": "accept",
+      "reason": "validator clean, performer consistent",
+      "tool_calls": 10,
+      "frames_30hz": 86,
+      "duration_s": 2.833,
+      "ops": [
+        "to_robot_frame",
+        "resample"
+      ]
+    },
+    {
+      "clip": "cmu-02_02",
+      "subject": "cmu02",
+      "split": "train",
+      "description": "walk",
+      "raw_frames": 298,
+      "raw_rate_hz": 120.0,
+      "raw_checks_failed": [],
+      "raw_info": [],
+      "decision": "accept",
+      "reason": "validator clean, performer consistent",
+      "tool_calls": 10,
+      "frames_30hz": 75,
+      "duration_s": 2.467,
+      "ops": [
+        "to_robot_frame",
+        "resample"
+      ]
+    },
+    {
+      "clip": "cmu-02_06",
+      "subject": "cmu02",
+      "split": "train",
+      "description": "bend over, scoop up, rise, lift arm",
+      "raw_frames": 2235,
+      "raw_rate_hz": 120.0,
+      "raw_checks_failed": [],
+      "raw_info": [],
+      "decision": "accept",
+      "reason": "validator clean, performer consistent",
+      "tool_calls": 10,
+      "frames_30hz": 559,
+      "duration_s": 18.6,
+      "ops": [
+        "to_robot_frame",
+        "resample"
+      ]
+    },
+    {
+      "clip": "cmu-07_01",
+      "subject": "cmu07",
+      "split": "train",
+      "description": "walk",
+      "raw_frames": 316,
+      "raw_rate_hz": 120.0,
+      "raw_checks_failed": [],
+      "raw_info": [],
+      "decision": "accept",
+      "reason": "validator clean, performer consistent",
+      "tool_calls": 10,
+      "frames_30hz": 79,
+      "duration_s": 2.6,
+      "ops": [
+        "to_robot_frame",
+        "resample"
+      ]
+    },
+    {
+      "clip": "cmu-07_02",
+      "subject": "cmu07",
+      "split": "train",
+      "description": "walk",
+      "raw_frames": 329,
+      "raw_rate_hz": 120.0,
+      "raw_checks_failed": [],
+      "raw_info": [],
+      "decision": "accept",
+      "reason": "validator clean, performer consistent",
+      "tool_calls": 10,
+      "frames_30hz": 82,
+      "duration_s": 2.7,
+      "ops": [
+        "to_robot_frame",
+        "resample"
+      ]
+    },
+    {
+      "clip": "cmu-07_03",
+      "subject": "cmu07",
+      "split": "train",
+      "description": "walk",
+      "raw_frames": 415,
+      "raw_rate_hz": 120.0,
+      "raw_checks_failed": [],
+      "raw_info": [],
+      "decision": "accept",
+      "reason": "validator clean, performer consistent",
+      "tool_calls": 10,
+      "frames_30hz": 104,
+      "duration_s": 3.433,
+      "ops": [
+        "to_robot_frame",
+        "resample"
+      ]
+    },
+    {
+      "clip": "cmu-07_04",
+      "subject": "cmu07",
+      "split": "train",
+      "description": "slow walk",
+      "raw_frames": 449,
+      "raw_rate_hz": 120.0,
+      "raw_checks_failed": [],
+      "raw_info": [],
+      "decision": "accept",
+      "reason": "validator clean, performer consistent",
+      "tool_calls": 10,
+      "frames_30hz": 112,
+      "duration_s": 3.7,
+      "ops": [
+        "to_robot_frame",
+        "resample"
+      ]
+    },
+    {
+      "clip": "cmu-07_05",
+      "subject": "cmu07",
+      "split": "train",
+      "description": "slow walk",
+      "raw_frames": 517,
+      "raw_rate_hz": 120.0,
+      "raw_checks_failed": [],
+      "raw_info": [],
+      "decision": "accept",
+      "reason": "validator clean, performer consistent",
+      "tool_calls": 10,
+      "frames_30hz": 129,
+      "duration_s": 4.267,
+      "ops": [
+        "to_robot_frame",
+        "resample"
+      ]
+    },
+    {
+      "clip": "cmu-07_06",
+      "subject": "cmu07",
+      "split": "train",
+      "description": "walk",
+      "raw_frames": 417,
+      "raw_rate_hz": 120.0,
+      "raw_checks_failed": [],
+      "raw_info": [],
+      "decision": "accept",
+      "reason": "validator clean, performer consistent",
+      "tool_calls": 10,
+      "frames_30hz": 104,
+      "duration_s": 3.433,
+      "ops": [
+        "to_robot_frame",
+        "resample"
+      ]
+    },
+    {
+      "clip": "cmu-08_01",
+      "subject": "cmu08",
+      "split": "test",
+      "description": "walk",
+      "raw_frames": 277,
+      "raw_rate_hz": 120.0,
+      "raw_checks_failed": [],
+      "raw_info": [
+        "3 sign flips (q and -q are one rotation)"
+      ],
+      "decision": "accept",
+      "reason": "validator clean, performer consistent",
+      "tool_calls": 10,
+      "frames_30hz": 69,
+      "duration_s": 2.267,
+      "ops": [
+        "to_robot_frame",
+        "resample"
+      ]
+    },
+    {
+      "clip": "cmu-08_02",
+      "subject": "cmu08",
+      "split": "test",
+      "description": "walk",
+      "raw_frames": 309,
+      "raw_rate_hz": 120.0,
+      "raw_checks_failed": [],
+      "raw_info": [],
+      "decision": "accept",
+      "reason": "validator clean, performer consistent",
+      "tool_calls": 10,
+      "frames_30hz": 77,
+      "duration_s": 2.533,
+      "ops": [
+        "to_robot_frame",
+        "resample"
+      ]
+    },
+    {
+      "clip": "cmu-08_03",
+      "subject": "cmu08",
+      "split": "test",
+      "description": "walk",
+      "raw_frames": 353,
+      "raw_rate_hz": 120.0,
+      "raw_checks_failed": [],
+      "raw_info": [],
+      "decision": "accept",
+      "reason": "validator clean, performer consistent",
+      "tool_calls": 10,
+      "frames_30hz": 88,
+      "duration_s": 2.9,
+      "ops": [
+        "to_robot_frame",
+        "resample"
+      ]
+    },
+    {
+      "clip": "cmu-08_04",
+      "subject": "cmu08",
+      "split": "test",
+      "description": "slow walk",
+      "raw_frames": 484,
+      "raw_rate_hz": 120.0,
+      "raw_checks_failed": [],
+      "raw_info": [],
+      "decision": "accept",
+      "reason": "validator clean, performer consistent",
+      "tool_calls": 10,
+      "frames_30hz": 121,
+      "duration_s": 4.0,
+      "ops": [
+        "to_robot_frame",
+        "resample"
+      ]
+    },
+    {
+      "clip": "cmu-08_05",
+      "subject": "cmu08",
+      "split": "test",
+      "description": "walk/stride",
+      "raw_frames": 298,
+      "raw_rate_hz": 120.0,
+      "raw_checks_failed": [],
+      "raw_info": [],
+      "decision": "accept",
+      "reason": "validator clean, performer consistent",
+      "tool_calls": 10,
+      "frames_30hz": 75,
+      "duration_s": 2.467,
+      "ops": [
+        "to_robot_frame",
+        "resample"
+      ]
+    },
+    {
+      "clip": "cmu-15_01",
+      "subject": "cmu15",
+      "split": "dev",
+      "description": "walk/wander",
+      "raw_frames": 2401,
+      "raw_rate_hz": 120.0,
+      "raw_checks_failed": [],
+      "raw_info": [],
+      "decision": "accept",
+      "reason": "validator clean, performer consistent",
+      "tool_calls": 10,
+      "frames_30hz": 600,
+      "duration_s": 19.967,
+      "ops": [
+        "to_robot_frame",
+        "resample"
+      ]
+    },
+    {
+      "clip": "cmu-15_06",
+      "subject": "cmu15",
+      "split": "dev",
+      "description": "lean forward, reach for",
+      "raw_frames": 2401,
+      "raw_rate_hz": 120.0,
+      "raw_checks_failed": [],
+      "raw_info": [
+        "8 sign flips (q and -q are one rotation)"
+      ],
+      "decision": "accept",
+      "reason": "validator clean, performer consistent",
+      "tool_calls": 10,
+      "frames_30hz": 600,
+      "duration_s": 19.967,
+      "ops": [
+        "to_robot_frame",
+        "resample"
+      ]
+    },
+    {
+      "clip": "cmu-15_07",
+      "subject": "cmu15",
+      "split": "dev",
+      "description": "lean forward, tiptoe, reach for",
+      "raw_frames": 2401,
+      "raw_rate_hz": 120.0,
+      "raw_checks_failed": [],
+      "raw_info": [],
+      "decision": "accept",
+      "reason": "validator clean, performer consistent",
+      "tool_calls": 10,
+      "frames_30hz": 600,
+      "duration_s": 19.967,
+      "ops": [
+        "to_robot_frame",
+        "resample"
+      ]
+    },
+    {
+      "clip": "cmu-16_15",
+      "subject": "cmu16",
+      "split": "train",
+      "description": "walk",
+      "raw_frames": 471,
+      "raw_rate_hz": 120.0,
+      "raw_checks_failed": [],
+      "raw_info": [],
+      "decision": "accept",
+      "reason": "validator clean, performer consistent",
+      "tool_calls": 10,
+      "frames_30hz": 118,
+      "duration_s": 3.9,
+      "ops": [
+        "to_robot_frame",
+        "resample"
+      ]
+    },
+    {
+      "clip": "cmu-16_16",
+      "subject": "cmu16",
+      "split": "train",
+      "description": "walk",
+      "raw_frames": 510,
+      "raw_rate_hz": 120.0,
+      "raw_checks_failed": [],
+      "raw_info": [
+        "1 sign flips (q and -q are one rotation)"
+      ],
+      "decision": "accept",
+      "reason": "validator clean, performer consistent",
+      "tool_calls": 10,
+      "frames_30hz": 128,
+      "duration_s": 4.233,
+      "ops": [
+        "to_robot_frame",
+        "resample"
+      ]
+    },
+    {
+      "clip": "cmu-16_17",
+      "subject": "cmu16",
+      "split": "train",
+      "description": "walk, 90-degree left turn",
+      "raw_frames": 518,
+      "raw_rate_hz": 120.0,
+      "raw_checks_failed": [],
+      "raw_info": [],
+      "decision": "accept",
+      "reason": "validator clean, performer consistent",
+      "tool_calls": 10,
+      "frames_30hz": 130,
+      "duration_s": 4.3,
+      "ops": [
+        "to_robot_frame",
+        "resample"
+      ]
+    },
+    {
+      "clip": "cmu-16_21",
+      "subject": "cmu16",
+      "split": "train",
+      "description": "walk",
+      "raw_frames": 312,
+      "raw_rate_hz": 120.0,
+      "raw_checks_failed": [],
+      "raw_info": [],
+      "decision": "accept",
+      "reason": "validator clean, performer consistent",
+      "tool_calls": 10,
+      "frames_30hz": 78,
+      "duration_s": 2.567,
+      "ops": [
+        "to_robot_frame",
+        "resample"
+      ]
+    },
+    {
+      "clip": "cmu-26_09",
+      "subject": "cmu26",
+      "split": "test",
+      "description": "bend, pick up",
+      "raw_frames": 740,
+      "raw_rate_hz": 120.0,
+      "raw_checks_failed": [],
+      "raw_info": [
+        "10 sign flips (q and -q are one rotation)"
+      ],
+      "decision": "accept",
+      "reason": "validator clean, performer consistent",
+      "tool_calls": 10,
+      "frames_30hz": 185,
+      "duration_s": 6.133,
+      "ops": [
+        "to_robot_frame",
+        "resample"
+      ]
+    },
+    {
+      "clip": "cmu-26_10",
+      "subject": "cmu26",
+      "split": "test",
+      "description": "bend, lift",
+      "raw_frames": 697,
+      "raw_rate_hz": 120.0,
+      "raw_checks_failed": [],
+      "raw_info": [
+        "2 sign flips (q and -q are one rotation)"
+      ],
+      "decision": "accept",
+      "reason": "validator clean, performer consistent",
+      "tool_calls": 10,
+      "frames_30hz": 174,
+      "duration_s": 5.767,
+      "ops": [
+        "to_robot_frame",
+        "resample"
+      ]
+    },
+    {
+      "clip": "cmu-26_11",
+      "subject": "cmu26",
+      "split": "test",
+      "description": "bend, lift",
+      "raw_frames": 549,
+      "raw_rate_hz": 120.0,
+      "raw_checks_failed": [],
+      "raw_info": [
+        "8 sign flips (q and -q are one rotation)"
+      ],
+      "decision": "accept",
+      "reason": "validator clean, performer consistent",
+      "tool_calls": 10,
+      "frames_30hz": 137,
+      "duration_s": 4.533,
+      "ops": [
+        "to_robot_frame",
+        "resample"
+      ]
+    },
+    {
+      "clip": "cmu-64_26",
+      "subject": "cmu64",
+      "split": "dev",
+      "description": "picking up ball",
+      "raw_frames": 562,
+      "raw_rate_hz": 120.0,
+      "raw_checks_failed": [],
+      "raw_info": [],
+      "decision": "accept",
+      "reason": "validator clean, performer consistent",
+      "tool_calls": 10,
+      "frames_30hz": 141,
+      "duration_s": 4.667,
+      "ops": [
+        "to_robot_frame",
+        "resample"
+      ]
+    },
+    {
+      "clip": "cmu-64_27",
+      "subject": "cmu64",
+      "split": "dev",
+      "description": "picking up ball",
+      "raw_frames": 569,
+      "raw_rate_hz": 120.0,
+      "raw_checks_failed": [],
+      "raw_info": [],
+      "decision": "accept",
+      "reason": "validator clean, performer consistent",
+      "tool_calls": 10,
+      "frames_30hz": 142,
+      "duration_s": 4.7,
+      "ops": [
+        "to_robot_frame",
+        "resample"
+      ]
+    },
+    {
+      "clip": "cmu-64_28",
+      "subject": "cmu64",
+      "split": "dev",
+      "description": "picking up ball",
+      "raw_frames": 517,
+      "raw_rate_hz": 120.0,
+      "raw_checks_failed": [],
+      "raw_info": [],
+      "decision": "accept",
+      "reason": "validator clean, performer consistent",
+      "tool_calls": 10,
+      "frames_30hz": 129,
+      "duration_s": 4.267,
+      "ops": [
+        "to_robot_frame",
+        "resample"
+      ]
+    },
+    {
+      "clip": "cmu-64_29",
+      "subject": "cmu64",
+      "split": "dev",
+      "description": "picking up ball",
+      "raw_frames": 579,
+      "raw_rate_hz": 120.0,
+      "raw_checks_failed": [],
+      "raw_info": [],
+      "decision": "accept",
+      "reason": "validator clean, performer consistent",
+      "tool_calls": 10,
+      "frames_30hz": 145,
+      "duration_s": 4.8,
+      "ops": [
+        "to_robot_frame",
+        "resample"
+      ]
+    },
+    {
+      "clip": "cmu-64_30",
+      "subject": "cmu64",
+      "split": "dev",
+      "description": "picking up ball",
+      "raw_frames": 616,
+      "raw_rate_hz": 120.0,
+      "raw_checks_failed": [],
+      "raw_info": [],
+      "decision": "accept",
+      "reason": "validator clean, performer consistent",
+      "tool_calls": 10,
+      "frames_30hz": 154,
+      "duration_s": 5.1,
+      "ops": [
+        "to_robot_frame",
+        "resample"
+      ]
+    },
+    {
+      "clip": "cmu-69_68",
+      "subject": "cmu69",
+      "split": "test",
+      "description": "walk forward and pick up object, set down object",
+      "raw_frames": 824,
+      "raw_rate_hz": 120.0,
+      "raw_checks_failed": [],
+      "raw_info": [],
+      "decision": "accept",
+      "reason": "validator clean, performer consistent",
+      "tool_calls": 10,
+      "frames_30hz": 206,
+      "duration_s": 6.833,
+      "ops": [
+        "to_robot_frame",
+        "resample"
+      ]
+    },
+    {
+      "clip": "cmu-69_69",
+      "subject": "cmu69",
+      "split": "test",
+      "description": "walk forward and pick up object, carry back object",
+      "raw_frames": 801,
+      "raw_rate_hz": 120.0,
+      "raw_checks_failed": [],
+      "raw_info": [],
+      "decision": "accept",
+      "reason": "validator clean, performer consistent",
+      "tool_calls": 10,
+      "frames_30hz": 200,
+      "duration_s": 6.633,
+      "ops": [
+        "to_robot_frame",
+        "resample"
+      ]
+    },
+    {
+      "clip": "cmu-69_70",
+      "subject": "cmu69",
+      "split": "test",
+      "description": "walk up to object, squat, pick up object, set down in another place",
+      "raw_frames": 1044,
+      "raw_rate_hz": 120.0,
+      "raw_checks_failed": [],
+      "raw_info": [],
+      "decision": "accept",
+      "reason": "validator clean, performer consistent",
+      "tool_calls": 10,
+      "frames_30hz": 261,
+      "duration_s": 8.667,
+      "ops": [
+        "to_robot_frame",
+        "resample"
+      ]
+    },
+    {
+      "clip": "cmu-69_71",
+      "subject": "cmu69",
+      "split": "test",
+      "description": "walk up to object, squat, pick up object, set down in another place",
+      "raw_frames": 1318,
+      "raw_rate_hz": 120.0,
+      "raw_checks_failed": [],
+      "raw_info": [],
+      "decision": "accept",
+      "reason": "validator clean, performer consistent",
+      "tool_calls": 10,
+      "frames_30hz": 330,
+      "duration_s": 10.967,
+      "ops": [
+        "to_robot_frame",
+        "resample"
+      ]
+    },
+    {
+      "clip": "cmu-69_72",
+      "subject": "cmu69",
+      "split": "test",
+      "description": "walk up to object, pick up object, set down in another place",
+      "raw_frames": 1133,
+      "raw_rate_hz": 120.0,
+      "raw_checks_failed": [],
+      "raw_info": [],
+      "decision": "accept",
+      "reason": "validator clean, performer consistent",
+      "tool_calls": 10,
+      "frames_30hz": 283,
+      "duration_s": 9.4,
+      "ops": [
+        "to_robot_frame",
+        "resample"
+      ]
+    },
+    {
+      "clip": "cmu-69_73",
+      "subject": "cmu69",
+      "split": "test",
+      "description": "walk up to object, lean over, pick up object, set down in another place",
+      "raw_frames": 1091,
+      "raw_rate_hz": 120.0,
+      "raw_checks_failed": [],
+      "raw_info": [],
+      "decision": "accept",
+      "reason": "validator clean, performer consistent",
+      "tool_calls": 10,
+      "frames_30hz": 273,
+      "duration_s": 9.067,
+      "ops": [
+        "to_robot_frame",
+        "resample"
+      ]
+    },
+    {
+      "clip": "cmu-69_74",
+      "subject": "cmu69",
+      "split": "test",
+      "description": "walk up to object, lean over, pick up object, set down in another place",
+      "raw_frames": 982,
+      "raw_rate_hz": 120.0,
+      "raw_checks_failed": [],
+      "raw_info": [],
+      "decision": "accept",
+      "reason": "validator clean, performer consistent",
+      "tool_calls": 10,
+      "frames_30hz": 246,
+      "duration_s": 8.167,
+      "ops": [
+        "to_robot_frame",
+        "resample"
+      ]
+    },
+    {
+      "clip": "cmu-69_75",
+      "subject": "cmu69",
+      "split": "test",
+      "description": "walk up to object, squat, pick up object, set down in another place",
+      "raw_frames": 1101,
+      "raw_rate_hz": 120.0,
+      "raw_checks_failed": [],
+      "raw_info": [],
+      "decision": "accept",
+      "reason": "validator clean, performer consistent",
+      "tool_calls": 10,
+      "frames_30hz": 275,
+      "duration_s": 9.133,
+      "ops": [
+        "to_robot_frame",
+        "resample"
+      ]
+    },
+    {
+      "clip": "cmu-70_01",
+      "subject": "cmu70",
+      "split": "train",
+      "description": "carry 5.5 lb suitcase",
+      "raw_frames": 715,
+      "raw_rate_hz": 120.0,
+      "raw_checks_failed": [],
+      "raw_info": [],
+      "decision": "accept",
+      "reason": "validator clean, performer consistent",
+      "tool_calls": 10,
+      "frames_30hz": 179,
+      "duration_s": 5.933,
+      "ops": [
+        "to_robot_frame",
+        "resample"
+      ]
+    },
+    {
+      "clip": "cmu-70_02",
+      "subject": "cmu70",
+      "split": "train",
+      "description": "carry 5.5 lb suitcase",
+      "raw_frames": 759,
+      "raw_rate_hz": 120.0,
+      "raw_checks_failed": [],
+      "raw_info": [],
+      "decision": "accept",
+      "reason": "validator clean, performer consistent",
+      "tool_calls": 10,
+      "frames_30hz": 190,
+      "duration_s": 6.3,
+      "ops": [
+        "to_robot_frame",
+        "resample"
+      ]
+    },
+    {
+      "clip": "cmu-70_03",
+      "subject": "cmu70",
+      "split": "train",
+      "description": "carry 19.5 lb suitcase",
+      "raw_frames": 1853,
+      "raw_rate_hz": 120.0,
+      "raw_checks_failed": [],
+      "raw_info": [],
+      "decision": "accept",
+      "reason": "validator clean, performer consistent",
+      "tool_calls": 10,
+      "frames_30hz": 463,
+      "duration_s": 15.4,
+      "ops": [
+        "to_robot_frame",
+        "resample"
+      ]
+    },
+    {
+      "clip": "cmu-70_04",
+      "subject": "cmu70",
+      "split": "train",
+      "description": "carry 19.5 lb suitcase",
+      "raw_frames": 1669,
+      "raw_rate_hz": 120.0,
+      "raw_checks_failed": [],
+      "raw_info": [],
+      "decision": "accept",
+      "reason": "validator clean, performer consistent",
+      "tool_calls": 10,
+      "frames_30hz": 417,
+      "duration_s": 13.867,
+      "ops": [
+        "to_robot_frame",
+        "resample"
+      ]
+    }
+  ]
+}

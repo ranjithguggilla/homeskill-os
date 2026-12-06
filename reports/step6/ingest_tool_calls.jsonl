@@ -1,0 +1,410 @@
+{"tool": "run_checks", "args": {"clip_id": "cmu-02_01"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-02_01"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-02_01", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-02_01"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-02_01"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-02_01"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-02_01"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-02_01"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-02_01", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-02_01"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-02_02"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-02_02"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-02_02", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-02_02"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-02_02"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-02_02"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-02_02"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-02_02"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-02_02", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-02_02"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-02_06"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-02_06"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-02_06", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-02_06"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-02_06"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-02_06"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-02_06"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-02_06"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-02_06", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-02_06"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-07_01"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-07_01"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-07_01", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-07_01"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-07_01"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-07_01"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-07_01"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-07_01"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-07_01", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-07_01"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-07_02"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-07_02"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-07_02", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-07_02"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-07_02"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-07_02"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-07_02"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-07_02"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-07_02", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-07_02"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-07_03"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-07_03"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-07_03", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-07_03"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-07_03"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-07_03"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-07_03"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-07_03"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-07_03", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-07_03"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-07_04"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-07_04"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-07_04", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-07_04"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-07_04"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-07_04"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-07_04"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-07_04"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-07_04", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-07_04"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-07_05"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-07_05"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-07_05", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-07_05"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-07_05"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-07_05"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-07_05"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-07_05"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-07_05", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-07_05"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-07_06"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-07_06"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-07_06", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-07_06"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-07_06"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-07_06"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-07_06"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-07_06"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-07_06", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-07_06"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-08_01"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-08_01"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-08_01", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-08_01"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-08_01"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-08_01"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-08_01"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-08_01"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-08_01", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-08_01"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-08_02"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-08_02"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-08_02", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-08_02"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-08_02"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-08_02"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-08_02"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-08_02"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-08_02", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-08_02"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-08_03"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-08_03"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-08_03", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-08_03"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-08_03"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-08_03"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-08_03"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-08_03"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-08_03", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-08_03"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-08_04"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-08_04"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-08_04", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-08_04"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-08_04"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-08_04"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-08_04"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-08_04"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-08_04", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-08_04"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-08_05"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-08_05"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-08_05", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-08_05"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-08_05"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-08_05"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-08_05"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-08_05"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-08_05", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-08_05"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_01", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_01"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_01"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-15_01"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-15_01", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-15_01"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_06", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_06"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_06"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-15_06"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-15_06", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-15_06"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-15_07", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-15_07"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-15_07"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-15_07"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-15_07", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-15_07"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-16_15"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-16_15"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-16_15", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-16_15"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-16_15"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-16_15"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-16_15"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-16_15"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-16_15", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-16_15"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-16_16"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-16_16"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-16_16", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-16_16"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-16_16"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-16_16"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-16_16"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-16_16"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-16_16", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-16_16"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-16_17"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-16_17"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-16_17", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-16_17"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-16_17"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-16_17"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-16_17"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-16_17"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-16_17", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-16_17"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-16_21"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-16_21"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-16_21", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-16_21"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-16_21"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-16_21"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-16_21"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-16_21"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-16_21", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-16_21"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-26_09"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-26_09"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-26_09", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-26_09"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-26_09"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-26_09"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-26_09"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-26_09"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-26_09", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-26_09"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-26_10"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-26_10"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-26_10", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-26_10"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-26_10"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-26_10"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-26_10"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-26_10"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-26_10", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-26_10"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-26_11"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-26_11"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-26_11", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-26_11"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-26_11"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-26_11"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-26_11"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-26_11"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-26_11", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-26_11"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_26", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_26"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_26"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_26"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_26", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_26"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_27", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_27"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_27"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_27"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_27", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_27"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_28", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_28"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_28"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_28"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_28", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_28"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_29", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_29"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_29"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_29"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_29", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_29"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-64_30", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-64_30"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-64_30"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-64_30"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-64_30", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-64_30"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-69_68"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-69_68"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-69_68", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-69_68"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-69_68"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-69_68"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-69_68"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-69_68"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-69_68", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-69_68"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-69_69"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-69_69"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-69_69", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-69_69"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-69_69"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-69_69"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-69_69"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-69_69"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-69_69", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-69_69"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-69_70"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-69_70"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-69_70", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-69_70"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-69_70"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-69_70"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-69_70"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-69_70"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-69_70", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-69_70"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-69_71"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-69_71"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-69_71", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-69_71"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-69_71"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-69_71"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-69_71"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-69_71"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-69_71", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-69_71"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-69_72"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-69_72"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-69_72", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-69_72"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-69_72"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-69_72"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-69_72"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-69_72"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-69_72", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-69_72"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-69_73"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-69_73"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-69_73", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-69_73"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-69_73"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-69_73"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-69_73"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-69_73"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-69_73", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-69_73"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-69_74"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-69_74"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-69_74", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-69_74"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-69_74"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-69_74"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-69_74"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-69_74"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-69_74", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-69_74"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-69_75"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-69_75"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-69_75", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-69_75"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-69_75"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-69_75"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-69_75"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-69_75"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-69_75", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-69_75"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-70_01"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-70_01"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-70_01", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-70_01"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-70_01"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-70_01"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-70_01"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-70_01"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-70_01", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-70_01"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-70_02"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-70_02"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-70_02", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-70_02"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-70_02"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-70_02"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-70_02"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-70_02"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-70_02", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-70_02"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-70_03"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-70_03"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-70_03", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-70_03"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-70_03"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-70_03"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-70_03"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-70_03"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-70_03", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-70_03"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-70_04"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-70_04"}, "ok": true}
+{"tool": "apply", "args": {"clip_id": "cmu-70_04", "operation": "to_metres"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-70_04"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-70_04"}, "ok": true}
+{"tool": "run_checks", "args": {"clip_id": "cmu-70_04"}, "ok": true}
+{"tool": "describe", "args": {"clip_id": "cmu-70_04"}, "ok": true}
+{"tool": "body_match", "args": {"clip_id": "cmu-70_04"}, "ok": true}
+{"tool": "finalize", "args": {"clip_id": "cmu-70_04", "decision": "accept", "reason": "validator clean, performer consistent"}, "ok": true}
+{"tool": "remember", "args": {"clip_id": "cmu-70_04"}, "ok": true}

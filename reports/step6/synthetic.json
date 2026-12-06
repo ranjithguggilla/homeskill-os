@@ -1,0 +1,35 @@
+{
+  "clips": 36,
+  "validator_clean": 36,
+  "accepted": {
+    "scripted": 36,
+    "scripted_plus": 36,
+    "team": 36
+  },
+  "retarget": {
+    "stand": {
+      "wrist_median_m": 0.012718992750542911,
+      "retargetable": true
+    },
+    "walk": {
+      "wrist_median_m": 0.00580389897048368,
+      "retargetable": true
+    },
+    "reach": {
+      "wrist_median_m": 0.0071676750355963974,
+      "retargetable": true
+    },
+    "squat_pick": {
+      "wrist_median_m": 0.001460651078554435,
+      "retargetable": true
+    },
+    "wave": {
+      "wrist_median_m": 0.012294220627075584,
+      "retargetable": true
+    },
+    "turn": {
+      "wrist_median_m": 0.012887514867794627,
+      "retargetable": true
+    }
+  }
+}

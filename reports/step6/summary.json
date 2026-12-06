@@ -1,0 +1,1975 @@
+{
+ "validation_tier": "S0 (scripted clips, planted corruptions) and S1 (recorded human motion, kinematic and inverse-dynamics checks in MuJoCo); S4/S5 not tested",
+ "data": {
+  "source": "CMU Graphics Lab Motion Capture Database, BVH conversion, 41 clips from 9 performers",
+  "clips": 41,
+  "accepted": 41,
+  "by_split": {
+   "train": {
+    "clips": 17,
+    "performers": 4,
+    "seconds_30hz": 100.5
+   },
+   "dev": {
+    "clips": 8,
+    "performers": 2,
+    "seconds_30hz": 83.4
+   },
+   "test": {
+    "clips": 16,
+    "performers": 3,
+    "seconds_30hz": 99.5
+   }
+  },
+  "sign_flip_clips": 6,
+  "raw_checks_failed_clips": 0
+ },
+ "resampling": {
+  "synthetic": {
+   "30hz": {
+    "slerp+linear": {
+     "clips": 24,
+     "max_rot_err_deg": 0.2196,
+     "median_max_rot_err_deg": 0.0372,
+     "max_root_err_mm": 0.7561,
+     "max_keypoint_err_mm": 1.8353,
+     "median_max_keypoint_err_mm": 0.2832
+    },
+    "slerp+cubic": {
+     "clips": 24,
+     "max_rot_err_deg": 0.2196,
+     "median_max_rot_err_deg": 0.0372,
+     "max_root_err_mm": 0.7561,
+     "max_keypoint_err_mm": 1.8353,
+     "median_max_keypoint_err_mm": 0.2832
+    },
+    "nlerp_naive+linear": {
+     "clips": 24,
+     "max_rot_err_deg": 0.2196,
+     "median_max_rot_err_deg": 0.0372,
+     "max_root_err_mm": 0.7561,
+     "max_keypoint_err_mm": 1.8353,
+     "median_max_keypoint_err_mm": 0.2832
+    },
+    "euler+linear": {
+     "clips": 24,
+     "max_rot_err_deg": 0.2196,
+     "median_max_rot_err_deg": 0.0372,
+     "max_root_err_mm": 0.7561,
+     "max_keypoint_err_mm": 1.8353,
+     "median_max_keypoint_err_mm": 0.2832
+    }
+   },
+   "50hz": {
+    "slerp+linear": {
+     "clips": 24,
+     "max_rot_err_deg": 0.4334,
+     "median_max_rot_err_deg": 0.0456,
+     "max_root_err_mm": 0.3,
+     "max_keypoint_err_mm": 3.8858,
+     "median_max_keypoint_err_mm": 0.3494
+    },
+    "slerp+cubic": {
+     "clips": 24,
+     "max_rot_err_deg": 0.4334,
+     "median_max_rot_err_deg": 0.0456,
+     "max_root_err_mm": 0.3,
+     "max_keypoint_err_mm": 3.8828,
+     "median_max_keypoint_err_mm": 0.3494
+    },
+    "nlerp_naive+linear": {
+     "clips": 24,
+     "max_rot_err_deg": 4.0188,
+     "median_max_rot_err_deg": 1.1059,
+     "max_root_err_mm": 0.3,
+     "max_keypoint_err_mm": 53.1939,
+     "median_max_keypoint_err_mm": 11.3599
+    },
+    "euler+linear": {
+     "clips": 24,
+     "max_rot_err_deg": 144.0,
+     "median_max_rot_err_deg": 0.0512,
+     "max_root_err_mm": 0.3,
+     "max_keypoint_err_mm": 245.3434,
+     "median_max_keypoint_err_mm": 0.5825
+    }
+   },
+   "200hz": {
+    "slerp+linear": {
+     "clips": 24,
+     "max_rot_err_deg": 0.4294,
+     "median_max_rot_err_deg": 0.0521,
+     "max_root_err_mm": 0.8077,
+     "max_keypoint_err_mm": 3.8608,
+     "median_max_keypoint_err_mm": 0.6971
+    },
+    "slerp+cubic": {
+     "clips": 24,
+     "max_rot_err_deg": 0.4294,
+     "median_max_rot_err_deg": 0.0521,
+     "max_root_err_mm": 0.8077,
+     "max_keypoint_err_mm": 3.8557,
+     "median_max_keypoint_err_mm": 0.6971
+    },
+    "nlerp_naive+linear": {
+     "clips": 24,
+     "max_rot_err_deg": 3.952,
+     "median_max_rot_err_deg": 1.1781,
+     "max_root_err_mm": 0.8077,
+     "max_keypoint_err_mm": 53.096,
+     "median_max_keypoint_err_mm": 11.7443
+    },
+    "euler+linear": {
+     "clips": 24,
+     "max_rot_err_deg": 144.0,
+     "median_max_rot_err_deg": 0.0521,
+     "max_root_err_mm": 0.8077,
+     "max_keypoint_err_mm": 398.1433,
+     "median_max_keypoint_err_mm": 1.0678
+    }
+   }
+  },
+  "cmu_holdout": {
+   "slerp+linear": {
+    "clips": 25,
+    "frames": 16590,
+    "mpjpe_mm": 0.9046,
+    "p99_mm": 5.3479,
+    "max_mm": 384.8402,
+    "rot_p99_deg": 2.8139,
+    "rot_max_deg": 179.7829
+   },
+   "slerp+cubic": {
+    "clips": 25,
+    "frames": 16590,
+    "mpjpe_mm": 0.9278,
+    "p99_mm": 5.347,
+    "max_mm": 384.943,
+    "rot_p99_deg": 2.8139,
+    "rot_max_deg": 179.7829
+   },
+   "nlerp_naive+linear": {
+    "clips": 25,
+    "frames": 16590,
+    "mpjpe_mm": 0.9591,
+    "p99_mm": 5.3802,
+    "max_mm": 930.7576,
+    "rot_p99_deg": 2.8203,
+    "rot_max_deg": 179.8801
+   },
+   "euler+linear": {
+    "clips": 25,
+    "frames": 16590,
+    "mpjpe_mm": 1.4524,
+    "p99_mm": 5.9472,
+    "max_mm": 1059.9458,
+    "rot_p99_deg": 2.8227,
+    "rot_max_deg": 179.9323
+   }
+  },
+  "prefilter_change_mm": {
+   "mean": 0.6241,
+   "p99": 3.7438,
+   "max": 48.7412
+  }
+ },
+ "cleaning": {
+  "dev": {
+   "variants": 120,
+   "expected": {
+    "accept": 94,
+    "reject": 26,
+    "clean_controls": 22
+   },
+   "arms": {
+    "scripted": {
+     "arm": "scripted",
+     "n": 120,
+     "correct": 76,
+     "accuracy": 0.6333,
+     "outcomes": {
+      "good_accept": 60,
+      "bad_accept": 10,
+      "wrong_reject": 34,
+      "correct_reject": 16
+     },
+     "bad_accept_rate": 0.0833,
+     "clean_controls": {
+      "n": 22,
+      "accepted_good": 22
+     },
+     "kept_fraction_mean": 0.9365,
+     "mpjpe_mm_median_good": 0.0,
+     "tool_calls_mean": 11.2917,
+     "seconds_total": 7.8856,
+     "per_kind": {
+      "short_gaps": {
+       "n": 14,
+       "correct": 7,
+       "bad_accept": 2
+      },
+      "spikes": {
+       "n": 14,
+       "correct": 9,
+       "bad_accept": 2
+      },
+      "quat_scale": {
+       "n": 14,
+       "correct": 9,
+       "bad_accept": 1
+      },
+      "sign_flips": {
+       "n": 6,
+       "correct": 4,
+       "bad_accept": 0
+      },
+      "wrong_unit": {
+       "n": 11,
+       "correct": 1,
+       "bad_accept": 0
+      },
+      "unit_unlabelled": {
+       "n": 13,
+       "correct": 4,
+       "bad_accept": 0
+      },
+      "time_shuffle": {
+       "n": 18,
+       "correct": 12,
+       "bad_accept": 2
+      },
+      "duplicate_frames": {
+       "n": 13,
+       "correct": 10,
+       "bad_accept": 1
+      },
+      "wrong_rate": {
+       "n": 12,
+       "correct": 10,
+       "bad_accept": 0
+      },
+      "lr_swap": {
+       "n": 6,
+       "correct": 0,
+       "bad_accept": 0
+      },
+      "renamed_joint": {
+       "n": 20,
+       "correct": 5,
+       "bad_accept": 0
+      },
+      "long_gap": {
+       "n": 10,
+       "correct": 4,
+       "bad_accept": 0
+      },
+      "splice": {
+       "n": 14,
+       "correct": 10,
+       "bad_accept": 1
+      },
+      "mostly_missing": {
+       "n": 11,
+       "correct": 11,
+       "bad_accept": 0
+      },
+      "mislabelled_subject": {
+       "n": 16,
+       "correct": 6,
+       "bad_accept": 10
+      }
+     },
+     "detection": {
+      "short_gaps": {
+       "n": 14,
+       "detected": 9
+      },
+      "spikes": {
+       "n": 14,
+       "detected": 11
+      },
+      "quat_scale": {
+       "n": 14,
+       "detected": 14
+      },
+      "wrong_unit": {
+       "n": 11,
+       "detected": 11
+      },
+      "unit_unlabelled": {
+       "n": 13,
+       "detected": 13
+      },
+      "time_shuffle": {
+       "n": 18,
+       "detected": 18
+      },
+      "duplicate_frames": {
+       "n": 13,
+       "detected": 13
+      },
+      "wrong_rate": {
+       "n": 12,
+       "detected": 12
+      },
+      "lr_swap": {
+       "n": 6,
+       "detected": 6
+      },
+      "renamed_joint": {
+       "n": 20,
+       "detected": 13
+      },
+      "long_gap": {
+       "n": 10,
+       "detected": 3
+      },
+      "splice": {
+       "n": 14,
+       "detected": 8
+      },
+      "mostly_missing": {
+       "n": 11,
+       "detected": 8
+      }
+     }
+    },
+    "scripted_plus": {
+     "arm": "scripted_plus",
+     "n": 120,
+     "correct": 104,
+     "accuracy": 0.8667,
+     "outcomes": {
+      "good_accept": 93,
+      "bad_accept": 15,
+      "wrong_reject": 1,
+      "correct_reject": 11
+     },
+     "bad_accept_rate": 0.125,
+     "clean_controls": {
+      "n": 22,
+      "accepted_good": 22
+     },
+     "kept_fraction_mean": 0.9149,
+     "mpjpe_mm_median_good": 0.0,
+     "tool_calls_mean": 14.3667,
+     "seconds_total": 18.0261,
+     "per_kind": {
+      "short_gaps": {
+       "n": 14,
+       "correct": 12,
+       "bad_accept": 2
+      },
+      "spikes": {
+       "n": 14,
+       "correct": 12,
+       "bad_accept": 2
+      },
+      "quat_scale": {
+       "n": 14,
+       "correct": 13,
+       "bad_accept": 1
+      },
+      "sign_flips": {
+       "n": 6,
+       "correct": 6,
+       "bad_accept": 0
+      },
+      "wrong_unit": {
+       "n": 11,
+       "correct": 10,
+       "bad_accept": 0
+      },
+      "unit_unlabelled": {
+       "n": 13,
+       "correct": 11,
+       "bad_accept": 2
+      },
+      "time_shuffle": {
+       "n": 18,
+       "correct": 16,
+       "bad_accept": 2
+      },
+      "duplicate_frames": {
+       "n": 13,
+       "correct": 11,
+       "bad_accept": 2
+      },
+      "wrong_rate": {
+       "n": 12,
+       "correct": 12,
+       "bad_accept": 0
+      },
+      "lr_swap": {
+       "n": 6,
+       "correct": 6,
+       "bad_accept": 0
+      },
+      "renamed_joint": {
+       "n": 20,
+       "correct": 16,
+       "bad_accept": 3
+      },
+      "long_gap": {
+       "n": 10,
+       "correct": 9,
+       "bad_accept": 1
+      },
+      "splice": {
+       "n": 14,
+       "correct": 12,
+       "bad_accept": 2
+      },
+      "mostly_missing": {
+       "n": 11,
+       "correct": 11,
+       "bad_accept": 0
+      },
+      "mislabelled_subject": {
+       "n": 16,
+       "correct": 1,
+       "bad_accept": 15
+      }
+     },
+     "detection": {
+      "short_gaps": {
+       "n": 14,
+       "detected": 14
+      },
+      "spikes": {
+       "n": 14,
+       "detected": 6
+      },
+      "quat_scale": {
+       "n": 14,
+       "detected": 14
+      },
+      "wrong_unit": {
+       "n": 11,
+       "detected": 11
+      },
+      "unit_unlabelled": {
+       "n": 13,
+       "detected": 13
+      },
+      "time_shuffle": {
+       "n": 18,
+       "detected": 18
+      },
+      "duplicate_frames": {
+       "n": 13,
+       "detected": 13
+      },
+      "wrong_rate": {
+       "n": 12,
+       "detected": 12
+      },
+      "lr_swap": {
+       "n": 6,
+       "detected": 6
+      },
+      "renamed_joint": {
+       "n": 20,
+       "detected": 16
+      },
+      "long_gap": {
+       "n": 10,
+       "detected": 10
+      },
+      "splice": {
+       "n": 14,
+       "detected": 10
+      },
+      "mostly_missing": {
+       "n": 11,
+       "detected": 11
+      }
+     }
+    },
+    "team_no_memory": {
+     "arm": "team_no_memory",
+     "n": 120,
+     "correct": 105,
+     "accuracy": 0.875,
+     "outcomes": {
+      "good_accept": 94,
+      "bad_accept": 15,
+      "wrong_reject": 0,
+      "correct_reject": 11
+     },
+     "bad_accept_rate": 0.125,
+     "clean_controls": {
+      "n": 22,
+      "accepted_good": 22
+     },
+     "kept_fraction_mean": 0.9158,
+     "mpjpe_mm_median_good": 1.867e-13,
+     "tool_calls_mean": 18.0583,
+     "seconds_total": 34.0145,
+     "per_kind": {
+      "short_gaps": {
+       "n": 14,
+       "correct": 12,
+       "bad_accept": 2
+      },
+      "spikes": {
+       "n": 14,
+       "correct": 12,
+       "bad_accept": 2
+      },
+      "quat_scale": {
+       "n": 14,
+       "correct": 13,
+       "bad_accept": 1
+      },
+      "sign_flips": {
+       "n": 6,
+       "correct": 6,
+       "bad_accept": 0
+      },
+      "wrong_unit": {
+       "n": 11,
+       "correct": 11,
+       "bad_accept": 0
+      },
+      "unit_unlabelled": {
+       "n": 13,
+       "correct": 11,
+       "bad_accept": 2
+      },
+      "time_shuffle": {
+       "n": 18,
+       "correct": 16,
+       "bad_accept": 2
+      },
+      "duplicate_frames": {
+       "n": 13,
+       "correct": 11,
+       "bad_accept": 2
+      },
+      "wrong_rate": {
+       "n": 12,
+       "correct": 12,
+       "bad_accept": 0
+      },
+      "lr_swap": {
+       "n": 6,
+       "correct": 6,
+       "bad_accept": 0
+      },
+      "renamed_joint": {
+       "n": 20,
+       "correct": 17,
+       "bad_accept": 3
+      },
+      "long_gap": {
+       "n": 10,
+       "correct": 9,
+       "bad_accept": 1
+      },
+      "splice": {
+       "n": 14,
+       "correct": 12,
+       "bad_accept": 2
+      },
+      "mostly_missing": {
+       "n": 11,
+       "correct": 11,
+       "bad_accept": 0
+      },
+      "mislabelled_subject": {
+       "n": 16,
+       "correct": 1,
+       "bad_accept": 15
+      }
+     },
+     "detection": {
+      "short_gaps": {
+       "n": 14,
+       "detected": 14
+      },
+      "spikes": {
+       "n": 14,
+       "detected": 14
+      },
+      "quat_scale": {
+       "n": 14,
+       "detected": 14
+      },
+      "wrong_unit": {
+       "n": 11,
+       "detected": 11
+      },
+      "unit_unlabelled": {
+       "n": 13,
+       "detected": 13
+      },
+      "time_shuffle": {
+       "n": 18,
+       "detected": 18
+      },
+      "duplicate_frames": {
+       "n": 13,
+       "detected": 13
+      },
+      "wrong_rate": {
+       "n": 12,
+       "detected": 12
+      },
+      "lr_swap": {
+       "n": 6,
+       "detected": 6
+      },
+      "renamed_joint": {
+       "n": 20,
+       "detected": 16
+      },
+      "long_gap": {
+       "n": 10,
+       "detected": 10
+      },
+      "splice": {
+       "n": 14,
+       "detected": 12
+      },
+      "mostly_missing": {
+       "n": 11,
+       "detected": 11
+      }
+     }
+    },
+    "team": {
+     "arm": "team",
+     "n": 120,
+     "correct": 120,
+     "accuracy": 1.0,
+     "outcomes": {
+      "good_accept": 94,
+      "bad_accept": 0,
+      "wrong_reject": 0,
+      "correct_reject": 26
+     },
+     "bad_accept_rate": 0.0,
+     "clean_controls": {
+      "n": 22,
+      "accepted_good": 22
+     },
+     "kept_fraction_mean": 0.9158,
+     "mpjpe_mm_median_good": 1.867e-13,
+     "tool_calls_mean": 19.95,
+     "seconds_total": 33.8405,
+     "per_kind": {
+      "short_gaps": {
+       "n": 14,
+       "correct": 14,
+       "bad_accept": 0
+      },
+      "spikes": {
+       "n": 14,
+       "correct": 14,
+       "bad_accept": 0
+      },
+      "quat_scale": {
+       "n": 14,
+       "correct": 14,
+       "bad_accept": 0
+      },
+      "sign_flips": {
+       "n": 6,
+       "correct": 6,
+       "bad_accept": 0
+      },
+      "wrong_unit": {
+       "n": 11,
+       "correct": 11,
+       "bad_accept": 0
+      },
+      "unit_unlabelled": {
+       "n": 13,
+       "correct": 13,
+       "bad_accept": 0
+      },
+      "time_shuffle": {
+       "n": 18,
+       "correct": 18,
+       "bad_accept": 0
+      },
+      "duplicate_frames": {
+       "n": 13,
+       "correct": 13,
+       "bad_accept": 0
+      },
+      "wrong_rate": {
+       "n": 12,
+       "correct": 12,
+       "bad_accept": 0
+      },
+      "lr_swap": {
+       "n": 6,
+       "correct": 6,
+       "bad_accept": 0
+      },
+      "renamed_joint": {
+       "n": 20,
+       "correct": 20,
+       "bad_accept": 0
+      },
+      "long_gap": {
+       "n": 10,
+       "correct": 10,
+       "bad_accept": 0
+      },
+      "splice": {
+       "n": 14,
+       "correct": 14,
+       "bad_accept": 0
+      },
+      "mostly_missing": {
+       "n": 11,
+       "correct": 11,
+       "bad_accept": 0
+      },
+      "mislabelled_subject": {
+       "n": 16,
+       "correct": 16,
+       "bad_accept": 0
+      }
+     },
+     "detection": {
+      "short_gaps": {
+       "n": 14,
+       "detected": 14
+      },
+      "spikes": {
+       "n": 14,
+       "detected": 14
+      },
+      "quat_scale": {
+       "n": 14,
+       "detected": 14
+      },
+      "wrong_unit": {
+       "n": 11,
+       "detected": 11
+      },
+      "unit_unlabelled": {
+       "n": 13,
+       "detected": 13
+      },
+      "time_shuffle": {
+       "n": 18,
+       "detected": 18
+      },
+      "duplicate_frames": {
+       "n": 13,
+       "detected": 13
+      },
+      "wrong_rate": {
+       "n": 12,
+       "detected": 12
+      },
+      "lr_swap": {
+       "n": 6,
+       "detected": 6
+      },
+      "renamed_joint": {
+       "n": 20,
+       "detected": 16
+      },
+      "long_gap": {
+       "n": 10,
+       "detected": 10
+      },
+      "splice": {
+       "n": 14,
+       "detected": 12
+      },
+      "mostly_missing": {
+       "n": 11,
+       "detected": 11
+      }
+     }
+    }
+   },
+   "paired": {
+    "team_vs_scripted": {
+     "diff": 0.3667,
+     "ci95": [
+      0.2833,
+      0.45
+     ],
+     "p_a_better": 1.0
+    },
+    "team_vs_scripted_plus": {
+     "diff": 0.1333,
+     "ci95": [
+      0.075,
+      0.2
+     ],
+     "p_a_better": 1.0
+    },
+    "team_vs_team_no_memory": {
+     "diff": 0.125,
+     "ci95": [
+      0.0667,
+      0.1917
+     ],
+     "p_a_better": 1.0
+    }
+   }
+  },
+  "test": {
+   "variants": 240,
+   "expected": {
+    "accept": 174,
+    "reject": 66,
+    "clean_controls": 41
+   },
+   "arms": {
+    "scripted": {
+     "arm": "scripted",
+     "n": 240,
+     "correct": 159,
+     "accuracy": 0.6625,
+     "outcomes": {
+      "good_accept": 112,
+      "bad_accept": 19,
+      "wrong_reject": 62,
+      "correct_reject": 47
+     },
+     "bad_accept_rate": 0.0792,
+     "clean_controls": {
+      "n": 41,
+      "accepted_good": 41
+     },
+     "kept_fraction_mean": 0.9177,
+     "mpjpe_mm_median_good": 0.0,
+     "tool_calls_mean": 11.1375,
+     "seconds_total": 8.0183,
+     "per_kind": {
+      "short_gaps": {
+       "n": 22,
+       "correct": 14,
+       "bad_accept": 3
+      },
+      "spikes": {
+       "n": 24,
+       "correct": 15,
+       "bad_accept": 1
+      },
+      "quat_scale": {
+       "n": 24,
+       "correct": 18,
+       "bad_accept": 1
+      },
+      "sign_flips": {
+       "n": 30,
+       "correct": 17,
+       "bad_accept": 3
+      },
+      "wrong_unit": {
+       "n": 29,
+       "correct": 10,
+       "bad_accept": 0
+      },
+      "unit_unlabelled": {
+       "n": 22,
+       "correct": 4,
+       "bad_accept": 0
+      },
+      "time_shuffle": {
+       "n": 33,
+       "correct": 20,
+       "bad_accept": 3
+      },
+      "duplicate_frames": {
+       "n": 28,
+       "correct": 20,
+       "bad_accept": 3
+      },
+      "wrong_rate": {
+       "n": 25,
+       "correct": 15,
+       "bad_accept": 3
+      },
+      "lr_swap": {
+       "n": 29,
+       "correct": 10,
+       "bad_accept": 0
+      },
+      "renamed_joint": {
+       "n": 32,
+       "correct": 11,
+       "bad_accept": 2
+      },
+      "long_gap": {
+       "n": 26,
+       "correct": 21,
+       "bad_accept": 1
+      },
+      "splice": {
+       "n": 26,
+       "correct": 21,
+       "bad_accept": 1
+      },
+      "mostly_missing": {
+       "n": 19,
+       "correct": 19,
+       "bad_accept": 0
+      },
+      "mislabelled_subject": {
+       "n": 34,
+       "correct": 15,
+       "bad_accept": 19
+      }
+     },
+     "detection": {
+      "short_gaps": {
+       "n": 22,
+       "detected": 15
+      },
+      "spikes": {
+       "n": 24,
+       "detected": 13
+      },
+      "quat_scale": {
+       "n": 24,
+       "detected": 24
+      },
+      "wrong_unit": {
+       "n": 29,
+       "detected": 29
+      },
+      "unit_unlabelled": {
+       "n": 22,
+       "detected": 22
+      },
+      "time_shuffle": {
+       "n": 33,
+       "detected": 33
+      },
+      "duplicate_frames": {
+       "n": 28,
+       "detected": 28
+      },
+      "wrong_rate": {
+       "n": 25,
+       "detected": 25
+      },
+      "lr_swap": {
+       "n": 29,
+       "detected": 22
+      },
+      "renamed_joint": {
+       "n": 32,
+       "detected": 18
+      },
+      "long_gap": {
+       "n": 26,
+       "detected": 17
+      },
+      "splice": {
+       "n": 26,
+       "detected": 16
+      },
+      "mostly_missing": {
+       "n": 19,
+       "detected": 13
+      }
+     }
+    },
+    "scripted_plus": {
+     "arm": "scripted_plus",
+     "n": 240,
+     "correct": 208,
+     "accuracy": 0.8667,
+     "outcomes": {
+      "good_accept": 174,
+      "bad_accept": 32,
+      "wrong_reject": 0,
+      "correct_reject": 34
+     },
+     "bad_accept_rate": 0.1333,
+     "clean_controls": {
+      "n": 41,
+      "accepted_good": 41
+     },
+     "kept_fraction_mean": 0.9247,
+     "mpjpe_mm_median_good": 0.0,
+     "tool_calls_mean": 14.3958,
+     "seconds_total": 21.0122,
+     "per_kind": {
+      "short_gaps": {
+       "n": 22,
+       "correct": 18,
+       "bad_accept": 4
+      },
+      "spikes": {
+       "n": 24,
+       "correct": 21,
+       "bad_accept": 3
+      },
+      "quat_scale": {
+       "n": 24,
+       "correct": 23,
+       "bad_accept": 1
+      },
+      "sign_flips": {
+       "n": 30,
+       "correct": 27,
+       "bad_accept": 3
+      },
+      "wrong_unit": {
+       "n": 29,
+       "correct": 24,
+       "bad_accept": 5
+      },
+      "unit_unlabelled": {
+       "n": 22,
+       "correct": 19,
+       "bad_accept": 3
+      },
+      "time_shuffle": {
+       "n": 33,
+       "correct": 28,
+       "bad_accept": 5
+      },
+      "duplicate_frames": {
+       "n": 28,
+       "correct": 23,
+       "bad_accept": 5
+      },
+      "wrong_rate": {
+       "n": 25,
+       "correct": 21,
+       "bad_accept": 4
+      },
+      "lr_swap": {
+       "n": 29,
+       "correct": 24,
+       "bad_accept": 5
+      },
+      "renamed_joint": {
+       "n": 32,
+       "correct": 30,
+       "bad_accept": 2
+      },
+      "long_gap": {
+       "n": 26,
+       "correct": 24,
+       "bad_accept": 2
+      },
+      "splice": {
+       "n": 26,
+       "correct": 25,
+       "bad_accept": 1
+      },
+      "mostly_missing": {
+       "n": 19,
+       "correct": 19,
+       "bad_accept": 0
+      },
+      "mislabelled_subject": {
+       "n": 34,
+       "correct": 2,
+       "bad_accept": 32
+      }
+     },
+     "detection": {
+      "short_gaps": {
+       "n": 22,
+       "detected": 22
+      },
+      "spikes": {
+       "n": 24,
+       "detected": 14
+      },
+      "quat_scale": {
+       "n": 24,
+       "detected": 24
+      },
+      "wrong_unit": {
+       "n": 29,
+       "detected": 29
+      },
+      "unit_unlabelled": {
+       "n": 22,
+       "detected": 22
+      },
+      "time_shuffle": {
+       "n": 33,
+       "detected": 33
+      },
+      "duplicate_frames": {
+       "n": 28,
+       "detected": 28
+      },
+      "wrong_rate": {
+       "n": 25,
+       "detected": 25
+      },
+      "lr_swap": {
+       "n": 29,
+       "detected": 29
+      },
+      "renamed_joint": {
+       "n": 32,
+       "detected": 23
+      },
+      "long_gap": {
+       "n": 26,
+       "detected": 26
+      },
+      "splice": {
+       "n": 26,
+       "detected": 13
+      },
+      "mostly_missing": {
+       "n": 19,
+       "detected": 19
+      }
+     }
+    },
+    "team_no_memory": {
+     "arm": "team_no_memory",
+     "n": 240,
+     "correct": 208,
+     "accuracy": 0.8667,
+     "outcomes": {
+      "good_accept": 174,
+      "bad_accept": 32,
+      "wrong_reject": 0,
+      "correct_reject": 34
+     },
+     "bad_accept_rate": 0.1333,
+     "clean_controls": {
+      "n": 41,
+      "accepted_good": 41
+     },
+     "kept_fraction_mean": 0.9247,
+     "mpjpe_mm_median_good": 1.994e-13,
+     "tool_calls_mean": 17.7917,
+     "seconds_total": 43.7566,
+     "per_kind": {
+      "short_gaps": {
+       "n": 22,
+       "correct": 18,
+       "bad_accept": 4
+      },
+      "spikes": {
+       "n": 24,
+       "correct": 21,
+       "bad_accept": 3
+      },
+      "quat_scale": {
+       "n": 24,
+       "correct": 23,
+       "bad_accept": 1
+      },
+      "sign_flips": {
+       "n": 30,
+       "correct": 27,
+       "bad_accept": 3
+      },
+      "wrong_unit": {
+       "n": 29,
+       "correct": 24,
+       "bad_accept": 5
+      },
+      "unit_unlabelled": {
+       "n": 22,
+       "correct": 19,
+       "bad_accept": 3
+      },
+      "time_shuffle": {
+       "n": 33,
+       "correct": 28,
+       "bad_accept": 5
+      },
+      "duplicate_frames": {
+       "n": 28,
+       "correct": 23,
+       "bad_accept": 5
+      },
+      "wrong_rate": {
+       "n": 25,
+       "correct": 21,
+       "bad_accept": 4
+      },
+      "lr_swap": {
+       "n": 29,
+       "correct": 24,
+       "bad_accept": 5
+      },
+      "renamed_joint": {
+       "n": 32,
+       "correct": 30,
+       "bad_accept": 2
+      },
+      "long_gap": {
+       "n": 26,
+       "correct": 24,
+       "bad_accept": 2
+      },
+      "splice": {
+       "n": 26,
+       "correct": 25,
+       "bad_accept": 1
+      },
+      "mostly_missing": {
+       "n": 19,
+       "correct": 19,
+       "bad_accept": 0
+      },
+      "mislabelled_subject": {
+       "n": 34,
+       "correct": 2,
+       "bad_accept": 32
+      }
+     },
+     "detection": {
+      "short_gaps": {
+       "n": 22,
+       "detected": 22
+      },
+      "spikes": {
+       "n": 24,
+       "detected": 23
+      },
+      "quat_scale": {
+       "n": 24,
+       "detected": 24
+      },
+      "wrong_unit": {
+       "n": 29,
+       "detected": 29
+      },
+      "unit_unlabelled": {
+       "n": 22,
+       "detected": 22
+      },
+      "time_shuffle": {
+       "n": 33,
+       "detected": 33
+      },
+      "duplicate_frames": {
+       "n": 28,
+       "detected": 28
+      },
+      "wrong_rate": {
+       "n": 25,
+       "detected": 25
+      },
+      "lr_swap": {
+       "n": 29,
+       "detected": 29
+      },
+      "renamed_joint": {
+       "n": 32,
+       "detected": 23
+      },
+      "long_gap": {
+       "n": 26,
+       "detected": 26
+      },
+      "splice": {
+       "n": 26,
+       "detected": 24
+      },
+      "mostly_missing": {
+       "n": 19,
+       "detected": 19
+      }
+     }
+    },
+    "team": {
+     "arm": "team",
+     "n": 240,
+     "correct": 240,
+     "accuracy": 1.0,
+     "outcomes": {
+      "good_accept": 174,
+      "bad_accept": 0,
+      "wrong_reject": 0,
+      "correct_reject": 66
+     },
+     "bad_accept_rate": 0.0,
+     "clean_controls": {
+      "n": 41,
+      "accepted_good": 41
+     },
+     "kept_fraction_mean": 0.9247,
+     "mpjpe_mm_median_good": 1.994e-13,
+     "tool_calls_mean": 19.5875,
+     "seconds_total": 43.688,
+     "per_kind": {
+      "short_gaps": {
+       "n": 22,
+       "correct": 22,
+       "bad_accept": 0
+      },
+      "spikes": {
+       "n": 24,
+       "correct": 24,
+       "bad_accept": 0
+      },
+      "quat_scale": {
+       "n": 24,
+       "correct": 24,
+       "bad_accept": 0
+      },
+      "sign_flips": {
+       "n": 30,
+       "correct": 30,
+       "bad_accept": 0
+      },
+      "wrong_unit": {
+       "n": 29,
+       "correct": 29,
+       "bad_accept": 0
+      },
+      "unit_unlabelled": {
+       "n": 22,
+       "correct": 22,
+       "bad_accept": 0
+      },
+      "time_shuffle": {
+       "n": 33,
+       "correct": 33,
+       "bad_accept": 0
+      },
+      "duplicate_frames": {
+       "n": 28,
+       "correct": 28,
+       "bad_accept": 0
+      },
+      "wrong_rate": {
+       "n": 25,
+       "correct": 25,
+       "bad_accept": 0
+      },
+      "lr_swap": {
+       "n": 29,
+       "correct": 29,
+       "bad_accept": 0
+      },
+      "renamed_joint": {
+       "n": 32,
+       "correct": 32,
+       "bad_accept": 0
+      },
+      "long_gap": {
+       "n": 26,
+       "correct": 26,
+       "bad_accept": 0
+      },
+      "splice": {
+       "n": 26,
+       "correct": 26,
+       "bad_accept": 0
+      },
+      "mostly_missing": {
+       "n": 19,
+       "correct": 19,
+       "bad_accept": 0
+      },
+      "mislabelled_subject": {
+       "n": 34,
+       "correct": 34,
+       "bad_accept": 0
+      }
+     },
+     "detection": {
+      "short_gaps": {
+       "n": 22,
+       "detected": 22
+      },
+      "spikes": {
+       "n": 24,
+       "detected": 23
+      },
+      "quat_scale": {
+       "n": 24,
+       "detected": 24
+      },
+      "wrong_unit": {
+       "n": 29,
+       "detected": 29
+      },
+      "unit_unlabelled": {
+       "n": 22,
+       "detected": 22
+      },
+      "time_shuffle": {
+       "n": 33,
+       "detected": 33
+      },
+      "duplicate_frames": {
+       "n": 28,
+       "detected": 28
+      },
+      "wrong_rate": {
+       "n": 25,
+       "detected": 25
+      },
+      "lr_swap": {
+       "n": 29,
+       "detected": 29
+      },
+      "renamed_joint": {
+       "n": 32,
+       "detected": 23
+      },
+      "long_gap": {
+       "n": 26,
+       "detected": 26
+      },
+      "splice": {
+       "n": 26,
+       "detected": 24
+      },
+      "mostly_missing": {
+       "n": 19,
+       "detected": 19
+      }
+     }
+    }
+   },
+   "paired": {
+    "team_vs_scripted": {
+     "diff": 0.3375,
+     "ci95": [
+      0.2792,
+      0.3958
+     ],
+     "p_a_better": 1.0
+    },
+    "team_vs_scripted_plus": {
+     "diff": 0.1333,
+     "ci95": [
+      0.0917,
+      0.1792
+     ],
+     "p_a_better": 1.0
+    },
+    "team_vs_team_no_memory": {
+     "diff": 0.1333,
+     "ci95": [
+      0.0917,
+      0.1792
+     ],
+     "p_a_better": 1.0
+    }
+   }
+  }
+ },
+ "tuning": {
+  "rule": "Decision rule for the IK settings, written before the dev runs it judges.\n\n1. most retargetable clips; 2. then the lowest rejected-frame fraction; 3. then the lowest\nmedian planted-foot drift; 4. then the highest dynamically feasible fraction.\n",
+  "chosen": "w5_raw",
+  "summary": {
+   "w5_s6": {
+    "clips": 8,
+    "retargetable": 8,
+    "rejection_rate": 0.0,
+    "rejected_frame_fraction": 0.0151,
+    "wrist_median_m": 0.0015,
+    "wrist_p95_m": 0.0049,
+    "foot_drift_median_m": 0.0116,
+    "foot_drift_p95_m": 0.1978,
+    "stance_phases": 71,
+    "penetration_frames": 38,
+    "penetration_max_m": 0.0371,
+    "limit_violation_max_rad": 0.0,
+    "feasible_fraction": 0.8128,
+    "torque_ok_fraction": 0.994,
+    "support_ok_fraction": 0.8136,
+    "seconds_per_frame": 0.0115
+   },
+   "w5_raw": {
+    "clips": 8,
+    "retargetable": 8,
+    "rejection_rate": 0.0,
+    "rejected_frame_fraction": 0.0135,
+    "wrist_median_m": 0.0012,
+    "wrist_p95_m": 0.0044,
+    "foot_drift_median_m": 0.0006368,
+    "foot_drift_p95_m": 0.2022,
+    "stance_phases": 71,
+    "penetration_frames": 34,
+    "penetration_max_m": 0.0422,
+    "limit_violation_max_rad": 0.0,
+    "feasible_fraction": 0.7905,
+    "torque_ok_fraction": 0.9825,
+    "support_ok_fraction": 0.7917,
+    "seconds_per_frame": 0.0113
+   },
+   "w20_s6": {
+    "clips": 8,
+    "retargetable": 8,
+    "rejection_rate": 0.0,
+    "rejected_frame_fraction": 0.0259,
+    "wrist_median_m": 0.0015,
+    "wrist_p95_m": 0.0054,
+    "foot_drift_median_m": 0.0116,
+    "foot_drift_p95_m": 0.1998,
+    "stance_phases": 71,
+    "penetration_frames": 65,
+    "penetration_max_m": 0.0577,
+    "limit_violation_max_rad": 0.0,
+    "feasible_fraction": 0.8112,
+    "torque_ok_fraction": 0.994,
+    "support_ok_fraction": 0.812,
+    "seconds_per_frame": 0.0149
+   },
+   "w20_raw": {
+    "clips": 8,
+    "retargetable": 8,
+    "rejection_rate": 0.0,
+    "rejected_frame_fraction": 0.0259,
+    "wrist_median_m": 0.0012,
+    "wrist_p95_m": 0.0048,
+    "foot_drift_median_m": 0.0007512,
+    "foot_drift_p95_m": 0.2049,
+    "stance_phases": 71,
+    "penetration_frames": 65,
+    "penetration_max_m": 0.0685,
+    "limit_violation_max_rad": 0.0,
+    "feasible_fraction": 0.7865,
+    "torque_ok_fraction": 0.9825,
+    "support_ok_fraction": 0.7877,
+    "seconds_per_frame": 0.0153
+   },
+   "w50_s6": {
+    "clips": 8,
+    "retargetable": 8,
+    "rejection_rate": 0.0,
+    "rejected_frame_fraction": 0.0207,
+    "wrist_median_m": 0.0015,
+    "wrist_p95_m": 0.0052,
+    "foot_drift_median_m": 0.0111,
+    "foot_drift_p95_m": 0.1993,
+    "stance_phases": 71,
+    "penetration_frames": 52,
+    "penetration_max_m": 0.0576,
+    "limit_violation_max_rad": 0.0,
+    "feasible_fraction": 0.8092,
+    "torque_ok_fraction": 0.994,
+    "support_ok_fraction": 0.81,
+    "seconds_per_frame": 0.0151
+   },
+   "w50_raw": {
+    "clips": 8,
+    "retargetable": 8,
+    "rejection_rate": 0.0,
+    "rejected_frame_fraction": 0.0183,
+    "wrist_median_m": 0.0012,
+    "wrist_p95_m": 0.0047,
+    "foot_drift_median_m": 0.0007157,
+    "foot_drift_p95_m": 0.2039,
+    "stance_phases": 71,
+    "penetration_frames": 46,
+    "penetration_max_m": 0.0565,
+    "limit_violation_max_rad": 0.0,
+    "feasible_fraction": 0.7865,
+    "torque_ok_fraction": 0.9817,
+    "support_ok_fraction": 0.7873,
+    "seconds_per_frame": 0.0152
+   },
+   "human_source": {
+    "foot_drift_median_m": 0.0291,
+    "stance_phases": 71
+   }
+  }
+ },
+ "retarget": {
+  "test": {
+   "naive": {
+    "clips": 16,
+    "retargetable": 1,
+    "rejection_rate": 0.9375,
+    "rejected_frame_fraction": 0.503,
+    "wrist_median_m": 0.0688,
+    "wrist_p95_m": 0.0913,
+    "foot_drift_median_m": 0.0347,
+    "foot_drift_p95_m": 0.1555,
+    "stance_phases": 132,
+    "penetration_frames": 1509,
+    "penetration_max_m": 0.1123,
+    "limit_violation_max_rad": 0.0,
+    "feasible_fraction": 0.5127,
+    "torque_ok_fraction": 0.9933,
+    "support_ok_fraction": 0.5127,
+    "seconds_per_frame": 0.0362
+   },
+   "ik": {
+    "clips": 16,
+    "retargetable": 14,
+    "rejection_rate": 0.125,
+    "rejected_frame_fraction": 0.0087,
+    "wrist_median_m": 0.0009345,
+    "wrist_p95_m": 0.0044,
+    "foot_drift_median_m": 0.0007254,
+    "foot_drift_p95_m": 0.0507,
+    "stance_phases": 132,
+    "penetration_frames": 26,
+    "penetration_max_m": 0.0432,
+    "limit_violation_max_rad": 0.0,
+    "feasible_fraction": 0.7347,
+    "torque_ok_fraction": 0.9807,
+    "support_ok_fraction": 0.7353,
+    "seconds_per_frame": 0.0147
+   },
+   "ik_smoothed": {
+    "clips": 16,
+    "retargetable": 13,
+    "rejection_rate": 0.1875,
+    "rejected_frame_fraction": 0.0133,
+    "wrist_median_m": 0.0012,
+    "wrist_p95_m": 0.0046,
+    "foot_drift_median_m": 0.0131,
+    "foot_drift_p95_m": 0.0591,
+    "stance_phases": 132,
+    "penetration_frames": 40,
+    "penetration_max_m": 0.0564,
+    "limit_violation_max_rad": 0.0,
+    "feasible_fraction": 0.7567,
+    "torque_ok_fraction": 0.991,
+    "support_ok_fraction": 0.7573,
+    "seconds_per_frame": 0.0145
+   },
+   "ik_no_stance_lock": {
+    "clips": 16,
+    "retargetable": 14,
+    "rejection_rate": 0.125,
+    "rejected_frame_fraction": 0.0127,
+    "wrist_median_m": 0.0009448,
+    "wrist_p95_m": 0.0045,
+    "foot_drift_median_m": 0.0321,
+    "foot_drift_p95_m": 0.0878,
+    "stance_phases": 132,
+    "penetration_frames": 38,
+    "penetration_max_m": 0.0572,
+    "limit_violation_max_rad": 0.0,
+    "feasible_fraction": 0.648,
+    "torque_ok_fraction": 0.982,
+    "support_ok_fraction": 0.648,
+    "seconds_per_frame": 0.0139
+   },
+   "ik_no_collision": {
+    "clips": 16,
+    "retargetable": 11,
+    "rejection_rate": 0.3125,
+    "rejected_frame_fraction": 0.0537,
+    "wrist_median_m": 0.0008793,
+    "wrist_p95_m": 0.0043,
+    "foot_drift_median_m": 0.0004784,
+    "foot_drift_p95_m": 0.0507,
+    "stance_phases": 132,
+    "penetration_frames": 161,
+    "penetration_max_m": 0.0812,
+    "limit_violation_max_rad": 0.0,
+    "feasible_fraction": 0.7323,
+    "torque_ok_fraction": 0.974,
+    "support_ok_fraction": 0.7393,
+    "seconds_per_frame": 0.0058
+   },
+   "human_source": {
+    "foot_drift_median_m": 0.0321,
+    "stance_phases": 132
+   }
+  },
+  "paired": {
+   "drift_ik_minus_naive_m": {
+    "clips": 16,
+    "mean": -0.0459,
+    "ci95": [
+     -0.0743,
+     -0.0199
+    ],
+    "ik_lower_in_clips": 12
+   }
+  },
+  "train": {
+   "naive": {
+    "clips": 17,
+    "retargetable": 2,
+    "rejection_rate": 0.8824,
+    "rejected_frame_fraction": 0.4003,
+    "wrist_median_m": 0.0454,
+    "wrist_p95_m": 0.0633,
+    "foot_drift_median_m": 0.0157,
+    "foot_drift_p95_m": 0.0529,
+    "stance_phases": 99,
+    "penetration_frames": 1122,
+    "penetration_max_m": 0.099,
+    "limit_violation_max_rad": 0.0,
+    "feasible_fraction": 0.635,
+    "torque_ok_fraction": 0.9974,
+    "support_ok_fraction": 0.635,
+    "seconds_per_frame": 0.0352
+   },
+   "ik": {
+    "clips": 17,
+    "retargetable": 17,
+    "rejection_rate": 0.0,
+    "rejected_frame_fraction": 0.0096,
+    "wrist_median_m": 0.0018,
+    "wrist_p95_m": 0.0058,
+    "foot_drift_median_m": 0.0006562,
+    "foot_drift_p95_m": 0.0086,
+    "stance_phases": 99,
+    "penetration_frames": 29,
+    "penetration_max_m": 0.0415,
+    "limit_violation_max_rad": 0.0,
+    "feasible_fraction": 0.7507,
+    "torque_ok_fraction": 0.9736,
+    "support_ok_fraction": 0.7517,
+    "seconds_per_frame": 0.0135
+   },
+   "human_source": {
+    "foot_drift_median_m": 0.0262,
+    "stance_phases": 99
+   }
+  },
+  "dev": {
+   "naive": {
+    "clips": 8,
+    "retargetable": 1,
+    "rejection_rate": 0.875,
+    "rejected_frame_fraction": 0.2473,
+    "wrist_median_m": 0.062,
+    "wrist_p95_m": 0.0796,
+    "foot_drift_median_m": 0.036,
+    "foot_drift_p95_m": 0.0755,
+    "stance_phases": 71,
+    "penetration_frames": 621,
+    "penetration_max_m": 0.0899,
+    "limit_violation_max_rad": 0.0,
+    "feasible_fraction": 0.6699,
+    "torque_ok_fraction": 0.9988,
+    "support_ok_fraction": 0.6699,
+    "seconds_per_frame": 0.0352
+   },
+   "ik": {
+    "clips": 8,
+    "retargetable": 8,
+    "rejection_rate": 0.0,
+    "rejected_frame_fraction": 0.0135,
+    "wrist_median_m": 0.0012,
+    "wrist_p95_m": 0.0044,
+    "foot_drift_median_m": 0.0006368,
+    "foot_drift_p95_m": 0.2022,
+    "stance_phases": 71,
+    "penetration_frames": 34,
+    "penetration_max_m": 0.0422,
+    "limit_violation_max_rad": 0.0,
+    "feasible_fraction": 0.7905,
+    "torque_ok_fraction": 0.9825,
+    "support_ok_fraction": 0.7917,
+    "seconds_per_frame": 0.0121
+   },
+   "human_source": {
+    "foot_drift_median_m": 0.0291,
+    "stance_phases": 71
+   }
+  }
+ },
+ "retarget_first_test_run": {
+  "naive": {
+   "clips": 16,
+   "retargetable": 1,
+   "rejection_rate": 0.9375,
+   "rejected_frame_fraction": 0.503,
+   "wrist_median_m": 0.0688,
+   "wrist_p95_m": 0.0913,
+   "foot_drift_median_m": 0.0347,
+   "foot_drift_p95_m": 0.1555,
+   "stance_phases": 132,
+   "penetration_frames": 1509,
+   "penetration_max_m": 0.1123,
+   "limit_violation_max_rad": 0.0,
+   "feasible_fraction": 0.5127,
+   "torque_ok_fraction": 0.9933,
+   "support_ok_fraction": 0.5127,
+   "seconds_per_frame": 0.0337
+  },
+  "ik": {
+   "clips": 16,
+   "retargetable": 13,
+   "rejection_rate": 0.1875,
+   "rejected_frame_fraction": 0.0133,
+   "wrist_median_m": 0.0012,
+   "wrist_p95_m": 0.0046,
+   "foot_drift_median_m": 0.0131,
+   "foot_drift_p95_m": 0.0591,
+   "stance_phases": 132,
+   "penetration_frames": 40,
+   "penetration_max_m": 0.0564,
+   "limit_violation_max_rad": 0.0,
+   "feasible_fraction": 0.7567,
+   "torque_ok_fraction": 0.991,
+   "support_ok_fraction": 0.7573,
+   "seconds_per_frame": 0.0136
+  },
+  "ik_no_smoothing": {
+   "clips": 16,
+   "retargetable": 14,
+   "rejection_rate": 0.125,
+   "rejected_frame_fraction": 0.0087,
+   "wrist_median_m": 0.0009345,
+   "wrist_p95_m": 0.0044,
+   "foot_drift_median_m": 0.0007254,
+   "foot_drift_p95_m": 0.0507,
+   "stance_phases": 132,
+   "penetration_frames": 26,
+   "penetration_max_m": 0.0432,
+   "limit_violation_max_rad": 0.0,
+   "feasible_fraction": 0.7347,
+   "torque_ok_fraction": 0.9807,
+   "support_ok_fraction": 0.7353,
+   "seconds_per_frame": 0.0143
+  },
+  "ik_no_stance_lock": {
+   "clips": 16,
+   "retargetable": 12,
+   "rejection_rate": 0.25,
+   "rejected_frame_fraction": 0.018,
+   "wrist_median_m": 0.0012,
+   "wrist_p95_m": 0.0047,
+   "foot_drift_median_m": 0.0361,
+   "foot_drift_p95_m": 0.0873,
+   "stance_phases": 132,
+   "penetration_frames": 54,
+   "penetration_max_m": 0.0562,
+   "limit_violation_max_rad": 0.0,
+   "feasible_fraction": 0.6613,
+   "torque_ok_fraction": 0.99,
+   "support_ok_fraction": 0.662,
+   "seconds_per_frame": 0.0135
+  },
+  "ik_no_collision": {
+   "clips": 16,
+   "retargetable": 11,
+   "rejection_rate": 0.3125,
+   "rejected_frame_fraction": 0.053,
+   "wrist_median_m": 0.0012,
+   "wrist_p95_m": 0.0044,
+   "foot_drift_median_m": 0.0129,
+   "foot_drift_p95_m": 0.0591,
+   "stance_phases": 132,
+   "penetration_frames": 159,
+   "penetration_max_m": 0.0884,
+   "limit_violation_max_rad": 0.0,
+   "feasible_fraction": 0.749,
+   "torque_ok_fraction": 0.9843,
+   "support_ok_fraction": 0.7563,
+   "seconds_per_frame": 0.0056
+  },
+  "human_source": {
+   "foot_drift_median_m": 0.0321,
+   "stance_phases": 132
+  }
+ },
+ "augment": {
+  "before": {
+   "train": {
+    "clips": 17,
+    "augmented": 0,
+    "performers": 4
+   },
+   "test": {
+    "clips": 16,
+    "augmented": 0,
+    "performers": 3
+   },
+   "dev": {
+    "clips": 8,
+    "augmented": 0,
+    "performers": 2
+   }
+  },
+  "after": {
+   "train": {
+    "clips": 17,
+    "augmented": 51,
+    "performers": 4
+   },
+   "test": {
+    "clips": 16,
+    "augmented": 48,
+    "performers": 3
+   },
+   "dev": {
+    "clips": 8,
+    "augmented": 24,
+    "performers": 2
+   }
+  },
+  "planted_leak": "caught"
+ },
+ "synthetic": {
+  "clips": 36,
+  "validator_clean": 36,
+  "accepted": {
+   "scripted": 36,
+   "scripted_plus": 36,
+   "team": 36
+  },
+  "retarget": {
+   "stand": {
+    "wrist_median_m": 0.0127,
+    "retargetable": true
+   },
+   "walk": {
+    "wrist_median_m": 0.0058,
+    "retargetable": true
+   },
+   "reach": {
+    "wrist_median_m": 0.0072,
+    "retargetable": true
+   },
+   "squat_pick": {
+    "wrist_median_m": 0.0015,
+    "retargetable": true
+   },
+   "wave": {
+    "wrist_median_m": 0.0123,
+    "retargetable": true
+   },
+   "turn": {
+    "wrist_median_m": 0.0129,
+    "retargetable": true
+   }
+  }
+ },
+ "gates": {
+  "wrist_error": {
+   "rule": "median wrist position error <= 5 cm on retargetable held-out clips, with p95 and rejection rate",
+   "median_m": 0.0009345,
+   "p95_m": 0.0044,
+   "retargetable_clips": "14/16",
+   "clip_rejection_rate": 0.125,
+   "frame_rejection_rate": 0.0087,
+   "status": "met",
+   "naive_median_m": 0.0688
+  },
+  "foot_drift": {
+   "rule": "less planted-foot drift than naive joint mapping",
+   "ik_median_m": 0.0007254,
+   "naive_median_m": 0.0347,
+   "paired_clip_mean_diff_m": -0.0459,
+   "paired_ci95_m": [
+    -0.0743,
+    -0.0199
+   ],
+   "ik_lower_in_clips": "12/16",
+   "status": "met"
+  },
+  "not_yet_run": [
+   "nominal full-task success >= 70% (steps 7-9)",
+   "imitation >= 20% fewer RL steps than PPO-only (step 8)",
+   ">= 50% success under unseen mass, friction and pose (step 9)",
+   "runtime p99 under budget with stop transitions verified (step 10)"
+  ]
+ }
+}

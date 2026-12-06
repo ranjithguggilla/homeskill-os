@@ -1,0 +1,651 @@
+{
+  "split": "dev",
+  "seed": 7000000,
+  "variants": 120,
+  "clips": 8,
+  "arms": {
+    "scripted": {
+      "arm": "scripted",
+      "n": 120,
+      "correct": 76,
+      "accuracy": 0.6333333333333333,
+      "outcomes": {
+        "good_accept": 60,
+        "bad_accept": 10,
+        "wrong_reject": 34,
+        "correct_reject": 16
+      },
+      "bad_accept_rate": 0.08333333333333333,
+      "clean_controls": {
+        "n": 22,
+        "accepted_good": 22
+      },
+      "kept_fraction_mean": 0.9365445560104746,
+      "mpjpe_mm_median_good": 0.0,
+      "tool_calls_mean": 11.291666666666666,
+      "seconds_total": 7.885627425001758,
+      "detection": {
+        "short_gaps": {
+          "n": 14,
+          "detected": 9
+        },
+        "spikes": {
+          "n": 14,
+          "detected": 11
+        },
+        "quat_scale": {
+          "n": 14,
+          "detected": 14
+        },
+        "wrong_unit": {
+          "n": 11,
+          "detected": 11
+        },
+        "unit_unlabelled": {
+          "n": 13,
+          "detected": 13
+        },
+        "time_shuffle": {
+          "n": 18,
+          "detected": 18
+        },
+        "duplicate_frames": {
+          "n": 13,
+          "detected": 13
+        },
+        "wrong_rate": {
+          "n": 12,
+          "detected": 12
+        },
+        "lr_swap": {
+          "n": 6,
+          "detected": 6
+        },
+        "renamed_joint": {
+          "n": 20,
+          "detected": 13
+        },
+        "long_gap": {
+          "n": 10,
+          "detected": 3
+        },
+        "splice": {
+          "n": 14,
+          "detected": 8
+        },
+        "mostly_missing": {
+          "n": 11,
+          "detected": 8
+        }
+      },
+      "per_kind": {
+        "short_gaps": {
+          "n": 14,
+          "correct": 7,
+          "bad_accept": 2
+        },
+        "spikes": {
+          "n": 14,
+          "correct": 9,
+          "bad_accept": 2
+        },
+        "quat_scale": {
+          "n": 14,
+          "correct": 9,
+          "bad_accept": 1
+        },
+        "sign_flips": {
+          "n": 6,
+          "correct": 4,
+          "bad_accept": 0
+        },
+        "wrong_unit": {
+          "n": 11,
+          "correct": 1,
+          "bad_accept": 0
+        },
+        "unit_unlabelled": {
+          "n": 13,
+          "correct": 4,
+          "bad_accept": 0
+        },
+        "time_shuffle": {
+          "n": 18,
+          "correct": 12,
+          "bad_accept": 2
+        },
+        "duplicate_frames": {
+          "n": 13,
+          "correct": 10,
+          "bad_accept": 1
+        },
+        "wrong_rate": {
+          "n": 12,
+          "correct": 10,
+          "bad_accept": 0
+        },
+        "lr_swap": {
+          "n": 6,
+          "correct": 0,
+          "bad_accept": 0
+        },
+        "renamed_joint": {
+          "n": 20,
+          "correct": 5,
+          "bad_accept": 0
+        },
+        "long_gap": {
+          "n": 10,
+          "correct": 4,
+          "bad_accept": 0
+        },
+        "splice": {
+          "n": 14,
+          "correct": 10,
+          "bad_accept": 1
+        },
+        "mostly_missing": {
+          "n": 11,
+          "correct": 11,
+          "bad_accept": 0
+        },
+        "mislabelled_subject": {
+          "n": 16,
+          "correct": 6,
+          "bad_accept": 10
+        }
+      }
+    },
+    "scripted_plus": {
+      "arm": "scripted_plus",
+      "n": 120,
+      "correct": 104,
+      "accuracy": 0.8666666666666667,
+      "outcomes": {
+        "good_accept": 93,
+        "bad_accept": 15,
+        "wrong_reject": 1,
+        "correct_reject": 11
+      },
+      "bad_accept_rate": 0.125,
+      "clean_controls": {
+        "n": 22,
+        "accepted_good": 22
+      },
+      "kept_fraction_mean": 0.9148543356374111,
+      "mpjpe_mm_median_good": 0.0,
+      "tool_calls_mean": 14.366666666666667,
+      "seconds_total": 18.02610883299826,
+      "detection": {
+        "short_gaps": {
+          "n": 14,
+          "detected": 14
+        },
+        "spikes": {
+          "n": 14,
+          "detected": 6
+        },
+        "quat_scale": {
+          "n": 14,
+          "detected": 14
+        },
+        "wrong_unit": {
+          "n": 11,
+          "detected": 11
+        },
+        "unit_unlabelled": {
+          "n": 13,
+          "detected": 13
+        },
+        "time_shuffle": {
+          "n": 18,
+          "detected": 18
+        },
+        "duplicate_frames": {
+          "n": 13,
+          "detected": 13
+        },
+        "wrong_rate": {
+          "n": 12,
+          "detected": 12
+        },
+        "lr_swap": {
+          "n": 6,
+          "detected": 6
+        },
+        "renamed_joint": {
+          "n": 20,
+          "detected": 16
+        },
+        "long_gap": {
+          "n": 10,
+          "detected": 10
+        },
+        "splice": {
+          "n": 14,
+          "detected": 10
+        },
+        "mostly_missing": {
+          "n": 11,
+          "detected": 11
+        }
+      },
+      "per_kind": {
+        "short_gaps": {
+          "n": 14,
+          "correct": 12,
+          "bad_accept": 2
+        },
+        "spikes": {
+          "n": 14,
+          "correct": 12,
+          "bad_accept": 2
+        },
+        "quat_scale": {
+          "n": 14,
+          "correct": 13,
+          "bad_accept": 1
+        },
+        "sign_flips": {
+          "n": 6,
+          "correct": 6,
+          "bad_accept": 0
+        },
+        "wrong_unit": {
+          "n": 11,
+          "correct": 10,
+          "bad_accept": 0
+        },
+        "unit_unlabelled": {
+          "n": 13,
+          "correct": 11,
+          "bad_accept": 2
+        },
+        "time_shuffle": {
+          "n": 18,
+          "correct": 16,
+          "bad_accept": 2
+        },
+        "duplicate_frames": {
+          "n": 13,
+          "correct": 11,
+          "bad_accept": 2
+        },
+        "wrong_rate": {
+          "n": 12,
+          "correct": 12,
+          "bad_accept": 0
+        },
+        "lr_swap": {
+          "n": 6,
+          "correct": 6,
+          "bad_accept": 0
+        },
+        "renamed_joint": {
+          "n": 20,
+          "correct": 16,
+          "bad_accept": 3
+        },
+        "long_gap": {
+          "n": 10,
+          "correct": 9,
+          "bad_accept": 1
+        },
+        "splice": {
+          "n": 14,
+          "correct": 12,
+          "bad_accept": 2
+        },
+        "mostly_missing": {
+          "n": 11,
+          "correct": 11,
+          "bad_accept": 0
+        },
+        "mislabelled_subject": {
+          "n": 16,
+          "correct": 1,
+          "bad_accept": 15
+        }
+      }
+    },
+    "team_no_memory": {
+      "arm": "team_no_memory",
+      "n": 120,
+      "correct": 105,
+      "accuracy": 0.875,
+      "outcomes": {
+        "good_accept": 94,
+        "bad_accept": 15,
+        "wrong_reject": 0,
+        "correct_reject": 11
+      },
+      "bad_accept_rate": 0.125,
+      "clean_controls": {
+        "n": 22,
+        "accepted_good": 22
+      },
+      "kept_fraction_mean": 0.9157601405774387,
+      "mpjpe_mm_median_good": 1.8668797834678397e-13,
+      "tool_calls_mean": 18.058333333333334,
+      "seconds_total": 34.01450738000062,
+      "detection": {
+        "short_gaps": {
+          "n": 14,
+          "detected": 14
+        },
+        "spikes": {
+          "n": 14,
+          "detected": 14
+        },
+        "quat_scale": {
+          "n": 14,
+          "detected": 14
+        },
+        "wrong_unit": {
+          "n": 11,
+          "detected": 11
+        },
+        "unit_unlabelled": {
+          "n": 13,
+          "detected": 13
+        },
+        "time_shuffle": {
+          "n": 18,
+          "detected": 18
+        },
+        "duplicate_frames": {
+          "n": 13,
+          "detected": 13
+        },
+        "wrong_rate": {
+          "n": 12,
+          "detected": 12
+        },
+        "lr_swap": {
+          "n": 6,
+          "detected": 6
+        },
+        "renamed_joint": {
+          "n": 20,
+          "detected": 16
+        },
+        "long_gap": {
+          "n": 10,
+          "detected": 10
+        },
+        "splice": {
+          "n": 14,
+          "detected": 12
+        },
+        "mostly_missing": {
+          "n": 11,
+          "detected": 11
+        }
+      },
+      "per_kind": {
+        "short_gaps": {
+          "n": 14,
+          "correct": 12,
+          "bad_accept": 2
+        },
+        "spikes": {
+          "n": 14,
+          "correct": 12,
+          "bad_accept": 2
+        },
+        "quat_scale": {
+          "n": 14,
+          "correct": 13,
+          "bad_accept": 1
+        },
+        "sign_flips": {
+          "n": 6,
+          "correct": 6,
+          "bad_accept": 0
+        },
+        "wrong_unit": {
+          "n": 11,
+          "correct": 11,
+          "bad_accept": 0
+        },
+        "unit_unlabelled": {
+          "n": 13,
+          "correct": 11,
+          "bad_accept": 2
+        },
+        "time_shuffle": {
+          "n": 18,
+          "correct": 16,
+          "bad_accept": 2
+        },
+        "duplicate_frames": {
+          "n": 13,
+          "correct": 11,
+          "bad_accept": 2
+        },
+        "wrong_rate": {
+          "n": 12,
+          "correct": 12,
+          "bad_accept": 0
+        },
+        "lr_swap": {
+          "n": 6,
+          "correct": 6,
+          "bad_accept": 0
+        },
+        "renamed_joint": {
+          "n": 20,
+          "correct": 17,
+          "bad_accept": 3
+        },
+        "long_gap": {
+          "n": 10,
+          "correct": 9,
+          "bad_accept": 1
+        },
+        "splice": {
+          "n": 14,
+          "correct": 12,
+          "bad_accept": 2
+        },
+        "mostly_missing": {
+          "n": 11,
+          "correct": 11,
+          "bad_accept": 0
+        },
+        "mislabelled_subject": {
+          "n": 16,
+          "correct": 1,
+          "bad_accept": 15
+        }
+      }
+    },
+    "team": {
+      "arm": "team",
+      "n": 120,
+      "correct": 120,
+      "accuracy": 1.0,
+      "outcomes": {
+        "good_accept": 94,
+        "bad_accept": 0,
+        "wrong_reject": 0,
+        "correct_reject": 26
+      },
+      "bad_accept_rate": 0.0,
+      "clean_controls": {
+        "n": 22,
+        "accepted_good": 22
+      },
+      "kept_fraction_mean": 0.9157601405774387,
+      "mpjpe_mm_median_good": 1.8668797834678397e-13,
+      "tool_calls_mean": 19.95,
+      "seconds_total": 33.84051607000106,
+      "detection": {
+        "short_gaps": {
+          "n": 14,
+          "detected": 14
+        },
+        "spikes": {
+          "n": 14,
+          "detected": 14
+        },
+        "quat_scale": {
+          "n": 14,
+          "detected": 14
+        },
+        "wrong_unit": {
+          "n": 11,
+          "detected": 11
+        },
+        "unit_unlabelled": {
+          "n": 13,
+          "detected": 13
+        },
+        "time_shuffle": {
+          "n": 18,
+          "detected": 18
+        },
+        "duplicate_frames": {
+          "n": 13,
+          "detected": 13
+        },
+        "wrong_rate": {
+          "n": 12,
+          "detected": 12
+        },
+        "lr_swap": {
+          "n": 6,
+          "detected": 6
+        },
+        "renamed_joint": {
+          "n": 20,
+          "detected": 16
+        },
+        "long_gap": {
+          "n": 10,
+          "detected": 10
+        },
+        "splice": {
+          "n": 14,
+          "detected": 12
+        },
+        "mostly_missing": {
+          "n": 11,
+          "detected": 11
+        }
+      },
+      "per_kind": {
+        "short_gaps": {
+          "n": 14,
+          "correct": 14,
+          "bad_accept": 0
+        },
+        "spikes": {
+          "n": 14,
+          "correct": 14,
+          "bad_accept": 0
+        },
+        "quat_scale": {
+          "n": 14,
+          "correct": 14,
+          "bad_accept": 0
+        },
+        "sign_flips": {
+          "n": 6,
+          "correct": 6,
+          "bad_accept": 0
+        },
+        "wrong_unit": {
+          "n": 11,
+          "correct": 11,
+          "bad_accept": 0
+        },
+        "unit_unlabelled": {
+          "n": 13,
+          "correct": 13,
+          "bad_accept": 0
+        },
+        "time_shuffle": {
+          "n": 18,
+          "correct": 18,
+          "bad_accept": 0
+        },
+        "duplicate_frames": {
+          "n": 13,
+          "correct": 13,
+          "bad_accept": 0
+        },
+        "wrong_rate": {
+          "n": 12,
+          "correct": 12,
+          "bad_accept": 0
+        },
+        "lr_swap": {
+          "n": 6,
+          "correct": 6,
+          "bad_accept": 0
+        },
+        "renamed_joint": {
+          "n": 20,
+          "correct": 20,
+          "bad_accept": 0
+        },
+        "long_gap": {
+          "n": 10,
+          "correct": 10,
+          "bad_accept": 0
+        },
+        "splice": {
+          "n": 14,
+          "correct": 14,
+          "bad_accept": 0
+        },
+        "mostly_missing": {
+          "n": 11,
+          "correct": 11,
+          "bad_accept": 0
+        },
+        "mislabelled_subject": {
+          "n": 16,
+          "correct": 16,
+          "bad_accept": 0
+        }
+      }
+    }
+  },
+  "expected": {
+    "accept": 94,
+    "reject": 26,
+    "clean_controls": 22
+  },
+  "reports": {
+    "rejected_frame_rows": 31328,
+    "rejected_clips": 26
+  },
+  "paired": {
+    "team_vs_scripted": {
+      "diff": 0.3666666666666667,
+      "ci95": [
+        0.2833333333333333,
+        0.44999999999999996
+      ],
+      "p_a_better": 1.0
+    },
+    "team_vs_scripted_plus": {
+      "diff": 0.1333333333333333,
+      "ci95": [
+        0.07499999999999996,
+        0.19999999999999996
+      ],
+      "p_a_better": 1.0
+    },
+    "team_vs_team_no_memory": {
+      "diff": 0.125,
+      "ci95": [
+        0.06666666666666665,
+        0.19166666666666665
+      ],
+      "p_a_better": 1.0
+    }
+  }
+}

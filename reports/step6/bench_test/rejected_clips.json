@@ -1,0 +1,332 @@
+{
+  "cmu-69_72~v12": {
+    "decision": "reject",
+    "reason": "bones differ from cmu08's usual body by a median 6.0% (provenance doubt)",
+    "kinds": "mislabelled_subject+lr_swap+duplicate_frames"
+  },
+  "cmu-69_73~v13": {
+    "decision": "reject",
+    "reason": "only 1.15 s usable",
+    "kinds": "mostly_missing+time_shuffle"
+  },
+  "cmu-69_74~v14": {
+    "decision": "reject",
+    "reason": "bones differ from cmu08's usual body by a median 6.0% (provenance doubt)",
+    "kinds": "mislabelled_subject+long_gap+wrong_unit"
+  },
+  "cmu-69_75~v15": {
+    "decision": "reject",
+    "reason": "bones differ from cmu26's usual body by a median 6.5% (provenance doubt)",
+    "kinds": "mislabelled_subject+wrong_unit"
+  },
+  "cmu-08_01~v16": {
+    "decision": "reject",
+    "reason": "only 0.95 s usable",
+    "kinds": "long_gap+renamed_joint+duplicate_frames"
+  },
+  "cmu-08_02~v17": {
+    "decision": "reject",
+    "reason": "only 1.47 s usable",
+    "kinds": "splice+duplicate_frames+time_shuffle"
+  },
+  "cmu-08_04~v19": {
+    "decision": "reject",
+    "reason": "only 1.93 s usable",
+    "kinds": "long_gap+sign_flips+renamed_joint"
+  },
+  "cmu-08_05~v20": {
+    "decision": "reject",
+    "reason": "only 1.07 s usable",
+    "kinds": "long_gap+short_gaps+time_shuffle"
+  },
+  "cmu-69_74~v30": {
+    "decision": "reject",
+    "reason": "bones differ from cmu26's usual body by a median 6.5% (provenance doubt)",
+    "kinds": "mislabelled_subject+duplicate_frames"
+  },
+  "cmu-08_01~v32": {
+    "decision": "reject",
+    "reason": "bones differ from cmu26's usual body by a median 7.3% (provenance doubt)",
+    "kinds": "sign_flips+mislabelled_subject"
+  },
+  "cmu-08_02~v33": {
+    "decision": "reject",
+    "reason": "only 1.04 s usable",
+    "kinds": "long_gap+short_gaps+time_shuffle"
+  },
+  "cmu-08_03~v34": {
+    "decision": "reject",
+    "reason": "unresolved: ['joint_mapping', 'missing']",
+    "kinds": "mostly_missing+renamed_joint+lr_swap"
+  },
+  "cmu-08_04~v35": {
+    "decision": "reject",
+    "reason": "bones differ from cmu26's usual body by a median 7.3% (provenance doubt)",
+    "kinds": "mislabelled_subject"
+  },
+  "cmu-26_09~v37": {
+    "decision": "reject",
+    "reason": "bones differ from cmu08's usual body by a median 7.6% (provenance doubt)",
+    "kinds": "mislabelled_subject+wrong_rate"
+  },
+  "cmu-08_03~v50": {
+    "decision": "reject",
+    "reason": "only 1.37 s usable",
+    "kinds": "long_gap"
+  },
+  "cmu-26_09~v53": {
+    "decision": "reject",
+    "reason": "only 0.77 s usable",
+    "kinds": "mostly_missing+wrong_unit"
+  },
+  "cmu-26_11~v55": {
+    "decision": "reject",
+    "reason": "bones differ from cmu69's usual body by a median 6.4% (provenance doubt)",
+    "kinds": "mislabelled_subject+wrong_rate"
+  },
+  "cmu-69_68~v56": {
+    "decision": "reject",
+    "reason": "bones differ from cmu08's usual body by a median 6.0% (provenance doubt)",
+    "kinds": "quat_scale+mislabelled_subject+duplicate_frames"
+  },
+  "cmu-69_69~v57": {
+    "decision": "reject",
+    "reason": "only 0.73 s usable",
+    "kinds": "short_gaps+long_gap+mostly_missing"
+  },
+  "cmu-69_75~v63": {
+    "decision": "reject",
+    "reason": "only 1.11 s usable",
+    "kinds": "mostly_missing"
+  },
+  "cmu-08_02~v65": {
+    "decision": "reject",
+    "reason": "only 0.84 s usable",
+    "kinds": "long_gap"
+  },
+  "cmu-08_03~v66": {
+    "decision": "reject",
+    "reason": "bones differ from cmu69's usual body by a median 6.0% (provenance doubt)",
+    "kinds": "mislabelled_subject+short_gaps"
+  },
+  "cmu-08_05~v68": {
+    "decision": "reject",
+    "reason": "bones differ from cmu26's usual body by a median 7.3% (provenance doubt)",
+    "kinds": "mislabelled_subject+lr_swap"
+  },
+  "cmu-26_09~v69": {
+    "decision": "reject",
+    "reason": "bones differ from cmu08's usual body by a median 7.6% (provenance doubt)",
+    "kinds": "mislabelled_subject"
+  },
+  "cmu-26_11~v71": {
+    "decision": "reject",
+    "reason": "only 0.40 s usable",
+    "kinds": "mostly_missing+short_gaps"
+  },
+  "cmu-69_71~v75": {
+    "decision": "reject",
+    "reason": "bones differ from cmu26's usual body by a median 6.5% (provenance doubt)",
+    "kinds": "mislabelled_subject+short_gaps+sign_flips"
+  },
+  "cmu-69_73~v77": {
+    "decision": "reject",
+    "reason": "bones differ from cmu08's usual body by a median 6.0% (provenance doubt)",
+    "kinds": "mislabelled_subject+wrong_unit"
+  },
+  "cmu-69_75~v79": {
+    "decision": "reject",
+    "reason": "bones differ from cmu26's usual body by a median 6.5% (provenance doubt)",
+    "kinds": "mislabelled_subject+spikes+unit_unlabelled"
+  },
+  "cmu-08_02~v81": {
+    "decision": "reject",
+    "reason": "only 1.02 s usable",
+    "kinds": "spikes+long_gap"
+  },
+  "cmu-08_03~v82": {
+    "decision": "reject",
+    "reason": "only 0.66 s usable",
+    "kinds": "mostly_missing+quat_scale+wrong_rate"
+  },
+  "cmu-08_04~v99": {
+    "decision": "reject",
+    "reason": "bones differ from cmu69's usual body by a median 6.0% (provenance doubt)",
+    "kinds": "sign_flips+mislabelled_subject"
+  },
+  "cmu-26_09~v101": {
+    "decision": "reject",
+    "reason": "bones differ from cmu69's usual body by a median 6.4% (provenance doubt)",
+    "kinds": "spikes+splice+mislabelled_subject"
+  },
+  "cmu-69_68~v104": {
+    "decision": "reject",
+    "reason": "bones differ from cmu08's usual body by a median 6.0% (provenance doubt)",
+    "kinds": "mislabelled_subject+time_shuffle+duplicate_frames"
+  },
+  "cmu-69_71~v107": {
+    "decision": "reject",
+    "reason": "only 1.07 s usable",
+    "kinds": "mostly_missing+long_gap+sign_flips"
+  },
+  "cmu-08_03~v114": {
+    "decision": "reject",
+    "reason": "bones differ from cmu26's usual body by a median 7.3% (provenance doubt)",
+    "kinds": "mislabelled_subject+lr_swap+time_shuffle"
+  },
+  "cmu-08_05~v116": {
+    "decision": "reject",
+    "reason": "only 1.50 s usable",
+    "kinds": "splice+short_gaps+wrong_unit"
+  },
+  "cmu-69_70~v122": {
+    "decision": "reject",
+    "reason": "bones differ from cmu26's usual body by a median 6.5% (provenance doubt)",
+    "kinds": "mislabelled_subject"
+  },
+  "cmu-69_71~v123": {
+    "decision": "reject",
+    "reason": "only 1.19 s usable",
+    "kinds": "long_gap+quat_scale+mostly_missing"
+  },
+  "cmu-69_74~v126": {
+    "decision": "reject",
+    "reason": "bones differ from cmu08's usual body by a median 6.0% (provenance doubt)",
+    "kinds": "mislabelled_subject+wrong_rate"
+  },
+  "cmu-26_09~v133": {
+    "decision": "reject",
+    "reason": "bones differ from cmu69's usual body by a median 6.4% (provenance doubt)",
+    "kinds": "mislabelled_subject+long_gap"
+  },
+  "cmu-69_72~v140": {
+    "decision": "reject",
+    "reason": "bones differ from cmu26's usual body by a median 5.8% (provenance doubt)",
+    "kinds": "mislabelled_subject+short_gaps+renamed_joint"
+  },
+  "cmu-26_11~v151": {
+    "decision": "reject",
+    "reason": "bones differ from cmu08's usual body by a median 7.6% (provenance doubt)",
+    "kinds": "mislabelled_subject+lr_swap"
+  },
+  "cmu-69_70~v154": {
+    "decision": "reject",
+    "reason": "only 1.27 s usable",
+    "kinds": "quat_scale+mostly_missing+renamed_joint"
+  },
+  "cmu-69_72~v156": {
+    "decision": "reject",
+    "reason": "only 1.40 s usable",
+    "kinds": "mostly_missing+duplicate_frames"
+  },
+  "cmu-08_02~v161": {
+    "decision": "reject",
+    "reason": "only 1.42 s usable",
+    "kinds": "splice+lr_swap+wrong_unit"
+  },
+  "cmu-69_68~v168": {
+    "decision": "reject",
+    "reason": "bones differ from cmu26's usual body by a median 6.5% (provenance doubt)",
+    "kinds": "mislabelled_subject+unit_unlabelled+time_shuffle"
+  },
+  "cmu-69_70~v170": {
+    "decision": "reject",
+    "reason": "bones differ from cmu08's usual body by a median 6.0% (provenance doubt)",
+    "kinds": "mislabelled_subject+time_shuffle"
+  },
+  "cmu-69_73~v173": {
+    "decision": "reject",
+    "reason": "only 1.16 s usable",
+    "kinds": "mostly_missing+unit_unlabelled"
+  },
+  "cmu-08_02~v177": {
+    "decision": "reject",
+    "reason": "only 0.87 s usable",
+    "kinds": "long_gap+lr_swap"
+  },
+  "cmu-08_03~v178": {
+    "decision": "reject",
+    "reason": "only 1.32 s usable",
+    "kinds": "long_gap+renamed_joint"
+  },
+  "cmu-08_04~v179": {
+    "decision": "reject",
+    "reason": "bones differ from cmu69's usual body by a median 6.0% (provenance doubt)",
+    "kinds": "mislabelled_subject+time_shuffle"
+  },
+  "cmu-69_75~v191": {
+    "decision": "reject",
+    "reason": "only 1.10 s usable",
+    "kinds": "mostly_missing"
+  },
+  "cmu-08_02~v193": {
+    "decision": "reject",
+    "reason": "only 1.44 s usable",
+    "kinds": "splice+quat_scale+wrong_unit"
+  },
+  "cmu-08_05~v196": {
+    "decision": "reject",
+    "reason": "only 1.27 s usable",
+    "kinds": "mislabelled_subject+splice+renamed_joint"
+  },
+  "cmu-26_09~v197": {
+    "decision": "reject",
+    "reason": "only 1.14 s usable",
+    "kinds": "quat_scale+mostly_missing+renamed_joint"
+  },
+  "cmu-69_68~v200": {
+    "decision": "reject",
+    "reason": "bones differ from cmu26's usual body by a median 6.5% (provenance doubt)",
+    "kinds": "mislabelled_subject+unit_unlabelled+wrong_rate"
+  },
+  "cmu-08_01~v208": {
+    "decision": "reject",
+    "reason": "bones differ from cmu69's usual body by a median 6.0% (provenance doubt)",
+    "kinds": "short_gaps+mislabelled_subject+lr_swap"
+  },
+  "cmu-08_04~v211": {
+    "decision": "reject",
+    "reason": "bones differ from cmu69's usual body by a median 6.0% (provenance doubt)",
+    "kinds": "spikes+mislabelled_subject+wrong_unit"
+  },
+  "cmu-08_05~v212": {
+    "decision": "reject",
+    "reason": "bones differ from cmu69's usual body by a median 6.0% (provenance doubt)",
+    "kinds": "mislabelled_subject+wrong_unit+duplicate_frames"
+  },
+  "cmu-69_71~v219": {
+    "decision": "reject",
+    "reason": "only 1.18 s usable",
+    "kinds": "short_gaps+mostly_missing+wrong_rate"
+  },
+  "cmu-69_72~v220": {
+    "decision": "reject",
+    "reason": "only 0.92 s usable",
+    "kinds": "mostly_missing+lr_swap"
+  },
+  "cmu-08_02~v225": {
+    "decision": "reject",
+    "reason": "only 1.03 s usable",
+    "kinds": "long_gap+wrong_unit+lr_swap"
+  },
+  "cmu-08_05~v228": {
+    "decision": "reject",
+    "reason": "bones differ from cmu26's usual body by a median 7.3% (provenance doubt)",
+    "kinds": "mislabelled_subject+renamed_joint"
+  },
+  "cmu-69_69~v233": {
+    "decision": "reject",
+    "reason": "only 0.98 s usable",
+    "kinds": "mostly_missing+spikes+time_shuffle"
+  },
+  "cmu-69_74~v238": {
+    "decision": "reject",
+    "reason": "only 0.56 s usable",
+    "kinds": "mislabelled_subject+mostly_missing"
+  },
+  "cmu-69_75~v239": {
+    "decision": "reject",
+    "reason": "only 1.18 s usable",
+    "kinds": "mostly_missing+time_shuffle"
+  }
+}
