@@ -256,8 +256,191 @@ Carried into step 6 from step 5:
 3. Self-collision is not checked by the IK yet; step six adds it with the retargeting
    constraints.
 
-Steps 6 to 10 (motion data engineering and retargeting, household carry task, imitation and RL
-comparison, sensing and robustness, C++ runtime and ROS 2 bridge) are planned.
+### Step 6: motion data engineering, cleaning agents and retargeting (AI agents track)
+
+Machine note: everything below ran on the 2-core x86_64 machine (Python 3.13, MuJoCo 3.17.0).
+No training happened in this step. Tiers: S0 for scripted clips and planted corruptions, S1 for
+retargeting recorded motion and checking it in MuJoCo.
+
+| Milestone | Status | Evidence |
+|---|---|---|
+| Versioned episode schema (all listed fields incl. licence/consent, split, coordinate system, validity masks, camera frames, object pose, contacts, actions), JSON Schema metadata, content hash, 0.9 -> 1.0 migration | implemented and tested | `motion/schema.py`, 5 tests |
+| Synthetic and scripted trajectories first (6 motions x 6 performers, closed form) | implemented and tested (S0) | `motion/synthetic.py`; all 36 pass validation, every arm accepts them |
+| Recorded motion: 41 CMU clips, 9 performers, pinned mirror commit, SHA-256 per file, never committed | implemented | `motion/cmu.py`, `motion/data/cmu_manifest.json` |
+| AMASS ingest only with a licence, never redistributed | implemented, gated, tested on a synthetic file; not run (no licence here) | `motion/amass.py` |
+| Validation: timestamps, missing values, outliers, quaternion norm, units, continuity, joint mapping; rejected-frame and rejected-clip reports | implemented and tested | `motion/validate.py`; reports in `reports/step6/ingest/`, `bench_{dev,test}/` |
+| Resampling of translations and rotations, documented filtering | benchmarked (S0, S1) | slerp 0.43 deg worst vs component lerp 4.02 and Euler 144.0 (closed form); CMU hold-out 0.90 mm mean |
+| Performer/session split before augmentation, leakage check | implemented and tested | 41 clips + 123 augmented copies, planted leak caught |
+| Agent team over MCP vs scripted cleaning (track) | benchmarked (S0) | test 240/240 vs 159 (scripted) and 208 (same repairs, no verification); the no-memory team also 208 |
+| Naive joint mapping vs constrained IK (wrist/foot/head targets, root pose, limits, self-collision, smoothing, stance-foot consistency) | benchmarked (S1) | test: 14/16 vs 1/16 retargetable, wrist 0.09 vs 6.88 cm median, drift 0.07 vs 3.47 cm |
+| Geometric fit and dynamic feasibility measured separately | benchmarked (S1) | feasible frames 73.5% (IK) vs 51.3% (naive); torques fine (98.1%), support is the limit |
+| IK settings chosen on dev by a written rule | done | `reports/step6/tune.json`: weight 5, no smoothing; first (smoothed) test run kept |
+| Overlay replay | done | `assets/mb6_overlay.png`, `assets/mb6_overlay.gif` |
+
+Gates measured here (held-out test performers 08, 26, 69):
+
+| Gate | Target | Reading | Verdict |
+|---|---|---|---|
+| Wrist error | median at most 5 cm on retargetable held-out clips, with p95 and rejection rate | 0.09 cm median, 0.44 cm p95, 2 of 16 clips rejected (0.9% of frames) | met |
+| Foot drift | less planted-foot drift than naive joint mapping | 0.07 vs 3.47 cm median; paired clip mean -4.6 cm [-7.4, -2.0], lower in 12 of 16 clips | met |
+
+Carried items from step 5:
+
+1. Warm-started tracking with restarts: replaced by a dedicated weighted solver in which every
+   target is soft, so a hard target shows up as a residual and in the rejected-frame report
+   (wrist over 10 cm or a capsule overlap over 1 cm) rather than as a failed solve. Done.
+2. Clamping the hands-model keyframe: not needed yet, since retargeting uses the 29-DoF model;
+   still open for step 7 when the hands grasp.
+3. Self-collision in the IK: added (30 capsule pairs). Done.
+
+Findings worth keeping:
+
+- On the cleaning benchmark, verification and re-planning changed no outcome; repertoire and
+  performer memory did. Memory first failed on dev when the first clip under a name was the
+  mislabelled one (the team then rejected the genuine clips); body clusters plus a post-batch
+  audit fixed it.
+- The 6 Hz smoothing pass undoes the stance lock, and heavier collision rows add penetrating
+  frames. Both lost on dev.
+- 26.5% of IK frames fail the support check (3.5% with no foot down). Steps 7 and 8 inherit this.
+
+Carried into step 7:
+
+1. Retargeted CMU pick-and-place clips (performer 69 is test-only; train and dev performers
+   supply demonstrations) as references for the household carry task.
+2. The two hand-thigh rejections (performer 08 walks): try freeing hand orientation or a larger
+   hand margin, decided on dev.
+3. The support failures are expected to need a tracking controller, not more kinematics.
+
+Step 7 below picks these up.
+
+### Step 7: HomeCarry, scripted expert, demonstrations, requests to phase plans (language-model track)
+
+Machine note: everything ran on the 2-core x86_64 machine (Python 3.13, MuJoCo 3.17.0, torch
+2.9.1 CPU, transformers 5.25.1); no training. Tiers: labelled requests S0, nominal simulation
+S1, held-out band S2. The aarch64 VM was used only to fetch the model file (the cloud machine
+cannot reach that mirror).
+
+| Milestone | Status | Evidence |
+|---|---|---|
+| HomeCarry scene: box on a waist-height table, two destination tables, floor; box and table mass, friction and contact modelled; nominal and held-out bands with their own seeds | implemented and tested | `envs/carry.py`, `tests/test_carry_env.py` |
+| Modelled grasp contact (2 x 2 compliant palm pads, thumb boxes count as hand); welded grasp only as a labelled debugging baseline | implemented and tested | contact grasp 24/30 vs weld 27/30 on the same scenarios |
+| Hands-model keyframe clamped (carried from step 5) | done | both `thumb_1` joints moved 0.0028 rad into range; test |
+| Scripted IK plus locomotion expert: approach, reach, grasp, lift, walk, place, release, stop | benchmarked (S1) | 41/50 nominal at the 0.25 assist cap, 0/50 unassisted |
+| Assist cap chosen on dev by a written rule (smallest cap with at least 90% dev success) | done | 0.25 (9/10 at 1.0, 0.5 and 0.25; 0/10 below) |
+| Held-out band (heavier, slippery tables, wider spread) | benchmarked (S2) | 11/50 at 0.25, 7/50 at 1.0; drops dominate |
+| Ablations of the dev fixes, paired on 30 nominal scenarios | benchmarked (S1) | target ramp -37 pts [-57, -17]; others within noise; sensing noise costs 17 pts |
+| Demonstration labels | recorded | 60 train episodes, 42 valid, 75,792 labelled steps; `reports/step7/demo_manifest.json` |
+| G1 stand / walk gate readings with sensing noise (carried from HomeStride) | benchmarked (S1) | stand 150/150, 5/5 groups (met); walk 0/150 unassisted (missed); running not attempted |
+| Requests to validated phase plans: scenes, validator, plan compiler, five parsers behind one interface, stub backend | implemented and tested | `planner/`, `tests/test_planner.py` |
+| Evaluation pipeline (exact match, slots, unsafe and missed executions, bootstrap, McNemar, latency, end to end in the sim) | benchmarked (S0, S1) | `reports/step7/planner_test.json`, `planner_e2e_test.json` |
+
+Findings worth keeping:
+
+- Ten dev fixes were needed before the expert worked; each one is described in the code where it
+  lives. The one that mattered was the target ramp: a 50 Hz wrist buzz from stepwise targets
+  walked the box out of the grip. The grip-force loop, added before the buzz was found, turns out
+  not to be needed (fixed squeeze 26/30 vs 24/30).
+- MuJoCo takes the larger friction of a contact pair and the pads are at 1.0, so the held-out
+  box-friction range never reached the grip (same trap as the floor friction in step 3).
+- 7 of the 9 nominal failures at the chosen cap are a lower palm pad brushing the destination
+  table as the hands withdraw (1 in release, 6 early in the retreat, all rerun to check).
+- Request parsing: rules 59/80 exact but 9 of 36 unsafe executions (they fail open on unseen
+  verbs); SmolLM2-135M JSON 26/80 with 51 unreadable outputs, calibrated choices 24/80; the
+  hybrid takes unsafe executions from 9 to 17. End to end: rules 36/44, gold 39/44.
+
+Gates after step 7:
+
+| Gate | Target | Reading | Verdict |
+|---|---|---|---|
+| Full task, nominal (learned policy, steps 8-9) | at least 70% over 50 trials | scripted expert 0% unassisted; 82% with the 0.25 assist (reference only) | missed (baseline) |
+| Unseen mass, friction and pose | at least 50% | 22% with the 0.25 assist (reference only) | missed (baseline) |
+| HomeStride stand on the G1 | at least 90% of 10 s episodes | 150/150, 5 of 5 sensing groups | met |
+| HomeStride walk on the G1 | RMS speed error at most 0.25 m/s in at least 80% | 0/150 unassisted (falls after 1.7 s) | missed |
+| HomeStride running | gait criterion | not attempted by the scripted controller | missed |
+
+Carried into step 8:
+
+1. Palm pads brushing the destination table as the hands withdraw: lift first, ramp the level
+   hold out.
+2. Contact priorities so the box's friction governs the grip; rerun the held-out band.
+3. IK residual over tolerance on 19% of control steps: profile by phase.
+4. A fail-closed rule parser (carry-verb allow-list, everything else asks), tested on new
+   layouts, because C and D have been read.
+5. From step 6, not done this step: the two hand-thigh rejections (hand-orientation freedom,
+   decided on dev) and the retargeted train/dev clips as references for the tracking reward.
+6. Unassisted walking, now with a box: the learner has to replace the assist.
+
+Step 8 below picks these up.
+
+### Step 8: learning the carry, experiment tracking and sample-efficiency monitoring
+
+Machine note: the pool, BC, DAgger and PPO seeds 0-2 of the three main RL variants ran on the
+2-core x86_64 machine (Python 3.13, torch 2.9.1 CPU); PPO seeds 3-4 of those variants and the two
+RL ablations trained on the 4-core aarch64 VM (Python 3.10) in 130 s resumable sessions, four
+runs at a time; every evaluation episode ran on the VM. Hardware is recorded per run and per
+evaluation row; no wall-clock comparison crosses machines. Tiers: dev stages and the nominal
+full task S1, the held-out expert rerun S2, the parser S0.
+
+| Milestone | Status | Evidence |
+|---|---|---|
+| Carried 1: palms rise before retreating, level hold ramps out | benchmarked (S1) | nominal 41 -> 48/50, prohibited contact 7 -> 0, paired +14 pts [+6, +24] |
+| Carried 2b: box contact priority, held-out band rerun | benchmarked (S1, S2) | nominal 45/50 with both fixes; held-out 11 -> 1/50 (47 drops) |
+| Carried 2: IK residual profiled by phase | done | legs never over; arms: transport 46% of over-tolerance steps, retreat/stop 42% (the raised ready pose is out of reach); overall 26% |
+| Carried 3: fail-closed rule parser, fresh layouts E and F | benchmarked (S0) | unsafe 17 -> 1 of 25, missed 0 -> 7 of 15 |
+| Carried 4: hand-thigh rejections | benchmarked (S0) | hand clearance 5 cm chosen on train + dev; test 14 -> 16 of 16 (second test run, reported as one) |
+| Carried 4: retargeted train/dev clips as tracking references | benchmarked (S1) | human-clip tracking ablation, 3 seeds: 0 successes on every stage |
+| Carried 5: unassisted carry | missed | 0% at caps 0.15, 0.1 and 0 for every agent, expert included |
+| Learning env: frozen low level, learned arms, optional leg residual, five-stage curriculum, reward terms | implemented and tested | `envs/carry_learn.py` |
+| Reset pool and demonstrations (60 train scenarios x 3 plans) | recorded | 176/180 expert runs, 56 scenarios in the pool, 188,520 labels from 168 episodes, 910 s |
+| PPO, PPO + tracking, BC, BC then PPO, DAgger (5 seeds x 200k steps) | benchmarked (S1) | `reports/step8/summary.json` |
+| Ablations: human-clip tracking, fine-tuned legs with assist annealed, BC without previous action | benchmarked (S1) | 3, 3 and 5 seeds |
+| Experiment tracking: JSONL + TensorBoard per run, DuckDB tracking database, monitoring dashboard | implemented and tested | `reports/step8/tracking.duckdb`, `assets/mb8_monitor.png`; tbparse read-back max diff 2.9e-8 |
+| Sample-efficiency monitoring: checkpoints at about 50k/100k/150k/200k on dev stages | benchmarked (S1) | `assets/mb8_sample_efficiency.png` |
+| Resumable PPO sessions (time-limited shells) | implemented and tested | 12 runs trained in 4 sessions each |
+
+Findings worth keeping:
+
+- DAgger is the only learner that learned the arms' job in part: dev reach 57/95, stand with box
+  54/95, pick-place 25/95, walk with box 4/95, full task 6/250 (2.4%). rliable IQM 0.248
+  [0.159, 0.332] against 0.0 for PPO; P(DAgger > PPO) 0.87 [0.79, 0.94].
+- BC fails by compounding error, not by fit (training loss 6e-4). Removing the previous action
+  from the input helps a little (reach 3 -> 9 of 95), so copying itself is a small part of it.
+- PPO's optimiser stayed healthy (KL on target, explained variance 0.8-0.9) and still never
+  found a grip in 200k steps. Every PPO-family curriculum promotion was forced.
+- The expert-reference tracking reward did not help PPO (P = 0.46); the human-clip reference
+  hurt (those clips reach for the floor).
+- The fine-tuned legs ablation is the only one with a full-task success besides DAgger (1/150)
+  and the best stand-with-box rate among the RL runs (9/57), but it does not stand at caps below
+  0.25 after 200k steps.
+- The step-seven held-out reading (22%) was optimistic: with the box's friction in the grip the
+  expert drops 47 of 50 heavy, slippery boxes.
+- Known quirk, left as is for comparability: in the pick-place plan the "place" and "release"
+  events can fire during the lift when the box brushes its own table; the stored events show it,
+  success is unaffected (the final checks read the end state).
+- The samples-to-threshold rule (0.25 mean dev stage success) was written after the first final
+  evaluations were in and before any checkpoint was evaluated.
+
+Gates after step 8:
+
+| Gate | Target | Reading | Verdict |
+|---|---|---|---|
+| Full task, nominal, learned | at least 70% over 50 trials per final seed | DAgger 6/250 pooled, best seed 3/50 | missed |
+| Imitation needs fewer RL steps | at least 20% fewer than PPO-only | DAgger 5/5 seeds at about 50k-101k (expert queries, not RL steps); PPO-only 1/5 seeds; tracking and BC then PPO 0/5 | met by DAgger only |
+| Unassisted full task | learner replaces the assist | 0% everywhere | missed |
+| Unseen mass, friction and pose | at least 50% | expert 1/50 at cap 0.25 | missed (step 9) |
+
+Carried into step 9:
+
+1. DAgger as the base policy, with a longer budget and more weight on the later stages (its dev
+   curve peaks near 100k and slides back as the curriculum reaches the whole task).
+2. The frozen legs cap every learner at the assist; the fine-tuned-legs variant needs its own
+   budget and a stand-first schedule.
+3. Grip force on the held-out band (35 N fails at friction 0.45 and 2.5 kg): force-aware grip
+   from the hand sensors.
+4. Lower the raised ready pose after release a few centimetres so the arm IK can reach it.
+5. Walk with a box is the weakest stage for every learner (4/95 for DAgger).
+
+Steps 9 and 10 (sensing and robustness, C++ runtime and ROS 2 bridge) are planned.
 
 ## HomeSkill OS (vision to action and continuous learning)
 
