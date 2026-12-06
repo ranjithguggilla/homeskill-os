@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "homeskill-os"
-version = "0.5.0"
+version = "0.7.0"
 description = "Open humanoid robot-learning platform: locomotion, loco-manipulation and vision-to-action, built and measured in simulation first"
 readme = "README.md"
 license = { text = "MIT" }
@@ -44,11 +44,16 @@ dependencies = [
   "PyStemmer>=2.2",
   "tokenizers>=0.19",
   "safetensors>=0.4",
+  "h5py>=3.10",
+  "jsonschema>=4.20",
+  "transformers>=5.0",
+  "gguf>=0.17",
+  "accelerate>=1.0",
 ]
 
 [project.optional-dependencies]
 dashboard = ["panel>=1.5"]
-kinematics-check = ["pin>=3.4"]
+kinematics-check = ["pin>=3.4", "bvhio>=1.5", "python-fcl>=0.7"]
 dev = ["pytest>=8", "pytest-cov>=5", "ruff>=0.8"]
 
 [project.scripts]
@@ -58,7 +63,7 @@ homeskill = "robot_learning.cli:main"
 where = ["src"]
 
 [tool.setuptools.package-data]
-"robot_learning.motion" = ["data/*.xml", "data/LICENSE.unitree_g1"]
+"robot_learning.motion" = ["data/*.xml", "data/*.json", "data/LICENSE.unitree_g1"]
 "robot_learning.assistant" = ["data/*.json"]
 "robot_learning.analyst" = ["*.json"]
 

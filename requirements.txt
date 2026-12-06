@@ -40,3 +40,17 @@ docutils==0.23
 PyStemmer==3.1.0
 tokenizers==0.23.3
 safetensors==0.8.0
+# step six: episode files, an independent BVH reader and capsule distances for cross-checks
+h5py==3.16.0
+bvhio==1.5.4
+python-fcl==0.7.0.11
+# step seven: the small local language model for the request parsers (GGUF weights read through
+# transformers; the parsers fall back to a stub without them, and tests never load them)
+transformers==5.25.1
+gguf==0.19.0
+accelerate==1.16.0
+# step eight: experiment tracking (TensorBoard events read back with tbparse) and RL
+# aggregate statistics (IQM, stratified bootstrap, probability of improvement)
+tensorboard==2.22.0
+tbparse==0.0.9
+rliable==1.2.0
