@@ -76,6 +76,33 @@ jobs:
           python -m robot_learning.assistant.evaluate build --out ci_out/corpus.jsonl
           python -m robot_learning.assistant.evaluate run --split test \
             --corpus ci_out/corpus.jsonl --out ci_out/reports/step5
+      - name: MotionBridge step six (CMU clips, cleaning team, retargeting)
+        run: |
+          python -m robot_learning.motion.cmu fetch
+          python -m robot_learning.motion.prepare ingest --out ci_out/reports/step6
+          python -m robot_learning.motion.prepare synthetic --out ci_out/reports/step6
+          python -m robot_learning.motion.prepare clean-bench --split test --n 40 --out ci_out/reports/step6
+          python -m robot_learning.motion.prepare retarget --split test --methods naive,ik \
+            --out ci_out/reports/step6
+      - name: MotionBridge step seven (carry expert, demonstrations, request parsers)
+        run: |
+          cd ci_out
+          python -m robot_learning.motion.carry_bench dev --n 2
+          python -m robot_learning.motion.carry_bench demos --n 2
+          MUJOCO_GL=egl python -m robot_learning.motion.carry_render --seed 7000001 \
+            --sheet assets/mb7_carry.png
+          python -m robot_learning.planner.evaluate fetch
+          python -m robot_learning.planner.evaluate run --split dev --parsers rules,choice,hybrid
+      - name: MotionBridge step eight (pool, BC, PPO, DAgger, evaluation, fail-closed parser)
+        run: |
+          cd ci_out
+          python -m robot_learning.motion.carry_bench carried --n 2 --cap 0.25
+          python -m robot_learning.policies.carry_data --n 2
+          python -m robot_learning.policies.carry_rl --config ../configs/smoke/mb8_bc_smoke.yaml
+          python -m robot_learning.policies.carry_rl --config ../configs/smoke/mb8_ppo_smoke.yaml
+          python -m robot_learning.policies.carry_rl --config ../configs/smoke/mb8_dagger_smoke.yaml
+          python -m robot_learning.evaluation.carry_eval runs/mb8_bc_smoke-s0 expert --n 1
+          python -m robot_learning.planner.evaluate failclosed
       - uses: actions/upload-artifact@v4
         with:
           name: smoke-run
@@ -88,4 +115,7 @@ jobs:
             ci_out/reports
             ci_out/assets
             ci_out/experiments/ledger.csv
+            ci_out/runs/step7/*.jsonl
+            ci_out/runs/step7/demos
+            ci_out/runs/mb8_*_smoke-s0
             !ci_out/corpus.jsonl
